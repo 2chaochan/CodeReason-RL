@@ -1,5 +1,7 @@
 # CodeReason-RL
 
+T4 单卡 SFT 候选实现与上传包运行说明见 [sft/SETUP.md](sft/SETUP.md)。使用 Qwen3-4B-Base 的 FP16 QLoRA，独立 3K 的 153 条留出数据在此实现中作为验证集。代码已做本地数据逻辑检查，实际 CUDA 训练、显存及断点恢复待平台 smoke 验证。
+
 代码推理模型后训练项目。当前已完成原始数据下载、CodeAlpaca-20k Case 1–5 数据清洗，以及 LLM 评审、独立测试生成和 Docker 沙盒复核。训练与 RLVR 评估尚未启动。
 
 ## 目录
@@ -19,7 +21,9 @@ CodeAlpaca-20k 每个 Case 只保留一份 JSON：Python 语言筛选后 9,019 �
 
 Case 5 最近一轮从 7,809 条中排除 163 条，其中 41 条此前被 Judge 判为 PASS。最终测试方案覆盖 16,286 项测试。当前 7,646 条中，3,069 条通过现有执行测试，另有 4,577 条尚未充分验证；保留与测试通过均不代表所有输入下逻辑正确。
 
-三份审查交付文件保存在 `outputs/llm_judge/`：`case5_test_passed.jsonl` 是 3,069 条通过当前测试的 Alpaca 数据；`case5_review_queue.jsonl` 是 4,577 条待核验索引，使用当前 Case 5 序号；`case5_strict_tests.jsonl` 是完整审计，包含测试、复核、删除原文和删除前序号。没有重新划分训练集或验证集。
+三份审查交付文件保存在 `outputs/llm_judge/`：`case5_test_passed.jsonl` 是 3,069 条通过当前测试的 Alpaca 数据；`case5_review_queue.jsonl` 是 4,577 条待核验索引，使用当前 Case 5 序号；`case5_strict_tests.jsonl` 是完整审计，包含测试、复核、删除原文和删除前序号。
+
+当前小规模训练入口为 `data/processed/CodeAlpaca-3K/train.jsonl`（2,916 条）和 `test.jsonl`（153 条）。同目录 `all.jsonl` 是原始 3,069 条的逐字节副本，未再次筛除或改写答案。按相同题目及相同答案分组，以 seed 42 按约 95%/5% 拆分，组内记录不跨训练和测试集，拆分后的行顺序已打乱。条数、SHA256、原行号和检查范围见 `data/manifests/codealpaca_3k.split.json`；可用 `python scripts/prepare_codealpaca_3k.py` 重建。
 
 正式评审入口为 `python -m llm_judge pipeline --help`。API 配置模板为 `llm_judge/.env.example`，真实配置放在同目录 `.env`，隔离执行需要 Docker。可用 `python -m unittest llm_judge.test_judge llm_judge.test_strict_review -q` 运行工程测试。已应用的审计日志绑定筛选前数据哈希，下一轮修改同一个 Case JSON 时应指定新的 `--log` 路径。早期 `scripts/clean_code_alpaca_case5_logic.py` 会从 Case 4 重建并覆盖 Case 5，结果不包含后续 LLM 和人工复核。
 

@@ -5,5 +5,6 @@ outputs/llm_judge/*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-befor
 # Keep the sandbox runner source hash stable across Windows and Linux checkouts.
 llm_judge/*.py text eol=lf
 scripts/*.py text eol=lf
+sft/*.py text eol=lf
 llm_judge/.env.example text eol=lf
 .gitattributes text eol=lf

@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "eos_token_id": 151643,
+  "max_length": 1024,
+  "splits": {
+    "train": {
+      "total": 2916,
+      "retained": 2916,
+      "excluded": [],
+      "max_tokens": 409,
+      "p95_tokens": 171
+    },
+    "validation": {
+      "total": 153,
+      "retained": 153,
+      "excluded": [],
+      "max_tokens": 247,
+      "p95_tokens": 169
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model_path": "../models/Qwen3-4B-Base",
+  "train_path": "../data/train.jsonl",
+  "validation_path": "../data/test.jsonl",
+  "output_dir": "../outputs/sft-t4",
+  "max_length": 1024,
+  "epochs": 2,
+  "learning_rate": 0.0001,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "seed": 42,
+  "eval_steps": 50,
+  "save_steps": 50
+}
