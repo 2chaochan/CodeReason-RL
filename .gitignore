@@ -3,7 +3,12 @@
 
 # 模型权重、缓存及实验大文件
 /models/
-/outputs/
+/outputs/*
+!/outputs/llm_judge/
+/outputs/llm_judge/*
+!/outputs/llm_judge/case5_test_passed.jsonl
+!/outputs/llm_judge/case5_review_queue.jsonl
+!/outputs/llm_judge/case5_strict_tests.jsonl
 /checkpoints/
 /.cache/
 /.venv/

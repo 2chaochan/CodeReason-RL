@@ -1,0 +1,104 @@
+{
+  "dataset": "CodeAlpaca-20k",
+  "upstream": {
+    "repo": "sahil2801/CodeAlpaca-20k",
+    "revision": "152bb5e9a29651266b018106053980070a0521a1",
+    "source_manifest": "data/manifests/CodeAlpaca-20k.source.json",
+    "raw_manifest": "data/manifests/CodeAlpaca-20k.json"
+  },
+  "artifacts": [
+    {
+      "case": 1,
+      "path": "data/processed/CodeAlpaca-20k/code_alpaca_20k_python.json",
+      "records": 9019,
+      "bytes": 3468972,
+      "sha256": "284caea1228fe17e6873b407ff013237d6f0af2eb90db4bda281d06921c2e121"
+    },
+    {
+      "case": 2,
+      "path": "data/processed/CodeAlpaca-20k/code_alpaca_20k_case2_codegen.json",
+      "records": 8189,
+      "bytes": 3194602,
+      "sha256": "43fdc8efc745d8846429acef7c26f3089a58e715e9029d53f0a1cdbb602a837c"
+    },
+    {
+      "case": 3,
+      "path": "data/processed/CodeAlpaca-20k/code_alpaca_20k_case3_format.json",
+      "records": 8189,
+      "bytes": 3194466,
+      "sha256": "68497607fd66f7f1caa0a72776a43f3005c6d8a7408ee78cf094a3412e624fec"
+    },
+    {
+      "case": 4,
+      "path": "data/processed/CodeAlpaca-20k/code_alpaca_20k_case4_syntax.json",
+      "records": 7937,
+      "bytes": 3073546,
+      "sha256": "f720b9c7dc980522550d363d5f7b98e4f3105ba8a5d6a87cb4c8bd7a817f7a0b"
+    },
+    {
+      "case": 5,
+      "path": "data/processed/CodeAlpaca-20k/code_alpaca_20k_case5_logic.json",
+      "records": 7646,
+      "bytes": 2948251,
+      "sha256": "3e116808b1c6a4635c06dd644429473f85e6b8d768d79af939107a00979d0bb8"
+    },
+    {
+      "path": "outputs/llm_judge/case5_test_passed.jsonl",
+      "bytes": 999721,
+      "sha256": "dc4ac5d6fe0db0bf11cc9eb802e409e3bb45fc38a269d0064b62b4cffbb37b6a",
+      "lines": 3069
+    },
+    {
+      "path": "outputs/llm_judge/case5_review_queue.jsonl",
+      "bytes": 5358133,
+      "sha256": "4fcfd6ef8bb610e8cb0e0b9fdf13101c2ceb742a4438557ddac2122000a40c21",
+      "lines": 4577
+    },
+    {
+      "path": "outputs/llm_judge/case5_strict_tests.jsonl",
+      "bytes": 35443885,
+      "sha256": "f8f66a30712d265c74ff660558947daa1f7c21cca4bd5c183c5c2890218b8acd",
+      "lines": 27111
+    }
+  ],
+  "case5_latest_review": {
+    "version": "strict-independent-tests-v1",
+    "model": "deepseek-flash",
+    "timestamp_utc": "2026-12-01T12:35:58.351804+00:00",
+    "run_id": "e675885f3b3710546d0f92e883e9feb7d61f20b4ee90e82ec545da1f6e198b63",
+    "source_sha256": "98ddec29eaadf57e1b47c396fbe8a55b29c3d7ab7acce0ab247b5f9a43c68e02",
+    "output_sha256": "3e116808b1c6a4635c06dd644429473f85e6b8d768d79af939107a00979d0bb8",
+    "source_rows": 7809,
+    "retained": 7646,
+    "excluded": 163,
+    "actual_tests": 16286,
+    "judge_PASS_overridden_by_valid_execution_FAIL": 41
+  },
+  "case5_current_test_status": {
+    "PASS": 3069,
+    "needs_further_verification": 4577,
+    "pending_execution_status_counts": {
+      "REVIEW": 3498,
+      "FAIL": 1079
+    }
+  },
+  "case5_review_categories": {
+    "INTERFACE_BINDING": 463,
+    "NO_RELIABLE_ORACLE": 2512,
+    "DISPUTED_TEST_FAILURE": 1079,
+    "ENVIRONMENT_OR_OBSERVATION": 516,
+    "RESOURCE_LIMIT": 7
+  },
+  "provenance": {
+    "generation_input": "Instruction and Input; candidate answer hidden from initial LLM test generation",
+    "manual_oracle_corrections": "Recorded explicitly in the audit; followed by sandbox execution",
+    "exclusion_records": "stage=decision in case5_strict_tests.jsonl preserves all 163 excluded original records",
+    "index_mapping": "review_queue.current_number refers to current Case5; audit.source_number refers to the pre-filter 7809-row Case5",
+    "data_split": "No training/validation split created"
+  },
+  "limitations": [
+    "PASS means only the recorded tests passed; it is not a proof of correctness.",
+    "7646 retained records include 4577 requiring further verification.",
+    "Recorded executed-test count covers the final per-record test plans, not every pilot or repeated attempt."
+  ]
+}

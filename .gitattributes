@@ -1,0 +1,9 @@
+# Dataset and audit hashes refer to exact bytes, including existing line endings.
+data/processed/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+outputs/llm_judge/*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Keep the sandbox runner source hash stable across Windows and Linux checkouts.
+llm_judge/*.py text eol=lf
+scripts/*.py text eol=lf
+llm_judge/.env.example text eol=lf
+.gitattributes text eol=lf
