@@ -1,0 +1,27 @@
+# 原始数据保存在本地；来源与校验值纳入 Git
+/data/raw/
+
+# 模型权重、缓存及实验大文件
+/models/
+/outputs/
+/checkpoints/
+/.cache/
+/.venv/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+pytorch_model*.bin
+
+# 本地环境与凭据
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 下载中间文件
+*.partial
+*.chunk*

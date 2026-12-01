@@ -1,0 +1,21 @@
+{
+  "repo": "sahil2801/CodeAlpaca-20k",
+  "revision": "152bb5e9a29651266b018106053980070a0521a1",
+  "source": "https://huggingface.co/datasets/sahil2801/CodeAlpaca-20k",
+  "files": [
+    {
+      "path": "data/raw/CodeAlpaca-20k/README.md",
+      "bytes": 147,
+      "sha256": "552d812879512fed8df4d42dd3a70ce25d36e153c8e58e1cbba1923b4f060449",
+      "upstream_sha256": null,
+      "url": "https://huggingface.co/datasets/sahil2801/CodeAlpaca-20k/resolve/152bb5e9a29651266b018106053980070a0521a1/README.md"
+    },
+    {
+      "path": "data/raw/CodeAlpaca-20k/code_alpaca_20k.json",
+      "bytes": 8057896,
+      "sha256": "58d136bb7ea8e4b7c5b6ef08831da905d0abfafeb56f8fa519083089dd6a210e",
+      "upstream_sha256": null,
+      "url": "https://huggingface.co/datasets/sahil2801/CodeAlpaca-20k/resolve/152bb5e9a29651266b018106053980070a0521a1/code_alpaca_20k.json"
+    }
+  ]
+}

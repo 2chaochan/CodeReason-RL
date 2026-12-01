@@ -1,0 +1,24 @@
+{
+  "repo": "sahil2801/CodeAlpaca-20k",
+  "revision": "152bb5e9a29651266b018106053980070a0521a1",
+  "tree": [
+    {
+      "type": "file",
+      "oid": "f4f3945bd7150d3e12988485c42da1f8c29c59f8",
+      "size": 2265,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "4f97a1c35c7d436018a8f6f43d868cf4bbba46c5",
+      "size": 147,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "4599591b17572755907bd945e34d25a956dcab09",
+      "size": 8057896,
+      "path": "code_alpaca_20k.json"
+    }
+  ]
+}
