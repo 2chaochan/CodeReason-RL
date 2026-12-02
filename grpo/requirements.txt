@@ -1,0 +1,12 @@
+# Independent Stage-2 environment. Install the CUDA wheel as described in README.
+torch==2.6.0
+transformers==4.57.1
+trl==0.28.0
+peft==0.17.1
+accelerate==1.10.1
+datasets==4.5.0
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.8.0
+pyarrow==23.0.0
+numpy==1.26.4

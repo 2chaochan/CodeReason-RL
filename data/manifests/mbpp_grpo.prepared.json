@@ -1,0 +1,204 @@
+{
+  "policy_version": "mbpp-grpo-static-v1",
+  "prompt_version": "mbpp-plain-interface-v1",
+  "builder": {
+    "path": "scripts/prepare_mbpp_grpo.py",
+    "sha256": "14aca43c0ea6247992b0f22ac0cdab6a903b0f5be557b463f618de1fdcd6c235"
+  },
+  "dependencies": {
+    "pyarrow": "23.0.0"
+  },
+  "review": {
+    "path": "configs/mbpp_grpo_overlap_review.json",
+    "sha256": "20ec6d0ebdb06686b43ad1d421ee207b7781ae2c8cebbe04b6d0b5c7f5ffd0f5"
+  },
+  "sources": {
+    "mbpp": {
+      "repo": "google-research-datasets/mbpp",
+      "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "files": [
+        {
+          "path": "data/raw/mbpp/README.md",
+          "bytes": 9058,
+          "sha256": "6377d5c76ba46b9e650daa6d5eb592e671c9b15586e39f23f50ed9bf2ac54cf6"
+        },
+        {
+          "path": "data/raw/mbpp/full/prompt-00000-of-00001.parquet",
+          "bytes": 7878,
+          "sha256": "a053e4bb85ceb77430ae80592addb4ca4dc6ba087592f9e04537800ee88b7431"
+        },
+        {
+          "path": "data/raw/mbpp/full/test-00000-of-00001.parquet",
+          "bytes": 115824,
+          "sha256": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77"
+        },
+        {
+          "path": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+          "bytes": 87223,
+          "sha256": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae"
+        },
+        {
+          "path": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+          "bytes": 25144,
+          "sha256": "3f0ec060987432d99fe8fb409d31e6c67445b208a01741c5583517c80a10fe80"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/prompt-00000-of-00001.parquet",
+          "bytes": 6717,
+          "sha256": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/test-00000-of-00001.parquet",
+          "bytes": 60864,
+          "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/train-00000-of-00001.parquet",
+          "bytes": 33854,
+          "sha256": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/validation-00000-of-00001.parquet",
+          "bytes": 13987,
+          "sha256": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204"
+        }
+      ]
+    },
+    "humaneval": {
+      "repo": "openai/openai_humaneval",
+      "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+      "files": [
+        {
+          "path": "data/raw/openai_humaneval/README.md",
+          "bytes": 6523,
+          "sha256": "f81cb59f7dae73d1ee1069d7de3ba1c0f9d2bd80f4df6d6990d12bf488e5b5ef"
+        },
+        {
+          "path": "data/raw/openai_humaneval/openai_humaneval/test-00000-of-00001.parquet",
+          "bytes": 83920,
+          "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6"
+        }
+      ]
+    },
+    "sft": [
+      {
+        "path": "data/processed/CodeAlpaca-3K/train.jsonl",
+        "rows": 2916,
+        "sha256": "bfc64c11a85d48242fb9fc04e4025dc2974b1101637dea33e4a58fc151fbe625",
+        "actual_role": "train"
+      },
+      {
+        "path": "data/processed/CodeAlpaca-3K/test.jsonl",
+        "rows": 153,
+        "sha256": "53de20b89adc38b5743f81b7bbebbcaff11c22b5d9eb61a3e7ff051beb3a8171",
+        "actual_role": "checkpoint_selection_validation"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "upstream_card": "data/raw/mbpp/README.md",
+  "source_counts": {
+    "train": 374,
+    "validation": 90,
+    "test": 500,
+    "prompt": 10
+  },
+  "prepared_counts": {
+    "train": 342,
+    "validation": 87
+  },
+  "prepared_tests": {
+    "train": 1026,
+    "validation": 261
+  },
+  "excluded_counts": {
+    "train": 32,
+    "validation": 3
+  },
+  "exclusion_reason_counts": {
+    "custom_class_requires_fixture_adapter": 2,
+    "exclude_exact_overlap": 24,
+    "exclude_overlap": 15
+  },
+  "overlap_action_counts": {
+    "distinct_task": 134,
+    "exclude_exact_overlap": 24,
+    "exclude_overlap": 15
+  },
+  "artifacts": [
+    {
+      "path": "data/processed/MBPP-GRPO/train.jsonl",
+      "rows": 342,
+      "bytes": 528184,
+      "sha256": "1bbd093b070977034c74ac3f8beb2aae13397bd558978da03ab3e2727d1f4a76"
+    },
+    {
+      "path": "data/processed/MBPP-GRPO/validation.jsonl",
+      "rows": 87,
+      "bytes": 135331,
+      "sha256": "0156055361f70db5d0289d85e9a3b20fde7461d92d8c29ae52ba2900e17891ee"
+    },
+    {
+      "path": "data/processed/MBPP-GRPO/exclusions.jsonl",
+      "rows": 35,
+      "bytes": 26877,
+      "sha256": "691b202316c526937514abc01f3a3936b9d687bb8276e5905b6a801f87f68d1e"
+    },
+    {
+      "path": "data/reports/mbpp_grpo_overlap_audit.jsonl",
+      "rows": 173,
+      "bytes": 123895,
+      "sha256": "3cd6916935ca7fdd113d1913159370aad220470588074f4ee211ae14f9e854f5"
+    }
+  ],
+  "protocol": {
+    "train_split": "original full train only; source order; no reshuffle or resplit",
+    "validation_split": "original full validation only",
+    "reserved": "full test 500 and HumanEval 164: audit only; no training export; prompt 10 never trained",
+    "prompt_fields": [
+      "text",
+      "function interface derived statically from reference/test names"
+    ],
+    "reward_tests": "original test_list only; every test retained verbatim; challenge tests stored separately",
+    "near_match_rule": "normalized word-set Jaccard >=0.7 AND character SequenceMatcher >=0.9",
+    "overlap_policy": "exact normalized text or function-name-normalized AST: exclude target; near text: explicit bound review or quarantine",
+    "within_split_priority": "earlier original row retained; conservative duplicate chains can exclude extra rows"
+  },
+  "validation": {
+    "raw_hashes_checked": true,
+    "export_reread_checked": true,
+    "dataset_code_executed": false,
+    "reference_sandbox_validation": "not_run",
+    "tokenizer_length_validation": {
+      "status": "checked",
+      "tokenizer_json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizers_version": "0.22.2",
+      "add_special_tokens": false,
+      "chat_template_applied": false,
+      "max_prompt_tokens": 512,
+      "overlength_policy": "exclude without truncating; preserve original in exclusions"
+    },
+    "ready_for_training": false
+  },
+  "prompt_lengths_before_exclusions": {
+    "train": {
+      "count": 374,
+      "max": 105,
+      "over_limit": 0
+    },
+    "validation": {
+      "count": 90,
+      "max": 87,
+      "over_limit": 0
+    }
+  },
+  "limitations": [
+    "Static preparation is not reference correctness certification. Require isolated reference validation before training.",
+    "No default tokenizer truncation: filter/report prompt lengths with the actual RL tokenizer before rollout.",
+    "Near-text and structural heuristics do not establish absence of semantic or pretraining contamination.",
+    "SFT comparison covers the actual 3K training and checkpoint-selection data, not the unused KodCode corpus.",
+    "Custom class tasks require an explicit input/type adapter; original records are preserved in exclusions.",
+    "Do not pass whole records to a chat template: generation consumes prompt only; tests/reference remain judge-side metadata.",
+    "Final test protocol and reference validation remain to be implemented; no test outcomes were used for selection."
+  ]
+}

@@ -1,0 +1,19 @@
+test_actual_container_restrictions (test_rlvr_judge.DockerChecks.test_actual_container_restrictions) ... ok
+test_correct_partial_wrong_and_runtime (test_rlvr_judge.DockerChecks.test_correct_partial_wrong_and_runtime) ... ok
+test_printed_pass_and_forged_counts_do_not_pass (test_rlvr_judge.DockerChecks.test_printed_pass_and_forged_counts_do_not_pass) ... ok
+test_sizeof_oracle_runs_in_same_image_without_candidate (test_rlvr_judge.DockerChecks.test_sizeof_oracle_runs_in_same_image_without_candidate) ... ok
+test_state_is_fresh_and_parallel_calls_are_separate (test_rlvr_judge.DockerChecks.test_state_is_fresh_and_parallel_calls_are_separate) ... ok
+test_syntax_policy_timeout_memory_output (test_rlvr_judge.DockerChecks.test_syntax_policy_timeout_memory_output) ... ok
+test_adapter_covers_frozen_prepared_data (test_rlvr_judge.PureChecks.test_adapter_covers_frozen_prepared_data) ... ok
+test_binary_dense_table (test_rlvr_judge.PureChecks.test_binary_dense_table) ... ok
+test_code_extraction_is_unambiguous (test_rlvr_judge.PureChecks.test_code_extraction_is_unambiguous) ... ok
+test_infrastructure_error_propagates (test_rlvr_judge.PureChecks.test_infrastructure_error_propagates) ... ok
+test_literal_adapter_never_executes_tests (test_rlvr_judge.PureChecks.test_literal_adapter_never_executes_tests) ... ok
+test_only_call_inputs_enter_candidate_container (test_rlvr_judge.PureChecks.test_only_call_inputs_enter_candidate_container) ... ok
+test_typed_values_preserve_semantics (test_rlvr_judge.PureChecks.test_typed_values_preserve_semantics) ... ok
+test_zero_variance_metric (test_rlvr_judge.PureChecks.test_zero_variance_metric) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 25.666s
+
+OK

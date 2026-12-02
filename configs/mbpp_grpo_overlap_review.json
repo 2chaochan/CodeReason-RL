@@ -1,0 +1,747 @@
+{
+  "mbpp_train_602|mbpp_validation_537": {
+    "binding_sha256": "3194400ad01c9b5863284fe73668825cdf1f181d8c6ebbde1b83e8248ae7fed0",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'character' versus 'word'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_602|mbpp_test_395": {
+    "binding_sha256": "958ce19de5fd2a0d3cc03b07be8cae16edc9e926f16b0e334e4ff19068fbf76c",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'non'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_607|mbpp_validation_534": {
+    "binding_sha256": "d4b2781909e6f9d5fe8adb971266263c9b1e0f0c48de8384e9b031b9fac88c80",
+    "decision": "exclude_overlap",
+    "reason": "Same literal-pattern search and location task; mentioning regex does not create an independent problem."
+  },
+  "mbpp_train_623|mbpp_test_447": {
+    "binding_sha256": "a6b012e50850aa5768dbfe7d85113d8fd0c61b3629ddda2833710e9e2893e81e",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'the n th power' versus 'cubes'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_624|mbpp_test_477": {
+    "binding_sha256": "ae7f7ba4f0f01e81c1882552fae5ad44230c50e31171f8c0978e2fdc2836834b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'upper' versus 'lower'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_629|mbpp_validation_554": {
+    "binding_sha256": "17a87cb96a99836268e408eaf6a182d3ff5c585dbe016f24c54f43ea9abaa03b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_634|mbpp_validation_549": {
+    "binding_sha256": "e3c6ce6301d4fb8e8c930d67dbe194c725ad87c3d119fa6d819e12e0476687dd",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fourth' versus 'fifth'; 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_634|mbpp_test_212": {
+    "binding_sha256": "8de3aa136550db12590c6575b8b5db8b7b61bee1151adff48f5451d30eb0ed87",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'first' versus ''; 'even' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_634|mbpp_test_271": {
+    "binding_sha256": "7557fd46806b88b7ee0c26df3db48552c6544f9f4288ad880db83eaf2a8deda9",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fourth' versus 'fifth'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_634|mbpp_test_287": {
+    "binding_sha256": "9adaa4c3794dbbcf925195ccc3f2f45169a3bca12149619a2663871e08afd6e1",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fourth power' versus 'squares'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_641|mbpp_test_59": {
+    "binding_sha256": "75d08dfe93b395caf651ecfd3bb4c500d1077e84359509c0b31317289ec5b447",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'nonagonal' versus 'octagonal'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_641|mbpp_test_135": {
+    "binding_sha256": "bdcc1915d6ca3984931305c7873d55d975cd850fa4806df1112bd2b7ad2e5cd7",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'nonagonal' versus 'hexagonal'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_641|mbpp_test_279": {
+    "binding_sha256": "938331855fcaaef3813a8d682c240b0710607f92945a8b4e45c5064530504bb2",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'nonagonal' versus 'decagonal'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_647|mbpp_test_15": {
+    "binding_sha256": "e102a96f235bcf64b4abc326d2ff764bc84baee88acecd8dab4f120719a5105a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'uppercase' versus 'lowercase'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_654|mbpp_test_171": {
+    "binding_sha256": "673a13f84d1506630c2784279094ca0365b97c9744c62db9ed50bee6e76a6a45",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'rectangle' versus 'pentagon'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_654|mbpp_test_176": {
+    "binding_sha256": "c76ad63db974d179f21bafe4bd441937e84a0c03e05c3f0be98ae9f5cd4f38de",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'rectangle' versus 'triangle'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_655|mbpp_validation_549": {
+    "binding_sha256": "bdd3006919e8b38213e25bf84f4826383cdafd45d0d90100f9fb8b872d9eb0e1",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'first'; '' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_655|mbpp_test_212": {
+    "binding_sha256": "6192b23f0c2da1ae44a950211d61dfa85b7604eda1b05881cf799789aaacb252",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fifth' versus 'fourth'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_655|mbpp_test_271": {
+    "binding_sha256": "8658a15493d1b99a1eec876cf0b84cd143329d91846894809500ba0232902817",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'first'; '' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_655|mbpp_train_634": {
+    "binding_sha256": "44d929019e27ab69201d40d94cb735ccbc7f173d8288a9df568b375f1ee6710a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fifth' versus 'fourth'; '' versus 'first'; '' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_657|mbpp_validation_577": {
+    "binding_sha256": "61da87ea9e8eff112d62a2bd29197ae8e938bc81d82264fe6ea2be30f328373a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'first' versus 'last'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_657|mbpp_test_479": {
+    "binding_sha256": "7e5b844580305f5275a44020fb372ba97bedd366299a0cdefb161516f913ce69",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'in factorial' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_658|mbpp_test_130": {
+    "binding_sha256": "14c93a627697ffdcaae8dfcca2aa48db510ae4a2b90a22f9a022c9d427983cbb",
+    "decision": "exclude_overlap",
+    "reason": "Conservatively remove the same mode/maximum-frequency task despite different return conventions."
+  },
+  "mbpp_train_658|mbpp_test_362": {
+    "binding_sha256": "917ca3c05b746cfa3b53690e23bdb79aab8f0f2a3f3762fdbbf3702bc97c72eb",
+    "decision": "exclude_overlap",
+    "reason": "Same maximum-occurrence list item task; only wording differs."
+  },
+  "mbpp_train_664|mbpp_test_509": {
+    "binding_sha256": "c6e6de371ade4270d5f8c16d606170386ece21f86223b9452c29bb1b02c576b4",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'even' versus 'odd'; 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_671|mbpp_test_311": {
+    "binding_sha256": "d8eab773bf1b89e008a5706cadd181ea34b31df94695efe01b0d44b9642839c6",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'right' versus 'left'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_672|mbpp_test_227": {
+    "binding_sha256": "22a0065181a6d95c0810465c699f0830a6b62c65f27e3087e66a825da956f4b4",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'maximum' versus 'minimum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_673|mbpp_test_439": {
+    "binding_sha256": "4a7e2947f35b593e25c09979eb1f3cfffe69284dbbd2d10c8a7afe72f1bccc6d",
+    "decision": "exclude_overlap",
+    "reason": "Same integer-list concatenation task; only Python qualifier differs."
+  },
+  "mbpp_train_682|mbpp_train_618": {
+    "binding_sha256": "8dac0e2a9f7f9848dfc57d3647f52fcb08acd5d6939f3e8ad92810a65220fcac",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'multiply' versus 'divide'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_683|mbpp_test_72": {
+    "binding_sha256": "470b6703882285ef19a1c09e14cc68fa226462849798794aa8b1dbe85ab86c7b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'by sum' versus 'as difference'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_683|mbpp_test_188": {
+    "binding_sha256": "503ca7ecea502bbbbf0c214cde2b58896ccc5ddd582d73135c0e5e4213dfc0c1",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'sum' versus 'product'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_688|mbpp_test_124": {
+    "binding_sha256": "cc2dd0326694795d2cba95c6d5ec517822b9a4181003fc7d5ed0938f2ad0b87b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'length' versus 'angle'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_690|mbpp_test_503": {
+    "binding_sha256": "775ec596e0666016779a5006083c93123df8403349146e488d455508d21d0fda",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'multiply' versus 'add'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_692|mbpp_validation_577": {
+    "binding_sha256": "1f29d3585e264a413a1688c625b880d0c1f02537112df559647d3b1c28646bef",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'two digits' versus 'digit'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_692|mbpp_train_657": {
+    "binding_sha256": "8eb55f5a58025a291943590b5653ec667820b82642b9c5336d1bc14fb73f4d37",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'last two digits' versus 'first digit'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_697|mbpp_test_258": {
+    "binding_sha256": "c35ea7887cf6eec792c6152bd4cd7585a757703f11000da909ea1c85bc335099",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_719|mbpp_test_434": {
+    "binding_sha256": "fce787fe862fb4205190cb48c497ab857525a262daf5cd2dbbb6ada43fb26325",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'zero' versus 'one'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_729|mbpp_test_282": {
+    "binding_sha256": "0c115d65c5a48025182f8e7d62e2c514c203205fece21e7b9938c45ad8693fb4",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'add' versus 'substaract'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_729|mbpp_train_618": {
+    "binding_sha256": "7fddc37cf1a01ab9a20ca818a4e97e21ad3f9472b7b1a71a3a9cf378951e79a6",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'add' versus 'divide'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_729|mbpp_train_682": {
+    "binding_sha256": "9c1958531d0a71b31c133e9d200fe2d67b936e0bcf4aa6fe8f28ee2ce41c0ba3",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'add' versus 'multiply'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_731|mbpp_test_233": {
+    "binding_sha256": "4b5b44d041abf085a0bfaa7d8bb3b404d0eab66f855fb9d9c1a363c46960f006",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'cone' versus 'cylinder'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_731|mbpp_test_266": {
+    "binding_sha256": "26907e7528f6545742e56c77be47d97fc56a2c802f1a83c20d64b12186e0e209",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'cone' versus 'cube'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_731|mbpp_test_369": {
+    "binding_sha256": "b3257b21868fd5cde6014e08aa5676ac5f8f66cb9b7daf57d4320647891e05d3",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'a cone' versus 'cuboid'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_731|mbpp_test_497": {
+    "binding_sha256": "e99ef2072c2c8acedab5624583299d89bfaf7758131c85fd0d4e154c3f6633c3",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'lateral' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_732|mbpp_test_220": {
+    "binding_sha256": "01f3b83ba1075c2d2ba6f2d2532a0c34cd9bd07036dfdf6ae21459e46a7fdc10",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'all' versus 'maximum n'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_733|mbpp_test_316": {
+    "binding_sha256": "e82a0c7213f1b5d464bf2a5bae26e71c626c838fe0a5a3cf0dd36113ebb3c014",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'first' versus 'last'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_733|sft_train_1906": {
+    "binding_sha256": "a967091c7f4baffc18f052e73b24305e686635cb2db7ea04ed0151dddba8f337",
+    "decision": "exclude_overlap",
+    "reason": "Conservative SFT overlap: first-occurrence index search on a list; sorted input is a restricted version of the same problem."
+  },
+  "mbpp_train_743|mbpp_test_328": {
+    "binding_sha256": "9fb15ec32563e712fe89b4727104e699fb3180065fd0ac8d0e14982926539c67",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'right' versus 'left'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_752|mbpp_validation_529": {
+    "binding_sha256": "7f0f4b0ca72194983dcb56d2f044d15d0ee12c8319416c0d6550076f0ba5af54",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'lucas'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_756|mbpp_test_434": {
+    "binding_sha256": "ee267a9720b08697a558ef473b5884e242bc40491dd7764737d310f44af03a3d",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'zero' versus 'one'; 'one' versus 'more'; '' versus 's'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_756|mbpp_train_719": {
+    "binding_sha256": "13b91c3368f71ed88ccf301b399fde183e0eb33e685520623c22f8e0fca69e37",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'one' versus 'more'; '' versus 's'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_762|mbpp_test_191": {
+    "binding_sha256": "21b291c0323755c5b677f7d81b0229392fb73cac78fe53e13f57f993ac601f47",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'number' versus 'name'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_762|mbpp_test_336": {
+    "binding_sha256": "bebd1fba958ee40246af08adb1458c347e201e345e8d37e97ba6974534486d9d",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'number' versus 'name'; '30' versus '28'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_762|mbpp_test_455": {
+    "binding_sha256": "84418d9ed1475e13267f4b25084609923f6a9b1e844e08aae39c048a0aee6168",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '30' versus '31'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_763|mbpp_test_145": {
+    "binding_sha256": "34a2d22d0b95a1bb5efeaa36c8981c5be1ddd9c3c5a6c84fd50be3115f07d5c4",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'minimum' versus 'maximum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_770|mbpp_validation_549": {
+    "binding_sha256": "71cc50db573861c3c25aa72c82aa7e113857b8ae6f44d13b8be2d83fa675cce2",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fourth' versus 'fifth'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_770|mbpp_test_212": {
+    "binding_sha256": "64cf2f99d339515809d944dacdc654e25c8052c3c396007927934e9b515d99bd",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'first' versus ''; 'odd' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_770|mbpp_test_267": {
+    "binding_sha256": "ece5181d820818123d7fdcce854854c5742aa09de03df542383e0737fa7515de",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fourth power' versus 'squares'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_770|mbpp_test_271": {
+    "binding_sha256": "7af5e9b6e7d9767158664babcd939170efbf553f3005b29328f6bd3f25da97a5",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fourth' versus 'fifth'; 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_770|mbpp_train_634": {
+    "binding_sha256": "2720d14fc130e1039d040a610e37bc378b46761ba6c0775df7f6ace36aaea512",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_770|mbpp_train_655": {
+    "binding_sha256": "1486a450d068b7fa31dc7c16a32baf80a784c75653acaad4b8f49bd792b4099a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fourth' versus 'fifth'; 'first' versus ''; 'odd' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_777|mbpp_test_25": {
+    "binding_sha256": "bd3f0879be6c75751e9a9c15ccccf802d910ddc8a8c882217f5dd186ee190bf9",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'sum' versus 'product'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_777|mbpp_test_42": {
+    "binding_sha256": "ca83ce9f33b18eb7ef07da20a9d690dcbbb200c705ea07fe6b9189b4e95979ff",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'non' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_784|mbpp_validation_594": {
+    "binding_sha256": "0df4beea9207af0dd2a54149e7b53bf4d9e1f89ac007e7fc94c09dc7a4ef4d89",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'product' versus 'difference'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_784|mbpp_test_38": {
+    "binding_sha256": "84df5b4c063d26d19b1b277c24e9b6270c71fd48794cbbdf7673fa52526ba76a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'product' versus 'division'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_786|mbpp_train_736": {
+    "binding_sha256": "1c9319a01b0d2dddd141f12995c3c34f9efd2b80368484e62d68a0e3c88b95df",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'right' versus 'left'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_787|mbpp_test_285": {
+    "binding_sha256": "2b3286ab176c42488a16556f1262ae483394d1f0f3f3d07b8e72b74b19ca2349",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'two to'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_787|mbpp_train_756": {
+    "binding_sha256": "ef6f19bdaae7bb056aaa3a1289b7f5f347ef0a3dfebcc944e9d1b88b2558d4cb",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'three' versus 'zero or one'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_789|mbpp_test_163": {
+    "binding_sha256": "812590fa4f2dd39100ebede43caae8045fee1b7af3b57eeee579e4d639ec3640",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'perimeter' versus 'area'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_793|mbpp_test_195": {
+    "binding_sha256": "72b3c1d3c5739f2d7c472fb82d59f9d3c20172c9b618d94a84ac1eb12c788f3c",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'last' versus 'first'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_795|mbpp_validation_585": {
+    "binding_sha256": "0fe114e43a1ffa3bdc20a9ffabe58a7132924cba32f294a17517e0f2e19863bc",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'cheap' versus 'expensive'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_803|mbpp_test_151": {
+    "binding_sha256": "5a6aa95a5d334996d86390b21fc62242a8400e094a89cebf8bddf0e8f1dc5362",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'a perfect square' versus 'co prime'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_807|mbpp_test_221": {
+    "binding_sha256": "bc4b8f116a564cce237366fec80f048c1dc19463b2beea740288f379b277fa4b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_809|mbpp_train_695": {
+    "binding_sha256": "c9b84fb3462d1407c458ae0d3f4a01afa9da59ed74b5550f8307fe3ed9d56075",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'the'; 'smaller' versus 'greater'; '' versus 'the'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_814|mbpp_train_716": {
+    "binding_sha256": "740d9a48545427725ddfeef781b4a59f8c3f61436211845bd7af915269831c2b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'area' versus 'perimeter'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_820|mbpp_test_191": {
+    "binding_sha256": "3ea2cbb196a1877b1be3983ea86364939f4cff5a154fe27317bd6ae4622c0242",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'number' versus 'name'; '28' versus '30'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_820|mbpp_test_336": {
+    "binding_sha256": "0b699c11d9020493e2aa451085e0eda1d48a6b9745c5926234d2a43dd74b30f8",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'number' versus 'name'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_820|mbpp_test_455": {
+    "binding_sha256": "804527cab08bda3480db07d7e0fa2a6197a4a1420bcb196cd3dae6869d15adc4",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '28' versus '31'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_820|mbpp_train_762": {
+    "binding_sha256": "9169b708491baff548f4e13db65490b632ac877e597ecf32fc5ca4ae0595ef84",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '28' versus '30'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_821|mbpp_test_87": {
+    "binding_sha256": "83b3e7b0f40b6a7704566c0b0bb87fcf3b0d30166b08d06a6fcfafb4a03ac35e",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'two' versus 'three'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_824|mbpp_test_412": {
+    "binding_sha256": "1f96a2e710519e43f78662367f3d02268d81b1a7252c3f26eed8870ae57b7bdf",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_831|mbpp_validation_564": {
+    "binding_sha256": "464736ffe9ebc701a9e603047fac17ff39714477118dc2e80d3121aeee8bb3d7",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'equal' versus 'unequal'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_837|mbpp_test_420": {
+    "binding_sha256": "9f56c2d94cc8877c3902d3244bada15c7e09596cb9d3bf63b6bfb1a2acdab889",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_837|mbpp_test_504": {
+    "binding_sha256": "1b3c004ee5fe26afd8554a9872a8ac0747f512f8722893feec7d5ab724d050e0",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'odd' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_845|mbpp_test_365": {
+    "binding_sha256": "253a2ca74df4ebe0905529195742ad24b6d56213970d0765522563a263ced507",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'in factorial' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_848|mbpp_test_432": {
+    "binding_sha256": "da062f56410889dbaee4cdc9d0a6be573aa14f34bc684e25f27ac62c8cdbf573",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'area' versus 'median'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_852|mbpp_train_824": {
+    "binding_sha256": "d9842c667a708ce2d07734d46986bf70b8df007a4eb806bed38876cb52b3639e",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'negative' versus 'even'; '' versus 'given'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_853|mbpp_test_453": {
+    "binding_sha256": "bed2ad13aca712a44d4edbc3fd1f4adb47e1ac0f3b7325c55a7304fc84fd8c9e",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'the'; 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_855|mbpp_train_768": {
+    "binding_sha256": "8e5b3782655c02b2ce9ab33551a5a899cf152eb24216f0112f3c61f315ca7126",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_866|mbpp_test_191": {
+    "binding_sha256": "bf11c19641712cec0e361042292c2cd7fad63ef02efc179ed79343e041741588",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '31' versus '30'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_866|mbpp_test_336": {
+    "binding_sha256": "4022692659768d9b1cb7d997841dcb3ef353a74684d14962173b8bcc98332751",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '31' versus '28'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_866|mbpp_test_455": {
+    "binding_sha256": "1da00d7b7906c48f663b3f0ce245bbdc15931ac9a3bbf1e43f0374a27c37a03a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'name' versus 'number'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_866|mbpp_train_762": {
+    "binding_sha256": "c3e8559805fe82cd3646b9a5d140cbfac98f1c887b54dbd8f64e9b869254a63d",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'name' versus 'number'; '31' versus '30'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_866|mbpp_train_820": {
+    "binding_sha256": "b256c6905050ffade97e98c5f2ae42f725fd054c4bfb5a43f4d6f4260c8a194e",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'name' versus 'number'; '31' versus '28'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_870|mbpp_test_133": {
+    "binding_sha256": "e6218c71499d84d8bcd3473cf782aacff0b045dacb813a40be4b755f156d94fe",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'positive' versus 'negative'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_876|mbpp_test_498": {
+    "binding_sha256": "7be7c3e5261c8d5292aabdba8e897bacfafb58883c0e4c61aec9396522a5a34b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'lcm' versus 'gcd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_881|mbpp_validation_594": {
+    "binding_sha256": "38d8bfb3ecd2cd840f92e16ff4fb65cad588848f62a705f80b4e14704fe00355",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'sum' versus 'difference'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_881|mbpp_test_38": {
+    "binding_sha256": "07bd16e115b0b6c7fc5ffbfa881a08464138c7296b515151a3f0942761241101",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'sum' versus 'division'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_881|mbpp_train_784": {
+    "binding_sha256": "61b20991377452c3d1d59741c0ac445741090e6271e929f83b1d6cf91f0ab4ab",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'sum' versus 'product'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_882|mbpp_test_52": {
+    "binding_sha256": "4370a16afe53a42c9e6dfffb52ad9eaecf8414ee4f6b10ba05e469f17c34f385",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'perimeter' versus 'area'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_883|mbpp_train_817": {
+    "binding_sha256": "d89b3e76fd6f34f796a6eeab6daff41a42cbac509b83f2fee6cfd1a721227306",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'and' versus 'or'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_884|mbpp_test_228": {
+    "binding_sha256": "3e69168c8ace940d10c4c969f19d21562af2f9f20ed32b339f44867871505b05",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'within a' versus 'unset in the'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_886|mbpp_test_98": {
+    "binding_sha256": "5813c205572f6fd97598e4e826087783cc375567c9e28e21c2f4ed75bc8eaece",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'add' versus 'multiply'; 'it' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_887|mbpp_validation_600": {
+    "binding_sha256": "30a8e59eeb9beeafee877a4cb9aa8395259e34d45ae888ce1eeb044017545798",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_893|mbpp_test_460": {
+    "binding_sha256": "45c8ec982de556eb2878c858463cb2b5d993d9698c543f9c3d020128ad4909dd",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'last' versus 'first'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_903|mbpp_train_707": {
+    "binding_sha256": "61a6fd357e32ae3c8510504f96b88d29f6437a92e428a5f8a8c5b612103eb94a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'unset' versus 'set'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_922|mbpp_test_415": {
+    "binding_sha256": "1d1e8f2e1094df056f071fafa40ea5270c9b269e4460aa8901362945b6cbba1e",
+    "decision": "exclude_overlap",
+    "reason": "Same maximum-product pair task; edge-case return conventions differ but are insufficient for independence."
+  },
+  "mbpp_train_924|mbpp_train_672": {
+    "binding_sha256": "2aaad65d56f31185e00c7da310d4d0d792ae8c720742b8b06fbcdc5c767fba91",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'two' versus 'three'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_928|mbpp_test_427": {
+    "binding_sha256": "1517572408480fa531e0ed476d73d223bc63c59a233924dbc5933127f63866ea",
+    "decision": "exclude_overlap",
+    "reason": "Same date-format conversion; optional regex wording and dead recursive call do not establish independence."
+  },
+  "mbpp_train_940|mbpp_test_54": {
+    "binding_sha256": "b4ba194d405120ed2450b74b44abe622c260e5a81307da6e90ebf5145d9792bb",
+    "decision": "exclude_overlap",
+    "reason": "Conservatively exclude sorting despite different requested algorithms: same input/output operation."
+  },
+  "mbpp_train_940|mbpp_test_152": {
+    "binding_sha256": "b6d7ce69945acce81a8b2f4e0a66c893a4cc3fd6d9497952f3aa96bf467dfa62",
+    "decision": "exclude_overlap",
+    "reason": "Conservatively exclude sorting despite different requested algorithms: same input/output operation."
+  },
+  "mbpp_train_940|mbpp_test_428": {
+    "binding_sha256": "5a14188c049353a6509f12b4524bb2c5d68f80cd2c53840803d2de227377c4a2",
+    "decision": "exclude_overlap",
+    "reason": "Conservatively exclude sorting despite different requested algorithms: same input/output operation."
+  },
+  "mbpp_train_947|mbpp_test_90": {
+    "binding_sha256": "2b4d2d7bc2074016930644ca4c31c7d288594473df1ceffe57561494fd882b37",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'shortest' versus 'longest'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_952|mbpp_test_402": {
+    "binding_sha256": "9f56a6dd77fb9c75f27a2e30ef4b8ad0ec4ed86afb8c98c9e21f72fdf901ee68",
+    "decision": "exclude_overlap",
+    "reason": "Same binomial coefficient modulo p task; mod and % are equivalent here."
+  },
+  "mbpp_train_954|mbpp_test_452": {
+    "binding_sha256": "7ef647be58fb59ae9a94f9fa4e2318a3eabab7944b216cdd305aa8f0191a6a01",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'profit' versus 'loss'; 'profit' versus 'loss'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_955|mbpp_validation_541": {
+    "binding_sha256": "c6700284e5483eaa6c83b3d2b90231289453af4306f52e0854f21cf4079369b3",
+    "decision": "exclude_overlap",
+    "reason": "Same abundant-number predicate; wording only differs."
+  },
+  "mbpp_train_962|mbpp_train_797": {
+    "binding_sha256": "cc0602325277941e65ffc0f121152ced6dfb729f146d82e5c98225644fd0501e",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_964|mbpp_test_79": {
+    "binding_sha256": "d865a8b88ffe7e2fc898a0e70232445053838bbbb8a6979e8991612414e2f9f5",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'even' versus 'odd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_968|mbpp_train_609": {
+    "binding_sha256": "b55dcf3345125230f8615f69778372d6fe87829338503b3decfdcbf682723346",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'maximum' versus 'minimum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_970|mbpp_test_227": {
+    "binding_sha256": "420cdaca05495f07cbeefdaa0de26a68e16d894c1b15da1c6af7168489ba2f4f",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'two' versus 'three'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_970|mbpp_train_924": {
+    "binding_sha256": "dd78762feef2f8013d1ac4aa52d569ba8e425d3d73a59a82d17a1712e0c1545a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'minimum' versus 'maximum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_train_974|mbpp_test_147": {
+    "binding_sha256": "d4d94946ab091e49aaa291d8058536bf0ee5de63ec50ad7769ff970d3dd68f25",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'minimum' versus 'maximum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_514|mbpp_test_205": {
+    "binding_sha256": "5d4ef82c0464d00671227749bc6bb3f1bc5ea171475b587b4e8cce49e57e111b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'summation' versus 'inversions'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_516|mbpp_test_71": {
+    "binding_sha256": "4a99842ea7ff17a90d2e0a67d8e1e0c2e5df79235ae15a77d42f092927e0de4a",
+    "decision": "exclude_overlap",
+    "reason": "Conservatively reserve sorting despite different requested algorithms: same input/output operation."
+  },
+  "mbpp_validation_516|mbpp_test_141": {
+    "binding_sha256": "4500f7ad02451b2ea6a0c6cfc142aec3528986da2fadd9cb012db5c55d98c443",
+    "decision": "exclude_overlap",
+    "reason": "Conservatively reserve sorting despite different requested algorithms: same input/output operation."
+  },
+  "mbpp_validation_517|mbpp_test_443": {
+    "binding_sha256": "0bde9a6eb2d4b561865b4845feda5a2409615f20e0fe674284963ddb89e4bf9b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'postive' versus 'negative'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_520|mbpp_test_45": {
+    "binding_sha256": "b7a269b5f21449ad932e73f1668bbec92c9796fc90895bed66c26da70c9ba02d",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'lcm' versus 'gcd'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_521|mbpp_test_327": {
+    "binding_sha256": "53922a0aa0bab31fdc7c9c46d7fb45cd496d02056fa768304304e64e263af0c2",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'scalene' versus 'isosceles'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_528|mbpp_test_290": {
+    "binding_sha256": "74b7bf1fd273ec160c3667dd92f5e9dd2552a2ce8d6d423f43f15824faca5663",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'minimum' versus 'maximum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_530|mbpp_test_442": {
+    "binding_sha256": "db3a0701eafe60bfd8a53232d57faa46f31c15c12db12eaa723e8702635248a5",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'negative' versus 'positive'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_537|mbpp_test_217": {
+    "binding_sha256": "532ee7983ce7f1a2428dbe0deb481ec87488b70ac7d811cb7405c25155fbcb4f",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'word' versus 'character'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_537|mbpp_test_395": {
+    "binding_sha256": "ebf20d17af13dffc7bf5d745075e2c26c448c277b03107b09b08ab8df9e5ddc4",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'non'; 'word' versus 'character'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_549|mbpp_test_212": {
+    "binding_sha256": "8e345d70caa54389bee18d44243e18dee60cd3668f38f656d74ae0b2634ee6ec",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fifth' versus 'fourth'; 'first' versus ''; 'odd' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_549|mbpp_test_267": {
+    "binding_sha256": "58f0993d416273cdb5ed755b346cc2c6df39e41bbe48ee3331b17f9f6a5eddb1",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'fifth power' versus 'squares'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_549|mbpp_test_271": {
+    "binding_sha256": "bf096af7a6cfe4441c04d9b922bff4d82adeed005099bdb08e26cc0b6e04aa12",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_550|mbpp_test_225": {
+    "binding_sha256": "41c3e8ae4a298b7ddfaefeb67036bdcfbd9969b0003c82fd3d66d51fe8a58700",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'maximum' versus 'minimum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_551|mbpp_test_353": {
+    "binding_sha256": "89267d29fce3c06210be3542ff4781ad4fd4a8ef23920ea86b418f4d7abd954d",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'extract' versus 'remove'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_556|mbpp_test_166": {
+    "binding_sha256": "e6548e14243bf2b580c7b8f64043be0f5db00299ef1ad5c99a89900c2b657b10",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'odd' versus 'even'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_558|mbpp_test_203": {
+    "binding_sha256": "282ba053123f9f79efb55236146f051173498cfd336686894d304cf3f8af7e3d",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'digit' versus 'hamming'; '' versus 'given'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_562|mbpp_test_95": {
+    "binding_sha256": "0d78d1b864f3eefc7945e91bdbb663f55b98138d07e2c82bcad997b37af5cfe2",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'maximum' versus 'minimum'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_574|mbpp_test_85": {
+    "binding_sha256": "2f56d3ba17ca6c8fed5ec26e8dc7a464c61e5e3f853be011fefed443db74c8b8",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'cylinder' versus 'sphere'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_574|mbpp_test_233": {
+    "binding_sha256": "58ef5963afdc91bff57486dc43d07ce0a4d4db20e16f22935bc37af39b00344b",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: '' versus 'lateral'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_574|mbpp_test_379": {
+    "binding_sha256": "2dd286936ee406d2ae783f1cfaadc4a18e5cd49ad3dc0937764fcf630f81b5fd",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'cylinder' versus 'cuboid'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_574|mbpp_test_441": {
+    "binding_sha256": "d38828150c0a17515b8bb90f888af59f071e8afb1d9332d7bd912ff0e12edf0a",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'cylinder' versus 'cube'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_574|mbpp_test_497": {
+    "binding_sha256": "94746a869244726d37f4e67cdb19f8057d6dae9840bc87e46a306beca61925aa",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'cylinder' versus 'cone'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_577|mbpp_test_435": {
+    "binding_sha256": "555c6ed4ea9f332db7242df19dab09ebf0909426b028568316e1da349af614cc",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'in factorial' versus ''. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_584|mbpp_test_440": {
+    "binding_sha256": "ec1e97da8a8db34763d8d2e299eaa21f68ba61d9bdc3ddba059e3d8b773b5303",
+    "decision": "exclude_overlap",
+    "reason": "Same adverb-and-position extraction task; output formatting differs but task overlap remains."
+  },
+  "mbpp_validation_594|mbpp_test_38": {
+    "binding_sha256": "40eb0ec7097f97dfb336cde0019f104cdb6cd933ed8ceb3a32a8d2d46652b6bc",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'difference' versus 'division'. This is a task-level distinction, not a correctness certification."
+  },
+  "mbpp_validation_598|mbpp_test_92": {
+    "binding_sha256": "2553976a165c996cd9d80f5e22973399dd7ef678b8c10af7f8273e18c8d118a4",
+    "decision": "distinct_task",
+    "reason": "Description review: changed operation, operand domain, input representation or parameter changes the task: 'armstrong' versus 'undulating'. This is a task-level distinction, not a correctness certification."
+  }
+}

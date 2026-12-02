@@ -1,0 +1,122 @@
+[
+  {
+    "case": "0/3",
+    "status": "wrong_answer",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 0,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.1,
+    "test_pass_fraction": 0.0,
+    "all_pass": false
+  },
+  {
+    "case": "1/3",
+    "status": "wrong_answer",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 1,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.3333333333333333,
+    "test_pass_fraction": 0.3333333333333333,
+    "all_pass": false
+  },
+  {
+    "case": "2/3",
+    "status": "wrong_answer",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 2,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.5666666666666667,
+    "test_pass_fraction": 0.6666666666666666,
+    "all_pass": false
+  },
+  {
+    "case": "3/3",
+    "status": "pass",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 3,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 1.0,
+    "dense": 1.0,
+    "test_pass_fraction": 1.0,
+    "all_pass": true
+  },
+  {
+    "case": "syntax_error",
+    "status": "syntax_error",
+    "syntax_valid": false,
+    "total_tests": 3,
+    "passed_tests": 0,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.0,
+    "test_pass_fraction": 0.0,
+    "all_pass": false
+  },
+  {
+    "case": "security_violation",
+    "status": "security_violation",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 0,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.0,
+    "test_pass_fraction": 0.0,
+    "all_pass": false
+  },
+  {
+    "case": "timeout",
+    "status": "timeout",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 0,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.0,
+    "test_pass_fraction": 0.0,
+    "all_pass": false
+  },
+  {
+    "case": "memory_limit",
+    "status": "memory_limit",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 0,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.0,
+    "test_pass_fraction": 0.0,
+    "all_pass": false
+  },
+  {
+    "case": "output_limit",
+    "status": "output_limit",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 0,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.0,
+    "test_pass_fraction": 0.0,
+    "all_pass": false
+  },
+  {
+    "case": "timeout_after_one_pass",
+    "status": "timeout",
+    "syntax_valid": true,
+    "total_tests": 3,
+    "passed_tests": 1,
+    "reward_version": "binary-dense-execution-v1",
+    "binary": 0.0,
+    "dense": 0.0,
+    "test_pass_fraction": 0.3333333333333333,
+    "all_pass": false
+  }
+]

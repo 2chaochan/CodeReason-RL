@@ -2,18 +2,22 @@
 
 已在 AutoDL 单张 RTX 4090 上完成 Qwen3-4B-Base 的 CodeAlpaca-3K FP16 QLoRA SFT：2 epochs、366 步，最佳 checkpoint 为第 350 步，验证 loss 为 0.349323。已归档训练和 Base/SFT 初步对照结果，详见 [本轮 SFT 工作说明](docs/02SFT训练与验证.md) 与 [实验索引](reports/experiments/sft4090-20261202/README.md)。独立功能评测与 RL 尚未执行；运行说明见 [sft/SETUP.md](sft/SETUP.md)。
 
-代码推理模型后训练项目。当前已完成原始数据下载、CodeAlpaca-20k Case 1–5 数据清洗，以及 LLM 评审、独立测试生成和 Docker 沙盒复核。SFT 训练与初步验证已完成，RLVR 尚未启动。
+RLVR 已完成 MBPP 题库整理、本地 Docker 判题与 Binary/Dense 奖励实现；342 道训练题、87 道验证题的参考解通过全部 1,287 项原始测试。正式题库位于 `data/processed/MBPP-GRPO-Verified/`，详见 [判题系统与奖励](docs/04判题系统与奖励.md)。GRPO 训练尚未启动，参考解通过不代表模型已取得功能评测成绩。
+
+Stage 2 云端入口集中在独立的 [`grpo/`](grpo/README.md)：合并 SFT、环境/沙盒验收、Base/SFT 验证基线、GRPO mock/smoke/pilot/full、保存恢复与 Binary/Dense 对照。本地随机小 Qwen3 的 CPU 更新/重载/恢复已通过；4B CUDA 实机训练待服务器执行。`sft/` 保持原阶段代码与产物。
+
+代码推理模型后训练项目。当前已完成原始数据下载、CodeAlpaca-20k Case 1–5 数据清洗、LLM 评审、独立测试生成与 Docker 沙盒复核，以及 KodCode 合并拆分和独立 3K 小规模数据拆分。SFT 训练与初步验证已完成。
 
 ## 目录
 
-- `docs/`：附件工作流参考，不代表已实施或全部采纳。
-- `configs/`：后续配置。
+- `docs/`：项目记录、阶段交接与参考计划；参考计划不代表全部已实施。
+- `configs/`：数据审查与判题配置。
 - `data/raw/`：固定 revision 的原始数据及上游说明文件。
 - `data/manifests/`：来源、revision、大小、SHA256 与数据核验记录。
 - `data/processed/`、`data/reports/`：后续处理结果和报告。
-- `scripts/`：数据清洗脚本；`src/codereason/`、`tests/`：预留目录。
+- `scripts/`：数据整理、环境验收与参考解验证脚本；`src/codereason/`、`tests/`：RLVR 判题、奖励和回归检查。
 - `llm_judge/`：LLM 评审、只根据题目生成测试、隔离执行、预期复核与回归测试。
-- `sandbox_service/`：后续隔离执行服务。
+- `sandbox_service/`：隔离执行运行说明；远程服务适配待实现。
 - `models/`、`outputs/`：后续模型与实验产物。
 - `reports/figures/`、`reports/tables/`：后续实验报告。
 
@@ -25,19 +29,23 @@ Case 5 最近一轮从 7,809 条中排除 163 条，其中 41 条此前被 Judge
 
 当前小规模训练入口为 `data/processed/CodeAlpaca-3K/train.jsonl`（2,916 条）和 `test.jsonl`（153 条）。同目录 `all.jsonl` 是原始 3,069 条的逐字节副本，未再次筛除或改写答案。按相同题目及相同答案分组，以 seed 42 按约 95%/5% 拆分，组内记录不跨训练和测试集，拆分后的行顺序已打乱。条数、SHA256、原行号和检查范围见 `data/manifests/codealpaca_3k.split.json`；可用 `python scripts/prepare_codealpaca_3k.py` 重建。
 
+较大规模数据位于 `data/processed/CodeAlpaca-KodCode/`：`train.jsonl` 462,800 条、`test.jsonl` 24,358 条；`provenance.jsonl` 记录来源及拆分映射，`exclusions.jsonl` 保留 8 条排除原文。该集合使用 CodeAlpaca 3,066 条及 KodCode 484,092 条，详见 `data/manifests/codealpaca_kodcode.merged.json`。小规模与大规模的拆分独立，不能用小规模测试集为已使用大规模训练集的模型提供独立评估。
+
+经确认已删除冗余的完整 `merged.jsonl`、KodCode 三字段转换版及 19 个历史审查/断点/进度文件。原始 KodCode Parquet（含测试用例）、CodeAlpaca 原文、Case 1–5 各一份 JSON 和正式审计均保留。删除范围与执行记录见 `data/manifests/dataset_cleanup_plan.json`、`dataset_cleanup_execution.json`。如需重新合并，先运行 `python scripts/prepare_kodcode_v1.py` 从保留的原始文件恢复转换版，再运行 `python scripts/merge_codealpaca_kodcode.py`。
+
 正式评审入口为 `python -m llm_judge pipeline --help`。API 配置模板为 `llm_judge/.env.example`，真实配置放在同目录 `.env`，隔离执行需要 Docker。可用 `python -m unittest llm_judge.test_judge llm_judge.test_strict_review -q` 运行工程测试。已应用的审计日志绑定筛选前数据哈希，下一轮修改同一个 Case JSON 时应指定新的 `--log` 路径。早期 `scripts/clean_code_alpaca_case5_logic.py` 会从 Case 4 重建并覆盖 Case 5，结果不包含后续 LLM 和人工复核。
 
 MBPP full 的 train 用于后续 RLVR，validation 留作验证，test 留作最终评估；prompt 不用于训练。HumanEval 仅用于评估。CodeContests 为可选扩展，尚未进行 Python 题筛选。
 
-详细下载与核验信息见 `data/manifests/`。当前未下载模型、未安装训练依赖、未启动训练。
+详细下载与核验信息见 `data/manifests/`。SFT 已完成，Base 和训练权重由算力平台保存，本地保留最佳 adapter 备份；GRPO 的 CUDA 实机验收与正式训练待云端执行。
 
 ## Git 同步约定
 
 仓库：https://github.com/2chaochan/CodeReason-RL
 
-代码、配置、文档、测试、`data/processed/` 中的清洗数据，以及 `data/manifests/`、`data/reports/` 中的来源和核验记录随 Git 更新。CodeAlpaca-20k 清洗不保留迭代数据集和多轮说明文件。
+代码、配置、文档、测试、CodeAlpaca 各 Case 和独立 3K 数据，以及 `data/manifests/`、`data/reports/` 中的来源和核验记录随 Git 更新。KodCode 转换版及大规模合并目录为本地大文件，已通过 `.gitignore` 排除。CodeAlpaca-20k 清洗不保留同一 Case 的多轮迭代数据集和说明文件。
 
-`data/raw/` 原始数据、`models/` 模型权重、缓存和凭据不提交。`outputs/` 默认忽略，仅上述三份 Case 5 正式交付 JSONL 纳入 Git；临时评审、断点文件和调试日志保留在本地。后续各阶段的模型权重均保存在仓库外或被忽略的目录内。小型实验汇总表和图可放在 `reports/` 并提交。
+`data/raw/` 原始数据、`models/` 模型权重、缓存和凭据不提交。`outputs/` 默认忽略，仅上述三份 Case 5 正式交付 JSONL 纳入 Git；已确认的历史临时评审、断点和调试日志已清理，新增运行日志默认忽略。后续各阶段的模型权重均保存在仓库外或被忽略的目录内。小型实验汇总表和图可放在 `reports/` 并提交。
 
 在项目目录中同步后续改动：
 

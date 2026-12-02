@@ -1,0 +1,205 @@
+"""Shared bookkeeping; heavyweight training libraries are imported lazily."""
+from contextlib import contextmanager
+import hashlib
+from importlib.metadata import version, PackageNotFoundError
+import json
+from pathlib import Path
+import platform
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+BASE_REVISION = "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+SFT_SHA256 = "f10cece7ead4dfc2bf645f08806b5a586388fcd283f85bc15adaf5368c325bae"
+PINNED = {"transformers": "4.57.1", "trl": "0.28.0", "peft": "0.17.1", "accelerate": "1.10.1"}
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as stream:
+        for block in iter(lambda: stream.read(4 * 1024**2), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def fingerprint(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def write_json(path, value):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".partial")
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    tmp.replace(path)
+
+
+def append_json(path, value):
+    with Path(path).open("a", encoding="utf-8", newline="\n") as stream:
+        stream.write(json.dumps(value, ensure_ascii=False, allow_nan=False) + "\n")
+
+
+def fresh_directory(path):
+    path = Path(path).resolve()
+    if path.exists() and any(path.iterdir()):
+        raise FileExistsError(f"Refusing to overwrite {path}")
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def source_hashes():
+    paths = sorted((ROOT / "grpo").glob("*.py"))
+    paths += sorted((ROOT / "src/codereason/sandbox").glob("*.py"))
+    paths += sorted((ROOT / "src/codereason/rewards").glob("*.py"))
+    return {p.relative_to(ROOT).as_posix(): digest(p) for p in paths}
+
+
+def environment(require_cuda=True, strict=True):
+    import torch
+    packages = {}
+    for name in (*PINNED, "torch", "datasets", "safetensors", "tokenizers"):
+        try:
+            packages[name] = version(name)
+        except PackageNotFoundError:
+            packages[name] = "missing"
+    if strict and any(packages[k] != v for k, v in PINNED.items()):
+        raise RuntimeError(f"Use the independent grpo environment: {packages}")
+    if require_cuda and (not torch.cuda.is_available() or torch.cuda.device_count() != 1):
+        raise RuntimeError("Requires exactly one visible CUDA GPU; set CUDA_VISIBLE_DEVICES=0")
+    if require_cuda and tuple(int(x) for x in torch.__version__.split("+")[0].split(".")[:2]) < (2, 6):
+        raise RuntimeError("torch>=2.6 required for Transformers optimizer/RNG checkpoint reload")
+    try:
+        commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, stderr=subprocess.DEVNULL).strip()
+    except (OSError, subprocess.SubprocessError):
+        commit = "unknown"
+    return {"python": platform.python_version(), "packages": packages, "git_commit": commit,
+            "cuda_runtime": torch.version.cuda,
+            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else None}
+
+
+def load_data():
+    manifest_path = ROOT / "data/manifests/mbpp_grpo.verified.json"
+    manifest = read_json(manifest_path)
+    if not manifest["ready_for_training"]:
+        raise ValueError("Reference validation incomplete")
+    outputs = {}
+    for split in ("train", "validation"):
+        relative = f"data/processed/MBPP-GRPO-Verified/{split}.jsonl"
+        artifact = next(item for item in manifest["artifacts"] if item["path"] == relative)
+        path = ROOT / relative
+        if digest(path) != artifact["sha256"]:
+            raise ValueError(f"Verified data SHA256 mismatch: {split}")
+        rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+        if len(rows) != manifest["counts"][split] or len({r["task_id"] for r in rows}) != len(rows):
+            raise ValueError("Wrong split count/duplicate identifiers")
+        for row in rows:
+            if (not row["ready_for_training"] or row["reference_validation"] != "all_original_tests_passed"
+                    or row["split"] != split or row["reference_validation_fingerprint"] != manifest["fingerprint"]):
+                raise ValueError("Unverified or wrong-split record")
+        outputs[split] = rows
+    return outputs, {"manifest_sha256": digest(manifest_path), "reference_fingerprint": manifest["fingerprint"],
+                     "split_hashes": {s: fingerprint(r) for s, r in outputs.items()}}
+
+
+def load_config(path):
+    cfg = read_json(path)
+    required = {"dtype", "learning_rate", "max_steps", "pilot_steps", "batch_size", "gradient_accumulation_steps",
+                "generation_batch_size", "num_generations", "max_completion_length", "max_prompt_tokens",
+                "temperature", "top_p", "beta", "lora_r", "lora_alpha", "save_steps", "eval_steps", "seed"}
+    if set(cfg) != required:
+        raise ValueError(f"Unknown/missing config keys: {set(cfg) ^ required}")
+    integers = required - {"dtype", "learning_rate", "temperature", "top_p", "beta"}
+    import math
+    for key in required - {"dtype"}:
+        if type(cfg[key]) not in (int, float) or not math.isfinite(cfg[key]) or cfg[key] < 0:
+            raise ValueError(f"Invalid {key}")
+    if any(type(cfg[k]) is not int or (cfg[k] == 0 and k != "seed") for k in integers):
+        raise ValueError("Expected positive integer configuration (seed may be zero)")
+    if cfg["dtype"] not in ("bf16", "fp16") or not 0 < cfg["top_p"] <= 1 or cfg["temperature"] <= 0 or cfg["learning_rate"] <= 0:
+        raise ValueError("Invalid dtype/sampling/learning rate")
+    if (cfg["num_generations"] < 2 or cfg["generation_batch_size"] % cfg["num_generations"]
+            or cfg["generation_batch_size"] != cfg["batch_size"] * cfg["gradient_accumulation_steps"]
+            or cfg["save_steps"] != cfg["eval_steps"]):
+        raise ValueError("Require complete groups, one generation batch per optimizer step and aligned save/eval")
+    return cfg
+
+
+def torch_dtype(name):
+    import torch
+    if name == "bf16" and torch.cuda.is_available() and not torch.cuda.is_bf16_supported():
+        raise RuntimeError("GPU does not support BF16; choose FP16 consistently for both runs")
+    return {"bf16": torch.bfloat16, "fp16": torch.float16, "fp32": torch.float32}[name]
+
+
+def check_lengths(rows, tokenizer, limit):
+    lengths = [len(tokenizer.encode(r["prompt"], add_special_tokens=False)) for r in rows]
+    if not lengths or max(lengths) > limit:
+        raise ValueError("Empty/overlong prompts; do not silently truncate")
+    return {"rows": len(lengths), "max_tokens": max(lengths), "limit": limit}
+
+
+def merged_identity(path):
+    path = Path(path)
+    info = read_json(path / "merge_manifest.json")
+    if (not info["merge_logits_verified"] or info["base_revision"] != BASE_REVISION
+            or info["sft_adapter_sha256"] != SFT_SHA256):
+        raise ValueError("Expected verified merge of the selected SFT checkpoint")
+    for name, expected in info["files"].items():
+        if Path(name).name != name or digest(path / name) != expected:
+            raise ValueError("Merged artifact changed: " + name)
+    return {"manifest_sha256": digest(path / "merge_manifest.json"), **info}
+
+
+def base_identity(path):
+    path = Path(path)
+    expected = {"repo": "Qwen/Qwen3-4B-Base", "revision": BASE_REVISION}
+    if read_json(path / "download_manifest.json") != expected:
+        raise ValueError("Wrong raw Base model revision")
+    return {"kind": "raw_base", **expected,
+            "weights_sha256": {p.name: digest(p) for p in sorted(path.glob("*.safetensors"))}}
+
+
+def resolve_adapter(path):
+    path = Path(path).resolve()
+    if path.name == "best_adapter":
+        run_root = path.parent
+        selected = read_json(run_root / "best.json")
+        actual = (run_root / selected["adapter_directory"]).resolve()
+        if not actual.is_relative_to(path) or digest(actual / "adapter_model.safetensors") != selected["adapter_sha256"]:
+            raise ValueError("Best adapter pointer/hash is invalid")
+        return actual, run_root
+    return path, path.parent
+
+
+def load_model(path, dtype, adapter=None, require_merge=True):
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from peft import PeftModel
+    if require_merge:
+        merged_identity(path)
+    tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True, trust_remote_code=False)
+    if tokenizer.eos_token_id is None:
+        raise ValueError("Missing EOS")
+    tokenizer.pad_token = tokenizer.eos_token
+    tokenizer.padding_side = "left"
+    model = AutoModelForCausalLM.from_pretrained(path, local_files_only=True, trust_remote_code=False,
+                                               torch_dtype=torch_dtype(dtype), attn_implementation="sdpa")
+    model.to("cuda:0" if torch.cuda.is_available() else "cpu")
+    if adapter:
+        model = PeftModel.from_pretrained(model, adapter, local_files_only=True, is_trainable=False)
+    return model, tokenizer
+
+
+@contextmanager
+def evaluation_mode(model):
+    training = model.training
+    model.eval()
+    try:
+        yield
+    finally:
+        model.train(training)

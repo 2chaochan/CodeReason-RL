@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "tests_run": 14,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_seconds": 25.672,
+  "runtime": {
+    "docker_server": "29.8.0",
+    "image": "registry-1.docker.io/library/python@sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+    "image_id": "sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+    "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+    "protocol_version": "execution-judge-v1",
+    "limits": {
+      "test_seconds": 2.0,
+      "container_seconds": 15.0,
+      "output_bytes": 131072
+    }
+  },
+  "implementation_hashes": {
+    "src/codereason/sandbox/client.py": "e5eb06e5409aedef3451d99116e63accafe485b6c693e73edc161c4ca27bfca6",
+    "src/codereason/sandbox/judge.py": "ba43f79cb89ea0436d034912b5214bf816ef8ad926747862f21695e2464cb6a7",
+    "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+    "src/codereason/sandbox/worker.py": "82d9fc9d875704522c2a0bc466aeb58a52d29c53e1c7d7df9d46da59af840942",
+    "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e",
+    "tests/test_rlvr_judge.py": "254709b1043aafc14e9edfdb31555359bd4dc3e67b3eb581a0f52dba0ca2d8f2",
+    "configs/rlvr_judge.json": "17212820ae086b9480661b1f82a5eaa2408b29d380decfc4fc04bf0b2e4cdb4f"
+  }
+}

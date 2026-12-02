@@ -1,0 +1,57 @@
+{
+  "fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960",
+  "binding": {
+    "prepared_manifest_sha256": "a462308b9221b248bc13b032c158d9e54bcfdf74a3efa0caedc5e92953847918",
+    "config_sha256": "17212820ae086b9480661b1f82a5eaa2408b29d380decfc4fc04bf0b2e4cdb4f",
+    "acceptance_sha256": "a1f57927e00d5f995d20b8a14ba7e36eb96ae4a3ce6b9f467e56e07bd696a8ef",
+    "runtime": {
+      "docker_server": "29.8.0",
+      "image": "registry-1.docker.io/library/python@sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+      "image_id": "sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+      "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "validator_sha256": "f3b673c23cd64d64733f5d7b707bd49bd941f37b5a67fe4bb02e1867746563f7",
+    "limit": null
+  },
+  "counts": {
+    "train": 342,
+    "validation": 87
+  },
+  "excluded_counts": {},
+  "statuses": {
+    "pass": 429
+  },
+  "validated_records": 429,
+  "ready_for_training": true,
+  "run_directory": "G:\\项目\\CodeReason-RL：代码推理模型后训练项目\\reports\\experiments\\rlvr-judge-20261202\\reference-validation",
+  "current_invocation_seconds": 415.172,
+  "artifacts": [
+    {
+      "path": "data/processed/MBPP-GRPO-Verified/train.jsonl",
+      "sha256": "7c6e33246ee80d8b2f23c882c974507489fb7c5ab30abd31fe1d2772f480d9b9",
+      "bytes": 569566
+    },
+    {
+      "path": "data/processed/MBPP-GRPO-Verified/validation.jsonl",
+      "sha256": "247a5287e47fc743de606afda48dc7f0c1751b9eb54f116d1a4092c8420498a4",
+      "bytes": 145858
+    },
+    {
+      "path": "data/processed/MBPP-GRPO-Verified/exclusions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "reports/experiments/rlvr-judge-20261202/reference-validation/references.jsonl",
+      "sha256": "817000b1bac228570c9008e30a21b9672ac6f48da744a7259941e6f2ba445361",
+      "bytes": 442750
+    }
+  ],
+  "scope": "Prepared MBPP train/validation reference solutions only; no benchmark model evaluation or training"
+}

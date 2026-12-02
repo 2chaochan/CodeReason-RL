@@ -1,0 +1,93 @@
+"""Fixed judge protocol, locally or via an authenticated SSH CPU backend."""
+from concurrent.futures import ThreadPoolExecutor
+import argparse
+import json
+from pathlib import Path
+import re
+import shlex
+import subprocess
+import sys
+
+from grpo.common import ROOT, fingerprint, load_data, read_json, source_hashes
+from codereason.sandbox.client import DockerSandbox, InfrastructureError, Limits
+from codereason.sandbox.judge import evaluate
+
+
+def options(parser):
+    parser.add_argument("--judge", choices=("docker", "ssh"), default="docker")
+    parser.add_argument("--ssh-target", help="SSH config alias; existing host key and key-based login required")
+    parser.add_argument("--ssh-repo", help="Absolute Linux repo path on CPU host")
+    parser.add_argument("--ssh-python", default="python3")
+
+
+class LocalJudge:
+    def __init__(self, require_acceptance=True):
+        config = read_json(ROOT / "configs/rlvr_judge.json")
+        self.config = config
+        self.sandbox = DockerSandbox(Limits(**config["limits"]))
+        self.runtime = self.sandbox.preflight()
+        if require_acceptance:
+            sys.path.insert(0, str(ROOT / "scripts"))
+            from check_rlvr_judge import implementation_hashes
+            acceptance = read_json(ROOT / "outputs/grpo-judge-acceptance/acceptance.json")
+            if (not acceptance["passed"] or acceptance["implementation_hashes"] != implementation_hashes()
+                    or acceptance["runtime"] != self.runtime):
+                raise InfrastructureError("Run scripts/check_rlvr_judge.py --output-dir outputs/grpo-judge-acceptance on this judge host")
+        self.identity = {"kind": "docker", "runtime": self.runtime,
+                         "policy": fingerprint(config)}
+
+    def batch(self, requests):
+        def one(request):
+            completion, task = request
+            for attempt in range(self.config["infrastructure_attempts"]):
+                try:
+                    return evaluate(completion, task, self.sandbox)
+                except InfrastructureError:
+                    if attempt + 1 == self.config["infrastructure_attempts"]:
+                        raise
+        with ThreadPoolExecutor(max_workers=self.config["workers"]) as pool:
+            return list(pool.map(one, requests))
+
+
+class SSHJudge:
+    def __init__(self, target, repo, python):
+        if not target or not re.fullmatch(r"[A-Za-z0-9_.@-]+", target) or target.startswith("-"):
+            raise ValueError("Use an SSH config alias or user@host, not shell text")
+        if not repo or not repo.startswith("/") or not python or python.startswith("-"):
+            raise ValueError("Specify absolute remote repo and trusted Python command")
+        command = "cd " + shlex.quote(repo) + " && " + shlex.join([python, "-m", "grpo.judge_worker"])
+        self.command = ["ssh", "-T", "-o", "BatchMode=yes", "-o", "StrictHostKeyChecking=yes", target, command]
+        health = self.rpc({"op": "health"}, 60)
+        rows, data = load_data()
+        del rows
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from check_rlvr_judge import implementation_hashes
+        if (health["implementation_hashes"] != implementation_hashes() or health["data"] != data
+                or health["grpo_code"] != source_hashes()):
+            raise InfrastructureError("Remote judge code/data differs; pull the same Git commit")
+        self.identity = {"kind": "ssh", "target": target, **health}
+
+    def rpc(self, request, timeout):
+        try:
+            result = subprocess.run(self.command, input=json.dumps(request, ensure_ascii=True),
+                                    capture_output=True, text=True, timeout=timeout, check=True)
+            reply = json.loads(result.stdout)
+            if reply.get("error"):
+                raise InfrastructureError("Remote judge: " + reply["error"])
+            return reply
+        except (OSError, ValueError, subprocess.SubprocessError):
+            raise InfrastructureError("SSH judge unavailable/invalid response; no reward assigned") from None
+
+    def batch(self, requests):
+        items = [{"task_id": task["task_id"], "completion": code} for code, task in requests]
+        reply = self.rpc({"op": "evaluate", "items": items}, 60 + len(items) * 50)
+        if reply["request_sha256"] != fingerprint(items) or len(reply["results"]) != len(items):
+            raise InfrastructureError("Remote response alignment mismatch")
+        for item, result in zip(items, reply["results"]):
+            if item["task_id"] != result["task_id"]:
+                raise InfrastructureError("Remote task alignment mismatch")
+        return reply["results"]
+
+
+def create_backend(args):
+    return LocalJudge() if args.judge == "docker" else SSHJudge(args.ssh_target, args.ssh_repo, args.ssh_python)

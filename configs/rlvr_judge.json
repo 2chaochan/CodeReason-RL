@@ -1,0 +1,15 @@
+{
+  "protocol_version": "execution-judge-v1",
+  "reward_version": "binary-dense-execution-v1",
+  "image": "registry-1.docker.io/library/python@sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+  "limits": {"test_seconds": 2.0, "container_seconds": 15.0, "output_bytes": 131072},
+  "workers": 4,
+  "infrastructure_attempts": 2,
+  "comparison": "source Python equality; exact floats; preserve list/tuple/set/dict key types",
+  "binary": "1 if every test passes else 0",
+  "dense": {"syntax_weight": 0.1, "test_fraction_weight": 0.7, "all_pass_weight": 0.2},
+  "fatal_zero": ["syntax_error", "security_violation", "timeout", "memory_limit", "output_limit"],
+  "infrastructure_policy": "retry twice total, then abort; never return numeric zero or skip an online rollout",
+  "candidate_inputs": ["code", "entry_point", "args", "kwargs"],
+  "oracle_location": "trusted host; sys.getsizeof measured in a separate candidate-free container of the same image"
+}
