@@ -1,0 +1,76 @@
+{
+  "dataset_version": "v2",
+  "ready_for_training": true,
+  "fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+  "binding": {
+    "parent": {
+      "manifest_sha256": "b07ae2ed4a091d0f5fb097b4aa65fae13e9b30c140f3d2c8090c2c52efb4a6c1",
+      "reference_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960",
+      "split_hashes": {
+        "train": "18ca1637cd6e7675cd5cc211956f08902e0ac9312538d443832148dc17ebb1ea",
+        "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+      }
+    },
+    "prior_run_sha256": "372ba1f883f06a1c42f8815235767ceec3d1ba9730695dcb2d7a4ec8d05a31a6",
+    "prior_rollouts_sha256": "d2713a3f8f120194453c1afec8de7f4cdd2b045fd1ad1f70e1711e0deb2f86a1",
+    "builder_sha256": "268631354a560c92b6efa6546b860b99304c7c653ead62227de458b20bd65c5a",
+    "curation_sha256": "b181398aa5cf060f1e44642e0cbb7e19fbda4aeb3554ac6db194e9c10eba753a",
+    "selection_sha256": "d1a08e4ef25a06ad6e44aa1074333a9c0a9ecb1ff1070c65fd54fc1628505f94",
+    "test_review_sha256": "89c97bd133acabf65c05f5c9b32912ef6ebd513f00ab09901250b11001b20b05",
+    "judge": {
+      "kind": "docker",
+      "runtime": {
+        "docker_server": "29.8.0",
+        "image": "registry-1.docker.io/library/python@sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+        "image_id": "sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+        "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+        "protocol_version": "execution-judge-v1",
+        "limits": {
+          "test_seconds": 2.0,
+          "container_seconds": 15.0,
+          "output_bytes": 131072
+        }
+      },
+      "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+    }
+  },
+  "counts": {
+    "train": 220,
+    "validation": 87
+  },
+  "sampling_slots": 457,
+  "selected_strata": {
+    "active": 115,
+    "unseen": 42,
+    "all_zero": 24,
+    "all_pass": 32,
+    "same_partial": 7
+  },
+  "augmented_tasks": 20,
+  "additional_tests": 239,
+  "reference_tests_passed": 899,
+  "validation_reference_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960",
+  "artifacts": [
+    {
+      "path": "data/processed/MBPP-GRPO-v2/train.jsonl",
+      "sha256": "f4a4967a235e2359dd2586e829c390faa912986fdf049507b4803512db468b97"
+    },
+    {
+      "path": "data/processed/MBPP-GRPO-v2/validation.jsonl",
+      "sha256": "247a5287e47fc743de606afda48dc7f0c1751b9eb54f116d1a4092c8420498a4"
+    },
+    {
+      "path": "data/processed/MBPP-GRPO-v2/selection.jsonl",
+      "sha256": "019c969decdcb282cff9dac9b7e9484e5644f67f7216d1a121489df501a8bc27"
+    },
+    {
+      "path": "reports/experiments/grpo-data-v2-20261202/references.jsonl",
+      "sha256": "7aa41b8f0f625c54fc1b10d02ec82587784f223dbc75ad3a60dd0a9b9ae83844"
+    },
+    {
+      "path": "reports/experiments/grpo-data-v2-20261202/test-review.jsonl",
+      "sha256": "8016f744d70ccc1b4b366d17e3b4e9b18a171ae83170c7a2db3f1f51973b55bd"
+    }
+  ],
+  "limitations": "Adaptive curriculum uses the first dense run's on-policy training observations, not stationary SFT difficulty; weighted slots are not additional independent tasks. Test expansion covers only reviewed training contracts; no generalization claim."
+}

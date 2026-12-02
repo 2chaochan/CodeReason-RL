@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "results": {
+    "v1": {
+      "task_id": "mbpp_train_632",
+      "status": "pass",
+      "total_tests": 3,
+      "data": {
+        "manifest_sha256": "b07ae2ed4a091d0f5fb097b4aa65fae13e9b30c140f3d2c8090c2c52efb4a6c1",
+        "reference_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960",
+        "split_hashes": {
+          "train": "18ca1637cd6e7675cd5cc211956f08902e0ac9312538d443832148dc17ebb1ea",
+          "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+        }
+      }
+    },
+    "v2": {
+      "task_id": "mbpp_train_632",
+      "status": "pass",
+      "total_tests": 15,
+      "data": {
+        "manifest_sha256": "c8cf3d042c6392a98cbcee1d0883dfb3191bdddb44e8a5b9883abcd2b04bb98b",
+        "reference_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+        "split_hashes": {
+          "train": "a24bad96c9585c4de8bed7ee2648c41741191606c91e6d262bc0dcaea755b786",
+          "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+        }
+      }
+    }
+  },
+  "code": {
+    "grpo/__init__.py": "2aa4028bccef52fe0efea70071023b093de700622c216a13b1f4cae4b528227a",
+    "grpo/backend.py": "e6c61e00fa3e4d423d320c10ec98804ea78020711dc0cb762985a98187b887f0",
+    "grpo/common.py": "9162d66869ecf1d82a9ebcbcb1f85f69c105b6da10161c339ecc948d6ac67ab3",
+    "grpo/compare.py": "fc53490935fffa6ef003862baa59e85a7f2c9fc5e6307981a3daa84d950536c0",
+    "grpo/connect_local.py": "6cb83d3e991e5f807fea8746c79288a556f30de851216b76b9f107284cd0193e",
+    "grpo/curation.py": "b181398aa5cf060f1e44642e0cbb7e19fbda4aeb3554ac6db194e9c10eba753a",
+    "grpo/dev_smoke.py": "8a9e8dce3de8701b1a301c0375e33c32896587ee7b5ef8572f8949002feb8944",
+    "grpo/evaluate.py": "16945e7146dc26d8fa2e3da0e8faecaab1436dd614e3795b95acbcf1991633be",
+    "grpo/judge_worker.py": "c5952e92818f183176986b8ac617fa0738cc386b93763f970f13c4039c17364f",
+    "grpo/local_judge.py": "fcc3b050928a414eba9135e40877a85cf9a0166ecaab029844cf6de5ba1a3374",
+    "grpo/merge_sft.py": "e0f901bc72e595ebed7ecf3c347d9e447e52cf3838953fe5b542256fefd44cba",
+    "grpo/preflight.py": "1d3534375938a8cdf11d06980c02b9ef6d3327a9c324dddea2508c3b107042d6",
+    "grpo/train.py": "3223916576a7c25fbc66c257f8fa33b074f09c3c497b7862214ae5de8e4cd958",
+    "src/codereason/sandbox/client.py": "e5eb06e5409aedef3451d99116e63accafe485b6c693e73edc161c4ca27bfca6",
+    "src/codereason/sandbox/judge.py": "ba43f79cb89ea0436d034912b5214bf816ef8ad926747862f21695e2464cb6a7",
+    "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+    "src/codereason/sandbox/worker.py": "82d9fc9d875704522c2a0bc466aeb58a52d29c53e1c7d7df9d46da59af840942",
+    "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e"
+  },
+  "scope": "Real authenticated local HTTP to Docker; cloud tunnel not exercised in this check."
+}

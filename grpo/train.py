@@ -9,7 +9,7 @@ import time
 
 from grpo.common import (ROOT, append_json, check_lengths, digest, environment, fingerprint,
                          load_config, load_data, load_model, merged_identity, read_json,
-                         source_hashes, write_json)
+                         source_hashes, training_schedule, write_json)
 from grpo.backend import create_backend, options
 from codereason.rewards.execution import group_metrics, rewards
 
@@ -183,7 +183,7 @@ def main():
         cfg["save_steps"] = min(cfg["save_steps"], cfg["max_steps"])
     if args.stage == "mock":
         cfg["max_completion_length"] = min(64, cfg["max_completion_length"])
-    splits, data = load_data()
+    splits, data = load_data(args.data_version)
     train, validation = splits["train"], splits["validation"]
     if args.stage in ("smoke", "mock"):
         train, validation = train[:20], validation[:8]
@@ -229,12 +229,16 @@ def main():
     model.config.use_cache = False
     lengths = {s: check_lengths(rows, tokenizer, cfg["max_prompt_tokens"]) for s,rows in (("train", train), ("validation", validation))}
     write_json(out / "lengths.json", lengths)
+    schedule = training_schedule(train)
+    write_json(out / "sampling.json", {"unique_training_tasks": len(train), "slots": len(schedule),
+                                      "schedule_sha256": fingerprint(schedule),
+                                      "slot_counts": dict(Counter(r["task_id"] for r in schedule))})
     reward = ExecutionReward(train, backend, args.reward, cfg["num_generations"], out, tokenizer.eos_token_id, args.stage == "mock")
     monitor = make_monitor(tokenizer, validation, backend, out, cfg, args.stage == "mock")
     # Pass an unwrapped merged SFT base + NEW PEFT config. TRL disables this new
     # adapter for reference logits, yielding SFT rather than the original Base.
     trainer = GRPOTrainer(model=model, args=training_arguments(cfg, out), reward_funcs=reward,
-                          train_dataset=Dataset.from_list([{"prompt": r["prompt"], "task_id": r["task_id"]} for r in train]),
+                          train_dataset=Dataset.from_list(schedule),
                           processing_class=tokenizer, peft_config=lora_configuration(cfg), callbacks=[monitor])
     if trainer.ref_model is not None or set(trainer.model.peft_config) != {"default"}:
         raise RuntimeError("Unexpected TRL reference adapter configuration")

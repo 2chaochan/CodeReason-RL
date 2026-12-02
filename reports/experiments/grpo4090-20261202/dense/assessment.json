@@ -1,0 +1,25 @@
+{
+  "optimizer_steps": 300,
+  "rollouts": 2400,
+  "unique_tasks": 300,
+  "nonzero_group_fraction": 0.38666666666666666,
+  "zero_variance_groups": 184,
+  "zero_variance_group_fraction": 0.6133333333333333,
+  "sft_validation_passed": 51,
+  "dense_best_validation_passed": 52,
+  "validation_rows": 87,
+  "delta_passed": 1,
+  "delta_percentage_points": 1.1494252873563315,
+  "best_step": 50,
+  "wall_seconds_including_validation": 6526.958360974677,
+  "peak_allocated_gib": 9.319429874420166,
+  "peak_reserved_gib": 11.4140625,
+  "final_step_validation_score": {
+    "step": 300,
+    "passed": 51,
+    "rows": 87,
+    "pass_at_1": 0.5862068965517241
+  },
+  "interpretation": "Dense full run has a small validation-selected gain at steps 50-250; final step 300 ties SFT through two improvements and two regressions. High zero-advantage share and limited Dense-only contrast are directly observed.",
+  "updated_by_full_backup": "dense/diagnostics.json"
+}

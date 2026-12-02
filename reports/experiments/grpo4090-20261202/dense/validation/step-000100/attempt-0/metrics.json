@@ -1,0 +1,7 @@
+{
+  "rows": 87,
+  "passed": 52,
+  "pass_at_1": 0.5977011494252874,
+  "protocol": "one greedy completion per verified MBPP validation task",
+  "wall_seconds": 303.0008027981967
+}

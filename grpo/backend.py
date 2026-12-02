@@ -17,6 +17,8 @@ from codereason.sandbox.judge import evaluate
 
 
 def options(parser):
+    parser.add_argument("--data-version", choices=("v1", "v2"), default="v1",
+                        help="Explicit frozen curriculum; v1 is retained for prior experiments")
     parser.add_argument("--judge", choices=("docker", "ssh", "http"), default="docker")
     parser.add_argument("--ssh-target", help="SSH config alias; existing host key and key-based login required")
     parser.add_argument("--ssh-repo", help="Absolute Linux repo path on CPU host")
@@ -55,15 +57,16 @@ class LocalJudge:
 
 
 class SSHJudge:
-    def __init__(self, target, repo, python):
+    def __init__(self, target, repo, python, data_version="v1"):
+        self.data_version = data_version
         if not target or not re.fullmatch(r"[A-Za-z0-9_.@-]+", target) or target.startswith("-"):
             raise ValueError("Use an SSH config alias or user@host, not shell text")
         if not repo or not repo.startswith("/") or not python or python.startswith("-"):
             raise ValueError("Specify absolute remote repo and trusted Python command")
         command = "cd " + shlex.quote(repo) + " && " + shlex.join([python, "-m", "grpo.judge_worker"])
         self.command = ["ssh", "-T", "-o", "BatchMode=yes", "-o", "StrictHostKeyChecking=yes", target, command]
-        health = self.rpc({"op": "health"}, 60)
-        rows, data = load_data()
+        health = self.rpc({"op": "health", "data_version": data_version}, 60)
+        rows, data = load_data(data_version)
         del rows
         sys.path.insert(0, str(ROOT / "scripts"))
         from check_rlvr_judge import implementation_hashes
@@ -85,8 +88,9 @@ class SSHJudge:
 
     def batch(self, requests):
         items = [{"task_id": task["task_id"], "completion": code} for code, task in requests]
-        reply = self.rpc({"op": "evaluate", "items": items}, 60 + len(items) * 50)
-        if reply["request_sha256"] != fingerprint(items) or len(reply["results"]) != len(items):
+        reply = self.rpc({"op": "evaluate", "items": items, "data_version": self.data_version}, 60 + len(items) * 100)
+        if (reply.get("data_version") != self.data_version or reply["request_sha256"] != fingerprint(items)
+                or len(reply["results"]) != len(items)):
             raise InfrastructureError("Remote response alignment mismatch")
         for item, result in zip(items, reply["results"]):
             if item["task_id"] != result["task_id"]:
@@ -98,13 +102,14 @@ def create_backend(args):
     if args.judge == "docker":
         return LocalJudge()
     if args.judge == "ssh":
-        return SSHJudge(args.ssh_target, args.ssh_repo, args.ssh_python)
-    return HTTPJudge(args.http_url, args.judge_token_file)
+        return SSHJudge(args.ssh_target, args.ssh_repo, args.ssh_python, args.data_version)
+    return HTTPJudge(args.http_url, args.judge_token_file, args.data_version)
 
 
 class HTTPJudge:
     """Authenticated loopback-only HTTP, intended for an SSH reverse tunnel."""
-    def __init__(self, url, token_file):
+    def __init__(self, url, token_file, data_version="v1"):
+        self.data_version = data_version
         parsed = urlsplit(url)
         if (parsed.scheme != "http" or parsed.hostname != "127.0.0.1" or parsed.username
                 or parsed.password or parsed.query or parsed.fragment or parsed.path not in ("", "/")):
@@ -116,13 +121,15 @@ class HTTPJudge:
         if len(self.token) < 32 or any(c.isspace() for c in self.token):
             raise ValueError("Invalid judge token file")
         health = self.rpc("/health", None, 30)
-        _, data = load_data()
+        _, data = load_data(data_version)
         sys.path.insert(0, str(ROOT / "scripts"))
         from check_rlvr_judge import implementation_hashes
-        if (health["implementation_hashes"] != implementation_hashes() or health["data"] != data
+        selected_data = health.get("datasets", {"v1": health.get("data")}).get(data_version)
+        if (health["implementation_hashes"] != implementation_hashes() or selected_data != data
                 or health["grpo_code"] != source_hashes()):
             raise InfrastructureError("Desktop and GPU judge code/data differ; git pull the same commit")
-        self.identity = {"kind": "http-over-ssh", "url": self.url, **health}
+        self.identity = {"kind": "http-over-ssh", "url": self.url, **health,
+                         "data_version": data_version, "data": selected_data}
 
     def rpc(self, path, payload, timeout):
         body = json.dumps(payload, ensure_ascii=True).encode() if payload is not None else None
@@ -145,9 +152,10 @@ class HTTPJudge:
 
     def batch(self, requests):
         items = [{"task_id": task["task_id"], "completion": code} for code, task in requests]
-        reply = self.rpc("/evaluate", {"items": items}, 60 + len(items) * 50)
+        reply = self.rpc("/evaluate", {"items": items, "data_version": self.data_version}, 60 + len(items) * 100)
         try:
-            if reply["request_sha256"] != fingerprint(items) or len(reply["results"]) != len(items):
+            if (reply.get("data_version") != self.data_version or reply["request_sha256"] != fingerprint(items)
+                    or len(reply["results"]) != len(items)):
                 raise ValueError("batch mismatch")
             if any(result["task_id"] != item["task_id"] for result, item in zip(reply["results"], items)):
                 raise ValueError("task mismatch")

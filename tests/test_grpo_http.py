@@ -73,6 +73,32 @@ class DesktopBridgeChecks(unittest.TestCase):
         with self.assertRaises(InfrastructureError):
             HTTPJudge(self.url, self.token_file)
 
+    def test_versioned_dispatch_uses_augmented_tests(self):
+        client = HTTPJudge(self.url, self.token_file, "v2")
+        task = next(r for r in load_data("v2")[0]["train"] if "original_tests_count" in r)
+        self.backend.batch.return_value = [{"task_id": task["task_id"], "status": "pass"}]
+        client.batch([("candidate text", task)])
+        dispatched = self.backend.batch.call_args.args[0][0][1]
+        self.assertGreater(len(dispatched["tests"]), 3)
+        self.assertEqual(dispatched["tests"], task["tests"])
+        self.assertEqual(client.identity["data"], load_data("v2")[1])
+        self.assertEqual(client.identity["data_version"], "v2")
+
+    def test_missing_version_or_wrong_version_digest_rejected(self):
+        self.app.health["datasets"].pop("v2")
+        with self.assertRaises(InfrastructureError):
+            HTTPJudge(self.url, self.token_file, "v2")
+        self.backend.batch.assert_not_called()
+        with self.assertRaises(ValueError):
+            self.app.evaluate({"items":[], "data_version":"v3"})
+
+    def test_response_cannot_be_replayed_across_data_versions(self):
+        client = HTTPJudge(self.url, self.token_file, "v2")
+        task = load_data("v2")[0]["train"][0]
+        client.rpc = Mock(return_value={"data_version":"v1", "request_sha256":"unused", "results":[]})
+        with self.assertRaises(InfrastructureError):
+            client.batch([("text", task)])
+
 
 if __name__ == "__main__":
     unittest.main()

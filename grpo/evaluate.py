@@ -51,7 +51,7 @@ def main():
     if args.base_model and args.adapter:
         parser.error("RL adapters must use the certified SFT merge, not raw Base")
     identity = base_identity(args.model) if args.base_model else merged_identity(args.model)
-    rows, data = load_data()
+    rows, data = load_data(args.data_version)
     rows = rows["validation"]
     if args.limit is not None:
         if args.limit < 1:

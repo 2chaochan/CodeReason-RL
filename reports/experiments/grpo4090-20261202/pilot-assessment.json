@@ -1,0 +1,14 @@
+{
+  "sft_passed": 51,
+  "pilot_passed": 51,
+  "validation_rows": 87,
+  "delta_pass_at_1": 0.0,
+  "nonzero_group_fraction": 0.36666666666666664,
+  "zero_group_fraction": 0.6333333333333333,
+  "seconds_per_optimizer_step": 14.775266666666665,
+  "peak_allocated_gib": 8.361242294311523,
+  "peak_reserved_gib": 9.494140625,
+  "estimated_300_training_minutes": 73.87633333333333,
+  "estimated_300_plus_six_validations_minutes": 106.40962375622739,
+  "interpretation": "Engineering pilot passed; no aggregate validation Pass@1 improvement observed. Per-task changes not assessed."
+}

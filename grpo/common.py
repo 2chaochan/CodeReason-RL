@@ -82,14 +82,32 @@ def environment(require_cuda=True, strict=True):
             "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else None}
 
 
-def load_data():
-    manifest_path = ROOT / "data/manifests/mbpp_grpo.verified.json"
+DATA_VERSIONS = {"v1": ("mbpp_grpo.verified.json", "MBPP-GRPO-Verified"),
+                 "v2": ("mbpp_grpo.v2.json", "MBPP-GRPO-v2")}
+
+
+def training_schedule(rows):
+    """Integer-weighted slots; task lookup remains unique, groups stay intact."""
+    result = []
+    for row in rows:
+        weight = row.get("sampling_weight", 1)
+        if type(weight) is not int or not 1 <= weight <= 8:
+            raise ValueError("Invalid training sampling weight")
+        result.extend({"prompt": row["prompt"], "task_id": row["task_id"]} for _ in range(weight))
+    return result
+
+
+def load_data(data_version="v1"):
+    if data_version not in DATA_VERSIONS:
+        raise ValueError("Unknown data version")
+    name, directory = DATA_VERSIONS[data_version]
+    manifest_path = ROOT / "data/manifests" / name
     manifest = read_json(manifest_path)
     if not manifest["ready_for_training"]:
         raise ValueError("Reference validation incomplete")
     outputs = {}
     for split in ("train", "validation"):
-        relative = f"data/processed/MBPP-GRPO-Verified/{split}.jsonl"
+        relative = f"data/processed/{directory}/{split}.jsonl"
         artifact = next(item for item in manifest["artifacts"] if item["path"] == relative)
         path = ROOT / relative
         if digest(path) != artifact["sha256"]:
@@ -97,11 +115,19 @@ def load_data():
         rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
         if len(rows) != manifest["counts"][split] or len({r["task_id"] for r in rows}) != len(rows):
             raise ValueError("Wrong split count/duplicate identifiers")
+        expected_status = "all_training_tests_passed" if data_version == "v2" and split == "train" else "all_original_tests_passed"
+        expected_fingerprint = (manifest["validation_reference_fingerprint"]
+                                if data_version == "v2" and split == "validation" else manifest["fingerprint"])
         for row in rows:
-            if (not row["ready_for_training"] or row["reference_validation"] != "all_original_tests_passed"
-                    or row["split"] != split or row["reference_validation_fingerprint"] != manifest["fingerprint"]):
+            if (not row["ready_for_training"] or row["reference_validation"] != expected_status
+                    or row["split"] != split or row["reference_validation_fingerprint"] != expected_fingerprint):
                 raise ValueError("Unverified or wrong-split record")
         outputs[split] = rows
+    if data_version == "v2":
+        if len(training_schedule(outputs["train"])) != manifest["sampling_slots"]:
+            raise ValueError("Wrong weighted schedule size")
+        if fingerprint(outputs["validation"]) != manifest["binding"]["parent"]["split_hashes"]["validation"]:
+            raise ValueError("V2 validation must remain identical to frozen v1")
     return outputs, {"manifest_sha256": digest(manifest_path), "reference_fingerprint": manifest["fingerprint"],
                      "split_hashes": {s: fingerprint(r) for s, r in outputs.items()}}
 

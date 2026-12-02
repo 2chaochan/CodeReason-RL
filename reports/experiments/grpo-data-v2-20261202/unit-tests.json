@@ -1,0 +1,8 @@
+{
+  "command": "python -m unittest discover -s tests -q",
+  "passed": true,
+  "tests_discovered": 45,
+  "passed_tests": 39,
+  "skipped_docker_opt_in_tests": 6,
+  "note": "Reference and candidate execution have separate real Docker evidence; mock tests do not replace these checks."
+}

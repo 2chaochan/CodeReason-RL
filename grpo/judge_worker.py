@@ -11,7 +11,7 @@ def main():
         raise ValueError("request limit")
     request = json.loads(raw)
     backend = LocalJudge()
-    splits, data = load_data()
+    splits, data = load_data(request.get("data_version", "v1"))
     if request["op"] == "health":
         sys.path.insert(0, str(ROOT / "scripts"))
         from check_rlvr_judge import implementation_hashes
@@ -26,7 +26,7 @@ def main():
                or len(item["completion"].encode()) > 65536 for item in items):
             raise ValueError("request schema")
         results = backend.batch([(i["completion"], tasks[i["task_id"]]) for i in items])
-        answer = {"request_sha256": fingerprint(items), "results": results}
+        answer = {"request_sha256": fingerprint(items), "data_version": request.get("data_version", "v1"), "results": results}
     else:
         raise ValueError("unknown operation")
     print(json.dumps(answer, allow_nan=False))

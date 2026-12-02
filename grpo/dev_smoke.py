@@ -3,13 +3,14 @@ import argparse
 import os
 from pathlib import Path
 import time
-from grpo.common import environment, fresh_directory, source_hashes, write_json
+from grpo.common import environment, fresh_directory, source_hashes, training_schedule, write_json
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--report", required=True, type=Path)
+    parser.add_argument("--weighted-data", action="store_true", help="Exercise repeated curriculum slots through real TRL sampling")
     args = parser.parse_args()
     os.environ["HF_HUB_OFFLINE"] = "1"
     os.environ["TOKENIZERS_PARALLELISM"] = "false"
@@ -40,13 +41,17 @@ def main():
            "temperature": .8, "top_p": .95, "beta": .01, "learning_rate": .01,
            "dtype": "bf16", "save_steps": 1, "eval_steps": 1, "seed": 123, "lora_r": 2, "lora_alpha": 4}
     rows = [{"task_id": f"fixture_{i}", "prompt": f"t0 t1 t{i+2}"} for i in range(4)]
+    if args.weighted_data:
+        for row, weight in zip(rows, (3, 2, 1, 1)):
+            row["sampling_weight"] = weight
+    schedule = training_schedule(rows)
     started = time.monotonic()
     def build():
         base = AutoModelForCausalLM.from_pretrained(out / "base", local_files_only=True)
         bridge = ExecutionReward(rows, None, "dense", 2, out, tokenizer.eos_token_id, mock=True)
         monitor = make_monitor(tokenizer, rows[:1], None, out, cfg, mock=True)
         trainer = GRPOTrainer(model=base, args=training_arguments(cfg, out, cpu=True), reward_funcs=bridge,
-                              train_dataset=Dataset.from_list(rows), processing_class=tokenizer,
+                              train_dataset=Dataset.from_list(schedule), processing_class=tokenizer,
                               peft_config=lora_configuration(cfg), callbacks=[monitor])
         if trainer.ref_model is not None or set(trainer.model.peft_config) != {"default"}:
             raise AssertionError("Unexpected KL reference configuration")
@@ -75,6 +80,7 @@ def main():
     if max(differences) > 1e-6:
         raise AssertionError(f"Resume differs from uninterrupted training: {max(differences)}")
     report = {"passed": True, "kind": "random tiny Qwen3 / CPU / mock rewards only",
+              "weighted_sampling": args.weighted_data, "unique_tasks": len(rows), "sampling_slots": len(schedule),
               "optimizer_steps": 2, "num_generations": 2, "adapter_updated": True,
               "saved_adapter_reloaded": True, "resume_from_step": 1, "resume_final_step": 2,
               "tiny_fp32_merge_logits_verified": True, "implementation_sha256": source_hashes(),

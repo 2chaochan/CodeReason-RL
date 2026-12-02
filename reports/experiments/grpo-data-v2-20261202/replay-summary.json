@@ -1,0 +1,482 @@
+{
+  "binding": "5c62653647a86de023664433cc0fbbd1c48f907bbbccce3006e500ef8c99676e",
+  "dataset": {
+    "manifest_sha256": "c8cf3d042c6392a98cbcee1d0883dfb3191bdddb44e8a5b9883abcd2b04bb98b",
+    "reference_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+    "split_hashes": {
+      "train": "a24bad96c9585c4de8bed7ee2648c41741191606c91e6d262bc0dcaea755b786",
+      "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+    }
+  },
+  "training_tasks": 20,
+  "candidate_occurrences": 160,
+  "unique_candidates_executed": 139,
+  "original_all_pass_occurrences": 97,
+  "original_pass_broken_by_extra_tests": 6,
+  "old_sum_distinct_dense_values": 44,
+  "expanded_sum_distinct_dense_values": 52,
+  "expanded_nonzero_groups": 20,
+  "groups": [
+    {
+      "task_id": "mbpp_train_604",
+      "old_dense_rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.19333333333333333,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_632",
+      "old_dense_rewards": [
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        0.2866666666666666,
+        1.0,
+        1.0,
+        0.7533333333333333,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_695",
+      "old_dense_rewards": [
+        0.3333333333333333,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5666666666666667,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        0.38,
+        0.6599999999999999,
+        1.0,
+        0.3333333333333333,
+        1.0,
+        0.2866666666666666,
+        0.3333333333333333,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_707",
+      "old_dense_rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.19333333333333333,
+        0.19333333333333333,
+        0.19333333333333333,
+        0.19333333333333333
+      ]
+    },
+    {
+      "task_id": "mbpp_train_723",
+      "old_dense_rewards": [
+        0.1,
+        0.1,
+        1.0,
+        0.1,
+        0.1,
+        1.0,
+        0.1,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        0.3333333333333333,
+        0.3333333333333333,
+        1.0,
+        0.3333333333333333,
+        0.3333333333333333,
+        1.0,
+        0.3333333333333333,
+        0.1
+      ]
+    },
+    {
+      "task_id": "mbpp_train_752",
+      "old_dense_rewards": [
+        0.1,
+        0.1,
+        1.0,
+        1.0,
+        0.1,
+        1.0,
+        1.0,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        0.19333333333333333,
+        0.14666666666666667,
+        1.0,
+        1.0,
+        0.14666666666666667,
+        1.0,
+        1.0,
+        0.19333333333333333
+      ]
+    },
+    {
+      "task_id": "mbpp_train_763",
+      "old_dense_rewards": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        1.0,
+        0.1,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        1.0,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "task_id": "mbpp_train_782",
+      "old_dense_rewards": [
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        1.0,
+        1.0,
+        0.19333333333333333,
+        1.0,
+        1.0,
+        1.0,
+        0.14666666666666667
+      ]
+    },
+    {
+      "task_id": "mbpp_train_803",
+      "old_dense_rewards": [
+        0.5666666666666667,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        0.7533333333333333,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_855",
+      "old_dense_rewards": [
+        1.0,
+        1.0,
+        0.3333333333333333,
+        1.0,
+        1.0,
+        0.3333333333333333,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        1.0,
+        0.2866666666666666,
+        1.0,
+        1.0,
+        0.2866666666666666,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_863",
+      "old_dense_rewards": [
+        1.0,
+        1.0,
+        0.5666666666666667,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        1.0,
+        0.6133333333333333,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_865",
+      "old_dense_rewards": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        1.0,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        1.0,
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "task_id": "mbpp_train_868",
+      "old_dense_rewards": [
+        0.5666666666666667,
+        0.5666666666666667,
+        0.5666666666666667,
+        0.5666666666666667,
+        0.5666666666666667,
+        0.5666666666666667,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_876",
+      "old_dense_rewards": [
+        0.3333333333333333,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        0.38,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_885",
+      "old_dense_rewards": [
+        1.0,
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        0.14666666666666667,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_911",
+      "old_dense_rewards": [
+        1.0,
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        0.6599999999999999,
+        0.19333333333333333,
+        0.6599999999999999,
+        1.0,
+        1.0,
+        1.0,
+        0.19333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "task_id": "mbpp_train_918",
+      "old_dense_rewards": [
+        1.0,
+        0.3333333333333333,
+        1.0,
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        0.14666666666666667,
+        1.0,
+        0.24,
+        1.0,
+        1.0,
+        1.0,
+        0.14666666666666667
+      ]
+    },
+    {
+      "task_id": "mbpp_train_925",
+      "old_dense_rewards": [
+        0.1,
+        1.0,
+        0.1,
+        0.1,
+        1.0,
+        1.0,
+        0.1,
+        0.1
+      ],
+      "expanded_dense_rewards": [
+        0.1,
+        1.0,
+        0.1,
+        0.1,
+        1.0,
+        1.0,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "old_dense_rewards": [
+        0.3333333333333333,
+        1.0,
+        1.0,
+        0.3333333333333333,
+        1.0,
+        0.1,
+        0.3333333333333333,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        0.42666666666666664,
+        1.0,
+        1.0,
+        0.42666666666666664,
+        1.0,
+        0.1,
+        0.42666666666666664,
+        1.0
+      ]
+    },
+    {
+      "task_id": "mbpp_train_958",
+      "old_dense_rewards": [
+        1.0,
+        0.5666666666666667,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expanded_dense_rewards": [
+        1.0,
+        0.2866666666666666,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "scope": "Offline replay of prior training candidates only. Tests frozen before replay; no validation/test predictions used. This is neither a new model score nor proof that online GRPO improves."
+}

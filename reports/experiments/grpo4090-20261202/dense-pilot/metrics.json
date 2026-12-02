@@ -1,0 +1,30 @@
+{
+  "train_runtime": 443.258,
+  "train_samples_per_second": 0.541,
+  "train_steps_per_second": 0.068,
+  "total_flos": 0.0,
+  "train_loss": 3.110043290840044e-06,
+  "stage": "pilot",
+  "reward_mapping": "dense",
+  "optimizer_steps": 30,
+  "adapter_parameters_changed": true,
+  "frozen_sft_reference_unchanged": true,
+  "groups": 30,
+  "nonzero_groups": 11,
+  "rollouts": 240,
+  "unique_tasks": 30,
+  "best_validation": {
+    "step": 30,
+    "adapter_directory": "best_adapter/step-000030-attempt-0",
+    "adapter_sha256": "c45bbf896ed35bc9cb375ca07e5be93c4d3a21de5450ba54bfac491e4a320a62",
+    "rows": 87,
+    "passed": 51,
+    "pass_at_1": 0.5862068965517241,
+    "protocol": "one greedy completion per verified MBPP validation task",
+    "wall_seconds": 325.3329042289406
+  },
+  "wall_seconds": 769.9208652954549,
+  "peak_allocated_bytes": 8977815552,
+  "peak_reserved_bytes": 10194255872,
+  "counts_scope": "current invocation; append logs preserve earlier resume segments"
+}

@@ -1,0 +1,10 @@
+{
+  "received_at_utc": "2026-12-02T12:54:17.669330+00:00",
+  "source": "User-uploaded metrics.json",
+  "sha256": "c702c5130791febdf171cae0312dc13d49d43a6b0c3b92fb6bfbac4acfdab0fb",
+  "reported_cloud_output": "/root/autodl-tmp/outputs/grpo/dense-smoke",
+  "scope": "Metrics only; run.json, rollout logs and weights not imported",
+  "seconds_per_optimizer_step_smoke": 13.9732,
+  "peak_allocated_gib": 8.217362880706787,
+  "peak_reserved_gib": 8.66015625
+}

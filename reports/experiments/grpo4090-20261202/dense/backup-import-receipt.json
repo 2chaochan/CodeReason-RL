@@ -1,0 +1,20 @@
+{
+  "archive_path": "outputs/backups/grpo-dense-20261202.tar.gz",
+  "archive_sha256": "c870f4187de32ee861a610f5ff0e1f2134a612d3a4b596e7ad8fdd1311a842a7",
+  "archive_bytes": 253061789,
+  "weight_files": [
+    {
+      "path": "dense/best_adapter/step-000050-attempt-0/adapter_model.safetensors",
+      "bytes": 132187888,
+      "sha256": "9ce5cb1736de26b671438ab139fffdc3e902c0108148287183452366a943693f"
+    },
+    {
+      "path": "dense/adapter/adapter_model.safetensors",
+      "bytes": 132187888,
+      "sha256": "c763755cd1c488c0bc3380a35a680b0595e46f109300c9e979615245a6728346"
+    }
+  ],
+  "selected_weight_matches_best_metadata": true,
+  "model_weights_executed_or_deserialized": false,
+  "text_import_policy": "whitelisted experiment JSON/JSONL/text only; no archive code executed"
+}

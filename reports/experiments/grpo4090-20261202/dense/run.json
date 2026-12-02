@@ -1,0 +1,181 @@
+{
+  "identity": {
+    "model": {
+      "manifest_sha256": "9d6ead6023b68bdbf04f4740dcb71c6e00da5e8e00c5a7d0ce9c7a99ccb6621d",
+      "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+      "sft_adapter_sha256": "f10cece7ead4dfc2bf645f08806b5a586388fcd283f85bc15adaf5368c325bae",
+      "merge_logits_verified": true,
+      "verification_dtype": "fp32",
+      "saved_dtype": "bf16",
+      "anchor_source": "first three verified validation prompts; no test execution/checkpoint selection",
+      "max_logit_errors": [
+        3.3855438232421875e-05,
+        2.86102294921875e-05,
+        2.86102294921875e-05
+      ],
+      "files": {
+        "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+        "chat_template.jinja": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+        "config.json": "0a7cb83af085ee2147ad20ad7e302df9f843263b32c13d47462033f5b6ddc79e",
+        "generation_config.json": "ce8f331663b06a8432e8531185822a55f95cc92cde3ff9518e05e0c73d6918d3",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model-00001-of-00005.safetensors": "8b8203eb901a9b9040f0faadc43f2cb138e73a404661ea6a45274a5fd876676e",
+        "model-00002-of-00005.safetensors": "fc9a317b51a59cdb90c28b2cf12086cb9c9f0c8681197d352a2ec58dad549a27",
+        "model-00003-of-00005.safetensors": "46fc4f038266e273ea0a11713b4e488c701336a7583d744a93a51edb2dfec9c6",
+        "model-00004-of-00005.safetensors": "86093fa0026507b771271f57163269b5797f0fe978d67afbaee5106d297b3e11",
+        "model-00005-of-00005.safetensors": "6dff695a15e03e75076f6bf437d8c9869924d6227e65a864245f3376cadc0452",
+        "model.safetensors.index.json": "da064cb18ad508c6386bc3004e80b7b432fd8a3faadcc94610a42f83bf3d205a",
+        "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "67e5a0a11cd35f9c00ee52e0af4cdc0baa75fea0cb5fce7d1beb251b4621d15c",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "environment": {
+        "python": "3.12.3",
+        "packages": {
+          "transformers": "4.57.1",
+          "trl": "0.28.0",
+          "peft": "0.17.1",
+          "accelerate": "1.10.1",
+          "torch": "2.6.0+cu124",
+          "datasets": "4.5.0",
+          "safetensors": "0.8.0",
+          "tokenizers": "0.22.2"
+        },
+        "git_commit": "fc82b44194c513984c4c0e6dd047ab59031ca889",
+        "cuda_runtime": "12.4",
+        "gpu": "NVIDIA GeForce RTX 4090"
+      },
+      "wall_seconds": 20.273153432644904,
+      "note": "Merged unquantized base + SFT adapter; differs from the earlier NF4 SFT diagnostic loading."
+    },
+    "data": {
+      "manifest_sha256": "b07ae2ed4a091d0f5fb097b4aa65fae13e9b30c140f3d2c8090c2c52efb4a6c1",
+      "reference_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960",
+      "split_hashes": {
+        "train": "18ca1637cd6e7675cd5cc211956f08902e0ac9312538d443832148dc17ebb1ea",
+        "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+      }
+    },
+    "stage": "full",
+    "reward": "dense",
+    "config": {
+      "dtype": "bf16",
+      "learning_rate": 5e-06,
+      "max_steps": 300,
+      "pilot_steps": 30,
+      "batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "generation_batch_size": 8,
+      "num_generations": 8,
+      "max_completion_length": 512,
+      "max_prompt_tokens": 512,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "beta": 0.01,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "save_steps": 50,
+      "eval_steps": 50,
+      "seed": 42
+    },
+    "judge": {
+      "kind": "http-over-ssh",
+      "url": "http://127.0.0.1:18766",
+      "runtime": {
+        "docker_server": "29.8.0",
+        "image": "registry-1.docker.io/library/python@sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+        "image_id": "sha256:9534e5a8e315485d4061ed659af0fd78a284c015f9b73661b41d6bab25604534",
+        "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+        "protocol_version": "execution-judge-v1",
+        "limits": {
+          "test_seconds": 2.0,
+          "container_seconds": 15.0,
+          "output_bytes": 131072
+        }
+      },
+      "data": {
+        "manifest_sha256": "b07ae2ed4a091d0f5fb097b4aa65fae13e9b30c140f3d2c8090c2c52efb4a6c1",
+        "reference_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960",
+        "split_hashes": {
+          "train": "18ca1637cd6e7675cd5cc211956f08902e0ac9312538d443832148dc17ebb1ea",
+          "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+        }
+      },
+      "implementation_hashes": {
+        "src/codereason/sandbox/client.py": "e5eb06e5409aedef3451d99116e63accafe485b6c693e73edc161c4ca27bfca6",
+        "src/codereason/sandbox/judge.py": "ba43f79cb89ea0436d034912b5214bf816ef8ad926747862f21695e2464cb6a7",
+        "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+        "src/codereason/sandbox/worker.py": "82d9fc9d875704522c2a0bc466aeb58a52d29c53e1c7d7df9d46da59af840942",
+        "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e",
+        "tests/test_rlvr_judge.py": "254709b1043aafc14e9edfdb31555359bd4dc3e67b3eb581a0f52dba0ca2d8f2",
+        "configs/rlvr_judge.json": "17212820ae086b9480661b1f82a5eaa2408b29d380decfc4fc04bf0b2e4cdb4f"
+      },
+      "grpo_code": {
+        "grpo/__init__.py": "2aa4028bccef52fe0efea70071023b093de700622c216a13b1f4cae4b528227a",
+        "grpo/backend.py": "cd25af9653aacff88a2227214e2592dbf184e5a3f4135e10557e1a8f014c0b5f",
+        "grpo/common.py": "021d0ea2777c3f423d6b0c2f81cfd5a162ea297ac4176ca13aa8a4da4dbf2adb",
+        "grpo/compare.py": "fc53490935fffa6ef003862baa59e85a7f2c9fc5e6307981a3daa84d950536c0",
+        "grpo/connect_local.py": "6cb83d3e991e5f807fea8746c79288a556f30de851216b76b9f107284cd0193e",
+        "grpo/dev_smoke.py": "533fd9718d0f05a24b89976ac2349a2e18aac304364b375b4a869e0828ae3e30",
+        "grpo/evaluate.py": "5e3cb4c7f62d7cc9cc5cee9f65274fd36c74eadc1fffcc6712792823ae096107",
+        "grpo/judge_worker.py": "841abd8188a91915ad1f53ea5f4512617e901932b6f2322a1e9bb94d5d53c2fa",
+        "grpo/local_judge.py": "a090f4843cf7bcc1de40b3b04330358e2b211a661148881cb0702956b318ee01",
+        "grpo/merge_sft.py": "e0f901bc72e595ebed7ecf3c347d9e447e52cf3838953fe5b542256fefd44cba",
+        "grpo/preflight.py": "c13c66ab263635cabf09fd90cb5aaab058322dea0e5ecc2d52786541cc80f8cd",
+        "grpo/train.py": "5862eed98ddc4e5b6a674d8c2e62b0a8819714ecd505fc10621861c9f9be1b6f",
+        "src/codereason/sandbox/client.py": "e5eb06e5409aedef3451d99116e63accafe485b6c693e73edc161c4ca27bfca6",
+        "src/codereason/sandbox/judge.py": "ba43f79cb89ea0436d034912b5214bf816ef8ad926747862f21695e2464cb6a7",
+        "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+        "src/codereason/sandbox/worker.py": "82d9fc9d875704522c2a0bc466aeb58a52d29c53e1c7d7df9d46da59af840942",
+        "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e"
+      }
+    },
+    "code": {
+      "grpo/__init__.py": "2aa4028bccef52fe0efea70071023b093de700622c216a13b1f4cae4b528227a",
+      "grpo/backend.py": "cd25af9653aacff88a2227214e2592dbf184e5a3f4135e10557e1a8f014c0b5f",
+      "grpo/common.py": "021d0ea2777c3f423d6b0c2f81cfd5a162ea297ac4176ca13aa8a4da4dbf2adb",
+      "grpo/compare.py": "fc53490935fffa6ef003862baa59e85a7f2c9fc5e6307981a3daa84d950536c0",
+      "grpo/connect_local.py": "6cb83d3e991e5f807fea8746c79288a556f30de851216b76b9f107284cd0193e",
+      "grpo/dev_smoke.py": "533fd9718d0f05a24b89976ac2349a2e18aac304364b375b4a869e0828ae3e30",
+      "grpo/evaluate.py": "5e3cb4c7f62d7cc9cc5cee9f65274fd36c74eadc1fffcc6712792823ae096107",
+      "grpo/judge_worker.py": "841abd8188a91915ad1f53ea5f4512617e901932b6f2322a1e9bb94d5d53c2fa",
+      "grpo/local_judge.py": "a090f4843cf7bcc1de40b3b04330358e2b211a661148881cb0702956b318ee01",
+      "grpo/merge_sft.py": "e0f901bc72e595ebed7ecf3c347d9e447e52cf3838953fe5b542256fefd44cba",
+      "grpo/preflight.py": "c13c66ab263635cabf09fd90cb5aaab058322dea0e5ecc2d52786541cc80f8cd",
+      "grpo/train.py": "5862eed98ddc4e5b6a674d8c2e62b0a8819714ecd505fc10621861c9f9be1b6f",
+      "src/codereason/sandbox/client.py": "e5eb06e5409aedef3451d99116e63accafe485b6c693e73edc161c4ca27bfca6",
+      "src/codereason/sandbox/judge.py": "ba43f79cb89ea0436d034912b5214bf816ef8ad926747862f21695e2464cb6a7",
+      "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+      "src/codereason/sandbox/worker.py": "82d9fc9d875704522c2a0bc466aeb58a52d29c53e1c7d7df9d46da59af840942",
+      "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e"
+    },
+    "packages": {
+      "transformers": "4.57.1",
+      "trl": "0.28.0",
+      "peft": "0.17.1",
+      "accelerate": "1.10.1",
+      "torch": "2.6.0+cu124",
+      "datasets": "4.5.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.22.2"
+    }
+  },
+  "fingerprint": "834af9977d133a8e976ea92ac4aedca01224b675a080aa90cd01f8992a73e0f3",
+  "environment": {
+    "python": "3.12.3",
+    "packages": {
+      "transformers": "4.57.1",
+      "trl": "0.28.0",
+      "peft": "0.17.1",
+      "accelerate": "1.10.1",
+      "torch": "2.6.0+cu124",
+      "datasets": "4.5.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.22.2"
+    },
+    "git_commit": "ab69444c4c3fc0a4fd1e589af6e19b21c4751a4a",
+    "cuda_runtime": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  }
+}

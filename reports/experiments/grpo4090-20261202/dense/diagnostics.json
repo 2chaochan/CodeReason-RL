@@ -1,0 +1,92 @@
+{
+  "archive_sha256": "c870f4187de32ee861a610f5ff0e1f2134a612d3a4b596e7ad8fdd1311a842a7",
+  "training_groups": 300,
+  "group_breakdown": {
+    "all_pass": 112,
+    "dense_extra_test_fraction": 20,
+    "binary_also_active": 94,
+    "all_zero_test_pass": 65,
+    "dense_extra_syntax_or_fatal_only": 2,
+    "same_partial_pass": 7
+  },
+  "binary_counterfactual_active_groups": 94,
+  "dense_active_groups": 116,
+  "candidate_status_counts": {
+    "pass": 1290,
+    "wrong_answer": 921,
+    "runtime_error": 180,
+    "timeout": 6,
+    "syntax_error": 2,
+    "security_violation": 1
+  },
+  "partial_test_pass_candidates": 233,
+  "syntax_valid_candidates": 2398,
+  "truncated_candidates": 3,
+  "mean_unique_completion_texts_per_group": 6.023333333333333,
+  "identical_text_groups": 10,
+  "mean_kl": 0.0004398953206815903,
+  "max_kl": 0.00220355590863619,
+  "mean_gradient_norm": 0.19789359071806822,
+  "mean_clip_region_ratio": 0.0,
+  "validation_curve": [
+    {
+      "step": 50,
+      "passed": 52,
+      "same_completion_as_sft": 79,
+      "improved_tasks": [
+        "mbpp_validation_593"
+      ],
+      "regressed_tasks": []
+    },
+    {
+      "step": 100,
+      "passed": 52,
+      "same_completion_as_sft": 79,
+      "improved_tasks": [
+        "mbpp_validation_593"
+      ],
+      "regressed_tasks": []
+    },
+    {
+      "step": 150,
+      "passed": 52,
+      "same_completion_as_sft": 78,
+      "improved_tasks": [
+        "mbpp_validation_593"
+      ],
+      "regressed_tasks": []
+    },
+    {
+      "step": 200,
+      "passed": 52,
+      "same_completion_as_sft": 81,
+      "improved_tasks": [
+        "mbpp_validation_593"
+      ],
+      "regressed_tasks": []
+    },
+    {
+      "step": 250,
+      "passed": 52,
+      "same_completion_as_sft": 79,
+      "improved_tasks": [
+        "mbpp_validation_593"
+      ],
+      "regressed_tasks": []
+    },
+    {
+      "step": 300,
+      "passed": 51,
+      "same_completion_as_sft": 75,
+      "improved_tasks": [
+        "mbpp_validation_562",
+        "mbpp_validation_593"
+      ],
+      "regressed_tasks": [
+        "mbpp_validation_525",
+        "mbpp_validation_529"
+      ]
+    }
+  ],
+  "counterfactual_caveat": "Binary mapping applied to Dense-run samples only; not a Binary training experiment."
+}

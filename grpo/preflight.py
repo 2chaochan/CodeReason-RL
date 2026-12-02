@@ -31,7 +31,7 @@ def main():
     actual = training_arguments(cfg, args.output.parent / "api-check-unused", cpu=args.cpu_check)
     if actual.loss_type != "grpo" or actual.scale_rewards != "group":
         raise RuntimeError("Unexpected GRPO loss/normalization")
-    splits, data = load_data()
+    splits, data = load_data(args.data_version)
     model_info, lengths = None, None
     if args.model:
         model_info = merged_identity(args.model)

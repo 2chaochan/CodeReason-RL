@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 import threading
 
-from grpo.common import ROOT, fingerprint, load_data, source_hashes
+from grpo.common import ROOT, DATA_VERSIONS, fingerprint, load_data, source_hashes
 from grpo.backend import LocalJudge
 from codereason.sandbox.client import InfrastructureError
 
@@ -15,28 +15,35 @@ from codereason.sandbox.client import InfrastructureError
 class JudgeApplication:
     def __init__(self, backend=None):
         self.backend = backend or LocalJudge()
-        splits, data = load_data()
-        self.tasks = {r["task_id"]: r for rows in splits.values() for r in rows}
+        self.tasks_by_version, datasets = {}, {}
+        for version in DATA_VERSIONS:
+            splits, datasets[version] = load_data(version)
+            self.tasks_by_version[version] = {r["task_id"]: r for rows in splits.values() for r in rows}
+        self.tasks = self.tasks_by_version["v1"]
         sys.path.insert(0, str(ROOT / "scripts"))
         from check_rlvr_judge import implementation_hashes
-        self.health = {"runtime": self.backend.runtime, "data": data,
+        self.health = {"runtime": self.backend.runtime, "data": datasets["v1"], "datasets": datasets,
                        "implementation_hashes": implementation_hashes(), "grpo_code": source_hashes()}
         self.lock = threading.Lock()
 
     def evaluate(self, payload):
-        if not isinstance(payload, dict) or set(payload) != {"items"}:
+        if not isinstance(payload, dict) or set(payload) not in ({"items"}, {"items", "data_version"}):
             raise ValueError("request schema")
+        version = payload.get("data_version", "v1")
+        if not isinstance(version, str) or version not in self.tasks_by_version:
+            raise ValueError("unknown data version")
+        tasks = self.tasks_by_version[version]
         items = payload["items"]
         if not isinstance(items, list) or not 0 < len(items) <= 128:
             raise ValueError("batch size")
         for item in items:
             if (not isinstance(item, dict) or set(item) != {"task_id", "completion"}
-                    or not isinstance(item["task_id"], str) or item["task_id"] not in self.tasks
+                    or not isinstance(item["task_id"], str) or item["task_id"] not in tasks
                     or not isinstance(item["completion"], str) or len(item["completion"].encode()) > 65536):
                 raise ValueError("unknown task or invalid completion")
         with self.lock:
-            results = self.backend.batch([(i["completion"], self.tasks[i["task_id"]]) for i in items])
-        return {"request_sha256": fingerprint(items), "results": results}
+            results = self.backend.batch([(i["completion"], tasks[i["task_id"]]) for i in items])
+        return {"request_sha256": fingerprint(items), "data_version": version, "results": results}
 
 
 def handler_for(application, token):

@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "python": "3.11.7",
+    "packages": {
+      "transformers": "4.57.1",
+      "trl": "0.28.0",
+      "peft": "0.17.1",
+      "accelerate": "1.10.1",
+      "torch": "2.6.0+cpu",
+      "datasets": "4.5.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.22.2"
+    },
+    "git_commit": "ab69444c4c3fc0a4fd1e589af6e19b21c4751a4a",
+    "cuda_runtime": null,
+    "gpu": null
+  },
+  "data": {
+    "manifest_sha256": "c8cf3d042c6392a98cbcee1d0883dfb3191bdddb44e8a5b9883abcd2b04bb98b",
+    "reference_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+    "split_hashes": {
+      "train": "a24bad96c9585c4de8bed7ee2648c41741191606c91e6d262bc0dcaea755b786",
+      "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+    }
+  },
+  "model": null,
+  "lengths": null,
+  "config": {
+    "dtype": "bf16",
+    "learning_rate": 5e-06,
+    "max_steps": 300,
+    "pilot_steps": 30,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "generation_batch_size": 8,
+    "num_generations": 8,
+    "max_completion_length": 512,
+    "max_prompt_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "beta": 0.01,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "save_steps": 50,
+    "eval_steps": 50,
+    "seed": 42
+  },
+  "judge": null,
+  "gpu_check_performed": false,
+  "backward_or_generation_tested": false,
+  "bf16_supported": false,
+  "disk_path_checked": "G:\\项目\\CodeReason-RL：代码推理模型后训练项目\\reports\\experiments\\grpo-data-v2-20261202",
+  "free_disk_bytes": 117019598848,
+  "cuda_memory_free_total": null,
+  "note": "Only actual GRPO smoke can certify model fit/backward/save/resume on this GPU."
+}

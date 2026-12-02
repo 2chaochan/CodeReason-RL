@@ -1,0 +1,6 @@
+{
+  "received_at_utc": "2026-12-02T13:19:44.091527+00:00",
+  "source_filename": "sft-baseline-metrics.json",
+  "sha256": "b0875e971ad4ab2240f94a5b82221ff02e1c2c606989af072f2eb895ba20d781",
+  "scope": "User-provided metrics only; run configuration and per-task predictions not imported"
+}

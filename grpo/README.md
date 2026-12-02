@@ -1,8 +1,10 @@
 # GRPO 云端运行指南
 
+首轮 Dense 300 步已在 RTX 4090 完成，验证最佳为 52/87，最后一步为 51/87，详情见[实验记录](../reports/experiments/grpo4090-20261202/README.md)。后续采用改进训练数据时，请从 [v2 数据与云端续做指南](RUN_V2.md) 开始；以下默认命令仍绑定原 v1 数据。
+
 本目录只负责 Stage 2。`sft/` 保留原 SFT 训练代码；本轮不修改它，也不覆盖 SFT 模型、adapter 或 checkpoint。共享判题实现仍在 `src/codereason/sandbox/`、奖励在 `src/codereason/rewards/`，不复制两份实现。
 
-当前已在本地完成纯逻辑检查、实际 Docker 判题、429 道参考解验证，以及随机小 Qwen3 的 CPU GRPO 参数更新/保存/重载/恢复测试。4B 合并、CUDA 显存、真实在线 GRPO 和 SSH 跨主机连接尚需云端实测，不把本地 mock 结果当作模型能力提升。
+当前已完成纯逻辑检查、实际 Docker 判题、429 道 v1 参考解验证，以及随机小 Qwen3 的 CPU GRPO 参数更新/保存/重载/恢复测试。4B SFT 合并、4090 在线 Dense GRPO 与本地 Docker 反向隧道已经云端实测；新数据仍需独立 pilot 确认采样效果与耗时。
 
 ## 1. 克隆与独立环境
 

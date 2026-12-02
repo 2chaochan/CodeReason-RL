@@ -1,10 +1,10 @@
 # CodeReason-RL
 
-已在 AutoDL 单张 RTX 4090 上完成 Qwen3-4B-Base 的 CodeAlpaca-3K FP16 QLoRA SFT：2 epochs、366 步，最佳 checkpoint 为第 350 步，验证 loss 为 0.349323。已归档训练和 Base/SFT 初步对照结果，详见 [本轮 SFT 工作说明](docs/02SFT训练与验证.md) 与 [实验索引](reports/experiments/sft4090-20261202/README.md)。独立功能评测与 RL 尚未执行；运行说明见 [sft/SETUP.md](sft/SETUP.md)。
+已在 AutoDL 单张 RTX 4090 上完成 Qwen3-4B-Base 的 CodeAlpaca-3K FP16 QLoRA SFT：2 epochs、366 步，最佳 checkpoint 为第 350 步，验证 loss 为 0.349323。已归档训练和 Base/SFT 初步对照结果，详见 [本轮 SFT 工作说明](docs/02SFT训练与验证.md) 与 [实验索引](reports/experiments/sft4090-20261202/README.md)。SFT 运行说明见 [sft/SETUP.md](sft/SETUP.md)，后续 GRPO 结果见下方。
 
-RLVR 已完成 MBPP 题库整理、本地 Docker 判题与 Binary/Dense 奖励实现；342 道训练题、87 道验证题的参考解通过全部 1,287 项原始测试。正式题库位于 `data/processed/MBPP-GRPO-Verified/`，详见 [判题系统与奖励](docs/04判题系统与奖励.md)。GRPO 训练尚未启动，参考解通过不代表模型已取得功能评测成绩。
+RLVR 已完成 MBPP 题库整理、本地 Docker 判题与 Binary/Dense 奖励实现；342 道训练题、87 道验证题的参考解通过全部 1,287 项原始测试。正式题库位于 `data/processed/MBPP-GRPO-Verified/`，详见 [判题系统与奖励](docs/04判题系统与奖励.md)。已完成 Dense GRPO 300 步：SFT 验证为 51/87，选出的最佳第 50 步权重为 52/87。该验证子集用于选 checkpoint，不是最终测试成绩；详见 [训练记录](docs/05GRPO训练与验证.md) 与 [实验归档](reports/experiments/grpo4090-20261202/README.md)。
 
-Stage 2 云端入口集中在独立的 [`grpo/`](grpo/README.md)：合并 SFT、环境/沙盒验收、Base/SFT 验证基线、GRPO mock/smoke/pilot/full、保存恢复与 Binary/Dense 对照。本地随机小 Qwen3 的 CPU 更新/重载/恢复已通过；4B CUDA 实机训练待服务器执行。`sft/` 保持原阶段代码与产物。
+Stage 2 云端入口集中在独立的 [`grpo/`](grpo/README.md)：合并 SFT、环境/沙盒验收、Base/SFT 验证基线、GRPO mock/smoke/pilot/full、保存恢复与 Binary/Dense 对照。4090 上的合并、SFT 功能基线和 Dense 真实训练已完成；Binary 对照及最终独立测试待完成。`sft/` 保持原阶段代码与产物。
 
 代码推理模型后训练项目。当前已完成原始数据下载、CodeAlpaca-20k Case 1–5 数据清洗、LLM 评审、独立测试生成与 Docker 沙盒复核，以及 KodCode 合并拆分和独立 3K 小规模数据拆分。SFT 训练与初步验证已完成。
 
@@ -37,7 +37,7 @@ Case 5 最近一轮从 7,809 条中排除 163 条，其中 41 条此前被 Judge
 
 MBPP full 的 train 用于后续 RLVR，validation 留作验证，test 留作最终评估；prompt 不用于训练。HumanEval 仅用于评估。CodeContests 为可选扩展，尚未进行 Python 题筛选。
 
-详细下载与核验信息见 `data/manifests/`。SFT 已完成，Base 和训练权重由算力平台保存，本地保留最佳 adapter 备份；GRPO 的 CUDA 实机验收与正式训练待云端执行。
+详细下载与核验信息见 `data/manifests/`。SFT 与首轮 Dense GRPO 均已完成；本地已备份 SFT adapter、GRPO 最佳与最终权重、完整训练及验证日志，权重不提交 Git。首轮验证最佳 52/87，最终 51/87；改进训练题库与下一次云端操作见 [GRPO v2 指南](grpo/RUN_V2.md)。
 
 ## Git 同步约定
 

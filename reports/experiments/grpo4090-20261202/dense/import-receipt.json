@@ -1,0 +1,39 @@
+{
+  "received_at_utc": "2026-12-02T15:23:09.125667+00:00",
+  "files": [
+    {
+      "source_filename": "metrics (1).json",
+      "local_file": "metrics.json",
+      "bytes": 986,
+      "sha256": "b411b7b7d4be07a3d90af58443e5b20bcac69d2c5075a771320a64c8b1f4a144"
+    },
+    {
+      "source_filename": "run (1).json",
+      "local_file": "run.json",
+      "bytes": 9914,
+      "sha256": "372ba1f883f06a1c42f8815235767ceec3d1ba9730695dcb2d7a4ec8d05a31a6"
+    },
+    {
+      "source_filename": "best.json",
+      "local_file": "best.json",
+      "bytes": 342,
+      "sha256": "0b74a1ecabc3f7090e9e106cb9e2cdc7a001aff8b677bec9fdb5a0574ef48d0f"
+    }
+  ],
+  "checks": {
+    "run_fingerprint_matches": true,
+    "run_code_matches_local_and_judge": true,
+    "data_identity_matches_local_and_judge": true,
+    "selected_sft_source_matches": true,
+    "best_matches_metrics": true,
+    "optimizer_and_rollout_counts_match": true
+  },
+  "not_imported": [
+    "adapter weights",
+    "per-step validation predictions and metrics",
+    "rollouts/groups logs",
+    "optimizer checkpoints"
+  ],
+  "selected_weight_sha256_from_metadata": "9ce5cb1736de26b671438ab139fffdc3e902c0108148287183452366a943693f",
+  "weight_hash_independently_verified": false
+}

@@ -1,0 +1,6 @@
+{
+  "received_at_utc": "2026-12-02T13:19:44.096556+00:00",
+  "source_filename": "dense-pilot-metrics.json",
+  "sha256": "3f962e794ff6d25802083f68d7c389c997069f65dddea2e5ba39dac0e755fc68",
+  "scope": "User-provided metrics only; run configuration and per-task predictions not imported"
+}
