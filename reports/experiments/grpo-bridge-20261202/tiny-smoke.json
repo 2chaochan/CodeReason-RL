@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "kind": "random tiny Qwen3 / CPU / mock rewards only",
+  "optimizer_steps": 2,
+  "num_generations": 2,
+  "adapter_updated": true,
+  "saved_adapter_reloaded": true,
+  "resume_from_step": 1,
+  "resume_final_step": 2,
+  "tiny_fp32_merge_logits_verified": true,
+  "implementation_sha256": {
+    "grpo/__init__.py": "2aa4028bccef52fe0efea70071023b093de700622c216a13b1f4cae4b528227a",
+    "grpo/backend.py": "cd25af9653aacff88a2227214e2592dbf184e5a3f4135e10557e1a8f014c0b5f",
+    "grpo/common.py": "021d0ea2777c3f423d6b0c2f81cfd5a162ea297ac4176ca13aa8a4da4dbf2adb",
+    "grpo/compare.py": "fc53490935fffa6ef003862baa59e85a7f2c9fc5e6307981a3daa84d950536c0",
+    "grpo/connect_local.py": "6cb83d3e991e5f807fea8746c79288a556f30de851216b76b9f107284cd0193e",
+    "grpo/dev_smoke.py": "533fd9718d0f05a24b89976ac2349a2e18aac304364b375b4a869e0828ae3e30",
+    "grpo/evaluate.py": "5e3cb4c7f62d7cc9cc5cee9f65274fd36c74eadc1fffcc6712792823ae096107",
+    "grpo/judge_worker.py": "841abd8188a91915ad1f53ea5f4512617e901932b6f2322a1e9bb94d5d53c2fa",
+    "grpo/local_judge.py": "a090f4843cf7bcc1de40b3b04330358e2b211a661148881cb0702956b318ee01",
+    "grpo/merge_sft.py": "e0f901bc72e595ebed7ecf3c347d9e447e52cf3838953fe5b542256fefd44cba",
+    "grpo/preflight.py": "c13c66ab263635cabf09fd90cb5aaab058322dea0e5ecc2d52786541cc80f8cd",
+    "grpo/train.py": "5862eed98ddc4e5b6a674d8c2e62b0a8819714ecd505fc10621861c9f9be1b6f",
+    "src/codereason/sandbox/client.py": "e5eb06e5409aedef3451d99116e63accafe485b6c693e73edc161c4ca27bfca6",
+    "src/codereason/sandbox/judge.py": "ba43f79cb89ea0436d034912b5214bf816ef8ad926747862f21695e2464cb6a7",
+    "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+    "src/codereason/sandbox/worker.py": "82d9fc9d875704522c2a0bc466aeb58a52d29c53e1c7d7df9d46da59af840942",
+    "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e"
+  },
+  "resume_max_parameter_difference": 0.0,
+  "frozen_reference_unchanged": true,
+  "environment": {
+    "python": "3.11.7",
+    "packages": {
+      "transformers": "4.57.1",
+      "trl": "0.28.0",
+      "peft": "0.17.1",
+      "accelerate": "1.10.1",
+      "torch": "2.6.0+cpu",
+      "datasets": "4.5.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.22.2"
+    },
+    "git_commit": "unknown",
+    "cuda_runtime": null,
+    "gpu": null
+  },
+  "wall_seconds": 1.5780000000013388,
+  "not_tested": "4B model merge, CUDA memory/throughput, real online GRPO or final benchmark scores"
+}

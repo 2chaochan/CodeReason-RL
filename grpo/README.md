@@ -77,6 +77,8 @@ python -m grpo.preflight --model "$GRPO_MERGED_MODEL" \
 
 SSH worker 不开放 HTTP 端口，传输 JSON 中只有已知 task_id 与 completion，不接收任意 shell、镜像、挂载或 Docker 配置。服务器按 task_id 取自己已核对哈希的题库，逐测试执行，比较答案并返回结果。客户端检查代码/数据一致性及响应对齐。SSH 连接中断是基础设施错误，不记零分。本地已测试 worker 的 health/判题协议，但没有宣称跨主机 SSH 连接已实测。
 
+如果没有独立 Linux CPU 服务器，可以直接复用已验收的本地 Docker Desktop，通过 SSH 反向隧道连接 GPU；操作见 [AutoDL + 本地判题指南](DESKTOP_JUDGE.md)。该模式使用 `--judge http`，接口仅监听回环地址并要求文件凭据，候选执行仍在本地 Docker 隔离中完成。
+
 ## 4. Mock、基线与真实 smoke
 
 Mock 不需要沙盒，不运行生成代码；其按组位置制造的奖励仅用于检查 Trainer，不作为任何实验分数：

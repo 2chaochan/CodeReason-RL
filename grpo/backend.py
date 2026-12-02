@@ -7,6 +7,9 @@ import re
 import shlex
 import subprocess
 import sys
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
+from urllib.error import URLError
 
 from grpo.common import ROOT, fingerprint, load_data, read_json, source_hashes
 from codereason.sandbox.client import DockerSandbox, InfrastructureError, Limits
@@ -14,10 +17,12 @@ from codereason.sandbox.judge import evaluate
 
 
 def options(parser):
-    parser.add_argument("--judge", choices=("docker", "ssh"), default="docker")
+    parser.add_argument("--judge", choices=("docker", "ssh", "http"), default="docker")
     parser.add_argument("--ssh-target", help="SSH config alias; existing host key and key-based login required")
     parser.add_argument("--ssh-repo", help="Absolute Linux repo path on CPU host")
     parser.add_argument("--ssh-python", default="python3")
+    parser.add_argument("--http-url", default="http://127.0.0.1:18765", help="Loopback endpoint reached through an SSH reverse tunnel")
+    parser.add_argument("--judge-token-file", type=Path, help="Bearer token file; never put the token itself in command arguments")
 
 
 class LocalJudge:
@@ -90,4 +95,62 @@ class SSHJudge:
 
 
 def create_backend(args):
-    return LocalJudge() if args.judge == "docker" else SSHJudge(args.ssh_target, args.ssh_repo, args.ssh_python)
+    if args.judge == "docker":
+        return LocalJudge()
+    if args.judge == "ssh":
+        return SSHJudge(args.ssh_target, args.ssh_repo, args.ssh_python)
+    return HTTPJudge(args.http_url, args.judge_token_file)
+
+
+class HTTPJudge:
+    """Authenticated loopback-only HTTP, intended for an SSH reverse tunnel."""
+    def __init__(self, url, token_file):
+        parsed = urlsplit(url)
+        if (parsed.scheme != "http" or parsed.hostname != "127.0.0.1" or parsed.username
+                or parsed.password or parsed.query or parsed.fragment or parsed.path not in ("", "/")):
+            raise ValueError("Judge URL must be a plain loopback HTTP endpoint; use the SSH tunnel")
+        if token_file is None:
+            raise ValueError("--judge-token-file is required")
+        self.url = url.rstrip("/")
+        self.token = Path(token_file).read_text(encoding="utf-8").strip()
+        if len(self.token) < 32 or any(c.isspace() for c in self.token):
+            raise ValueError("Invalid judge token file")
+        health = self.rpc("/health", None, 30)
+        _, data = load_data()
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from check_rlvr_judge import implementation_hashes
+        if (health["implementation_hashes"] != implementation_hashes() or health["data"] != data
+                or health["grpo_code"] != source_hashes()):
+            raise InfrastructureError("Desktop and GPU judge code/data differ; git pull the same commit")
+        self.identity = {"kind": "http-over-ssh", "url": self.url, **health}
+
+    def rpc(self, path, payload, timeout):
+        body = json.dumps(payload, ensure_ascii=True).encode() if payload is not None else None
+        request = Request(self.url + path, data=body,
+                          headers={"Authorization": "Bearer " + self.token, "Content-Type": "application/json"})
+        try:
+            # Loopback requests must not be redirected through HTTP proxy environment variables.
+            from urllib.request import ProxyHandler, build_opener
+            opener = build_opener(ProxyHandler({}))
+            with opener.open(request, timeout=timeout) as response:
+                raw = response.read(8 * 1024**2 + 1)
+            if len(raw) > 8 * 1024**2:
+                raise ValueError("response size limit")
+            reply = json.loads(raw)
+            if not isinstance(reply, dict) or reply.get("error"):
+                raise ValueError("judge returned an error")
+            return reply
+        except (OSError, ValueError, URLError, TimeoutError):
+            raise InfrastructureError("Desktop judge/tunnel unavailable or invalid response; no reward assigned") from None
+
+    def batch(self, requests):
+        items = [{"task_id": task["task_id"], "completion": code} for code, task in requests]
+        reply = self.rpc("/evaluate", {"items": items}, 60 + len(items) * 50)
+        try:
+            if reply["request_sha256"] != fingerprint(items) or len(reply["results"]) != len(items):
+                raise ValueError("batch mismatch")
+            if any(result["task_id"] != item["task_id"] for result, item in zip(reply["results"], items)):
+                raise ValueError("task mismatch")
+        except (ValueError, KeyError, TypeError):
+            raise InfrastructureError("Desktop response alignment mismatch") from None
+        return reply["results"]
