@@ -1,0 +1,58 @@
+{
+  "config": {
+    "model_path": "/root/autodl-tmp/models/Qwen3-4B-Base",
+    "train_path": "/root/autodl-tmp/codereason-sft/data/train.jsonl",
+    "validation_path": "/root/autodl-tmp/codereason-sft/data/test.jsonl",
+    "output_dir": "/root/autodl-tmp/outputs/sft4090",
+    "max_length": 1024,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "seed": 42,
+    "eval_steps": 50,
+    "save_steps": 50
+  },
+  "data": {
+    "train": {
+      "path": "/root/autodl-tmp/codereason-sft/data/train.jsonl",
+      "rows": 2916,
+      "sha256": "bfc64c11a85d48242fb9fc04e4025dc2974b1101637dea33e4a58fc151fbe625"
+    },
+    "validation": {
+      "path": "/root/autodl-tmp/codereason-sft/data/test.jsonl",
+      "rows": 153,
+      "sha256": "53de20b89adc38b5743f81b7bbebbcaff11c22b5d9eb61a3e7ff051beb3a8171"
+    }
+  },
+  "model": {
+    "repo": "Qwen/Qwen3-4B-Base",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+  },
+  "prompt_version": "codealpaca-plain-v1",
+  "smoke": false,
+  "allow_length_filter": false,
+  "code_sha256": {
+    "train.py": "eeb06b71a1da707b694207beb4e74d43583afd20fdf8db4bbeddac0d75263775",
+    "data_utils.py": "678e0843e55c5e602b197e4f2da5412fb422b3014b726a1a238ea8729d1a8dfb"
+  },
+  "fingerprint": "06fdf1bd432172c38bcbd7e4d07762359ba159f713d89cdc6dadc1d55a0c24b4",
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gpu_bytes": 25252724736,
+    "packages": {
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "accelerate": "1.10.1",
+      "bitsandbytes": "0.48.1",
+      "huggingface-hub": "0.35.3",
+      "safetensors": "0.6.2"
+    }
+  }
+}

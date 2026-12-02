@@ -1,0 +1,16 @@
+{
+  "train": {
+    "total": 2916,
+    "retained": 2916,
+    "excluded": [],
+    "max_tokens": 409,
+    "p95_tokens": 171
+  },
+  "validation": {
+    "total": 153,
+    "retained": 153,
+    "excluded": [],
+    "max_tokens": 247,
+    "p95_tokens": 169
+  }
+}

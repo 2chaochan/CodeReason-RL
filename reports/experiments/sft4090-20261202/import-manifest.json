@@ -1,0 +1,253 @@
+{
+  "source_archive": "sft-handoff.tar.gz",
+  "source_bytes": 1629130716,
+  "source_sha256": "7e45ec8f430f19cf6637aa5548fe55117e24b63ed3e31db0d55bf944bfee7481",
+  "run_id": "sft4090-20261202",
+  "files": [
+    {
+      "source_member": "codereason-sft/sft/config.4090.json",
+      "local_path": "reports/experiments/sft4090-20261202/training/config.4090.json",
+      "bytes": 486,
+      "sha256": "eb8054dd06fd619c0b385710c57813d95c52e0f366640600832f693804dfa149"
+    },
+    {
+      "source_member": "codereason-sft/sft/evaluate_sft.py",
+      "local_path": "reports/experiments/sft4090-20261202/evaluation/source-evaluate_sft.py",
+      "bytes": 8471,
+      "sha256": "1c8ad589e063ddb6c4bdc841f2b229b7bcd790082dd0d1a2346eab4cc21f6c6f"
+    },
+    {
+      "source_member": "outputs/sft4090/run.json",
+      "local_path": "reports/experiments/sft4090-20261202/training/run.json",
+      "bytes": 1790,
+      "sha256": "b3dd894cc5c725983495ed14c60874b717eedec106abd18baf0f17fcaad0af5f"
+    },
+    {
+      "source_member": "outputs/sft4090/length-report.json",
+      "local_path": "reports/experiments/sft4090-20261202/training/length-report.json",
+      "bytes": 254,
+      "sha256": "fe82afb673731e7ba1561a75522b39f6797421cbc94f22291a4e3009cab087b6"
+    },
+    {
+      "source_member": "outputs/sft4090/requirements.actual.txt",
+      "local_path": "reports/experiments/sft4090-20261202/training/requirements.actual.txt",
+      "bytes": 4941,
+      "sha256": "b3d901b018246951d275f49ecb92a717142e643e79689a2725efbe9853cbf4f6"
+    },
+    {
+      "source_member": "outputs/sft4090/source-train.py",
+      "local_path": "reports/experiments/sft4090-20261202/training/source-train.py",
+      "bytes": 11141,
+      "sha256": "eeb06b71a1da707b694207beb4e74d43583afd20fdf8db4bbeddac0d75263775"
+    },
+    {
+      "source_member": "outputs/sft4090/source-data_utils.py",
+      "local_path": "reports/experiments/sft4090-20261202/training/source-data_utils.py",
+      "bytes": 3258,
+      "sha256": "678e0843e55c5e602b197e4f2da5412fb422b3014b726a1a238ea8729d1a8dfb"
+    },
+    {
+      "source_member": "outputs/sft4090/source-config.json",
+      "local_path": "reports/experiments/sft4090-20261202/training/source-config.json",
+      "bytes": 486,
+      "sha256": "eb8054dd06fd619c0b385710c57813d95c52e0f366640600832f693804dfa149"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/README.md",
+      "local_path": "models/adapters/sft4090-20261202/README.md",
+      "bytes": 5228,
+      "sha256": "7d68a4bb208637a2f9d1490b678689728593f95b939e3a84f528d94760234c65"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/adapter_model.safetensors",
+      "local_path": "models/adapters/sft4090-20261202/adapter_model.safetensors",
+      "bytes": 132187888,
+      "sha256": "f10cece7ead4dfc2bf645f08806b5a586388fcd283f85bc15adaf5368c325bae"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/adapter_config.json",
+      "local_path": "models/adapters/sft4090-20261202/adapter_config.json",
+      "bytes": 949,
+      "sha256": "f6b7fca8cfbbcbebb5fa8d4e8dd7205ff009536f6859360c300bbbcbaef7bceb"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/chat_template.jinja",
+      "local_path": "models/adapters/sft4090-20261202/chat_template.jinja",
+      "bytes": 4116,
+      "sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/tokenizer_config.json",
+      "local_path": "models/adapters/sft4090-20261202/tokenizer_config.json",
+      "bytes": 5407,
+      "sha256": "67e5a0a11cd35f9c00ee52e0af4cdc0baa75fea0cb5fce7d1beb251b4621d15c"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/special_tokens_map.json",
+      "local_path": "models/adapters/sft4090-20261202/special_tokens_map.json",
+      "bytes": 616,
+      "sha256": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/added_tokens.json",
+      "local_path": "models/adapters/sft4090-20261202/added_tokens.json",
+      "bytes": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/vocab.json",
+      "local_path": "models/adapters/sft4090-20261202/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/merges.txt",
+      "local_path": "models/adapters/sft4090-20261202/merges.txt",
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    {
+      "source_member": "outputs/sft4090/adapter/tokenizer.json",
+      "local_path": "models/adapters/sft4090-20261202/tokenizer.json",
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "source_member": "outputs/sft4090/trainer_state.json",
+      "local_path": "reports/experiments/sft4090-20261202/training/trainer_state.json",
+      "bytes": 9154,
+      "sha256": "5cc25f02ee2c7088b623d6310a5cedc1113e06eaa8935740b493d042a56798c6"
+    },
+    {
+      "source_member": "outputs/sft4090/metrics.json",
+      "local_path": "reports/experiments/sft4090-20261202/training/metrics.json",
+      "bytes": 590,
+      "sha256": "5de79c84b29e79c5261fa447047e8c81d8e03354cfad57994904a16d22f85995"
+    },
+    {
+      "source_member": "outputs/sft4090/generation-check.txt",
+      "local_path": "reports/experiments/sft4090-20261202/training/generation-check.txt",
+      "bytes": 39,
+      "sha256": "2fa223737338cdbc545e1f71cd1aebc9ce8b586c5e1d6a2414b40cd9bf1783d9"
+    },
+    {
+      "source_member": "outputs/sft4090-console.log",
+      "local_path": "outputs/imported/sft4090-20261202/training-console.log",
+      "bytes": 691151,
+      "sha256": "4f7895fd7e1b79ed2658ea9dfb84c4ec40b73edd5028f3cf2bfdfd69b8538e3f"
+    },
+    {
+      "source_member": "outputs/sft4090-comparison-20261202-125635/run.json",
+      "local_path": "reports/experiments/sft4090-20261202/evaluation/run.json",
+      "bytes": 1005,
+      "sha256": "a94e8cce0994a00eb39383e06c2f11ac42f23891ccebde1005cb9d4e0b8e2ab5"
+    },
+    {
+      "source_member": "outputs/sft4090-comparison-20261202-125635/base.jsonl",
+      "local_path": "reports/experiments/sft4090-20261202/evaluation/base.jsonl",
+      "bytes": 20856,
+      "sha256": "ade67670ca0ce71bbb3ffd3cad7faf246e8e4ed474031922147d072c28e0f7ea"
+    },
+    {
+      "source_member": "outputs/sft4090-comparison-20261202-125635/sft.jsonl",
+      "local_path": "reports/experiments/sft4090-20261202/evaluation/sft.jsonl",
+      "bytes": 16179,
+      "sha256": "c98ab95ffa9818421be2b7f950cc09b19a3bf558bf174032bce7c4b26efe7fa0"
+    },
+    {
+      "source_member": "outputs/sft4090-comparison-20261202-125635/summary.json",
+      "local_path": "reports/experiments/sft4090-20261202/evaluation/summary.json",
+      "bytes": 787,
+      "sha256": "d18ce9af51b83fa2b35acaca60fbc221afdfe6ece61bebe67b15d628c0dd2f08"
+    },
+    {
+      "source_member": "outputs/sft4090-comparison-20261202-125635.log",
+      "local_path": "outputs/imported/sft4090-20261202/evaluation-console.log",
+      "bytes": 10635,
+      "sha256": "0f28ac571b4bcea3752414f32908ea35f969df91490cb79868355eb30243085b"
+    }
+  ],
+  "skipped_members": [
+    {
+      "path": "codereason-sft/sft/config.json",
+      "bytes": 399
+    },
+    {
+      "path": "codereason-sft/sft/data_utils.py",
+      "bytes": 3258
+    },
+    {
+      "path": "codereason-sft/sft/download_model.py",
+      "bytes": 1353
+    },
+    {
+      "path": "codereason-sft/sft/generate.py",
+      "bytes": 1901
+    },
+    {
+      "path": "codereason-sft/sft/local-tokenizer-report.json",
+      "bytes": 461
+    },
+    {
+      "path": "codereason-sft/sft/requirements.txt",
+      "bytes": 183
+    },
+    {
+      "path": "codereason-sft/sft/SETUP.md",
+      "bytes": 6614
+    },
+    {
+      "path": "codereason-sft/sft/test_data.py",
+      "bytes": 2702
+    },
+    {
+      "path": "codereason-sft/sft/train.py",
+      "bytes": 11141
+    },
+    {
+      "path": "codereason-sft/sft/VERIFICATION.md",
+      "bytes": 1261
+    },
+    {
+      "path": "codereason-sft/sft/length-report.json",
+      "bytes": 254
+    },
+    {
+      "path": "codereason-sft/sft/length-report-smoke.json",
+      "bytes": 254
+    },
+    {
+      "path": "codereason-sft/sft/sft4090.tar.gz",
+      "bytes": 638844928
+    },
+    {
+      "path": "codereason-sft/data/codealpaca_3k.split.json",
+      "bytes": 38096
+    },
+    {
+      "path": "codereason-sft/data/test.jsonl",
+      "bytes": 48938
+    },
+    {
+      "path": "codereason-sft/data/train.jsonl",
+      "bytes": 950783
+    },
+    {
+      "path": "outputs/sft4090/adapter/training_args.bin",
+      "bytes": 5496
+    },
+    {
+      "path": "outputs/sft4090/sft4090.tar.gz",
+      "bytes": 863502168
+    }
+  ],
+  "verification": {
+    "archive_read_to_end": true,
+    "training_data_hashes_match": true,
+    "training_source_hashes_match": true,
+    "evaluation_source_hash_matches": true,
+    "evaluation_matches_training_fingerprint": true,
+    "checkpoint_metadata_matches": true
+  },
+  "note": "Model/tokenizer and raw logs stored locally in ignored paths. Nested archives not extracted. No code or pickle loaded."
+}

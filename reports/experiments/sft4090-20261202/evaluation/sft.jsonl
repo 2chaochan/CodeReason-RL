@@ -1,0 +1,153 @@
+{"validation_line": 1, "loss": 0.45692092180252075, "target_tokens": 26, "completion": "def reorder_string(s):\n    # Convert the string to a list\n    s_list = list(s)\n    # Sort the list\n    s_list.sort()\n    # Convert the list back to a string\n    s = ''.join(s_list)\n    return s", "syntax_valid": true, "generated_tokens": 54, "length_limit_reached": false}
+{"validation_line": 2, "loss": 0.20200560986995697, "target_tokens": 59, "completion": "def find_divisible_by_3(myList):\n    divisible_by_3 = []\n    for num in myList:\n        if num % 3 == 0:\n            divisible_by_3.append(num)\n    return divisible_by_3", "syntax_valid": true, "generated_tokens": 48, "length_limit_reached": false}
+{"validation_line": 3, "loss": 0.02263900823891163, "target_tokens": 34, "completion": "class Book:\n    def __init__(self, title, author, pages):\n        self.title = title\n        self.author = author\n        self.pages = pages", "syntax_valid": true, "generated_tokens": 34, "length_limit_reached": false}
+{"validation_line": 4, "loss": 0.3801877796649933, "target_tokens": 43, "completion": "def first_letter(string):\n    words = string.split()\n    result = \"\"\n    for word in words:\n        result += word[0]\n    return result", "syntax_valid": true, "generated_tokens": 32, "length_limit_reached": false}
+{"validation_line": 5, "loss": 0.2376461923122406, "target_tokens": 29, "completion": "def gcd(a, b):\n    while b > 0:\n        a, b = b, a % b\n    return a", "syntax_valid": true, "generated_tokens": 28, "length_limit_reached": false}
+{"validation_line": 6, "loss": 0.5903262495994568, "target_tokens": 66, "completion": "def extract_after_substring(string, substring):\n    index = string.find(substring)\n    if index == -1:\n        return \"\"\n    return string[index + len(substring):]", "syntax_valid": true, "generated_tokens": 38, "length_limit_reached": false}
+{"validation_line": 7, "loss": 0.2275061309337616, "target_tokens": 33, "completion": "def find_largest_element(arr):\n    largest_element = arr[0]\n    for element in arr:\n        if element > largest_element:\n            largest_element = element\n    return largest_element", "syntax_valid": true, "generated_tokens": 39, "length_limit_reached": false}
+{"validation_line": 8, "loss": 0.30694904923439026, "target_tokens": 30, "completion": "def average(numbers):\n    total = 0\n    for num in numbers:\n        total += num\n    return total / len(numbers)", "syntax_valid": true, "generated_tokens": 29, "length_limit_reached": false}
+{"validation_line": 9, "loss": 0.1362953931093216, "target_tokens": 24, "completion": "def is_int(s):\n    try:\n        int(s)\n        return True\n    except ValueError:\n        return False", "syntax_valid": true, "generated_tokens": 24, "length_limit_reached": false}
+{"validation_line": 10, "loss": 0.48135894536972046, "target_tokens": 32, "completion": "def checkInteger(number):\n    if type(number) == int:\n        return True\n    else:\n        return False", "syntax_valid": true, "generated_tokens": 24, "length_limit_reached": false}
+{"validation_line": 11, "loss": 0.4634891450405121, "target_tokens": 185, "completion": "def add_matrices(mat1, mat2):\n    # Get the dimensions of the matrices\n    rows = len(mat1)\n    cols = len(mat1[0])\n    \n    # Initialize the result matrix\n    result = [[0 for x in range(cols)] for y in range(rows)]\n    \n    # Iterate over the matrices and add the elements\n    for i in range(rows):\n        for j in range(cols):\n            result[i][j] = mat1[i][j] + mat2[i][j]\n    \n    return result", "syntax_valid": true, "generated_tokens": 110, "length_limit_reached": false}
+{"validation_line": 12, "loss": 0.2933991551399231, "target_tokens": 40, "completion": "list_of_strings = ['stack', 'super', 'stone', 'sit']\n\nwords_starting_with_s = [word for word in list_of_strings if word.startswith('s')]", "syntax_valid": true, "generated_tokens": 37, "length_limit_reached": false}
+{"validation_line": 13, "loss": 0.76064532995224, "target_tokens": 46, "completion": "def int_to_float(num):\n    return float(num)", "syntax_valid": true, "generated_tokens": 12, "length_limit_reached": false}
+{"validation_line": 14, "loss": 0.3395065665245056, "target_tokens": 51, "completion": "def average(arr):\n    sum = 0\n    for num in arr:\n        sum += num\n    return sum / len(arr)\n\nprint(average(arr))", "syntax_valid": true, "generated_tokens": 34, "length_limit_reached": false}
+{"validation_line": 15, "loss": 0.34597355127334595, "target_tokens": 40, "completion": "odd_numbers = [num for num in numbers if num % 2 != 0]", "syntax_valid": true, "generated_tokens": 19, "length_limit_reached": false}
+{"validation_line": 16, "loss": 0.2139243632555008, "target_tokens": 17, "completion": "def count_words(sentence):\n    words = sentence.split()\n    return len(words)\n\nif __name__ == '__main__':\n    sentence = \"This is a test sentence\"\n    print(count_words(sentence))", "syntax_valid": true, "generated_tokens": 41, "length_limit_reached": false}
+{"validation_line": 17, "loss": 0.8114994168281555, "target_tokens": 50, "completion": "def unique_elements(lst):\n    unique_list = []\n    for item in lst:\n        if item not in unique_list:\n            unique_list.append(item)\n    return unique_list", "syntax_valid": true, "generated_tokens": 35, "length_limit_reached": false}
+{"validation_line": 18, "loss": 0.7705907821655273, "target_tokens": 8, "completion": "def ends_with_ing(my_string):\n    return my_string.endswith('ing')", "syntax_valid": true, "generated_tokens": 16, "length_limit_reached": false}
+{"validation_line": 19, "loss": 0.2916237711906433, "target_tokens": 67, "completion": "def categorize_number(number, divisible_number):\n    if number % divisible_number == 0:\n        return \"The number is divisible by \" + str(divisible_number)\n    else:\n        return \"The number is not divisible by \" + str(divisible_number)", "syntax_valid": true, "generated_tokens": 54, "length_limit_reached": false}
+{"validation_line": 20, "loss": 0.40773412585258484, "target_tokens": 91, "completion": "def sum_arrays(arr1, arr2):\n    result = []\n    for i in range(len(arr1)):\n        result.append(arr1[i] + arr2[i])\n    return result", "syntax_valid": true, "generated_tokens": 38, "length_limit_reached": false}
+{"validation_line": 21, "loss": 0.3502092957496643, "target_tokens": 112}
+{"validation_line": 22, "loss": 0.6578864455223083, "target_tokens": 56}
+{"validation_line": 23, "loss": 0.291713684797287, "target_tokens": 11}
+{"validation_line": 24, "loss": 0.026131024584174156, "target_tokens": 31}
+{"validation_line": 25, "loss": 0.32828837633132935, "target_tokens": 71}
+{"validation_line": 26, "loss": 0.028657322749495506, "target_tokens": 8}
+{"validation_line": 27, "loss": 0.556778073310852, "target_tokens": 79}
+{"validation_line": 28, "loss": 0.29861244559288025, "target_tokens": 38}
+{"validation_line": 29, "loss": 0.44305479526519775, "target_tokens": 51}
+{"validation_line": 30, "loss": 0.4571002423763275, "target_tokens": 6}
+{"validation_line": 31, "loss": 0.06214459240436554, "target_tokens": 73}
+{"validation_line": 32, "loss": 0.22737273573875427, "target_tokens": 125}
+{"validation_line": 33, "loss": 0.01174862775951624, "target_tokens": 14}
+{"validation_line": 34, "loss": 0.5367005467414856, "target_tokens": 77}
+{"validation_line": 35, "loss": 0.2747623920440674, "target_tokens": 42}
+{"validation_line": 36, "loss": 0.08569660782814026, "target_tokens": 25}
+{"validation_line": 37, "loss": 0.4828771650791168, "target_tokens": 62}
+{"validation_line": 38, "loss": 0.7831515073776245, "target_tokens": 110}
+{"validation_line": 39, "loss": 0.4031665027141571, "target_tokens": 66}
+{"validation_line": 40, "loss": 0.043663494288921356, "target_tokens": 14}
+{"validation_line": 41, "loss": 0.2141057699918747, "target_tokens": 31}
+{"validation_line": 42, "loss": 0.05328487977385521, "target_tokens": 22}
+{"validation_line": 43, "loss": 0.4905517101287842, "target_tokens": 69}
+{"validation_line": 44, "loss": 0.20863595604896545, "target_tokens": 79}
+{"validation_line": 45, "loss": 0.12972722947597504, "target_tokens": 28}
+{"validation_line": 46, "loss": 0.7013553380966187, "target_tokens": 13}
+{"validation_line": 47, "loss": 0.37689346075057983, "target_tokens": 42}
+{"validation_line": 48, "loss": 0.3020929992198944, "target_tokens": 96}
+{"validation_line": 49, "loss": 0.3328982889652252, "target_tokens": 7}
+{"validation_line": 50, "loss": 0.28034526109695435, "target_tokens": 33}
+{"validation_line": 51, "loss": 0.10843204706907272, "target_tokens": 44}
+{"validation_line": 52, "loss": 0.19462336599826813, "target_tokens": 43}
+{"validation_line": 53, "loss": 0.605805516242981, "target_tokens": 31}
+{"validation_line": 54, "loss": 0.1638304442167282, "target_tokens": 26}
+{"validation_line": 55, "loss": 0.9551576375961304, "target_tokens": 37}
+{"validation_line": 56, "loss": 0.22025476396083832, "target_tokens": 12}
+{"validation_line": 57, "loss": 0.5829824209213257, "target_tokens": 19}
+{"validation_line": 58, "loss": 0.441771537065506, "target_tokens": 130}
+{"validation_line": 59, "loss": 0.4433899223804474, "target_tokens": 123}
+{"validation_line": 60, "loss": 0.19195817410945892, "target_tokens": 197}
+{"validation_line": 61, "loss": 0.370272696018219, "target_tokens": 119}
+{"validation_line": 62, "loss": 0.3252064883708954, "target_tokens": 75}
+{"validation_line": 63, "loss": 0.16193032264709473, "target_tokens": 64}
+{"validation_line": 64, "loss": 0.2607123553752899, "target_tokens": 40}
+{"validation_line": 65, "loss": 0.3851013779640198, "target_tokens": 37}
+{"validation_line": 66, "loss": 0.4717615842819214, "target_tokens": 11}
+{"validation_line": 67, "loss": 0.15857325494289398, "target_tokens": 163}
+{"validation_line": 68, "loss": 0.531717836856842, "target_tokens": 143}
+{"validation_line": 69, "loss": 0.32373207807540894, "target_tokens": 50}
+{"validation_line": 70, "loss": 0.2827664315700531, "target_tokens": 46}
+{"validation_line": 71, "loss": 0.38950973749160767, "target_tokens": 31}
+{"validation_line": 72, "loss": 0.7308548092842102, "target_tokens": 43}
+{"validation_line": 73, "loss": 0.27813947200775146, "target_tokens": 19}
+{"validation_line": 74, "loss": 0.22854940593242645, "target_tokens": 30}
+{"validation_line": 75, "loss": 0.6871874928474426, "target_tokens": 11}
+{"validation_line": 76, "loss": 0.6559733152389526, "target_tokens": 33}
+{"validation_line": 77, "loss": 0.1600363701581955, "target_tokens": 35}
+{"validation_line": 78, "loss": 0.3205983340740204, "target_tokens": 15}
+{"validation_line": 79, "loss": 0.40357518196105957, "target_tokens": 58}
+{"validation_line": 80, "loss": 0.78815096616745, "target_tokens": 44}
+{"validation_line": 81, "loss": 0.2982410490512848, "target_tokens": 29}
+{"validation_line": 82, "loss": 0.24704603850841522, "target_tokens": 63}
+{"validation_line": 83, "loss": 0.2074608951807022, "target_tokens": 12}
+{"validation_line": 84, "loss": 0.12421446293592453, "target_tokens": 53}
+{"validation_line": 85, "loss": 0.5324387550354004, "target_tokens": 49}
+{"validation_line": 86, "loss": 0.4400619566440582, "target_tokens": 60}
+{"validation_line": 87, "loss": 0.35457342863082886, "target_tokens": 60}
+{"validation_line": 88, "loss": 0.33546674251556396, "target_tokens": 34}
+{"validation_line": 89, "loss": 0.6444374918937683, "target_tokens": 27}
+{"validation_line": 90, "loss": 0.1562875509262085, "target_tokens": 42}
+{"validation_line": 91, "loss": 0.2948080599308014, "target_tokens": 16}
+{"validation_line": 92, "loss": 0.1690571904182434, "target_tokens": 32}
+{"validation_line": 93, "loss": 0.2193017452955246, "target_tokens": 30}
+{"validation_line": 94, "loss": 0.3010288178920746, "target_tokens": 31}
+{"validation_line": 95, "loss": 0.24231216311454773, "target_tokens": 130}
+{"validation_line": 96, "loss": 0.47340884804725647, "target_tokens": 18}
+{"validation_line": 97, "loss": 0.081582210958004, "target_tokens": 23}
+{"validation_line": 98, "loss": 0.2771030366420746, "target_tokens": 81}
+{"validation_line": 99, "loss": 0.20459473133087158, "target_tokens": 41}
+{"validation_line": 100, "loss": 0.6268662214279175, "target_tokens": 15}
+{"validation_line": 101, "loss": 0.14471684396266937, "target_tokens": 16}
+{"validation_line": 102, "loss": 0.5320733189582825, "target_tokens": 34}
+{"validation_line": 103, "loss": 0.16465528309345245, "target_tokens": 77}
+{"validation_line": 104, "loss": 0.2850373685359955, "target_tokens": 56}
+{"validation_line": 105, "loss": 0.23509614169597626, "target_tokens": 35}
+{"validation_line": 106, "loss": 0.31059011816978455, "target_tokens": 35}
+{"validation_line": 107, "loss": 0.23188629746437073, "target_tokens": 30}
+{"validation_line": 108, "loss": 0.3003452718257904, "target_tokens": 87}
+{"validation_line": 109, "loss": 0.45914143323898315, "target_tokens": 41}
+{"validation_line": 110, "loss": 0.37570062279701233, "target_tokens": 21}
+{"validation_line": 111, "loss": 0.28843969106674194, "target_tokens": 52}
+{"validation_line": 112, "loss": 0.5408141016960144, "target_tokens": 81}
+{"validation_line": 113, "loss": 0.3709520697593689, "target_tokens": 14}
+{"validation_line": 114, "loss": 0.1872491091489792, "target_tokens": 18}
+{"validation_line": 115, "loss": 0.17762479186058044, "target_tokens": 31}
+{"validation_line": 116, "loss": 0.27092045545578003, "target_tokens": 13}
+{"validation_line": 117, "loss": 0.20295573770999908, "target_tokens": 55}
+{"validation_line": 118, "loss": 0.468468576669693, "target_tokens": 70}
+{"validation_line": 119, "loss": 0.08135675638914108, "target_tokens": 19}
+{"validation_line": 120, "loss": 0.42723706364631653, "target_tokens": 38}
+{"validation_line": 121, "loss": 0.5637413263320923, "target_tokens": 63}
+{"validation_line": 122, "loss": 0.28459614515304565, "target_tokens": 65}
+{"validation_line": 123, "loss": 0.367170125246048, "target_tokens": 81}
+{"validation_line": 124, "loss": 0.36901092529296875, "target_tokens": 102}
+{"validation_line": 125, "loss": 0.2410634607076645, "target_tokens": 18}
+{"validation_line": 126, "loss": 0.14119981229305267, "target_tokens": 18}
+{"validation_line": 127, "loss": 0.5876513719558716, "target_tokens": 13}
+{"validation_line": 128, "loss": 0.38128021359443665, "target_tokens": 11}
+{"validation_line": 129, "loss": 0.2513202428817749, "target_tokens": 66}
+{"validation_line": 130, "loss": 0.6674476861953735, "target_tokens": 16}
+{"validation_line": 131, "loss": 0.2279062122106552, "target_tokens": 68}
+{"validation_line": 132, "loss": 0.456023633480072, "target_tokens": 32}
+{"validation_line": 133, "loss": 0.3459334671497345, "target_tokens": 28}
+{"validation_line": 134, "loss": 0.15766610205173492, "target_tokens": 70}
+{"validation_line": 135, "loss": 0.15625853836536407, "target_tokens": 66}
+{"validation_line": 136, "loss": 0.10905986279249191, "target_tokens": 83}
+{"validation_line": 137, "loss": 0.2187916487455368, "target_tokens": 61}
+{"validation_line": 138, "loss": 0.2171076089143753, "target_tokens": 12}
+{"validation_line": 139, "loss": 0.41272708773612976, "target_tokens": 31}
+{"validation_line": 140, "loss": 0.2675488591194153, "target_tokens": 16}
+{"validation_line": 141, "loss": 0.3455128073692322, "target_tokens": 20}
+{"validation_line": 142, "loss": 0.639706552028656, "target_tokens": 34}
+{"validation_line": 143, "loss": 0.38963112235069275, "target_tokens": 48}
+{"validation_line": 144, "loss": 0.4682890474796295, "target_tokens": 90}
+{"validation_line": 145, "loss": 0.20430727303028107, "target_tokens": 31}
+{"validation_line": 146, "loss": 0.713161826133728, "target_tokens": 32}
+{"validation_line": 147, "loss": 0.3262158930301666, "target_tokens": 42}
+{"validation_line": 148, "loss": 0.027505893260240555, "target_tokens": 39}
+{"validation_line": 149, "loss": 0.3072896897792816, "target_tokens": 37}
+{"validation_line": 150, "loss": 0.5283437967300415, "target_tokens": 115}
+{"validation_line": 151, "loss": 0.5974395275115967, "target_tokens": 24}
+{"validation_line": 152, "loss": 0.5155391097068787, "target_tokens": 42}
+{"validation_line": 153, "loss": 0.6720455288887024, "target_tokens": 48}

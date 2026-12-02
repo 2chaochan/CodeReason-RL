@@ -1,8 +1,8 @@
 # CodeReason-RL
 
-T4 单卡 SFT 候选实现与上传包运行说明见 [sft/SETUP.md](sft/SETUP.md)。使用 Qwen3-4B-Base 的 FP16 QLoRA，独立 3K 的 153 条留出数据在此实现中作为验证集。代码已做本地数据逻辑检查，实际 CUDA 训练、显存及断点恢复待平台 smoke 验证。
+已在 AutoDL 单张 RTX 4090 上完成 Qwen3-4B-Base 的 CodeAlpaca-3K FP16 QLoRA SFT：2 epochs、366 步，最佳 checkpoint 为第 350 步，验证 loss 为 0.349323。已归档训练和 Base/SFT 初步对照结果，详见 [本轮 SFT 工作说明](docs/02SFT训练与验证.md) 与 [实验索引](reports/experiments/sft4090-20261202/README.md)。独立功能评测与 RL 尚未执行；运行说明见 [sft/SETUP.md](sft/SETUP.md)。
 
-代码推理模型后训练项目。当前已完成原始数据下载、CodeAlpaca-20k Case 1–5 数据清洗，以及 LLM 评审、独立测试生成和 Docker 沙盒复核。训练与 RLVR 评估尚未启动。
+代码推理模型后训练项目。当前已完成原始数据下载、CodeAlpaca-20k Case 1–5 数据清洗，以及 LLM 评审、独立测试生成和 Docker 沙盒复核。SFT 训练与初步验证已完成，RLVR 尚未启动。
 
 ## 目录
 

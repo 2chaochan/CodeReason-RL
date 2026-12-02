@@ -6,5 +6,7 @@ outputs/llm_judge/*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-befor
 llm_judge/*.py text eol=lf
 scripts/*.py text eol=lf
 sft/*.py text eol=lf
+# Imported evidence is byte-addressed by its archival manifest.
+reports/experiments/** -text
 llm_judge/.env.example text eol=lf
 .gitattributes text eol=lf

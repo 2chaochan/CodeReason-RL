@@ -1,5 +1,7 @@
 # 本地验证记录
 
+后续平台实测补充（2026-12-02）：AutoDL RTX 4090 已完成 3 步短跑、adapter 重载生成、366 步正式训练与 Base/SFT 对照。实际环境为 Python3.12.3、torch2.5.1+cu124，详细证据见 [本轮记录](../docs/02SFT训练与验证.md) 和 [实验归档](../reports/experiments/sft4090-20261202/README.md)。断点中断后恢复仍没有本轮实测记录。以下保留实现初期的本地验证状态。
+
 2026-12-01：
 
 - `python -m unittest test_data -v`：6 项通过。检查 prompt 屏蔽、EOS 监督、EOS 与 pad 同 ID 时的 padding、长度边界、超长不截断、数据哈希异常。

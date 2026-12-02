@@ -1,5 +1,7 @@
 # SFT 初步对照
 
+2026-12-02：本脚本已在 AutoDL RTX 4090 上完成本轮对照，结果和实际运行源码见 [实验归档](../reports/experiments/sft4090-20261202/README.md)。
+
 evaluate_sft.py 比较同一 NF4 量化基座禁用/启用 SFT adapter 的结果。读取正式训练保存的 run.json，检查基座 revision、tokenizer 词表和验证数据 SHA256。模型保持 eval 模式；两组使用同一 prompt、贪心生成、长度限制与 seed。不会执行生成代码。
 
 在平台的 sft/ 目录中，激活已有训练环境后运行：

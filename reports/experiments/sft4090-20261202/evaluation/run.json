@@ -1,0 +1,28 @@
+{
+  "model": {
+    "repo": "Qwen/Qwen3-4B-Base",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+  },
+  "adapter": "/root/autodl-tmp/outputs/sft4090/adapter",
+  "training_fingerprint": "06fdf1bd432172c38bcbd7e4d07762359ba159f713d89cdc6dadc1d55a0c24b4",
+  "data": {
+    "path": "/root/autodl-tmp/codereason-sft/data/test.jsonl",
+    "rows": 153,
+    "sha256": "53de20b89adc38b5743f81b7bbebbcaff11c22b5d9eb61a3e7ff051beb3a8171"
+  },
+  "prompt_version": "codealpaca-plain-v1",
+  "generation": {
+    "limit": 20,
+    "max_new_tokens": 512,
+    "do_sample": false
+  },
+  "precision": "NF4 double quant; fp16 compute; same loaded base with RL-free SFT adapter enabled/disabled",
+  "packages": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "bitsandbytes": "0.48.1"
+  },
+  "script_sha256": "1c8ad589e063ddb6c4bdc841f2b229b7bcd790082dd0d1a2346eab4cc21f6c6f",
+  "scope": "SFT validation diagnostics; checkpoint selection used these rows; not independent Pass@1"
+}

@@ -1,0 +1,18 @@
+{
+  "train_runtime": 3626.3888,
+  "train_samples_per_second": 1.608,
+  "train_steps_per_second": 0.101,
+  "total_flos": 1.107605164311552e+16,
+  "train_loss": 0.345402342699916,
+  "epoch": 2.0,
+  "eval_loss": 0.349323034286499,
+  "eval_runtime": 20.1305,
+  "eval_samples_per_second": 7.6,
+  "eval_steps_per_second": 7.6,
+  "adapter_parameters_changed": true,
+  "wall_seconds": 3646.7440060498193,
+  "peak_allocated_bytes": 5673136128,
+  "peak_reserved_bytes": 6322913280,
+  "best_checkpoint": "/root/autodl-tmp/outputs/sft4090/checkpoint-350",
+  "best_validation_loss": 0.349323034286499
+}
