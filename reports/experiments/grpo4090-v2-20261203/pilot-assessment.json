@@ -1,0 +1,14 @@
+{
+  "declared_experiment": "v2 based on conversation; verify identities using cloud run.json and training entrypoint",
+  "baseline_passed": 51,
+  "pilot_validation_passed": 52,
+  "v1_pilot_nonzero_groups": 11,
+  "current_pilot_nonzero_groups": 21,
+  "current_nonzero_fraction": 0.7,
+  "nonzero_fraction_change_percentage_points": 33.33333333333333,
+  "validation_change_tasks": 1,
+  "training_seconds": 647.1957,
+  "total_seconds": 967.2445616666228,
+  "recommendation": "Proceed to gated 300-step full run with unchanged configuration from original merged SFT, using new v2 baseline and pilot directories.",
+  "limitations": "One 30-group pilot, one seed, validation used for checkpoint selection. One extra validation pass is not stable generalization evidence. No per-task predictions or run.json supplied."
+}

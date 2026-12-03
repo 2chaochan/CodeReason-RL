@@ -1,0 +1,11 @@
+{
+  "kind": "Trusted random tiny Qwen3 CPU mock test; not a 4B/GPU result",
+  "prompts_per_update": 4,
+  "unpadded_slots": 7,
+  "unpadded_resume_max_difference": 0.01674935780465603,
+  "padded_slots": 8,
+  "padded_resume_max_difference": 0.0,
+  "padded_test_passed": true,
+  "harness_sha256": "26d0537b25793f1add4614b0312d4c105076b2dfed519a788eabd4bcaa4762c2",
+  "status": "Research fixture only. No runtime change or four-prompt cloud config released. Validate sampler length/batch alignment before enabling."
+}

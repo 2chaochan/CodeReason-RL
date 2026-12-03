@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "run_fingerprint": true,
+    "v2_data_identity": true,
+    "desktop_v2_identity": true,
+    "training_source": true,
+    "judge_source": true,
+    "judge_implementation": true,
+    "same_sft_as_v1": true,
+    "same_hyperparameters_as_v1": true,
+    "best_metadata": true,
+    "full_run": true,
+    "adapter_updated": true,
+    "reference_frozen": true
+  },
+  "files": {
+    "run.json": {
+      "source_filename": "run (2).json",
+      "sha256": "27c87bc38565eed2b86ad5c74d7e02cea68918e8da36a1344eac0b75096fd949"
+    },
+    "best.json": {
+      "source_filename": "best (1).json",
+      "sha256": "87494d7865e2c693a86e875a01c58506553665b6abcebafcccc7c2fc62a8f64f"
+    },
+    "metrics.json": {
+      "source_filename": "metrics (3).json",
+      "sha256": "0f852de0680c03816f591b11cb04df91f36d655b92f3590f3714a0d15a418eb1"
+    }
+  },
+  "scope": "Metadata and current source/data identity verified; adapter bytes, predictions, full validation trajectory and rollouts not supplied."
+}

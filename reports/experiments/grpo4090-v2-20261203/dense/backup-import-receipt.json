@@ -1,0 +1,29 @@
+{
+  "backup_sha256": "11ffe2306a8a8e50ca4efc522d9042f28c5d77b1d1bdb212c4a3e0f762b05660",
+  "backup_local_path": "outputs\\backups\\grpo-v2-20261203.tar.gz",
+  "source_checks": {
+    "grpo/__init__.py": true,
+    "grpo/backend.py": true,
+    "grpo/common.py": true,
+    "grpo/compare.py": true,
+    "grpo/connect_local.py": true,
+    "grpo/curation.py": true,
+    "grpo/dev_smoke.py": true,
+    "grpo/evaluate.py": true,
+    "grpo/judge_worker.py": true,
+    "grpo/local_judge.py": true,
+    "grpo/merge_sft.py": true,
+    "grpo/preflight.py": true,
+    "grpo/train.py": true,
+    "src/codereason/sandbox/client.py": true,
+    "src/codereason/sandbox/judge.py": true,
+    "src/codereason/sandbox/protocol.py": true,
+    "src/codereason/sandbox/worker.py": true,
+    "src/codereason/rewards/execution.py": true
+  },
+  "weight_sha256": {
+    "grpo-v2/dense/best_adapter/step-000300-attempt-0/adapter_model.safetensors": "dde31c77f5bcbbb8f16a9bd690ace413a6c2094f8cd0dc2948f43c1b2e5e6e7a",
+    "grpo-v2/dense/adapter/adapter_model.safetensors": "dde31c77f5bcbbb8f16a9bd690ace413a6c2094f8cd0dc2948f43c1b2e5e6e7a"
+  },
+  "scope": "Archive inspected as bytes/JSON only; no archived Python, candidates or model weights executed."
+}

@@ -1,0 +1,15 @@
+{
+  "sft_passed": 51,
+  "v1_best_passed": 52,
+  "v2_best_passed": 54,
+  "validation_rows": 87,
+  "net_vs_sft_tasks": 3,
+  "vs_sft_percentage_points": 3.4482758620689724,
+  "vs_v1_best_percentage_points": 2.2988505747126435,
+  "nonzero_group_fraction": 0.7,
+  "unique_training_tasks": 187,
+  "wall_seconds": 8398.621171394363,
+  "best_step": 300,
+  "conclusion": "V2 improves observed validation performance and group reward differentiation. Single seed and checkpoint-selected validation do not establish statistically reliable generalization or isolate weighting from added tests.",
+  "next_evidence": "Archive model weights and full per-step validation predictions, rollout/group logs and run metadata before independent final evaluation. No claim about intermediate validation trajectory or which tasks improved."
+}

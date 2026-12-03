@@ -1,0 +1,213 @@
+{
+  "validation_curve": [
+    {
+      "step": 50,
+      "passed": 53,
+      "same_code_as_sft": 82,
+      "improved": [
+        "mbpp_validation_562",
+        "mbpp_validation_593"
+      ],
+      "regressed": [],
+      "truncated": 0
+    },
+    {
+      "step": 100,
+      "passed": 53,
+      "same_code_as_sft": 79,
+      "improved": [
+        "mbpp_validation_562",
+        "mbpp_validation_593"
+      ],
+      "regressed": [],
+      "truncated": 0
+    },
+    {
+      "step": 150,
+      "passed": 53,
+      "same_code_as_sft": 76,
+      "improved": [
+        "mbpp_validation_562",
+        "mbpp_validation_593"
+      ],
+      "regressed": [],
+      "truncated": 0
+    },
+    {
+      "step": 200,
+      "passed": 51,
+      "same_code_as_sft": 70,
+      "improved": [
+        "mbpp_validation_593"
+      ],
+      "regressed": [
+        "mbpp_validation_529"
+      ],
+      "truncated": 0
+    },
+    {
+      "step": 250,
+      "passed": 51,
+      "same_code_as_sft": 67,
+      "improved": [
+        "mbpp_validation_545",
+        "mbpp_validation_593"
+      ],
+      "regressed": [
+        "mbpp_validation_515",
+        "mbpp_validation_529"
+      ],
+      "truncated": 0
+    },
+    {
+      "step": 300,
+      "passed": 54,
+      "same_code_as_sft": 66,
+      "improved": [
+        "mbpp_validation_545",
+        "mbpp_validation_589",
+        "mbpp_validation_593"
+      ],
+      "regressed": [],
+      "truncated": 0
+    }
+  ],
+  "group_categories": {
+    "binary_also_active": 172,
+    "same_zero_tests": 26,
+    "dense_only_test_fraction": 33,
+    "dense_only_fatal_syntax": 5,
+    "all_pass": 53,
+    "same_partial": 11
+  },
+  "strata_categories": {
+    "unseen": {
+      "binary_also_active": 17,
+      "all_pass": 10,
+      "same_zero_tests": 2,
+      "dense_only_test_fraction": 1,
+      "dense_only_fatal_syntax": 1
+    },
+    "all_pass": {
+      "binary_also_active": 3,
+      "all_pass": 20
+    },
+    "active": {
+      "same_zero_tests": 13,
+      "binary_also_active": 151,
+      "dense_only_fatal_syntax": 2,
+      "dense_only_test_fraction": 30,
+      "all_pass": 23,
+      "same_partial": 4
+    },
+    "same_partial": {
+      "dense_only_test_fraction": 2,
+      "same_partial": 7
+    },
+    "all_zero": {
+      "same_zero_tests": 11,
+      "binary_also_active": 1,
+      "dense_only_fatal_syntax": 2
+    }
+  },
+  "statuses": {
+    "pass": 1131,
+    "wrong_answer": 1030,
+    "runtime_error": 219,
+    "security_violation": 8,
+    "timeout": 8,
+    "syntax_error": 4
+  },
+  "truncated": 1,
+  "syntax_valid": 2396,
+  "partial_test_pass": 480,
+  "mean_unique_codes_per_group": 6.68,
+  "mean_kl": 0.0011319129989365777,
+  "max_kl": 0.014287318941569538,
+  "max_clip_region": 0.0,
+  "sampling_frequency_histogram": {
+    "1": 103,
+    "3": 29,
+    "2": 55
+  },
+  "windows": [
+    {
+      "steps": [
+        1,
+        50
+      ],
+      "active": 30,
+      "candidate_fullpass_rate": 0.445,
+      "mean_kl": 0.00038659644901031245,
+      "mean_entropy": 0.19076951467432082,
+      "grad_norm": 0.2963052029613118,
+      "train_mean_completion_length": 50.1375
+    },
+    {
+      "steps": [
+        51,
+        100
+      ],
+      "active": 42,
+      "candidate_fullpass_rate": 0.4725,
+      "mean_kl": 0.00044929621601845325,
+      "mean_entropy": 0.18607567494735122,
+      "grad_norm": 0.39961268623628937,
+      "train_mean_completion_length": 64.0175
+    },
+    {
+      "steps": [
+        101,
+        150
+      ],
+      "active": 38,
+      "candidate_fullpass_rate": 0.445,
+      "mean_kl": 0.0005424692204384196,
+      "mean_entropy": 0.17999082955531776,
+      "grad_norm": 0.4311801183369971,
+      "train_mean_completion_length": 46.835
+    },
+    {
+      "steps": [
+        151,
+        200
+      ],
+      "active": 37,
+      "candidate_fullpass_rate": 0.465,
+      "mean_kl": 0.0013641488844132255,
+      "mean_entropy": 0.18453722735866904,
+      "grad_norm": 0.4060145289821594,
+      "train_mean_completion_length": 61.0825
+    },
+    {
+      "steps": [
+        201,
+        250
+      ],
+      "active": 29,
+      "candidate_fullpass_rate": 0.4625,
+      "mean_kl": 0.0020434657913392584,
+      "mean_entropy": 0.17527496750466526,
+      "grad_norm": 0.31599432841176167,
+      "train_mean_completion_length": 70.7325
+    },
+    {
+      "steps": [
+        251,
+        300
+      ],
+      "active": 34,
+      "candidate_fullpass_rate": 0.5375,
+      "mean_kl": 0.0020055014323997968,
+      "mean_entropy": 0.17781936564482748,
+      "grad_norm": 0.38182548303506336,
+      "train_mean_completion_length": 51.0275
+    }
+  ],
+  "augmented_group_counts": {
+    "original_3_tests": 257,
+    "augmented": 43
+  },
+  "unique_active_tasks": 127,
+  "candidate_judge_seconds_total": 14417.798
+}

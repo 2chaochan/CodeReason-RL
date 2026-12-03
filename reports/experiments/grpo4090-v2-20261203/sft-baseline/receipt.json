@@ -1,0 +1,6 @@
+{
+  "source_filename": "sft-metrics.json",
+  "source_sha256": "b12e31d6f52bb66ef324ff3c91bb0aa32b89056d2e9f5900cb446175905bb75b",
+  "archived_sha256": "b12e31d6f52bb66ef324ff3c91bb0aa32b89056d2e9f5900cb446175905bb75b",
+  "scope": "User-supplied metrics only; run/data/code identities not independently verified from run.json."
+}
