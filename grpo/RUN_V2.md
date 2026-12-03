@@ -40,7 +40,7 @@ ssh -v -N -T -p $GrpoSshPort -o ExitOnForwardFailure=yes -o ConnectTimeout=15 -o
 在 AutoDL 的 GPU 终端中操作，使用原先的独立 `grpo-env`：
 
 ```bash
-conda activate grpo-env
+source /root/autodl-tmp/grpo-env/bin/activate
 cd /root/autodl-tmp/codereason-grpo
 git -c http.version=HTTP/1.1 pull --ff-only origin main
 
