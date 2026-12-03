@@ -1,0 +1,41 @@
+{
+  "validation_curve": [
+    {
+      "step": 50,
+      "passed": 51,
+      "normal_lr_passed": 53,
+      "improved_vs_sft": [
+        "mbpp_validation_562",
+        "mbpp_validation_593"
+      ],
+      "regressed_vs_sft": [
+        "mbpp_validation_525",
+        "mbpp_validation_578"
+      ],
+      "same_code_as_sft": 68,
+      "truncated": 0
+    },
+    {
+      "step": 100,
+      "passed": 52,
+      "normal_lr_passed": 53,
+      "improved_vs_sft": [
+        "mbpp_validation_562",
+        "mbpp_validation_593"
+      ],
+      "regressed_vs_sft": [
+        "mbpp_validation_525"
+      ],
+      "same_code_as_sft": 67,
+      "truncated": 0
+    }
+  ],
+  "nonzero_groups": 72,
+  "groups": 100,
+  "mean_kl": 0.0019913192659254263,
+  "max_kl": 0.012917238927911967,
+  "first25_mean_entropy": 0.19986771622672678,
+  "last25_mean_entropy": 0.19781357323750853,
+  "conclusion": "Current 2e-5/100-step recipe does not improve over the 5e-6 control at matched 50/100 steps. No budget expansion recommended on this evidence. Retain v2 300-step best 54/87.",
+  "limitations": "Single seed; validation repeatedly used for selection. No run.json, training rollouts/groups or adapter bytes supplied, so full training/data/config identity is not independently audited."
+}

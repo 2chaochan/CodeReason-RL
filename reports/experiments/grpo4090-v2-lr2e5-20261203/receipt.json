@@ -1,0 +1,22 @@
+{
+  "files": {
+    "metrics.json": {
+      "source_filename": "metrics (4).json",
+      "sha256": "354bd0a6b9273d5a89675a4ce752c82d78daec87134d47032029f86603cc7fad"
+    },
+    "trainer_state.json": {
+      "source_filename": "trainer_state.json",
+      "sha256": "e844799aba91b57f6887b773005d462d8ae2ef0914c1b9a991aa1a4408ef84d1"
+    },
+    "validation/step-000050/predictions.jsonl": {
+      "source_filename": "step-50-predictions.jsonl",
+      "sha256": "bb8a76f81869731071c82ffb8795c828b180f3abbdbe8fb560500e38c304cf05"
+    },
+    "validation/step-000100/predictions.jsonl": {
+      "source_filename": "step-100-predictions.jsonl",
+      "sha256": "aafffe772404986b1a160a6a0d82a30c588d7c3c43d8034902483922568b8a65"
+    }
+  },
+  "validation_ids_and_test_hashes_match_v2": true,
+  "logged_learning_rate": 2e-05
+}
