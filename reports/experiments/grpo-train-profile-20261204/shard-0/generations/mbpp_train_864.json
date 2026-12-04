@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_864",
+  "record_sha256": "26c06db28e5fb1e9169ce07ab78a96fce92f2343942c241145c601c82ef09334",
+  "task_seed": 2106786943,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def palindrome_lambda(texts):\n    return list(filter(lambda x: x == x[::-1], texts))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def palindrome_lambda(texts):\n    return list(filter(lambda x: x == x[::-1], texts))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def palindrome_lambda(texts):\n    return list(filter(lambda text: text == text[::-1], texts))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def palindrome_lambda(texts):\n    return list(filter(lambda s: s == s[::-1], texts))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def palindrome_lambda(texts):\n    return list(filter(lambda s: s == s[::-1], texts))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def palindrome_lambda(texts):\n    return list(filter(lambda x: x == x[::-1], texts))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "from functools import reduce\n\ndef palindrome_lambda(texts):\n    return list(filter(lambda text: text == text[::-1], texts))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def palindrome_lambda(texts):\n    return list(filter(lambda x: x == x[::-1], texts))",
+      "generated_tokens": 22,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "87c91dfd9eaf8269f3fde4091aa26257e74e1305a2cfbe589a4db2a63ecbe623"
+}

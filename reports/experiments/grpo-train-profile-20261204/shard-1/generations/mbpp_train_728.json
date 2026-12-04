@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_728",
+  "record_sha256": "fae7035f456ee9e0876f005572a22809528f9c2ea7421cb1913bf9a24adeb410",
+  "task_seed": 1769388346,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_list(lst1, lst2):\n    res = []\n    for i in range(len(lst1)):\n        res.append(lst1[i] + lst2[i])\n    return res",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_list(lst1, lst2):\n    \"\"\"\n    Sum elements in two lists.\n    \"\"\"\n    return [x + y for x, y in zip(lst1, lst2)]",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_list(lst1, lst2):\n    return [a + b for a, b in zip(lst1, lst2)]",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_list(lst1, lst2):\n    \"\"\"\n    Sum elements in two lists.\n    \n    Parameters\n    ----------\n    lst1: list\n        First list of numbers.\n    lst2: list\n        Second list of numbers.\n    \n    Returns\n    -------\n    sum_lst: list\n        List of sums of elements in two lists.\n    \"\"\"\n    assert len(lst1) == len(lst2), \"Lists must be of same length\"\n    \n    sum_lst = []\n    for i in range(len(lst1)):\n        sum_lst.append(lst1[i] + lst2[i])\n    return sum_lst",
+      "generated_tokens": 124,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_list(lst1, lst2):\n    return [x + y for x, y in zip(lst1, lst2)]",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_list(lst1, lst2):\n    if len(lst1) != len(lst2):\n        raise ValueError('Lists must be of equal length')\n    result = []\n    for i in range(len(lst1)):\n        result.append(lst1[i] + lst2[i])\n    return result",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_list(lst1, lst2):\n    return [x + y for x, y in zip(lst1, lst2)]",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_list(lst1, lst2):\n    result = []\n    for i in range(len(lst1)):\n        result.append(lst1[i] + lst2[i])\n    return result",
+      "generated_tokens": 38,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "02b280f836e70f52805c4794599e58d4a24a4073e31ced804a6336c64afdd070"
+}

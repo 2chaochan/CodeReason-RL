@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_711",
+  "record_sha256": "4185fac4dcbb37358166bdf7262c9d384762c2dc13c17405e745c40b07a2f01e",
+  "task_seed": 2056430848,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def product_Equal(n):\n    even_product = 1\n    odd_product = 1\n    for i, digit in enumerate(str(n)):\n        if i % 2 == 0:\n            even_product *= int(digit)\n        else:\n            odd_product *= int(digit)\n    return even_product == odd_product",
+      "generated_tokens": 67,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def product_Equal(n):\n    prod_even = 1\n    prod_odd = 1\n    i = 1\n    while n > 0:\n        digit = n % 10\n        if i % 2 == 0:\n            prod_even *= digit\n        else:\n            prod_odd *= digit\n        i += 1\n        n //= 10\n    return prod_even == prod_odd",
+      "generated_tokens": 88,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def product_Equal(n):\n    \"\"\"\n    Check whether the product of digits of a number at even and odd places is equal or not\n    \"\"\"\n    product_even = 1\n    product_odd = 1\n    count = 0\n    while n > 0:\n        digit = n % 10\n        if count % 2 == 0:\n            product_even *= digit\n        else:\n            product_odd *= digit\n        n //= 10\n        count += 1\n    return product_even == product_odd",
+      "generated_tokens": 112,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def product_Equal(n):\n    num_list = list(str(n))\n    even_product = 1\n    odd_product = 1\n    for i in range(len(num_list)):\n        if i % 2 == 0:\n            even_product *= int(num_list[i])\n        else:\n            odd_product *= int(num_list[i])\n    return even_product == odd_product",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def product_Equal(n):\n    digits = [int(x) for x in str(n)]\n    product_odd = 1\n    product_even = 1\n    for i in range(len(digits)):\n        if i % 2 == 0:\n            product_even *= digits[i]\n        else:\n            product_odd *= digits[i]\n    return product_odd == product_even",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def product_Equal(n):\n    odd_product = 1\n    even_product = 1\n    i = 0\n    while n > 0:\n        digit = n % 10\n        if i % 2 == 0:\n            even_product *= digit\n        else:\n            odd_product *= digit\n        n //= 10\n        i += 1\n    return even_product == odd_product",
+      "generated_tokens": 88,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def product_Equal(n): \n    if n < 0: \n        n = -n \n    product1 = 1\n    product2 = 1\n    i = 0\n    while n > 0: \n        digit = n % 10\n        if i % 2 == 0: \n            product1 = product1 * digit \n        else: \n            product2 = product2 * digit \n        i += 1\n        n = n // 10\n    return product1 == product2",
+      "generated_tokens": 114,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def product_Equal(n):\n    if n <= 0:\n        return False\n    digits = [int(digit) for digit in str(n)]\n    product_even = 1\n    product_odd = 1\n    for i in range(len(digits)):\n        if i % 2 == 0:\n            product_even *= digits[i]\n        else:\n            product_odd *= digits[i]\n    return product_even == product_odd",
+      "generated_tokens": 88,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "b4d5f958fa5400db52f4dfa99d0c00c2c12d0f9ea37b8da29461fc67fce247e6"
+}

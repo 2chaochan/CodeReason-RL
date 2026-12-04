@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_923",
+  "record_sha256": "943986091a57ba5fca76db6af1414fbc584557856cbab257052d6ef73a0b041c",
+  "task_seed": 1579558308,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def super_seq(X, Y, m, n):\n    dp = [[0 for i in range(n + 1)] for j in range(m + 1)]\n    for i in range(m + 1):\n        for j in range(n + 1):\n            if i == 0:\n                dp[i][j] = j\n            elif j == 0:\n                dp[i][j] = i\n            elif X[i - 1] == Y[j - 1]:\n                dp[i][j] = 1 + dp[i - 1][j - 1]\n            else:\n                dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1])\n    return dp[m][n]",
+      "generated_tokens": 160,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def super_seq(X, Y, m, n):\n    # dp[i][j] will hold the length of the shortest supersequence \n    # for X[0..i-1] and Y[0..j-1] \n    dp = [[0 for i in range(n + 1)] for j in range(m + 1)] \n  \n    # Fill dp[][] in bottom up manner \n    for i in range(m + 1): \n        for j in range(n + 1): \n  \n            # If first string is empty, only second string can make \n            # supersequence \n            if i == 0: \n                dp[i][j] = j \n  \n            # If second string is empty, only first string can make \n            # supersequence \n            elif j == 0: \n                dp[i][j] = i \n  \n            # If last characters are same, ignore last char and \n            # recur for remaining string \n            elif X[i - 1] == Y[j - 1]: \n                dp[i][j] = 1 + dp[i - 1][j - 1] \n  \n            # If last character are different, consider all possibilities \n            # and find minimum \n            else: \n                dp[i][j] = 1 + min(dp[i][j - 1], dp[i - 1][j]) \n  \n    return dp[m][n]",
+      "generated_tokens": 293,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def super_seq(X, Y, m, n): \n    dp = [[0 for i in range(n + 1)] for j in range(m + 1)] \n  \n    for i in range(m + 1): \n        for j in range(n + 1): \n            if i == 0: \n                dp[i][j] = j \n            elif j == 0: \n                dp[i][j] = i \n            elif X[i - 1] == Y[j - 1]: \n                dp[i][j] = 1 + dp[i - 1][j - 1] \n            else: \n                dp[i][j] = min(dp[i - 1][j], dp[i][j - 1]) + 1\n  \n    return dp[m][n]",
+      "generated_tokens": 170,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def super_seq(X, Y, m, n):\n    T = [[0 for x in range(n + 1)] for x in range(m + 1)]\n \n    for i in range(m + 1):\n        for j in range(n + 1):\n            if i == 0: \n                T[i][j] = j \n            elif j == 0: \n                T[i][j] = i \n            elif X[i - 1] == Y[j - 1]: \n                T[i][j] = 1 + T[i - 1][j - 1] \n            else: \n                T[i][j] = 1 + min(T[i - 1][j], T[i][j - 1]) \n \n    return T[m][n]",
+      "generated_tokens": 167,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def super_seq(X, Y, m, n):\n    T = [[0 for x in range(n + 1)] for x in range(m + 1)]\n\n    for i in range(m + 1):\n        for j in range(n + 1):\n            if i == 0: \n                T[i][j] = j \n            elif j == 0: \n                T[i][j] = i \n            elif X[i - 1] == Y[j - 1]: \n                T[i][j] = 1 + T[i - 1][j - 1] \n            else: \n                T[i][j] = 1 + min(T[i - 1][j],T[i][j - 1]) \n\n    return T[m][n]",
+      "generated_tokens": 166,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def super_seq(X, Y, m, n):\n    dp = [[0 for i in range(n + 1)] for j in range(m + 1)]\n    \n    for i in range(m + 1):\n        for j in range(n + 1):\n            if i == 0:\n                dp[i][j] = j\n            elif j == 0:\n                dp[i][j] = i\n            elif X[i - 1] == Y[j - 1]:\n                dp[i][j] = 1 + dp[i - 1][j - 1]\n            else:\n                dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1])\n    return dp[m][n]",
+      "generated_tokens": 161,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def super_seq(X, Y, m, n):\n    dp = [[0 for _ in range(n+1)] for _ in range(m+1)]\n\n    for i in range(m+1):\n        for j in range(n+1):\n            if i == 0:\n                dp[i][j] = j\n            elif j == 0:\n                dp[i][j] = i\n            elif X[i-1] == Y[j-1]:\n                dp[i][j] = 1 + dp[i-1][j-1]\n            else:\n                dp[i][j] = 1 + min(dp[i][j-1], dp[i-1][j])\n\n    return dp[m][n]",
+      "generated_tokens": 150,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def super_seq(X, Y, m, n):\n    dp = [[0 for i in range(n+1)] for j in range(m+1)]\n    for i in range(m+1):\n        for j in range(n+1):\n            if i == 0:\n                dp[i][j] = j\n            elif j == 0:\n                dp[i][j] = i\n            elif X[i-1] == Y[j-1]:\n                dp[i][j] = 1 + dp[i-1][j-1]\n            else:\n                dp[i][j] = 1 + min(dp[i-1][j], dp[i][j-1])\n    return dp[m][n]",
+      "generated_tokens": 150,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7ea70534488f3b801da8cc8d0aeac12bb6e278876cb4ed52721e2185bf03af0b"
+}

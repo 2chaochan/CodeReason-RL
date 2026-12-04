@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_611",
+  "record_sha256": "cacc47ad7ef08c46ab15b1d9c869d261913d538cf6fff7b5e7e6769f04d45b8e",
+  "task_seed": 116824823,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_of_nth(test_list, N):\n    return max([test_list[i][N] for i in range(len(test_list))])",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_of_nth(test_list, N):\n    return max(x[N] for x in test_list)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_of_nth(test_list, N):\n    return max(row[N] for row in test_list)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_of_nth(test_list, N):\n    return max(item[N] for item in test_list)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_of_nth(test_list, N):\n    return max(item[N] for item in test_list)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_of_nth(test_list, N):\n    return max([item[N] for item in test_list])",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_of_nth(test_list, N):\n    max_val = None\n    for lst in test_list:\n        if max_val is None or lst[N] > max_val:\n            max_val = lst[N]\n    return max_val",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_of_nth(test_list, N): \n    max_num = 0\n    for t in test_list:\n        if t[N] > max_num:\n            max_num = t[N]\n    return max_num",
+      "generated_tokens": 45,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c25f32ad96da08bf9bec26ad19ae371306f5617a489b067ebfee72815b3448aa"
+}

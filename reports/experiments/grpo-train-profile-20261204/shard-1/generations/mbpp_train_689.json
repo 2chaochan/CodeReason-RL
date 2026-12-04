@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_689",
+  "record_sha256": "dc8e28924139a6a271cfbd1ba718f225046673f0dc694a443d8c3f0e34b79a7b",
+  "task_seed": 1476954551,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def min_jumps(arr, n):\n    if n <= 1:\n        return 0\n    jumps = [0 for i in range(n)]\n    for i in range(1, n):\n        jumps[i] = float('inf')\n        for j in range(i):\n            if (i <= j + arr[j] and jumps[j] != float('inf')):\n                jumps[i] = min(jumps[i], jumps[j] + 1)\n                break\n    return jumps[n - 1]",
+      "generated_tokens": 105,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def min_jumps(arr, n):\n    if n == 1:\n        return 0\n\n    min_jumps = [0] * n\n    min_jumps[0] = 0\n\n    for i in range(1, n):\n        min_jumps[i] = float('inf')\n        for j in range(i):\n            if i <= j + arr[j] and min_jumps[j] != float('inf'):\n                min_jumps[i] = min(min_jumps[i], min_jumps[j] + 1)\n                break\n\n    return min_jumps[n-1]",
+      "generated_tokens": 125,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def min_jumps(arr, n):\n    jumps = 0\n    current_jump_end = 0\n    next_jump_end = 0\n    for i in range(n-1):\n        next_jump_end = max(next_jump_end, i+arr[i])\n        if i == current_jump_end:\n            jumps += 1\n            current_jump_end = next_jump_end\n            if current_jump_end >= n-1:\n                break\n    return jumps",
+      "generated_tokens": 94,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def min_jumps(arr, n):\n    min_jumps = 0\n    curr_max = 0\n    reach = 0\n\n    for i in range(n - 1):\n        reach = max(reach, i + arr[i])\n\n        if i == curr_max:\n            min_jumps += 1\n            curr_max = reach\n\n    return min_jumps",
+      "generated_tokens": 78,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def min_jumps(arr, n):\n    jumps = [0] * n\n    jumps[0] = 0\n    for i in range(1, n):\n        min_jumps = float('inf')\n        for j in range(i):\n            if arr[j] >= i - j:\n                min_jumps = min(min_jumps, jumps[j] + 1)\n        jumps[i] = min_jumps\n    return jumps[-1]",
+      "generated_tokens": 95,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def min_jumps(arr, n):\n    jumps = [0] * n\n    jumps[0] = 0\n    for i in range(1, n):\n        min_jumps = float('inf')\n        for j in range(i):\n            if i <= j + arr[j] and jumps[j] + 1 < min_jumps:\n                min_jumps = jumps[j] + 1\n        jumps[i] = min_jumps\n    return jumps[n-1]",
+      "generated_tokens": 102,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def min_jumps(arr, n):\n    jumps = [0] * n\n    for i in range(1, n):\n        jumps[i] = float('inf')\n        for j in range(0, i):\n            if (i <= j + arr[j] and jumps[j] != float('inf')):\n                jumps[i] = min(jumps[i], jumps[j] + 1)\n                break\n    return jumps[n-1]",
+      "generated_tokens": 93,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def min_jumps(arr, n):\n    jump = 0\n    max_reach = 0\n    steps = 0\n    for i in range(n):\n        if i > max_reach:\n            jump += 1\n            max_reach = steps\n        steps = max(steps, i + arr[i])\n    return jump",
+      "generated_tokens": 71,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "967aed1d80d959061b24debf9d9638182a092b3bfa51701f568148716db229f7"
+}

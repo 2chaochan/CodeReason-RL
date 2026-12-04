@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_835",
+  "record_sha256": "e6858dd32808b7797e5f425fd40c27efcbf2f59b10d005478f0569d2ca9d905f",
+  "task_seed": 1313706525,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2 - y1) / (x2 - x1)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2 - y1) / (x2 - x1)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2 - y1) / (x2 - x1)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2-y1)/(x2-x1)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2-y1)/(x2-x1)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2 - y1) / (x2 - x1)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2 - y1) / (x2 - x1)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def slope(x1, y1, x2, y2):\n    return (y2 - y1) / (x2 - x1)",
+      "generated_tokens": 32,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "cbf9af682908255af7f6d55f784d0c21d82cf502a294c0cbebdd21e64f924995"
+}

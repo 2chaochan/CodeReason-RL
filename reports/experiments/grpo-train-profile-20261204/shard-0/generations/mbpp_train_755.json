@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_755",
+  "record_sha256": "6539feafefc9e9ac9a0db4ef26c00b11d5c93bf36b8c0c273f1c8cc67416bec5",
+  "task_seed": 981112586,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def second_smallest(numbers):\n    first, second = float('inf'), float('inf')\n    for num in numbers:\n        if num <= first:\n            second = first\n            first = num\n        elif num < second and num != first:\n            second = num\n    return second",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def second_smallest(numbers):\n    if len(numbers) < 2:\n        raise ValueError(\"The list must contain at least two elements.\")\n    smallest = min(numbers)\n    numbers.remove(smallest)\n    second_smallest = min(numbers)\n    return second_smallest",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def second_smallest(numbers):\n    numbers.sort()\n    return numbers[1]",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def second_smallest(numbers):\n    sorted_list = sorted(set(numbers))\n    if len(sorted_list) < 2:\n        return None\n    return sorted_list[1]",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def second_smallest(numbers):\n    min_num = min(numbers)\n    del numbers[numbers.index(min_num)]\n    return min(numbers)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def second_smallest(numbers):\n    min_num = float(\"inf\")\n    second_min_num = float(\"inf\")\n    for num in numbers:\n        if num < min_num:\n            second_min_num = min_num\n            min_num = num\n        elif num < second_min_num and num != min_num:\n            second_min_num = num\n    return second_min_num",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def second_smallest(numbers):\n    sorted_numbers = sorted(numbers)\n    return sorted_numbers[1]",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def second_smallest(numbers):\n    \"\"\"Find the second smallest number in a list\"\"\"\n    if len(numbers) < 2:\n        return None\n    min_ = min(numbers)\n    for num in numbers:\n        if num > min_:\n            second_min = num\n            break\n    for num in numbers:\n        if num > min_ and num < second_min:\n            second_min = num\n    return second_min",
+      "generated_tokens": 88,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "00282cf048333dc5b994ca893ca322bd7c327e3069aef829b0012a439c5e4658"
+}

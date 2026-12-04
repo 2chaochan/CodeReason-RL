@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_669",
+  "record_sha256": "da7a53ea2eac5a01882316aa8c0e621c546d4ef61a9597e5ce923ceb1c041c44",
+  "task_seed": 459497668,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n    \ndef check_IP(Ip):\n    regex = '^\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}$'\n    if (re.search(regex, Ip)): \n        return True\n    else: \n        return False",
+      "generated_tokens": 64,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_IP(Ip):\n    import re\n    ip_regex = re.compile(r\"^((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$\")\n    return bool(ip_regex.match(Ip))",
+      "generated_tokens": 94,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n    \ndef check_IP(Ip):\n    regex = \"^(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$\"\n    if re.search(regex, Ip):\n        return True\n    else:\n        return False",
+      "generated_tokens": 114,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef check_IP(Ip):\n    pattern = re.compile(r'^((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$')\n    return bool(pattern.match(Ip))",
+      "generated_tokens": 92,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\n\ndef check_IP(Ip):\n    regex = r\"^(\\d{1,3}\\.){3}\\d{1,3}$\"\n    if re.match(regex, Ip):\n        return True\n    return False",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n    \ndef check_IP(Ip):\n    regex = '^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.'\n    regex += '(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.'\n    regex += '(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.'\n    regex += '(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$'\n    if(re.search(regex, Ip)): \n        return True\n    else:\n        return False",
+      "generated_tokens": 174,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef check_IP(Ip):\n    regex = \"^((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$\"\n    if(re.search(regex, Ip)):\n        return True\n    else:\n        return False",
+      "generated_tokens": 99,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef check_IP(ip):\n    regex = '^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.'\n    regex += '(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.'\n    regex += '(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.'\n    regex += '(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$'\n    if re.search(regex, ip):\n        return True\n    else:\n        return False",
+      "generated_tokens": 172,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "74c0cbd1a3cb2ba0d2b8f2e562709bcfd7e9f54d7dd30b461cf976b486f6e456"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_612",
+  "record_sha256": "df34a37022b0c557682d11bc5750f194ee779bc715b245c32cd41ef7e3d17f5e",
+  "task_seed": 1011050884,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def merge(lst):\n    return [[lst[0][0]] + lst[-1][:-1], lst[0][1:] + [lst[-1][-1]]]",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def merge(lst):\n    if len(lst) == 0:\n        return []\n    else:\n        first_element = lst[0]\n        last_element = lst[-1]\n        merged_element = first_element + last_element\n        return [merged_element] + lst[1:-1]",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def merge(lst):\n    return [lst[0] + lst[-1]] + [lst[i] + lst[-i-1] for i in range(1, len(lst)//2)]",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def merge(lst):\n    first_element = lst[0]\n    last_element = lst[-1]\n    merged_list = [first_element + last_element]\n    return merged_list",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def merge(lst):\n    if len(lst) <= 1:\n        return lst\n    first = lst[0]\n    last = lst[-1]\n    return [first] + last",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def merge(lst):\n    return [lst[0] + lst[-1], lst[-1] + lst[0]]",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def merge(lst):\n    first_element = lst[0]\n    last_element = lst[-1]\n    merged_list = [first_element] + last_element\n    return merged_list",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def merge(lst):\n    first_elements = []\n    last_elements = []\n    for sublist in lst:\n        first_elements.append(sublist[0])\n        last_elements.append(sublist[-1])\n    return [first_elements, last_elements]",
+      "generated_tokens": 48,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "965cc9f42a6847a9d91c9d776e1f9eb5c0fc8b8fcea41b43970d767741cea405"
+}

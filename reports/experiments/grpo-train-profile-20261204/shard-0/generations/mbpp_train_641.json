@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_641",
+  "record_sha256": "7fcaf6fbc169728879cffb346f277b9e04b6b1b074f505fb8d0029fe2420ee17",
+  "task_seed": 1023343255,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def is_nonagonal(n):\n    return (3 * n ** 2 - 2 * n) % 1 == 0",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_nonagonal(n):\n    if n < 1:\n        return False\n    i = 1\n    while (i * (7 * i - 5)) <= n:\n        if (i * (7 * i - 5)) == n:\n            return True\n        i += 1\n    return False",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def is_nonagonal(n): \n    return n * (7 * n - 5) / 2",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def is_nonagonal(n):\n    return (12*n**2 - 11*n) % 6 == 0",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def is_nonagonal(n):\n    for i in range(n+1):\n        if i*(7*i - 5) == n:\n            return True\n    return False",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def is_nonagonal(n):\n    for i in range(1, n+1):\n        num = (3 * i**2 - i) / 2\n        if num == n:\n            return True\n    return False",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def is_nonagonal(n):\n    return (3 * n * (2 * n - 1) - 1) % 9 == 0",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def is_nonagonal(n):\n    k = (1 + (81*n - 1)**0.5)/18\n    return k == int(k)\n\ndef nth_nonagonal_number(n):\n    return int((3*n**2 - 2*n)/2)\n\ndef find_nth_nonagonal_number(n):\n    if not is_nonagonal(n):\n        return -1\n    return nth_nonagonal_number(n)",
+      "generated_tokens": 86,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c775a1db15529f968b1a1c259de03bcd334da5efe5d1587e7d48aad10a5b0d0b"
+}

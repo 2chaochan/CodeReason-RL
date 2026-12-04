@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_796",
+  "record_sha256": "865ff2f7dd7ea4cbc35b9a0ff8bf50f3317c83c2a4216652d45ac93b37817a23",
+  "task_seed": 254920126,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def return_sum(dict):\n    total = 0\n    for value in dict.values():\n        total += value\n    return total",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def return_sum(dict):\n    total = 0\n    for key, value in dict.items():\n        total += value\n    return total",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def return_sum(dict):\n    sum = 0\n    for item in dict.values():\n        sum += item\n    return sum",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def return_sum(dict):\n    return sum(dict.values())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def return_sum(dict):\n    sum = 0\n    for key, value in dict.items():\n        sum += value\n    return sum",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def return_sum(dict):\n    return sum(dict.values())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def return_sum(dict):\n    total = 0\n    for key in dict:\n        total += dict[key]\n    return total",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def return_sum(dict): \n    return sum(dict.values())",
+      "generated_tokens": 13,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "69e5873403d00b1c9f66bdc28c19c3438dddf2a3bddb4185cccee025278aa307"
+}

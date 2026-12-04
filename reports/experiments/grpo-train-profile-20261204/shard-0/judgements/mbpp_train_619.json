@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_619",
+  "generation_sha256": "266a46b24f0daeb6a5cd972a15aebf57ef15ce85a020510d3ad8b113ad4898bc",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'1143553000'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'124'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'11121314151617'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 5906.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Iloveyouthreethousand1143553000'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'AvengersAssemble124'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Itsourpathtoseethingsdothings11121314151617'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 6172.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'1143553000'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'124'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'11121314151617'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 6485.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'1143553000'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'124'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'11121314151617'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 6281.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'1143553000'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'124'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'11121314151617'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 7797.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Iloveyouthreethousand1143553000'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'AvengersAssemble124'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Itsourpathtoseethingsdothings11121314151617'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 7922.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Iloveyouthreethousand1143553000'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'AvengersAssemble124'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Itsourpathtoseethingsdothings11121314151617'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 7579.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_619",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'1143553000Iloveyouthreethousand'",
+          "expected_preview": "'Iloveyouthreethousand1143553000'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'124AvengersAssemble'",
+          "expected_preview": "'AvengersAssemble124'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'11121314151617Itsourpathtoseethingsdothings'",
+          "expected_preview": "'Itsourpathtoseethingsdothings11121314151617'"
+        }
+      ],
+      "tests_sha256": "91e9e2b52b4f8457dd6202e4c0fc2ea853b13c11dd5ca91e97dc6a11a46cb9a8",
+      "duration_ms": 7453.0
+    }
+  ],
+  "results_sha256": "4f7ad3aafacd335724e4114998c514585e82f58bd6ab1009ac0d28b2e1efdabe"
+}

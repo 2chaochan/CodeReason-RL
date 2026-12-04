@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_833",
+  "record_sha256": "a1e68a52bb0bc30fd513cdbe876479b1780d47e6b1998d9ff1dd3742b4fbf5e3",
+  "task_seed": 374225808,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def get_key(dict):\n    return list(dict.keys())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def get_key(dict):\n    return list(dict.keys())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def get_key(dict):\n    return list(dict.keys())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def get_key(dict):\n    return list(dict.keys())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def get_key(dict):\n    return list(dict.keys())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def get_key(dict):\n    return list(dict.keys())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def get_key(dict):\n    return list(dict.keys())",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def get_key(dict):\n    keys = list(dict.keys())\n    return keys",
+      "generated_tokens": 16,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "df02961c04145251634a84d95b4d0b2162ade2eb0c57ddbfe097bf0e865e391d"
+}

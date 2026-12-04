@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_821",
+  "record_sha256": "7466691d1eb8f7845f023478d4d913d48f6de44bd6928a8f02483060c9bc2479",
+  "task_seed": 1919412932,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def merge_dictionaries(dict1, dict2):\n    return {**dict1, **dict2}",
+      "generated_tokens": 22,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "0776f19bd342815e978d0bc53d3c959d259e92bfcddd9041b170e604368b31fd"
+}

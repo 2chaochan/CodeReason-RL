@@ -1,0 +1,272 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_693",
+  "generation_sha256": "a89c647be687ddc00c4c5d9c32b709b7ab0f16fc4729911c3916e421460adee5",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 6484.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 7015.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 6750.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 6328.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 5781.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 6000.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 5890.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_693",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Google Assistant'",
+          "expected_preview": "'Google Assistant'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Quad Core'",
+          "expected_preview": "'Quad Core'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ChromeCast Built-in'",
+          "expected_preview": "'ChromeCast Built-in'"
+        }
+      ],
+      "tests_sha256": "4cc07da60bdc6777133d85468ce94d271c1df401249cad1fced6eb5fce9c8c05",
+      "duration_ms": 5813.0
+    }
+  ],
+  "results_sha256": "e2c7c9c35b4a1c1a381c88d10c3ddde012daf0e34ac35907805d009c266f42b9"
+}

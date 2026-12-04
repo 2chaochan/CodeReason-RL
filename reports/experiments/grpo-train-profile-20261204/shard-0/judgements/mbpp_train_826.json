@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_826",
+  "generation_sha256": "41c3a1e082eedd4739d524ae79dc81c102f6fba84e6dfe819e90e5ddc3c59488",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Scalene'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Equilateral'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Isosceles'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 5360.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Scalene'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Equilateral'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Isosceles'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 5515.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'scalene'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'equilateral'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'isosceles'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 5640.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Scalene'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Equilateral'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Isosceles'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 5906.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'scalene triangle'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'equilateral triangle'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'isosceles triangle'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 4921.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'scalene'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'equilateral'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'isosceles'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 5016.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Scalene'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Equilateral'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Isosceles'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 4938.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_826",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Scalene'",
+          "expected_preview": "'Obtuse-angled Triangle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Equilateral'",
+          "expected_preview": "'Acute-angled Triangle'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Isosceles'",
+          "expected_preview": "'Right-angled Triangle'"
+        }
+      ],
+      "tests_sha256": "454ab86be9dde14e7879589c21234d725621b22184503cd942f7579d2a2df4df",
+      "duration_ms": 4797.0
+    }
+  ],
+  "results_sha256": "4c4cc164bbeb8695c041fb0a529c1eb2e384b1f3516e548141246f2b7624d40d"
+}

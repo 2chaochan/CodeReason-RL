@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_706",
+  "record_sha256": "167e459ed4e7bd43cb27472cbe87ed642937599abd75b779ddd8b9577c2bc77c",
+  "task_seed": 1373058574,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def is_subset(arr1, m, arr2, n):\n    mp = {}\n    for i in range(n):\n        mp[arr2[i]] = True\n    for i in range(m):\n        if arr1[i] in mp:\n            mp[arr1[i]] = False\n    for key in mp:\n        if mp[key]:\n            return False\n    return True",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_subset(arr1, m, arr2, n):\n    arr2_set = set(arr2)\n    for i in range(m):\n        if arr1[i] not in arr2_set:\n            return False\n    return True",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def is_subset(arr1, m, arr2, n):\n    s = set()\n    for i in range(n):\n        s.add(arr2[i])\n    for i in range(m):\n        if arr1[i] not in s:\n            return False\n    return True",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def is_subset(arr1, m, arr2, n):\n    if n > m:\n        return False\n\n    for i in range(n):\n        for j in range(m):\n            if arr2[i] == arr1[j]:\n                break\n\n        if j == m - 1:\n            return False\n\n    return True",
+      "generated_tokens": 68,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def is_subset(arr1, m, arr2, n):\n    dict_arr1 = {}\n    for i in range(m):\n        if arr1[i] not in dict_arr1:\n            dict_arr1[arr1[i]] = 1\n        else:\n            dict_arr1[arr1[i]] += 1\n    \n    for i in range(n):\n        if arr2[i] not in dict_arr1:\n            return False\n        else:\n            dict_arr1[arr2[i]] -= 1\n            if dict_arr1[arr2[i]] == 0:\n                del dict_arr1[arr2[i]]\n    \n    return len(dict_arr1) == 0",
+      "generated_tokens": 137,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def is_subset(arr1, m, arr2, n): \n    i = 0\n    j = 0\n    while j < n: \n        found = False\n        while i < m: \n            if arr1[i] == arr2[j]: \n                found = True\n                break\n            i += 1\n        j += 1\n        if not found: \n            return False\n    return True",
+      "generated_tokens": 91,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def is_subset(arr1, m, arr2, n):\n    set1 = set()\n    for i in range(m):\n        set1.add(arr1[i])\n\n    for i in range(n):\n        if arr2[i] not in set1:\n            return False\n    return True",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def is_subset(arr1, m, arr2, n):\n    hash_table = [0] * (10**6)\n    for i in range(m):\n        hash_table[arr1[i]] += 1\n    for i in range(n):\n        if hash_table[arr2[i]] == 0:\n            return False\n        hash_table[arr2[i]] -= 1\n    return True",
+      "generated_tokens": 83,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "739faca7f2974beddc8681a2f1ea8b92debc5e8e1bce6fcecfc5f14be668d908"
+}

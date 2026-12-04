@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_939",
+  "generation_sha256": "0b11245c1d54ba331e0368e4d72a87fb0318c84b10883899480bc32a6a661ac6",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4266.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4375.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4203.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[{'make': 'Mi Max', 'model': 2, 'color': 'Gold'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Nokia', 'model': 216, 'color': 'Black'}]",
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[{'make': 'Apple', 'model': 11, 'color': 'red'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Vivo', 'model': 20, 'color': 'Blue'}]",
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[{'make': 'micromax', 'model': 40, 'color': 'grey'}, {'make': 'poco', 'model': 60, 'color': 'blue'}]",
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4328.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4234.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4234.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4250.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_939",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Nokia', 'model': 216, 'color': 'Black'}, {'make': 'Samsung', 'model': 7, 'color': 'Blue'}, {'make': 'Mi Max', 'model': 2, 'color': 'Gold'}]"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'Vivo', 'model': 20, 'color': 'Blue'}, {'make': 'oppo', 'model': 17, 'color': 'Gold'}, {'make': 'Apple', 'model': 11, 'color': 'red'}]"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "[{'make': 'poco', 'model': 60, 'color': 'blue'}, {'make': 'micromax', 'model': 40, 'color': 'grey'}]"
+        }
+      ],
+      "tests_sha256": "1e65e5c9e7cedcf51d252b4d1ac4d9140813e59d5c21eb371715adc4ff47332a",
+      "duration_ms": 4250.0
+    }
+  ],
+  "results_sha256": "f7f1c07c1ae7046670a5c8cfed96eb6006e388698bf89d5cb490247a8b2ab6af"
+}

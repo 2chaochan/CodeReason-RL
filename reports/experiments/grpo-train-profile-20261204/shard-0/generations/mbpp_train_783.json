@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_783",
+  "record_sha256": "9a078dfa3a9c8bb2ff0d0d0735e206d207d207aac637269edf4c722ff9108766",
+  "task_seed": 943327166,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def rgb_to_hsv(r, g, b):\n    # normalize color components to range [0, 1]\n    r, g, b = r/255.0, g/255.0, b/255.0\n\n    # find max and min color components\n    max_rgb = max(r, g, b)\n    min_rgb = min(r, g, b)\n\n    # calculate hue\n    if max_rgb == min_rgb:\n        hue = 0\n    else:\n        if max_rgb == r:\n            hue = 60 * ((g-b)/(max_rgb-min_rgb))\n        elif max_rgb == g:\n            hue = 60 * ((b-r)/(max_rgb-min_rgb)) + 120\n        else:\n            hue = 60 * ((r-g)/(max_rgb-min_rgb)) + 240\n\n    # calculate saturation\n    if max_rgb == 0:\n        saturation = 0\n    else:\n        saturation = 1 - min_rgb/max_rgb\n\n    # calculate value\n    value = max_rgb\n\n    return hue, saturation, value",
+      "generated_tokens": 237,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def rgb_to_hsv(r, g, b):\n    r /= 255\n    g /= 255\n    b /= 255\n\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    v = maxc\n    d = maxc - minc\n    s = 0 if maxc == 0 else d / maxc\n    if maxc == minc:\n        h = 0\n    elif maxc == r:\n        h = (60 * ((g - b) / d) + 360) % 360\n    elif maxc == g:\n        h = (60 * ((b - r) / d) + 120) % 360\n    elif maxc == b:\n        h = (60 * ((r - g) / d) + 240) % 360\n    return (h, s, v)",
+      "generated_tokens": 215,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def rgb_to_hsv(r, g, b):\n    r, g, b = r/255.0, g/255.0, b/255.0\n    mx = max(r, g, b)\n    mn = min(r, g, b)\n    df = mx-mn\n    if mx == mn:\n        h = 0\n    elif mx == r:\n        h = (60 * ((g-b)/df) + 360) % 360\n    elif mx == g:\n        h = (60 * ((b-r)/df) + 120) % 360\n    elif mx == b:\n        h = (60 * ((r-g)/df) + 240) % 360\n    if mx == 0:\n        s = 0\n    else:\n        s = (df/mx)*100\n    v = mx*100\n    return h, s, v",
+      "generated_tokens": 219,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def rgb_to_hsv(r, g, b):\n    r /= 255\n    g /= 255\n    b /= 255\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    delta = maxc - minc\n    if maxc == minc:\n        h = 0\n    elif maxc == r:\n        h = (60 * ((g - b) / delta) + 360) % 360\n    elif maxc == g:\n        h = (60 * ((b - r) / delta) + 120) % 360\n    elif maxc == b:\n        h = (60 * ((r - g) / delta) + 240) % 360\n    if maxc == 0:\n        s = 0\n    else:\n        s = delta / maxc\n    v = maxc\n    return (h, s, v)",
+      "generated_tokens": 223,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def rgb_to_hsv(r, g, b):\n    r /= 255\n    g /= 255\n    b /= 255\n    max_rgb = max(r, g, b)\n    min_rgb = min(r, g, b)\n    diff = max_rgb - min_rgb\n    if max_rgb == min_rgb:\n        h = 0\n    elif max_rgb == r:\n        h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_rgb == g:\n        h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_rgb == b:\n        h = (60 * ((r - g) / diff) + 240) % 360\n    if max_rgb == 0:\n        s = 0\n    else:\n        s = diff / max_rgb\n    v = max_rgb\n    return h, s, v",
+      "generated_tokens": 221,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def rgb_to_hsv(r, g, b):\n    max_val = max(r, g, b)\n    min_val = min(r, g, b)\n    diff = max_val - min_val\n    if max_val == min_val:\n        h = 0\n    elif max_val == r:\n        h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_val == g:\n        h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_val == b:\n        h = (60 * ((r - g) / diff) + 240) % 360\n    if max_val == 0:\n        s = 0\n    else:\n        s = diff / max_val\n    v = max_val / 255\n    return h, s, v",
+      "generated_tokens": 202,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def rgb_to_hsv(r, g, b):\n    max_color = max(r, g, b)\n    min_color = min(r, g, b)\n    diff = max_color - min_color\n    if max_color == min_color:\n        h = 0\n    elif max_color == r:\n        h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_color == g:\n        h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_color == b:\n        h = (60 * ((r - g) / diff) + 240) % 360\n\n    if max_color == 0:\n        s = 0\n    else:\n        s = diff / max_color\n    v = max_color / 255\n    return h, s, v",
+      "generated_tokens": 202,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef rgb_to_hsv(r, g, b):\n    r = r / 255.0\n    g = g / 255.0\n    b = b / 255.0\n    max_color = max(r, g, b)\n    min_color = min(r, g, b)\n    delta = max_color - min_color\n    if max_color == min_color:\n        h = 0\n    elif max_color == r:\n        h = (60 * ((g - b) / delta) + 360) % 360\n    elif max_color == g:\n        h = (60 * ((b - r) / delta) + 120) % 360\n    elif max_color == b:\n        h = (60 * ((r - g) / delta) + 240) % 360\n    if max_color == 0:\n        s = 0\n    else:\n        s = delta / max_color\n    v = max_color\n    return h, s, v",
+      "generated_tokens": 236,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4fef8042c31e6da2b2555bdf7cad8f206149cc099c0c83ffec9c303936e2dc27"
+}

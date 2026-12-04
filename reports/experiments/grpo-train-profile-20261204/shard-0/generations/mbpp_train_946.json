@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_946",
+  "record_sha256": "04d16daf46c93759a09cafb4680ae7b3e3f18b568e00a89c86b513577ad07024",
+  "task_seed": 1652343939,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import collections\n\ndef most_common_elem(s, a):\n    # Initialize dictionary\n    d = collections.defaultdict(int)\n    \n    # Iterate over each character in the string\n    for c in s:\n        d[c] += 1\n        \n    # Initialize max value and max index\n    max_val = 0\n    max_index = 0\n    \n    # Iterate over each element in the array\n    for i, c in enumerate(a):\n        # If current element count is greater than max count, update max count and max index\n        if d[c] > max_val:\n            max_val = d[c]\n            max_index = i\n            \n    # Return the most common element and its count\n    return a[max_index], max_val",
+      "generated_tokens": 152,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def most_common_elem(s, a):\n    freq = {}\n    for item in s:\n        if item in freq:\n            freq[item] += 1\n        else:\n            freq[item] = 1\n    \n    max_count = 0\n    common_items = []\n    for item in freq:\n        if freq[item] > max_count:\n            max_count = freq[item]\n            common_items = [item]\n        elif freq[item] == max_count:\n            common_items.append(item)\n    \n    return [common_items, max_count]",
+      "generated_tokens": 110,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from collections import Counter\n\ndef most_common_elem(s, a):\n    c = Counter(s)\n    max_count = max(c.values())\n    res = []\n    for elem, count in c.items():\n        if count == max_count and elem in a:\n            res.append(elem)\n    return res",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def most_common_elem(s, a):\n    count = 0\n    most_common = ''\n    for i in s:\n        if i in a:\n            if a.count(i) > count:\n                count = a.count(i)\n                most_common = i\n    return most_common, count",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def most_common_elem(s, a):\n    counts = dict()\n    for word in s.split():\n        if word in counts:\n            counts[word] += 1\n        else:\n            counts[word] = 1\n    top_words = [(word, count) for word, count in counts.items() if count > a]\n    top_words.sort(key=lambda x: (-x[1], x[0]))\n    return top_words",
+      "generated_tokens": 89,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "from collections import Counter \n\ndef most_common_elem(s, a):\n    return Counter(s).most_common(a)",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def most_common_elem(s, a):\n    \"\"\"\n    Find the most common elements and their counts of a specified text.\n    \"\"\"\n    from collections import Counter\n    return Counter(s[a:]).most_common()",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "from collections import Counter\n\ndef most_common_elem(s, a):\n    counter = Counter(s)\n    max_count = max(counter.values())\n    max_elems = [elem for elem, count in counter.items() if count == max_count]\n    return max_elems, max_count",
+      "generated_tokens": 55,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a4bb662cce6b8e398d230f2fd9bde47e18add18e951eaddb0dc4ea902b6aab14"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_653",
+  "record_sha256": "b1ec7373324d43ea00dfef27da53e99a64faa5a22ae0388b9a6812f34f9c2217",
+  "task_seed": 1121357972,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "from collections import defaultdict\n\ndef grouping_dictionary(l):\n    d = defaultdict(list)\n    for k, v in l:\n        d[k].append(v)\n    return dict(d)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "from collections import defaultdict\n\ndef grouping_dictionary(l):\n    d = defaultdict(list)\n    for key, value in l:\n        d[key].append(value)\n    return dict(d)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from collections import defaultdict\n    \ndef grouping_dictionary(l):\n    d = defaultdict(list)\n    for k, v in l:\n        d[k].append(v)\n    return dict(d)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "from collections import defaultdict\n\ndef grouping_dictionary(l):\n    d = defaultdict(list)\n    for k, v in l:\n        d[k].append(v)\n    return d",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "from collections import defaultdict\n\ndef grouping_dictionary(l):\n    grouped_dict = defaultdict(list)\n    for k, v in l:\n        grouped_dict[k].append(v)\n    return dict(grouped_dict)",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import collections\n\ndef grouping_dictionary(l):\n    result = collections.defaultdict(list)\n    for k, v in l:\n        result[k].append(v)\n    return dict(result)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "from collections import defaultdict\n\ndef grouping_dictionary(l):\n    res = defaultdict(list)\n    for k, v in l:\n        res[k].append(v)\n    return dict(res)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "from collections import defaultdict\ndef grouping_dictionary(l):\n    d = defaultdict(list)\n    for key, value in l:\n        d[key].append(value)\n    return dict(d)",
+      "generated_tokens": 37,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "38b1ce12232b1e14f2957c9163c524e8eb7f7205f17436008e33afdb947ffacc"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_703",
+  "record_sha256": "b8633092c6836a1076ae677278197fc42e941de4cc321d03a5606b860deeadc4",
+  "task_seed": 133972660,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def is_key_present(d, x):\n    return x in d.keys()",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_key_present(d, x):\n    return x in d",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def is_key_present(d, x):\n    return x in d",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def is_key_present(d, x):\n    return x in d",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def is_key_present(d, x):\n    return x in d",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def is_key_present(d, x):\n    return x in d",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def is_key_present(d, x):\n    return x in d",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def is_key_present(d, x):\n    return x in d",
+      "generated_tokens": 14,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "57120a92fb83496c087e2894f60c5fe8b12dc3c16ee784a0ea3fbba4ae4371d9"
+}

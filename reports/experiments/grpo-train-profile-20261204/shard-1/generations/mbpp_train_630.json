@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_630",
+  "record_sha256": "bffeef2586057ed14181e9a3a42e0ed5bd13bd6770ca6b33e0ec91f2f9d8ca5f",
+  "task_seed": 1517422126,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def get_coordinates(test_tup):\n    coordinates = []\n    for i in range(len(test_tup) - 1):\n        coordinates.append((test_tup[i], test_tup[i + 1]))\n    return coordinates",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def get_coordinates(test_tup):\n    res = []\n    x, y = test_tup\n    res.append((x-1, y))\n    res.append((x+1, y))\n    res.append((x, y-1))\n    res.append((x, y+1))\n    return res",
+      "generated_tokens": 64,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def get_coordinates(test_tup):\n    coords = []\n    for x, y in test_tup:\n        coords.append((x-1, y))\n        coords.append((x+1, y))\n        coords.append((x, y-1))\n        coords.append((x, y+1))\n    return coords",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def get_coordinates(test_tup):\n    res = []\n    for i in range(len(test_tup) - 1):\n        res.append((test_tup[i], test_tup[i + 1]))\n    return res",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def get_coordinates(test_tup):\n    \"\"\"\n    This function will return a list of all the adjacent coordinates of the given coordinate tuple.\n    \"\"\"\n    # Extract all the x and y coordinates\n    x_coords = [coordinate[0] for coordinate in test_tup]\n    y_coords = [coordinate[1] for coordinate in test_tup]\n\n    # Create a list of all the adjacent coordinates\n    adj_coordinates = []\n    for i in range(len(x_coords)):\n        for j in range(i+1, len(x_coords)):\n            adj_coordinates.append((x_coords[i], y_coords[i], x_coords[j], y_coords[j]))\n            adj_coordinates.append((x_coords[j], y_coords[j], x_coords[i], y_coords[i]))\n\n    return adj_coordinates",
+      "generated_tokens": 156,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def get_coordinates(test_tup):\n    \"\"\"Given a tuple of coordinates, return a list of all adjacent coordinates.\"\"\"\n    coordinates = []\n    for i in range(len(test_tup)-1):\n        x1, y1 = test_tup[i]\n        x2, y2 = test_tup[i+1]\n        coordinates.append((x1, y1))\n        coordinates.append((x2, y2))\n    return coordinates",
+      "generated_tokens": 89,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def get_coordinates(test_tup):\n    return [(test_tup[0], test_tup[1] - 1), (test_tup[0], test_tup[1] + 1), (test_tup[0] - 1, test_tup[1]), (test_tup[0] + 1, test_tup[1])]",
+      "generated_tokens": 78,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def get_coordinates(test_tup):\n    # Create a list to store all the coordinates\n    coords = []\n\n    # Iterate over the given tuple\n    for i in range(len(test_tup) - 1):\n        # Get the current and the next coordinate\n        coord1 = test_tup[i]\n        coord2 = test_tup[i + 1]\n\n        # Append both coordinates to the list\n        coords.append((coord1, coord2))\n\n    # Return the list of coordinates\n    return coords",
+      "generated_tokens": 106,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9a335b6a5e20b10b355c46919dd91afa83707bf439290948a979e50421117a9e"
+}

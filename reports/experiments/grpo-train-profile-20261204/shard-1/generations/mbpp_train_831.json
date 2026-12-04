@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_831",
+  "record_sha256": "908b1f6e8a0a6ad6951297adf9e609170f151e0fc18444c3dbb63f4c16bd20f8",
+  "task_seed": 1830366621,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_Pairs(arr, n):\n    count = 0\n    for i in range(n): \n        for j in range(i+1, n): \n            if arr[i] == arr[j]: \n                count += 1\n    return count",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_Pairs(arr, n):\n    # Initialize count to 0\n    count = 0\n    \n    # Iterate through all elements of the array\n    for i in range(n):\n        # Iterate through elements after the current element\n        for j in range(i+1, n):\n            # If the elements are equal, increment count\n            if arr[i] == arr[j]:\n                count += 1\n                \n    return count",
+      "generated_tokens": 90,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_Pairs(arr, n):\n    count = 0\n    for i in range(n):\n        for j in range(i+1, n):\n            if arr[i] == arr[j]:\n                count += 1\n    return count",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_Pairs(arr, n):\n    count = 0\n    for i in range(n):\n        for j in range(i+1, n):\n            if arr[i] == arr[j]:\n                count += 1\n    return count",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_Pairs(arr, n):\n    count = 0\n    for i in range(n): \n        for j in range(i + 1, n): \n            if arr[i] == arr[j]: \n                count += 1\n    return count",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_Pairs(arr, n):\n    count = 0\n    for i in range(n):\n        for j in range(i+1, n):\n            if arr[i] == arr[j]:\n                count += 1\n    return count",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_Pairs(arr, n):\n    count = 0\n    for i in range(n): \n        for j in range(i + 1, n): \n            if arr[i] == arr[j]: \n                count += 1\n    return count",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_Pairs(arr, n): \n    count = 0\n    for i in range(n): \n        for j in range(i+1, n): \n            if arr[i] == arr[j]: \n                count += 1\n    return count",
+      "generated_tokens": 55,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "2beab363337a7f7e7caabf8b47b10e12ab5ea3d47045e126f35ceccd57c3bc71"
+}

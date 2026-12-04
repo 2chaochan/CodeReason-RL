@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_894",
+  "record_sha256": "094e00c1475c0688191496a43b70ece8982771c289112f9e29df726be2fe7e71",
+  "task_seed": 1450539146,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def float_to_tuple(test_str):\n    return tuple(float(s) for s in test_str.split(','))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def float_to_tuple(test_str):\n    return tuple(float(num) for num in test_str.split())",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def float_to_tuple(test_str):\n    import ast\n    return tuple(ast.literal_eval(test_str))",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def float_to_tuple(test_str):\n    return tuple(map(float, test_str.split()))",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def float_to_tuple(test_str):\n    return tuple(map(float, test_str.split()))",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def float_to_tuple(test_str):\n    return tuple(float(num) for num in test_str.split(','))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def float_to_tuple(test_str):\n    import ast\n    return ast.literal_eval(test_str)",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def float_to_tuple(test_str):\n    return tuple(float(i) for i in test_str.split())",
+      "generated_tokens": 21,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7fc986ca20968e9271097934085a0ae56688c1aa280813a3a1560ca61db9a617"
+}

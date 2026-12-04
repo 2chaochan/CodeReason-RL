@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_810",
+  "record_sha256": "2a0065dc2329851e9085ab01255d26a7adcc7fc49c9a2ba96c78075b634b3bca",
+  "task_seed": 1655524782,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_variable(a, b, c, d):\n    result = []\n    result += [a] * b\n    result += [c] * d\n    return result",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_variable(a, b, c, d):\n    return [a] * b + [c] * d",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_variable(a, b, c, d):\n    \"\"\"Iterate over elements repeating each as many times as its count.\"\"\"\n    return [a] * count(a, b, c, d) + [b] * count(a, b, c, d) + [c] * count(a, b, c, d) + [d] * count(a, b, c, d)\n  \ndef count(a, b, c, d):\n    \"\"\"Calculate the count of elements in the given list.\"\"\"\n    return len([a, b, c, d])",
+      "generated_tokens": 119,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_variable(a, b, c, d):\n    elements = [a, b, c, d]\n    output = \"\"\n    for element in elements:\n        output += element * elements.count(element)\n    return output",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_variable(a, b, c, d):\n    return [a] * a + [b] * b + [c] * c + [d] * d",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_variable(a, b, c, d):\n    return [a] * a + [b] * b + [c] * c + [d] * d",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_variable(a, b, c, d):\n    return [a]*a + [b]*b + [c]*c + [d]*d",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_variable(a, b, c, d):\n    return [a]*a + [b]*b + [c]*c + [d]*d",
+      "generated_tokens": 33,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8a3aad852e3cff6345ebb62290a7c0dfdeb3d7bfc990301c437e0d94544d9745"
+}

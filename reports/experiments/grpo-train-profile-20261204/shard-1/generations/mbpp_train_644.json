@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_644",
+  "record_sha256": "0941d3663434cb0239691a8755b0828ba8b7d0ead16ed91e0c04b1914c1fd3d5",
+  "task_seed": 1706727449,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def reverse_Array_Upto_K(input, k):\n    return input[:k][::-1] + input[k:]",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def reverse_Array_Upto_K(input, k):\n    input[:k] = input[:k][::-1] \n    return input",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def reverse_Array_Upto_K(input, k):\n    start, end = 0, k-1\n    while start < end:\n        input[start], input[end] = input[end], input[start]\n        start += 1\n        end -= 1\n    return input",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def reverse_Array_Upto_K(input, k):\n    left = 0\n    right = k-1\n\n    while left < right:\n        input[left], input[right] = input[right], input[left]\n        left += 1\n        right -= 1\n\n    return input",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def reverse_Array_Upto_K(input, k): \n    i = 0\n    j = k-1\n    while (i<j): \n        input[i], input[j] = input[j], input[i] \n        i += 1\n        j -= 1\n    return input",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def reverse_Array_Upto_K(input, k):\n    return input[:k][::-1] + input[k:]",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def reverse_Array_Upto_K(input, k):\n    return input[:k][::-1] + input[k:]",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def reverse_Array_Upto_K(input, k):\n    \"\"\"\n    Reverses an array up to the given position k.\n    \"\"\"\n    left = 0\n    right = k - 1\n    while left < right:\n        input[left], input[right] = input[right], input[left]\n        left += 1\n        right -= 1\n    return input",
+      "generated_tokens": 77,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1d9f87441dc3ccd8e174351dc856ec86e467ff1cfce3a68258d4fa7f2b93ca1b"
+}

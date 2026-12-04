@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_648",
+  "record_sha256": "ad2f91536d2d0c028dbeee2893f2c1a79f1d94f3ce3ae11a4c38c9c4a3333af3",
+  "task_seed": 1882946803,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def exchange_elements(lst):\n    for i in range(0, len(lst), 2):\n        lst[i], lst[i+1] = lst[i+1], lst[i]\n    return lst",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def exchange_elements(lst):\n    for i in range(0, len(lst)-1, 2):\n        lst[i], lst[i+1] = lst[i+1], lst[i]\n    return lst",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def exchange_elements(lst):\n    n = len(lst)\n    for i in range(0, n-1, 2):\n        lst[i], lst[i+1] = lst[i+1], lst[i]\n    return lst",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def exchange_elements(lst):\n    for i in range(0, len(lst), 2):\n        lst[i], lst[i+1] = lst[i+1], lst[i]\n    return lst",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def exchange_elements(lst):\n    for i in range(0, len(lst)-1, 2):\n        lst[i], lst[i+1] = lst[i+1], lst[i]\n    return lst",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def exchange_elements(lst):\n    n = len(lst)\n    for i in range(0, n, 2):\n        if i + 1 < n:\n            lst[i], lst[i + 1] = lst[i + 1], lst[i]\n    return lst",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def exchange_elements(lst):\n    for i in range(0, len(lst) - 1, 2):\n        lst[i], lst[i + 1] = lst[i + 1], lst[i]\n    return lst",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def exchange_elements(lst):\n    for i in range(0, len(lst)-1, 2):\n        lst[i], lst[i+1] = lst[i+1], lst[i]\n    return lst",
+      "generated_tokens": 43,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "cac8da143de91dd6847fa65cb35ab43df83070831c6f9d8f3b50f7227486cb5a"
+}

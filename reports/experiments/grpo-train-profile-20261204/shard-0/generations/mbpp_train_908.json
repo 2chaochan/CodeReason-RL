@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_908",
+  "record_sha256": "37ef35d5bbaddfc4067c4e2d8ee30566d9def4dfa902c792b05f456df1dd20b3",
+  "task_seed": 1939125806,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_fixed_point(arr, n):\n    low = 0\n    high = n - 1\n    \n    while low <= high:\n        mid = (low + high) // 2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] < mid:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1",
+      "generated_tokens": 84,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_fixed_point(arr, n): \n    left = 0\n    right = n-1\n    while left <= right:\n        mid = left + (right-left)//2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] < mid:\n            left = mid+1\n        else:\n            right = mid-1\n    return -1",
+      "generated_tokens": 81,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_fixed_point(arr, n):\n    low = 0\n    high = n - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] > mid:\n            high = mid - 1\n        else:\n            low = mid + 1\n    return -1",
+      "generated_tokens": 84,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_fixed_point(arr, n):\n    l = 0\n    r = n-1\n    while l <= r:\n        mid = l + (r-l) // 2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] < mid:\n            l = mid + 1\n        else:\n            r = mid - 1\n    return -1",
+      "generated_tokens": 84,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_fixed_point(arr, n):\n    low = 0\n    high = n - 1\n    while low <= high:\n        mid = low + (high - low) // 2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] < mid:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1",
+      "generated_tokens": 86,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_fixed_point(arr, n):\n    \"\"\"\n    Returns the fixed point in the given array.\n    \"\"\"\n\n    left, right = 0, n - 1\n\n    while left <= right:\n        mid = left + (right - left) // 2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] > mid:\n            right = mid - 1\n        else:\n            left = mid + 1\n    return -1",
+      "generated_tokens": 99,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_fixed_point(arr, n):\n    low, high = 0, n - 1\n    while low <= high:\n        mid = low + (high - low) // 2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] < mid:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1",
+      "generated_tokens": 85,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_fixed_point(arr, n):\n    low = 0\n    high = n - 1\n    while low <= high:\n        mid = low + (high - low) // 2\n        if arr[mid] == mid:\n            return mid\n        elif arr[mid] < mid:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1",
+      "generated_tokens": 86,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "bf4103321e573cc7f67be8757e909aa077875cb006e8d7e8d1034238fbbea5e4"
+}

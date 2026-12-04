@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_850",
+  "record_sha256": "4402ee295056a0776a4ea6fb5bb6b414d9d91ac9da30392854749f3d22d0e322",
+  "task_seed": 1602885347,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def is_triangleexists(a, b, c):\n    return a + b > c and b + c > a and c + a > b",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_triangleexists(a, b, c):\n    if (a + b > c) and (a + c > b) and (b + c > a): \n        return True\n    else:\n        return False",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def is_triangleexists(a, b, c):\n    sum_angles = a + b + c\n    return sum_angles == 180 and a > 0 and b > 0 and c > 0",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def is_triangleexists(a, b, c):\n    return (a + b > c) and (a + c > b) and (b + c > a)",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def is_triangleexists(a, b, c):\n    if a + b > c and a + c > b and b + c > a:\n        return True\n    return False",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def is_triangleexists(a, b, c):\n    if a + b <= c or a + c <= b or b + c <= a:\n        return False\n    return True",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def is_triangleexists(a, b, c):\n    return a + b > c and a + c > b and b + c > a",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def is_triangleexists(a, b, c):\n    return a + b > c and a + c > b and b + c > a",
+      "generated_tokens": 30,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "01054a2790eba96754250a48d5ba871b50a5264b4016f26721b8d1de37c3eff6"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_951",
+  "record_sha256": "93df761c3a6dbc7d3bffd14041e90d5d15b786f365ab2f505b279b7f9dc45cd8",
+  "task_seed": 831837199,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    max_value = float('-inf')\n    for i in range(len(test_list1)):\n        if test_list1[i][0] == test_list2[i][0] and test_list1[i][1] == test_list2[i][1]:\n            max_value = max(max_value, test_list1[i][2], test_list2[i][2])\n    return max_value",
+      "generated_tokens": 91,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    max_num = float('-inf')\n    for tup1, tup2 in zip(test_list1, test_list2):\n        max_num = max(max_num, max(tup1), max(tup2))\n    return max_num",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    max_value = 0\n    for i in range(len(test_list1)):\n        if test_list1[i][0] > test_list2[i][0]:\n            max_value = max(max_value, test_list1[i][0])\n        else:\n            max_value = max(max_value, test_list2[i][0])\n    return max_value",
+      "generated_tokens": 85,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    max_val = -float('inf')\n    for i in range(len(test_list1)):\n        max_val = max(max_val, max(test_list1[i][0], test_list2[i][0]))\n    return max_val",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    max_value = 0\n    max_index = -1\n    for i in range(len(test_list1)):\n        if test_list1[i][0] == test_list2[i][0]:\n            max_value = max(max_value, test_list1[i][1] + test_list2[i][1])\n            max_index = i\n    return max_value, max_index",
+      "generated_tokens": 91,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    max_value = float('-inf')\n    for i in range(len(test_list1)):\n        if test_list1[i][0] == test_list2[i][0] and test_list1[i][1] == test_list2[i][1]:\n            max_value = max(max_value, test_list1[i][2])\n    return max_value",
+      "generated_tokens": 84,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    max_value = float('-inf')\n    for i in range(len(test_list1)):\n        max_value = max(max_value, max(test_list1[i]), max(test_list2[i]))\n    return max_value",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_similar_indices(test_list1, test_list2):\n    result = []\n    for i in range(len(test_list1)):\n        if test_list1[i][0] == test_list2[i][0]:\n            result.append(max(test_list1[i][1], test_list2[i][1]))\n        else:\n            result.append(-1)\n    return result",
+      "generated_tokens": 75,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9526d721bd88ab7b19840ffe5e0879dcb1fa395f6357db8f28d4359bcb10e8b9"
+}

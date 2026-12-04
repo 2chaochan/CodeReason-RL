@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_858",
+  "record_sha256": "8bdad250da0c30a0d65cb164893a609f782d1b881558d91bd34f3d081675efab",
+  "task_seed": 1218634250,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_list(input_list):\n    \"\"\"\n    Counts the number of lists in a given list of lists and squares the count.\n\n    Parameters:\n    input_list (list): A list of lists.\n\n    Returns:\n    int: The square of the number of lists.\n    \"\"\"\n\n    # Initialize the counter\n    count = 0\n\n    # Iterate over the elements in the input list\n    for element in input_list:\n        # Check if the element is a list\n        if isinstance(element, list):\n            # Increment the counter\n            count += 1\n\n    # Square the count\n    return count ** 2",
+      "generated_tokens": 127,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_list(input_list):\n    return len([x for x in input_list if isinstance(x, list)])**2",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_list(input_list):\n    return len(input_list) ** 2",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_list(input_list):\n    count = 0\n    for item in input_list:\n        if isinstance(item, list):\n            count += 1\n    return count * count",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_list(input_list):\n    count = 0\n    for item in input_list:\n        if isinstance(item, list):\n            count += 1\n    return count ** 2",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_list(input_list):\n    count = 0\n    for item in input_list:\n        if isinstance(item, list):\n            count += 1\n    return count**2",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_list(input_list):\n    count = 0\n    for i in input_list:\n        if type(i) == list:\n            count += 1\n    return count**2",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_list(input_list):\n    count = 0\n    for item in input_list:\n        if isinstance(item, list):\n            count += 1\n    return count**2",
+      "generated_tokens": 38,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1c24a0b25141888793f1437e1b187e72363531fb7d1426e103cb1d3aa277fad1"
+}

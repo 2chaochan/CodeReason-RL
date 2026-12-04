@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_802",
+  "record_sha256": "8233d5f0da3a61d73f60f51bfc5e2bd1345482b44ba9a1fe6005263f2bd6b64b",
+  "task_seed": 2071588199,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_Rotation(arr, n):\n    left, right = 0, n - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] > arr[mid + 1]:\n            return mid + 1\n        if arr[mid] < arr[0]:\n            right = mid - 1\n        else:\n            left = mid + 1\n    return 0",
+      "generated_tokens": 92,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_Rotation(arr, n): \n    min_ele = min(arr) \n    min_index = arr.index(min_ele) \n    return min_index \n  \n# Driver program \narr = [15, 18, 2, 3, 6, 12]\nn = len(arr) \nprint(\"Sorted array is\", count_Rotation(arr, n))",
+      "generated_tokens": 79,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_Rotation(arr, n): \n    # Base cases \n    if (n == 1 or n == 0): \n        return 0\n    \n    # Find index of the minimum element \n    min_index = 0\n    for i in range(n): \n        if (arr[min_index] > arr[i]): \n            min_index = i \n  \n    # When no rotation has happened \n    if (min_index == 0): \n        return 0\n  \n    # When rotation has happened \n    return min_index",
+      "generated_tokens": 110,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_Rotation(arr, n): \n  \n    # Initialize minimum element \n    min_element = arr[0] \n  \n    # Traverse array elements from second and \n    # compare every element with current min_element \n    for i in range(1, n): \n        if min_element > arr[i]: \n            min_element = arr[i] \n  \n    # Calculate minimum rotations by getting \n    # the difference between last element and \n    # minimum element \n    return n - arr.index(min_element)",
+      "generated_tokens": 103,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_Rotation(arr, n):\n    start = 0\n    end = n-1\n    min_element = arr[0]\n    min_index = 0\n    while start <= end:\n        mid = start + (end-start)//2\n        if arr[mid] <= min_element:\n            min_element = arr[mid]\n            min_index = mid\n            end = mid-1\n        else:\n            start = mid+1\n    return min_index",
+      "generated_tokens": 97,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_Rotation(arr, n):\n    count = 0\n    for i in range(n):\n        if arr[i] > arr[(i + 1) % n]:\n            count += 1\n    return count",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_Rotation(arr, n): \n    # Initialize minimum element \n    min_ele = arr[0] \n  \n    # Initialize result \n    res = 0\n  \n    # Traverse all array elements \n    # and find minimum element \n    for i in range(0, n): \n        if (min_ele > arr[i]): \n            min_ele = arr[i] \n            res = i \n  \n    return res",
+      "generated_tokens": 87,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_Rotation(arr, n):\n    low = 0\n    high = n-1\n    while (low <= high):\n        mid = (low+high)//2\n        next = (mid+1)%n\n        prev = (mid-1+n)%n\n        if arr[mid] <= arr[next] and arr[mid] <= arr[prev]:\n            return mid\n        elif arr[low] <= arr[mid]:\n            low = mid+1\n        else:\n            high = mid-1\n    return 0",
+      "generated_tokens": 113,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "f328a2f3acca91156d24bced9753420359be6ca56ce27330114ac91abca1a659"
+}

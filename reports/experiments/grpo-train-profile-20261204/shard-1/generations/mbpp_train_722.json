@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_722",
+  "record_sha256": "313b77afb10f811cd0474873c3ee8414bebb3fcaac4b07b57bc349fa7209067f",
+  "task_seed": 1244405703,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def filter_data(students, h, w):\n    filtered = {}\n    for student, data in students.items():\n        if data['height'] >= h and data['width'] >= w:\n            filtered[student] = data\n    return filtered",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def filter_data(students, h, w):\n    filtered_students = {}\n    for name, data in students.items():\n        if data['height'] >= h and data['width'] >= w:\n            filtered_students[name] = data\n    return filtered_students",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def filter_data(students, h, w):\n    return {k: v for k, v in students.items() if v['height'] >= h and v['width'] >= w}",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def filter_data(students, h, w):\n    return {k: v for k, v in students.items() if v['height'] >= h and v['weight'] >= w}",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def filter_data(students, h, w):\n    filtered = {}\n    for key, value in students.items():\n        if h <= value['height'] <= w and h <= value['weight'] <= w:\n            filtered[key] = value\n    return filtered",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def filter_data(students, h, w):\n    return {key: value for key, value in students.items() if h <= value['height'] <= w and h <= value['width'] <= w}",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def filter_data(students, h, w):\n    return {k: v for k, v in students.items() if v['height'] >= h and v['width'] >= w}",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def filter_data(students, h, w):\n    filtered_students = {}\n    for key, value in students.items():\n        if h <= value['height'] <= w and h <= value['weight'] <= w:\n            filtered_students[key] = value\n    return filtered_students",
+      "generated_tokens": 57,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4ef147ba357e707b4af62c0616b1551d40d85359cb5bc73ce1032fe321a72128"
+}

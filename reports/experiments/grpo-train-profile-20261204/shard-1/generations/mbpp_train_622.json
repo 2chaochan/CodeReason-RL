@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_622",
+  "record_sha256": "2008d85ac40de32e743b1901d49176e9c1fbf528e3bec3c7143359dc47fde9bc",
+  "task_seed": 861274940,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def get_median(arr1, arr2, n):\n    arr = arr1 + arr2\n    arr.sort()\n    median = arr[n // 2]\n    return median",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def get_median(arr1, arr2, n):\n    merged_arr = arr1 + arr2\n    merged_arr.sort()\n    if n % 2 == 0:\n        mid1 = merged_arr[n//2 - 1]\n        mid2 = merged_arr[n//2]\n        median = (mid1 + mid2) / 2\n    else:\n        median = merged_arr[n//2]\n    return median",
+      "generated_tokens": 89,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def get_median(arr1, arr2, n):\n    arr3 = arr1 + arr2\n    arr3.sort()\n    return arr3[n-1] if n % 2 else (arr3[n-1] + arr3[n-2])/2",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def get_median(arr1, arr2, n): \n    arr3 = arr1 + arr2 \n    arr3.sort() \n    mid = int(n/2) \n    return arr3[mid]",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def get_median(arr1, arr2, n):\n    m1, m2 = -1, -1\n    i = j = 0\n    count = 0\n    while count <= n:\n        count += 1\n        if i == n:\n            m1 = m2\n            m2 = arr2[0]\n            break\n        if j == n:\n            m1 = m2\n            m2 = arr1[0]\n            break\n        if arr1[i] <= arr2[j]:\n            m1 = m2\n            m2 = arr1[i]\n            i += 1\n        else:\n            m1 = m2\n            m2 = arr2[j]\n            j += 1\n    return (m1 + m2) / 2.0",
+      "generated_tokens": 171,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def get_median(arr1, arr2, n):\n    arr = arr1 + arr2\n    arr.sort()\n    return arr[n//2]",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def get_median(arr1, arr2, n):\n    arr = sorted(arr1 + arr2)\n    return arr[n // 2]",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def get_median(arr1, arr2, n):\n    arr1.extend(arr2)\n    arr1.sort()\n    if n % 2 == 0:\n        median = (arr1[n//2] + arr1[n//2-1]) / 2\n    else:\n        median = arr1[n//2]\n    return median",
+      "generated_tokens": 72,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a444d90d45ca250f95c55258d9610d735ebd82229e7319adfe45ce238920766f"
+}

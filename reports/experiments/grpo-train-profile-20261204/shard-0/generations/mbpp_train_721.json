@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_721",
+  "record_sha256": "ded4bc611f9d2c595105b275f908743cf2d6a4d58363a05e1d699a5c8ce2a5cc",
+  "task_seed": 1520573563,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def maxAverageOfPath(cost, N):\n    \"\"\"\n    Function to find a path with the maximum average over all existing paths\n    for the given square matrix of size N*N\n    \"\"\"\n    # Create a matrix to store the minimum cost to reach each cell\n    dp = [[float('inf') for i in range(N)] for j in range(N)]\n    \n    # Initialize the first cell with the cost of the first cell\n    dp[0][0] = cost[0][0]\n    \n    # Iterate over all cells in the matrix\n    for i in range(N):\n        for j in range(N):\n            # Calculate the cost to reach each cell by taking the minimum of\n            # the cost to reach the cell from the left or the cell above it\n            if i > 0:\n                dp[i][j] = min(dp[i][j], dp[i-1][j] + cost[i][j])\n            if j > 0:\n                dp[i][j] = min(dp[i][j], dp[i][j-1] + cost[i][j])\n    \n    # Calculate the maximum average over all existing paths\n    max_avg = float('-inf')\n    for i in range(N):\n        for j in range(N):\n            # Calculate the average cost for the path ending at cell (i, j)\n            avg = dp[i][j] / (i + j + 1)\n            # Update the maximum average if the current average is greater\n            max_avg = max(max_avg, avg)\n    \n    return max_avg",
+      "generated_tokens": 323,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def maxAverageOfPath(cost, N):\n    \"\"\"\n    Finds a path with the maximum average over all existing paths for the given square matrix of size n*n.\n    \"\"\"\n    dp = [[0 for _ in range(N)] for _ in range(N)]\n    dp[0][0] = cost[0][0]\n\n    for i in range(1, N):\n        dp[i][0] = dp[i-1][0] + cost[i][0]\n        dp[0][i] = dp[0][i-1] + cost[0][i]\n\n    for i in range(1, N):\n        for j in range(1, N):\n            dp[i][j] = max(dp[i-1][j], dp[i][j-1]) + cost[i][j]\n    \n    max_average = dp[-1][-1] / (N*N)\n    return max_average",
+      "generated_tokens": 188,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def maxAverageOfPath(cost, N):\n    dp = [[float(\"-inf\")] * N for _ in range(N)]\n    dp[0][0] = cost[0][0]\n\n    for i in range(N):\n        for j in range(N):\n            if i > 0:\n                dp[i][j] = max(dp[i][j], dp[i-1][j] + cost[i][j])\n            if j > 0:\n                dp[i][j] = max(dp[i][j], dp[i][j-1] + cost[i][j])\n    \n    maxAvg = -float(\"inf\")\n    for i in range(N):\n        for j in range(N):\n            avg = dp[i][j] / (i + j + 1)\n            maxAvg = max(maxAvg, avg)\n    \n    return maxAvg",
+      "generated_tokens": 176,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "from collections import deque\n\ndef maxAverageOfPath(cost, N):\n    \"\"\"\n    Finds the maximum average over all existing paths for the given square matrix of size n*n.\n    \n    Parameters:\n    cost (list of list of int): The square matrix of size n*n.\n    N (int): The size of the matrix.\n    \n    Returns:\n    float: The maximum average over all existing paths.\n    \"\"\"\n    # Initialize the queue with the starting point\n    queue = deque([(0, 0, cost[0][0])])\n    \n    # Initialize the maximum average\n    max_average = float('-inf')\n    \n    # BFS\n    while queue:\n        x, y, curr_sum = queue.popleft()\n        \n        # Check if the current point is the end point\n        if x == N - 1 and y == N - 1:\n            # Calculate the average\n            average = curr_sum / (N * N - 1)\n            # Update the maximum average\n            max_average = max(max_average, average)\n            continue\n        \n        # Explore all four possible moves\n        for dx, dy in [(1, 0), (0, 1), (-1, 0), (0, -1)]:\n            nx, ny = x + dx, y + dy\n            \n            # Check if the new point is within the matrix\n            if 0 <= nx < N and 0 <= ny < N:\n                # Add the new point to the queue\n                queue.append((nx, ny, curr_sum + cost[nx][ny]))\n    \n    return max_average",
+      "generated_tokens": 330,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def maxAverageOfPath(cost, N):\n    dp = [[0] * N for _ in range(N)]\n    dp[0][0] = cost[0][0]\n    for i in range(1, N):\n        dp[i][0] = dp[i-1][0] + cost[i][0]\n        dp[0][i] = dp[0][i-1] + cost[0][i]\n    for i in range(1, N):\n        for j in range(1, N):\n            dp[i][j] = max(dp[i-1][j], dp[i][j-1]) + cost[i][j]\n    return dp[N-1][N-1] / N**2",
+      "generated_tokens": 154,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def maxAverageOfPath(cost, N):\n    dp = [[0 for _ in range(N)] for _ in range(N)]\n    dp[0][0] = cost[0][0]\n    for i in range(1, N):\n        dp[i][0] = dp[i-1][0] + cost[i][0]\n    for i in range(1, N):\n        dp[0][i] = dp[0][i-1] + cost[0][i]\n    for i in range(1, N):\n        for j in range(1, N):\n            dp[i][j] = max(dp[i-1][j], dp[i][j-1]) + cost[i][j]\n    return dp[N-1][N-1] / (2*N - 1)",
+      "generated_tokens": 171,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def maxAverageOfPath(cost, N):\n    # base case\n    if N == 1: \n        return cost[0][0] \n  \n    # Initialize answer \n    ans = 0\n  \n    # Traverse through all cells and  \n    # consider every cell as \n    # starting point \n    for i in range(N): \n        for j in range(N): \n  \n            # Calculate sum of elements on path \n            # starting with (i, j) and store it in \n            # variable 'sum' \n            sum = 0\n            sum += cost[i][j] \n  \n            # Calculate sum of elements on path from \n            # (i, j) and go down to right most corner \n            k = j \n            while k < N: \n                sum += cost[i][k] \n                k += 1\n  \n            # Calculate sum of elements on path \n            # from (i, j) and go right to down most \n            # corner \n            k = i \n            while k < N: \n                sum += cost[k][j] \n                k += 1\n  \n            # Subtract value of elements that  \n            # are common between above two paths \n            sum -= cost[i][j] \n  \n            # Update answer if required \n            ans = max(ans, sum / (2 * N - 1)) \n  \n    return ans",
+      "generated_tokens": 284,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def maxAverageOfPath(cost, N):\n    # Initialize dp matrix\n    dp = [[0 for i in range(N)] for j in range(N)]\n\n    # Base case\n    dp[0][0] = cost[0][0]\n\n    # Calculate the maximum average of path\n    for i in range(1, N):\n        dp[i][0] = dp[i-1][0] + cost[i][0]\n    for j in range(1, N):\n        dp[0][j] = dp[0][j-1] + cost[0][j]\n    for i in range(1, N):\n        for j in range(1, N):\n            dp[i][j] = max(dp[i-1][j], dp[i][j-1]) + cost[i][j]\n\n    # Calculate average\n    maxSum = max(dp[N-1])\n    maxAverage = maxSum / (N-1)\n    return maxAverage",
+      "generated_tokens": 203,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8b353994bfd420e125d6f5a59600876bcf4d7e2673187b6b9f9d6fa557d732df"
+}

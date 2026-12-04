@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_617",
+  "record_sha256": "3751452a1b0422bd69ac15b531497b941993ce144224083376e65972566dce94",
+  "task_seed": 947773520,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def min_Jumps(a, b, d):\n    count = 0\n    while d != 0:\n        if d % a == 0:\n            count += d // a\n            d = 0\n        elif d % b == 0:\n            count += d // b\n            d = 0\n        else:\n            count += 1\n            d -= min(a, b)\n    return count",
+      "generated_tokens": 88,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import math\n\ndef min_Jumps(a, b, d):\n    x = math.gcd(a, b)\n    y = math.gcd(x, d)\n    return d // y",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def min_Jumps(a, b, d):\n    import math\n    if a == 0 and b == 0:\n        return 0\n    if d == 0:\n        return 0\n    dist = math.sqrt(d*d + b*b)\n    jumps = math.ceil(dist / a)\n    return jumps",
+      "generated_tokens": 67,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def min_Jumps(a, b, d):\n    count = 0\n    while d != 0:\n        if d % a == 0:\n            d = d // a\n        else:\n            d = d - a\n        count += 1\n    if d == 0:\n        return count\n    else:\n        return -1",
+      "generated_tokens": 74,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def min_Jumps(a, b, d):\n    jumps = 0\n    while a != d:\n        jumps += 1\n        a += b\n    return jumps",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def min_Jumps(a, b, d):\n    if a == 0 and b == 0 and d == 0:\n        return 0\n    if a == 0 or b == 0:\n        return -1\n    steps = 0\n    while a != 0 and b != 0 and d != 0:\n        if a >= b:\n            if a >= d:\n                a -= d\n                steps += 1\n            else:\n                b -= a\n                a = 0\n                steps += 1\n        else:\n            if b >= d:\n                b -= d\n                steps += 1\n            else:\n                a -= b\n                b = 0\n                steps += 1\n    return steps",
+      "generated_tokens": 159,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def min_Jumps(a, b, d):\n    if a == 0 or b == 0:\n        return 0\n    x = 1\n    count = 0\n    while (a*x + b*y) < d:\n        count += 1\n        x += 1\n    return count",
+      "generated_tokens": 67,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def min_Jumps(a, b, d):\n    if a == 0:\n        return 0\n    if d % a != 0:\n        return -1\n    if b == 0:\n        return d // a\n    if b == a:\n        return d // a\n    if b > a:\n        return -1\n    count = 0\n    while d > 0:\n        if d % a == 0:\n            d //= a\n        else:\n            d -= b\n        count += 1\n    return count",
+      "generated_tokens": 117,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "467ef48187ffdd4845bc1d270deed158116144c5ae7366eb8e2e5b3afc9f2ca1"
+}

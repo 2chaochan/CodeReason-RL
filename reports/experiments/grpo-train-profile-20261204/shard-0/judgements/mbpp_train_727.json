@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_727",
+  "generation_sha256": "8385cc3e3fb20802c06e3e24e35e9c1ad5420ac3857e2c83f1bbfd5d8a847bee",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 7375.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 7547.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 7687.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 7344.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 6531.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 6406.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 6515.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_727",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'123abcjweiw'",
+          "expected_preview": "'123abcjweiw'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Hello1234Howare33u'",
+          "expected_preview": "'Hello1234Howare33u'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Cool543TriksMake987Trips'",
+          "expected_preview": "'Cool543TriksMake987Trips'"
+        }
+      ],
+      "tests_sha256": "54662908174dbf0a0ed9bbbbbf8c12df20eeba43b0c3e84bb6cf56dc77bfe228",
+      "duration_ms": 6516.0
+    }
+  ],
+  "results_sha256": "d9a73c2ae52bfd59931be143c19d9cbcf906b3011f27562ab4acb6e64988c74d"
+}

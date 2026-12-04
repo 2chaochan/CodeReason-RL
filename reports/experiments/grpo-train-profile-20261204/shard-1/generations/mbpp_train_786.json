@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_786",
+  "record_sha256": "3c3bd5d51c76d3bf201b3c8a798a3a425816169f0824e037678a3130e18d129f",
+  "task_seed": 1957003282,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def right_insertion(a, x):\n    left = 0\n    right = len(a)\n    while left < right:\n        mid = (left + right) // 2\n        if a[mid] <= x:\n            left = mid + 1\n        else:\n            right = mid\n    return left",
+      "generated_tokens": 66,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def right_insertion(a, x):\n    low = 0\n    high = len(a)\n    while low < high:\n        mid = (low + high) // 2\n        if x <= a[mid]:\n            high = mid\n        else:\n            low = mid + 1\n    return low",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def right_insertion(a, x):\n    left, right = 0, len(a)\n    while left < right:\n        mid = (left + right) // 2\n        if a[mid] <= x:\n            left = mid + 1\n        else:\n            right = mid\n    return left",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def right_insertion(a, x):\n    left, right = 0, len(a)\n    while left < right:\n        mid = (left + right) // 2\n        if a[mid] <= x:\n            left = mid + 1\n        else:\n            right = mid\n    return left",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def right_insertion(a, x):\n    lo = 0\n    hi = len(a)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if x <= a[mid]:\n            hi = mid\n        else:\n            lo = mid + 1\n    return lo",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def right_insertion(a, x):\n    low, high = 0, len(a)\n    while low < high:\n        mid = (low + high) // 2\n        if x <= a[mid]:\n            high = mid\n        else:\n            low = mid + 1\n    return low",
+      "generated_tokens": 64,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def right_insertion(a, x):\n    left = 0\n    right = len(a)\n    while left < right:\n        mid = left + (right - left) // 2\n        if a[mid] <= x:\n            left = mid + 1\n        else:\n            right = mid\n    return left",
+      "generated_tokens": 68,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def right_insertion(a, x):\n    left = 0\n    right = len(a) - 1\n    while left <= right:\n        mid = left + (right - left) // 2\n        if a[mid] < x:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return left",
+      "generated_tokens": 75,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "fdd99e3062bd5c77dcbfb4553b739ae7ee2be0b37885a3faf4e707edc6bdc1bf"
+}

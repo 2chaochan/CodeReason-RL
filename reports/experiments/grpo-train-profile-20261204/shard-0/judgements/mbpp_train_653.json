@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_653",
+  "generation_sha256": "93cfa34582e9cfa7fa1e26182f28d305bae5011ed06f7655a32bb14bc9e3beee",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 4766.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 5156.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 4891.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 4781.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 4906.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 5000.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 5047.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_653",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}",
+          "expected_preview": "{'yellow': [1, 3], 'blue': [2, 4], 'red': [1]}"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}",
+          "expected_preview": "{'yellow': [10, 30], 'blue': [20, 40], 'red': [10]}"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}",
+          "expected_preview": "{'yellow': [15, 35], 'blue': [25, 45], 'red': [15]}"
+        }
+      ],
+      "tests_sha256": "5dbd968de12b9d204e11331fa34d3c0c56e1dd48e1f83950a4303b62b033864a",
+      "duration_ms": 4860.0
+    }
+  ],
+  "results_sha256": "df378e4e542fcdc926c8a2cf98c1c413022e8be0132991fa42f38c3a88a1519c"
+}

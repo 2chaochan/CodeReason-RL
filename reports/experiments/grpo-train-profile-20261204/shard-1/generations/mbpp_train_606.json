@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_606",
+  "record_sha256": "2d3920f1869718cb9e334dac6d66f32e9dad73ce1e9dcd1f2249ade591350a36",
+  "task_seed": 1474079182,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import math\ndef radian_degree(degree):\n    return degree * (math.pi / 180)",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def radian_degree(degree):\n    import math\n    return degree * math.pi / 180",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\ndef radian_degree(degree):\n    return degree * math.pi / 180",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import math\n\ndef radian_degree(degree):\n    return math.radians(degree)",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef radian_degree(degree):\n    return math.radians(degree)",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import math\n\ndef radian_degree(degree):\n    radian = degree * math.pi / 180\n    return radian",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import math\ndef radian_degree(degree):\n    return math.radians(degree)",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef radian_degree(degree):\n    return degree * math.pi / 180",
+      "generated_tokens": 22,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "bf3a6829fa79e2bb61406123b063bab9d5f08d6dcc5762c9cfcfaa950d6ac7f2"
+}

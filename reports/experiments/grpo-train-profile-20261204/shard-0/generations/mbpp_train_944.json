@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_944",
+  "record_sha256": "e3fb96aec41d2528506417f0c0ff37308c96f9aac253ed40ef6ebfbdc7ff33da",
+  "task_seed": 2016907448,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def num_position(text):\n    nums = []\n    positions = []\n    for i, char in enumerate(text):\n        if char.isdigit():\n            nums.append(int(char))\n            positions.append(i)\n    return nums, positions",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def num_position(text):\n    nums = []\n    for i in range(len(text)):\n        if text[i].isdigit():\n            nums.append((int(text[i]), i))\n    return nums",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def num_position(text):\n    numbers = []\n    for i, char in enumerate(text):\n        if char.isdigit():\n            numbers.append((int(char), i))\n    return numbers",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def num_position(text):\n    numbers = []\n    for i, c in enumerate(text):\n        if c.isdigit():\n            numbers.append((int(c), i))\n    return numbers",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def num_position(text):\n    position = 0\n    for char in text:\n        if char.isdigit():\n            print(f\"Number {char} is at position {position}\")\n        position += 1",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def num_position(text):\n    num_position_list = []\n    for i, c in enumerate(text):\n        if c.isdigit():\n            num_position_list.append((int(c), i))\n    return num_position_list",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def num_position(text):\n    result = \"\"\n    for i, char in enumerate(text):\n        if char.isdigit():\n            result += f\"Position: {i}, Number: {char}\\n\"\n    return result",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def num_position(text):\n    num_list = []\n    pos_list = []\n    for i, char in enumerate(text):\n        if char.isdigit():\n            num_list.append(int(char))\n            pos_list.append(i)\n    return num_list, pos_list",
+      "generated_tokens": 50,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "3e7f89e847faed6433e2f5dfa2f76b8c915889f415b89276c8638984ea51810e"
+}

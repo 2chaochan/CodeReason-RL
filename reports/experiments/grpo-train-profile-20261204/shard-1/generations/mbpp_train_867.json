@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_867",
+  "record_sha256": "51c40a05e9f3ab48ee45831504d75e1fe495ae588c3cf3fe3e7bb908819883d3",
+  "task_seed": 1572271072,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def min_Num(arr, n):\n    sum = 0\n    for i in range(n):\n        sum += arr[i]\n    if sum % 2 == 0:\n        return 0\n    else:\n        return 1",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def min_Num(arr, n): \n    total_sum = sum(arr) \n  \n    if total_sum % 2 == 0: \n        return 0\n    else: \n        return 1",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def min_Num(arr, n):\n    s = sum(arr)\n    if s % 2 == 0:\n        return 0\n    else:\n        return 1",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def min_Num(arr, n):\n    s = sum(arr)\n    if s % 2 == 0:\n        return 0\n    else:\n        return min(arr)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def min_Num(arr, n):\n    s = sum(arr)\n    return 1 if (s % 2 == 1) else 0",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def min_Num(arr, n):\n    sum_val = 0\n    for num in arr:\n        sum_val += num\n    \n    if sum_val % 2 == 0:\n        return 0\n    else:\n        return 1",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def min_Num(arr, n): \n    sum = 0\n    for i in range(n): \n        sum += arr[i] \n      \n    # If sum is odd, then 1 is required \n    if (sum % 2 != 0): \n        return 1\n  \n    return 0",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def min_Num(arr, n):\n    total = sum(arr)\n    return min(0, 2 - total % 2)",
+      "generated_tokens": 28,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8e5ebc8af68f3be4086de1af0fe1ce2510e7f4b8de2ad42f0885a7968704a05c"
+}

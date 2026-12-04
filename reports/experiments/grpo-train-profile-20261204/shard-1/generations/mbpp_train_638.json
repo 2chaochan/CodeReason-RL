@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_638",
+  "record_sha256": "29ce5c7e2c9e9c54bfa7548aabd00e2db91e87522c0d1f47bd39871776d2b9b2",
+  "task_seed": 1723545950,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def wind_chill(v, t):\n    if v <= 3:\n        return t\n    else:\n        return 35.74 + 0.6215*t - 35.75*(v**0.16) + 0.4275*t*(v**0.16)",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def wind_chill(v, t):\n    \"\"\"\n    Calculate the wind chill index.\n    \n    Parameters\n    ----------\n    v: float\n        Wind speed in mph\n    t: float\n        Temperature in Fahrenheit\n    \n    Returns\n    -------\n    float\n        Wind chill index\n    \"\"\"\n    return 35.74 + 0.6215 * t - 35.75 * (v ** 0.16) + 0.4275 * t * (v ** 0.16)",
+      "generated_tokens": 115,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\n\ndef wind_chill(v, t):\n    \"\"\" Calculate the wind chill index given the wind speed in meters per second and the temperature in degrees Celsius. \"\"\"\n    return 33 - (10 * math.sqrt(v) + (0.5 * v + 10) * (33 - t)) / 2.0\n\nif __name__ == \"__main__\":\n    # Test the function\n    print(wind_chill(2.0, 10.0)) # should print 8.6",
+      "generated_tokens": 112,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def wind_chill(v, t):\n    return 35.74 + 0.6215*t - 35.75*pow(v, 0.16) + 0.4275*t*pow(v, 0.16)",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef wind_chill(v, t):\n    return 35.74 + 0.6215 * t - 35.75 * math.pow(v, 0.16) + 0.4275 * t * math.pow(v, 0.16)",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def wind_chill(v, t):\n    a = 35.74 + 0.6215 * t - 35.75 * v**0.16 + 0.4275 * t * v**0.16\n    return a",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def wind_chill(v, t):\n    return 35.74 + 0.6215 * t - 35.75 * (v**0.16) + 0.4275 * t * (v**0.16)",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def wind_chill(v, t):\n    return 35.74 + 0.6215 * t - 35.75 * v**0.16 + 0.4275 * t * v**0.16",
+      "generated_tokens": 58,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a22e909894da15204566d9b430a875fa9866ae6035c6f6e687ee7f97d8ce2d96"
+}

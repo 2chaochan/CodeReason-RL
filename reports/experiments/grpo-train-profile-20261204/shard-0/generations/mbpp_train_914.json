@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_914",
+  "record_sha256": "a8a8ed36f3ce6db69b00f97546de3e863f942fe78b8d017aebc5f23b63c77256",
+  "task_seed": 607998491,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def is_Two_Alter(s):\n    if len(s) <= 1:\n        return False\n\n    c1, c2 = s[0], s[1]\n    for i in range(2, len(s)):\n        if s[i] != c1 and s[i] != c2:\n            return False\n        if s[i] == c1:\n            c1, c2 = c2, s[i]\n    return True",
+      "generated_tokens": 92,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_Two_Alter(s):\n    if len(s) < 2:\n        return False\n    if len(set(s)) != 2:\n        return False\n    ch1 = s[0]\n    ch2 = s[1]\n    for i in range(2, len(s)):\n        if s[i] != ch1 and s[i] != ch2:\n            return False\n        ch1, ch2 = ch2, ch1\n    return True",
+      "generated_tokens": 98,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def is_Two_Alter(s):\n    if len(s) < 2: return False\n    first, second = s[0], s[1]\n    if first == second: return False\n    for char in s[2:]:\n        if char != first and char != second: return False\n        if char == first: first = second\n        else: second = first\n    return True",
+      "generated_tokens": 83,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def is_Two_Alter(s):\n    first_char = s[0]\n    second_char = s[1]\n    for i in range(2, len(s)):\n        if s[i] != first_char and s[i] != second_char:\n            return False\n        first_char, second_char = second_char, first_char\n    return True",
+      "generated_tokens": 71,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def is_Two_Alter(s):\n    if len(s) < 2:\n        return False\n    for i in range(1, len(s)):\n        if s[i] == s[i-1]:\n            return False\n    return True",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def is_Two_Alter(s):\n    if len(s) < 2:\n        return False\n    prev_char = s[0]\n    for char in s[1:]:\n        if prev_char != char:\n            prev_char = char\n        else:\n            return False\n    return True",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def is_Two_Alter(s):\n    if len(s) < 2:\n        return False\n    first_char = s[0]\n    second_char = s[1]\n    for i in range(2, len(s)):\n        if s[i] != first_char and s[i] != second_char:\n            return False\n        if s[i] == first_char:\n            first_char = s[i]\n        else:\n            second_char = s[i]\n    return True",
+      "generated_tokens": 97,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def is_Two_Alter(s):\n    if len(s) < 2:\n        return False\n    if s[0] == s[1]:\n        return False\n    for i in range(2, len(s)):\n        if s[i] == s[i-1] or s[i] == s[i-2]:\n            return False\n    return True",
+      "generated_tokens": 75,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1b90f6f16857b0a50c399643f5e3f95f43f4c3cd7584ad2fdc006379159a88b1"
+}

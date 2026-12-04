@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_843",
+  "record_sha256": "1a0bab43d4bc11cc1c9c7eb59044a912f906d850a2154498e67ada0afe7dba6a",
+  "task_seed": 607354343,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import heapq\n\ndef nth_super_ugly_number(n, primes):\n    min_heap = [1]\n    seen = set()\n    seen.add(1)\n    for _ in range(n-1):\n        current_num = heapq.heappop(min_heap)\n        for prime in primes:\n            next_num = current_num * prime\n            if next_num not in seen:\n                seen.add(next_num)\n                heapq.heappush(min_heap, next_num)\n    return heapq.heappop(min_heap)",
+      "generated_tokens": 102,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import heapq\n\ndef nth_super_ugly_number(n, primes):\n    heap = [1]\n    count = 1\n    while count < n:\n        curr = heapq.heappop(heap)\n        for prime in primes:\n            if prime * curr not in heap:\n                heapq.heappush(heap, prime * curr)\n        heap = sorted(list(set(heap)))\n        count += 1\n    return heap[0]",
+      "generated_tokens": 88,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import heapq\n\ndef nth_super_ugly_number(n, primes):\n    heap = [1]\n    seen = set([1])\n    for _ in range(n-1):\n        curr = heapq.heappop(heap)\n        for prime in primes:\n            next_num = curr * prime\n            if next_num not in seen:\n                heapq.heappush(heap, next_num)\n                seen.add(next_num)\n    return heapq.heappop(heap)",
+      "generated_tokens": 92,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def nth_super_ugly_number(n, primes):\n    import heapq\n    # initialize the heap and the result list\n    heap = [1]\n    result = [1]\n    # iterate over the range of numbers from 1 to n\n    for i in range(1, n):\n        # pop the smallest number from the heap\n        smallest = heapq.heappop(heap)\n        # calculate the next ugly number for each prime in the given list\n        for prime in primes:\n            # calculate the next ugly number\n            next_ugly_number = prime * smallest\n            # if the next ugly number is not already in the result list, append it to the result list and push it to the heap\n            if next_ugly_number not in result:\n                result.append(next_ugly_number)\n                heapq.heappush(heap, next_ugly_number)\n    # return the nth ugly number\n    return result[n-1]",
+      "generated_tokens": 197,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import heapq\n\ndef nth_super_ugly_number(n, primes):\n    heap = []\n    heapq.heappush(heap, 1)\n    seen = {1}\n    for _ in range(n):\n        current = heapq.heappop(heap)\n        for p in primes:\n            product = current * p\n            if product not in seen:\n                heapq.heappush(heap, product)\n                seen.add(product)\n    return current",
+      "generated_tokens": 88,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "from heapq import heappush, heappop\n\ndef nth_super_ugly_number(n, primes):\n    heap = [1]\n    count = 0\n    while count < n:\n        min_element = heappop(heap)\n        count += 1\n        for prime in primes:\n            if prime * min_element not in heap:\n                heappush(heap, prime * min_element)\n    return min_element",
+      "generated_tokens": 87,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import heapq\n\ndef nth_super_ugly_number(n, primes):\n    heap = [1]\n    seen = {1: 0}\n    for i in range(n-1):\n        curr = heapq.heappop(heap)\n        for prime in primes:\n            new_val = curr * prime\n            if new_val not in seen or seen[new_val] > seen[curr]:\n                heapq.heappush(heap, new_val)\n                seen[new_val] = seen[curr] + 1\n    return heapq.heappop(heap)",
+      "generated_tokens": 109,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import heapq\n\ndef nth_super_ugly_number(n, primes):\n    ugly_nums = [1]\n    heap = primes\n    heapq.heapify(heap)\n    while len(ugly_nums) < n:\n        next_ugly = heapq.heappop(heap)\n        if next_ugly > ugly_nums[-1]:\n            ugly_nums.append(next_ugly)\n            for prime in primes:\n                heapq.heappush(heap, next_ugly * prime)\n    return ugly_nums[-1]",
+      "generated_tokens": 104,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "ad2045754909641bd685957e73535b787ed18bb3cb42a3dbec4afbd8c0160dd3"
+}

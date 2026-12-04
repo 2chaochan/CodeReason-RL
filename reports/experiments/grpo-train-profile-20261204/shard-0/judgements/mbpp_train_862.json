@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_862",
+  "generation_sha256": "7143606520ce53b01f99b5fd41fd85967024cf77eabf7b0c419444c98c65f337",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['python']",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['python']",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['python', 'is', 'a', 'programming', 'language']",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4671.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4828.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['python']",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['python']",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['python', 'is', 'a', 'programming', 'language']",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4593.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4734.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4610.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4625.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4641.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_862",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1)]",
+          "expected_preview": "[('python', 1)]"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]",
+          "expected_preview": "[('python', 1), ('is', 1), ('a', 1), ('programming', 1), ('language', 1)]"
+        }
+      ],
+      "tests_sha256": "29f205333abdcb6b3403e94e2e92f533055369a55aac3c387e307649e4bf0cf1",
+      "duration_ms": 4578.0
+    }
+  ],
+  "results_sha256": "36095d72f99a503c466485692c27a4ceb7000c9ca1fd50ee08733e24d10e26bb"
+}

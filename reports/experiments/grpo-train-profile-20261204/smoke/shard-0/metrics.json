@@ -1,0 +1,68 @@
+{
+  "complete": true,
+  "expected_tasks": 1,
+  "generated_tasks": 1,
+  "judged_tasks": 1,
+  "sampled_candidates": 8,
+  "fully_passed_candidates": 0,
+  "difficulty_counts_all": {
+    "Extreme Hard": 1,
+    "Hard": 0,
+    "Medium": 0,
+    "Easy": 0,
+    "Mastered": 0
+  },
+  "eligible_tasks": 1,
+  "difficulty_counts_eligible": {
+    "Extreme Hard": 1,
+    "Hard": 0,
+    "Medium": 0,
+    "Easy": 0,
+    "Mastered": 0
+  },
+  "quarantined_tasks": [],
+  "priority_grpo_tasks": [],
+  "extreme_hard_with_dense_signal": [
+    "mbpp_train_603"
+  ],
+  "tasks": [
+    {
+      "task_id": "mbpp_train_603",
+      "samples": 8,
+      "fully_passed": 0,
+      "difficulty": "Extreme Hard",
+      "full_pass_fraction": 0.0,
+      "dense_rewards": [
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "dense_group": {
+        "count": 8,
+        "mean": 0.08750000000000001,
+        "variance": 0.00109375,
+        "zero_variance": false
+      },
+      "binary_has_relative_signal": false,
+      "priority_grpo": false,
+      "in_v2": false,
+      "total_tests": 3,
+      "unique_candidates": 8,
+      "truncated_candidates": 1,
+      "quarantined": false,
+      "quarantine_reason": null
+    }
+  ],
+  "scope": "Model-relative eight-draw training diagnostic. Zero/eight is budget-limited; no evaluation-set use or automatic training mutation.",
+  "protocol": "sft-training-pool-eight-samples-v1",
+  "debug_subset": true,
+  "candidate_statuses": {
+    "syntax_error": 1,
+    "wrong_answer": 7
+  }
+}

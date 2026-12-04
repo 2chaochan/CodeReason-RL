@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_770",
+  "record_sha256": "74d38d19b22bf97f503b7a4704ed75e48a0d7376f0099724b6d5a89dea9d673e",
+  "task_seed": 140574547,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def odd_Num_Sum(n):\n    total = 0\n    for i in range(1, n*2, 2):\n        total += i**4\n    return total",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, 2*n, 2):\n        sum += i**4\n    return sum",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, 2*n+1, 2):\n        sum += i**4\n    return sum",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, n*2, 2):\n        sum += i**4\n    return sum",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def odd_Num_Sum(n):\n    return sum((x**4 for x in range(1, 2*n, 2)))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, n+1):\n        sum += (2*i-1)**4\n    return sum",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def odd_Num_Sum(n):\n    total = 0\n    for i in range(1, 2*n, 2):\n        total += i**4\n    return total",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, n+1):\n        sum += (2*i-1)**4\n    return sum",
+      "generated_tokens": 40,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "2c293b75ba12efa33040fdf31885cc58f097bc965a049bdd61e215820e4e24eb"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_769",
+  "record_sha256": "d7f02f8916cc04e9944b5948b20982e1acc78436cfb77afad760aa99e7bda74e",
+  "task_seed": 1278316478,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def Diff(li1, li2):\n    li3 = [i for i in li1 + li2 if i not in li1 or i not in li2]\n    return li3",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def Diff(li1, li2):\n    return list(set(li1) - set(li2))",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def Diff(li1, li2):\n    return [x for x in li1 if x not in li2]",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def Diff(li1, li2):\n    li_dif = [i for i in li1 + li2 if i not in li1 or i not in li2]\n    return li_dif",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def Diff(li1, li2):\n    return [i for i in li1 + li2 if i not in li1 or i not in li2]",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def Diff(li1, li2):\n    li_dif = [i for i in li1 + li2 if i not in li1 or i not in li2]\n    return li_dif",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def Diff(li1, li2):\n    return [i for i in li1 + li2 if i not in li1 or i not in li2]",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def Diff(li1, li2):\n    return set(li1) - set(li2)",
+      "generated_tokens": 20,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a9c71b8a47989144647935ce7727dd945ba6c1380ed88bc4aabf270c59207ff1"
+}

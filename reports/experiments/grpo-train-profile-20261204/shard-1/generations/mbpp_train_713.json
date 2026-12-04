@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_713",
+  "record_sha256": "009bfe484234f9d248ccb214a32c310e5d6583866e53f6e4e607a169fcd8e571",
+  "task_seed": 1918815494,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import ast\n    \ndef check_valid(test_tup):\n    try:\n        ast.literal_eval(test_tup)\n        return True\n    except ValueError:\n        return False",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_valid(test_tup):\n    valid_values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]\n    for value in test_tup:\n        if value not in valid_values:\n            return False\n    return True",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check_valid(test_tup):\n    valid_values = {'a', 'b', 'c'}\n    return all(val in valid_values for val in test_tup)",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import collections\n\ndef check_valid(test_tup):\n    valid_set = set(['a', 'b', 'c', 'd', 'e'])\n    if len(valid_set.intersection(test_tup)) == len(test_tup):\n        return True\n    else:\n        return False",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check_valid(test_tup):\n    valid_values = ['a', 'b', 'c']\n    return all(value in valid_values for value in test_tup)",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_valid(test_tup):\n    return all([type(x) == int for x in test_tup])",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import itertools\n\ndef check_valid(test_tup):\n    valid_values = ['a', 'b', 'c', 'd']\n    return all(item in valid_values for item in test_tup)",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_valid(test_tup):\n    valid_values = set(range(1, 11))  # Set of valid values\n    return set(test_tup).issubset(valid_values)",
+      "generated_tokens": 41,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a757a7e9bc493f5cca0107725397a577f20f55bb82548c423b65bb84d4ddbb46"
+}

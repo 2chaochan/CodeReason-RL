@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_911",
+  "record_sha256": "ed2452e470b72d4a38f095ff04eef19969eab773c08f657ffbd475f5127eb0fa",
+  "task_seed": 1649936615,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import heapq\n\ndef maximum_product(nums):\n    heapq.heapify(nums)\n    max1 = heapq.heappop(nums)\n    max2 = heapq.heappop(nums)\n    max3 = heapq.heappop(nums)\n    min1 = heapq.heappop(nums)\n    min2 = heapq.heappop(nums)\n    min3 = heapq.heappop(nums)\n    return max(max1*max2*max3, min1*min2*max1)\n\nif __name__ == '__main__':\n    nums = [1, 2, 3, 4]\n    print(maximum_product(nums)) # 24",
+      "generated_tokens": 130,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "from heapq import nlargest\n\ndef maximum_product(nums):\n    max_nums = nlargest(3, nums)\n    return max_nums[0] * max_nums[1] * max_nums[2]",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import heapq\n\ndef maximum_product(nums):\n    heapq.heapify(nums)\n    largest = heapq.nlargest(3, nums)\n    smallest = heapq.nsmallest(2, nums)\n    return max(largest[0]*largest[1]*largest[2], smallest[0]*smallest[1]*largest[0])",
+      "generated_tokens": 71,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import heapq\n    \ndef maximum_product(nums):\n    heapq.heapify(nums)\n    max_product = 1\n    for i in range(3):\n        max_product *= heapq.heappop(nums)\n    return max_product",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import heapq\n\ndef maximum_product(nums):\n    heapq.heapify(nums)\n    return max(nums[0]*nums[1]*nums[2], nums[0]*nums[-1]*nums[-2])",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import heapq\n\ndef maximum_product(nums):\n    \"\"\"\n    Compute maximum product of three numbers of a given array of integers using heap queue algorithm\n    \"\"\"\n    # create a min heap of size 3\n    min_heap = nums[:3]\n    heapq.heapify(min_heap)\n    \n    # create a max heap of size 3\n    max_heap = [-num for num in nums[:3]]\n    heapq.heapify(max_heap)\n    \n    # iterate over the remaining elements\n    for num in nums[3:]:\n        # if the new number is greater than the minimum of the min heap\n        if num > min_heap[0]:\n            # remove the minimum\n            heapq.heappop(min_heap)\n            # add the new number\n            heapq.heappush(min_heap, num)\n        # if the new number is less than the maximum of the max heap\n        if -num > max_heap[0]:\n            # remove the maximum\n            heapq.heappop(max_heap)\n            # add the new number\n            heapq.heappush(max_heap, -num)\n    \n    # compute the product of the top three numbers in each heap\n    min_product = min_heap[0] * min_heap[1] * min_heap[2]\n    max_product = -max_heap[0] * -max_heap[1] * -max_heap[2]\n    \n    # return the maximum product\n    return max(min_product, max_product)",
+      "generated_tokens": 297,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import heapq\n\ndef maximum_product(nums):\n    if len(nums) < 3:\n        raise ValueError('nums must contain at least three elements')\n    heap = nums[:3]\n    heapq.heapify(heap)\n    for num in nums[3:]:\n        if num > heap[0]:\n            heapq.heappop(heap)\n            heapq.heappush(heap, num)\n    return heap[0] * heap[1] * heap[2]",
+      "generated_tokens": 91,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import heapq\n\ndef maximum_product(nums):\n    heapq.heapify(nums)\n    max_product = 1\n    for _ in range(3):\n        max_product *= heapq.heappop(nums)\n    return max_product",
+      "generated_tokens": 44,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9d155c3278c2def5bce08c3ba958999ad24120bded513298d31b767eb005c0ee"
+}

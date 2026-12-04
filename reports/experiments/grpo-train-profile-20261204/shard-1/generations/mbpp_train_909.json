@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_909",
+  "record_sha256": "d6113a8ef066bb8b52edba7012d31ce06bb07d17d82eca03305cbd66d5e635d3",
+  "task_seed": 422072528,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def previous_palindrome(num):\n    num -= 1\n    while True:\n        if str(num) == str(num)[::-1]:\n            return num\n        num -= 1",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def previous_palindrome(num):\n    num_str = str(num)\n    # Get the length of the string\n    length = len(num_str)\n    # Create a new string to store the reversed number\n    reversed_num_str = ''\n    for i in range(length-1, -1, -1):\n        reversed_num_str += num_str[i]\n    # If the reversed number is equal to the original number, return the number minus one\n    if reversed_num_str == num_str:\n        return num - 1\n    # Otherwise, return the reversed number\n    return int(reversed_num_str)",
+      "generated_tokens": 124,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def previous_palindrome(num):\n    num_str = str(num)\n    mid = len(num_str) // 2\n    palindrome = int(num_str[:mid] + num_str[mid-1::-1]) # create a palindrome\n    if palindrome < num:\n        return palindrome\n    else:\n        return num - 1",
+      "generated_tokens": 67,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def previous_palindrome(num):\n    num = str(num)\n    if len(num) == 1:\n        return 0\n    half_len = len(num) // 2\n    for i in range(half_len, -1, -1):\n        digit = num[i]\n        if digit == '0':\n            continue\n        num = num[:i] + str(int(digit) - 1) + num[i+1:]\n        num = num[:half_len] + num[half_len+1:][::-1]\n        if num[0] != '0':\n            return int(num)\n    return 0",
+      "generated_tokens": 131,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def previous_palindrome(num):\n    num = str(num)\n    for i in range(len(num)-1, 0, -1):\n        if num[i] < num[i-1]:\n            num = num[:i-1] + str(int(num[i-1]) - 1) + num[i:]\n            for j in range(i, len(num)//2):\n                num = num[:j] + num[-j-1] + num[j+1:]\n            return int(num)\n    return num",
+      "generated_tokens": 105,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def previous_palindrome(num):\n    num = str(num)\n    while not is_palindrome(num):\n        num = str(int(num) - 1)\n    return int(num)\n\ndef is_palindrome(num):\n    return num == num[::-1]",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def previous_palindrome(num):\n    num = str(num)\n    reversed_num = num[::-1]\n    i = 0\n    while num[i] != reversed_num[i]:\n        num = str(int(num[:i]) - 1) + '9'*(len(num) - i - 1) + str(int(reversed_num[i+1:]))\n        i += 1\n    return int(num)",
+      "generated_tokens": 86,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def previous_palindrome(num):\n    # Find the length of the number\n    num_str = str(num)\n    length = len(num_str)\n\n    # Loop through the number from right to left\n    for i in range(length-1, -1, -1):\n        # Get the digits at the current index\n        current_digit = num_str[i]\n\n        # Check if the current digit is less than 9\n        if current_digit < '9':\n            # Increment the current digit by 1\n            num_str = num_str[:i] + str(int(current_digit) + 1) + num_str[i+1:]\n            break\n        else:\n            # Set the current digit to 0\n            num_str = num_str[:i] + '0' + num_str[i+1:]\n\n    # Convert the string back to an integer\n    return int(num_str)",
+      "generated_tokens": 183,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "66abd2b50ef4b55af837eafced83688a1f6fdde1961ec98df1ba65eb6a51d625"
+}

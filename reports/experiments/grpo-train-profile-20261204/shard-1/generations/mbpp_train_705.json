@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_705",
+  "record_sha256": "b6346845aed08157988b79ebc069eb808b20dd17481774bf0b5d3be9704ad449",
+  "task_seed": 408192772,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sort_sublists(list1):\n    return sorted(list1, key=lambda x: (len(x), x))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sort_sublists(list1): \n    return sorted(list1, key = lambda x: (len(x), x))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sort_sublists(list1):\n    return sorted(list1, key=lambda x: (len(x), x))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sort_sublists(list1):\n    return sorted(list1, key=lambda x: (len(x), x))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sort_sublists(list1):\n    return sorted(list1, key=lambda x: (len(x), x))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sort_sublists(list1):\n    return sorted(list1, key=lambda x: (len(x), x))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sort_sublists(list1):\n    list1.sort(key=lambda x: (len(x), x))\n    return list1",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sort_sublists(list1):\n    return sorted(list1, key=lambda x: (len(x), x))",
+      "generated_tokens": 24,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "e9d9cce5b708e9b73430af331049f00e7d8be9a864262f5251bb5a4abe09fe29"
+}

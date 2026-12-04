@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_685",
+  "record_sha256": "ab321f4c4b44ed657ff65db618220dee86c8919d436297d546261f6427ba4314",
+  "task_seed": 661775547,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_Of_Primes(n):\n    def is_prime(n):\n        if n < 2:\n            return False\n        for i in range(2, int(n**0.5) + 1):\n            if n % i == 0:\n                return False\n        return True\n    return sum(i for i in range(2, n + 1) if is_prime(i))",
+      "generated_tokens": 82,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\ndef sum_Of_Primes(n):\n    sum = 0\n    for i in range(2, n+1):\n        if is_prime(i):\n            sum += i\n    return sum",
+      "generated_tokens": 92,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_Of_Primes(n):\n    def isPrime(num):\n        if num < 2:\n            return False\n        for i in range(2, int(num**0.5) + 1):\n            if num % i == 0:\n                return False\n        return True\n    \n    prime_sum = 0\n    for i in range(2, n+1):\n        if isPrime(i):\n            prime_sum += i\n    return prime_sum",
+      "generated_tokens": 96,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_Of_Primes(n):\n    \"\"\"Returns the sum of prime numbers between 1 and n.\"\"\"\n    def is_prime(num):\n        \"\"\"Returns True if num is a prime number, False otherwise.\"\"\"\n        if num < 2:\n            return False\n        for i in range(2, num):\n            if num % i == 0:\n                return False\n        return True\n\n    primes = [num for num in range(1, n+1) if is_prime(num)]\n    return sum(primes)",
+      "generated_tokens": 107,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_Of_Primes(n):\n    def is_prime(num):\n        for i in range(2,num):\n            if num%i == 0:\n                return False\n        return True\n    sum = 0\n    for num in range(2,n+1):\n        if is_prime(num):\n            sum += num\n    return sum",
+      "generated_tokens": 70,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_Of_Primes(n):\n    total = 0\n    for num in range(2, n+1):\n        if num > 1:\n            for i in range(2, num):\n                if (num % i) == 0:\n                    break\n            else:\n                total += num\n    return total",
+      "generated_tokens": 68,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_Of_Primes(n):\n    def is_prime(num):\n        if num < 2:\n            return False\n        for i in range(2, int(num**0.5) + 1):\n            if num % i == 0:\n                return False\n        return True\n    return sum(num for num in range(1, n + 1) if is_prime(num))",
+      "generated_tokens": 82,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_Of_Primes(n):\n    def is_prime(num):\n        if num <= 1:\n            return False\n        for i in range(2, int(num ** 0.5) + 1):\n            if num % i == 0:\n                return False\n        return True\n\n    sum = 0\n    for i in range(2, n+1):\n        if is_prime(i):\n            sum += i\n    return sum",
+      "generated_tokens": 94,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4d652630c7baaea75f7bd25781ad17699da02a1a6a364f397a9d7a017a0d9293"
+}

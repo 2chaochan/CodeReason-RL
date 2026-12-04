@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_898",
+  "record_sha256": "f084cd74ad77246d79e4ce7a82191e370c335d0560a4e3f419e4782e15d1ce63",
+  "task_seed": 2123825152,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def extract_elements(numbers, n):\n    if n > len(numbers):\n        return None\n    else:\n        return numbers[:n]",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def extract_elements(numbers, n):\n    return numbers[:n]",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def extract_elements(numbers, n):\n    return numbers[:n]",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def extract_elements(numbers, n):\n    return numbers[:n]",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def extract_elements(numbers, n):\n    return numbers[:n]",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def extract_elements(numbers, n):\n    if n <= 0:\n        return []\n    if len(numbers) < n:\n        return numbers\n    return numbers[:n]",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def extract_elements(numbers, n):\n    return numbers[:n]",
+      "generated_tokens": 14,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def extract_elements(numbers, n):\n    return numbers[:n]",
+      "generated_tokens": 14,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8c950199584ae63f522e503d138b1d3e211695a44f7c76ab882bb206637c3579"
+}

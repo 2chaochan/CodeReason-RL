@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_727",
+  "record_sha256": "daa38b9541e34c777f8131a8e91ed19b945bad3059fb77ce9753755e1e5b3690",
+  "task_seed": 571888650,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef remove_char(S):\n    return re.sub('[^A-Za-z0-9]+', '', S)",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef remove_char(S):\n    return re.sub(r'[^a-zA-Z0-9]', '', S)",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def remove_char(S):\n    import re\n    return re.sub('[^a-zA-Z0-9]', '', S)",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef remove_char(S):\n    return re.sub('[^A-Za-z0-9]+', '', S)",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\n\ndef remove_char(S):\n    return re.sub(\"[^a-zA-Z0-9]\", \"\", S)",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef remove_char(S):\n    return re.sub('[^a-zA-Z0-9]', '', S)",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef remove_char(S):\n    return re.sub('[^a-zA-Z0-9]', '', S)",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef remove_char(S):\n    return re.sub('[^a-zA-Z0-9]', '', S)",
+      "generated_tokens": 25,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9731b0b6e4d9b697c74d11123ed1f0dfc1e1662fe9d633568b9e95b76a315339"
+}

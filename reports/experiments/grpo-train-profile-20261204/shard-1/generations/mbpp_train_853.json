@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_853",
+  "record_sha256": "c04570ee0a016251c4e2fcde211f5d467b97ecee7eb1cb3d438775d28d93181b",
+  "task_seed": 1236154058,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_of_odd_Factors(n):\n    sum = 0\n    for i in range(1, n+1, 2):\n        if n % i == 0:\n            sum += i\n    return sum",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_of_odd_Factors(n): \n    sum = 0 \n    i = 1\n    while i <= n: \n        if (n % i == 0 and i % 2 != 0): \n            sum = sum + i \n        i = i + 1\n    return sum",
+      "generated_tokens": 66,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_of_odd_Factors(n):\n    sum = 0\n    for i in range(1, n+1, 2):\n        if n % i == 0:\n            sum += i\n    return sum",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_of_odd_Factors(n):\n    sum = 0\n    for i in range(1, n+1, 2):\n        if n % i == 0:\n            sum += i\n    return sum",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_of_odd_Factors(n):\n    s = 0\n    for i in range(1, n+1, 2):\n        if n % i == 0:\n            s += i\n    return s",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_of_odd_Factors(n):\n    \"\"\"Sum of odd factors of a number.\"\"\"\n    s = 0\n    for i in range(1, n+1, 2):\n        if n % i == 0:\n            s += i\n    return s",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_of_odd_Factors(n):\n    sum = 0\n    for i in range(1, n + 1):\n        if n % i == 0 and i % 2 != 0:\n            sum += i\n    return sum",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_of_odd_Factors(n):\n    result = 0\n    for i in range(1, n + 1):\n        if n % i == 0 and i % 2 != 0:\n            result += i\n    return result",
+      "generated_tokens": 53,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9bcd5f9c380c5ee7de15c4aaa6cd01d10ac405932a996e002e423c8e31bfdae5"
+}

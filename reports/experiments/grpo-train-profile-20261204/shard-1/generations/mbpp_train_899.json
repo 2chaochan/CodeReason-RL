@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_899",
+  "record_sha256": "53f617b39ed86b88017e0ed6d811f9aa470e02b6e056d93354a48dec8b5c3996",
+  "task_seed": 1315732137,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def check(arr, n):\n    if n == 0 or n == 1: \n        return True\n    i = 0\n    j = n - 1\n    while i < j: \n        if arr[i] > arr[j]: \n            return False\n        i += 1\n        j -= 1\n    return True",
+      "generated_tokens": 74,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check(arr, n):\n    if n == 0:\n        return True\n    if n == 1:\n        return True\n    if arr[0] > arr[-1]:\n        temp = arr[-1]\n        arr[-1] = arr[0]\n        arr[0] = temp\n    return check(arr[1:-1], n - 2)",
+      "generated_tokens": 79,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check(arr, n):\n    if n == 1:\n        return True\n\n    if arr[0] <= arr[n-1]:\n        return check(arr[1:n-1], n-2)\n    else:\n        return check(arr[1:n], n-1)",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check(arr, n):\n    if n <= 2:\n        return True\n    corner_elements = [arr[0], arr[n-1]]\n    corner_sum = sum(corner_elements)\n    arr_sum = sum(arr)\n    if corner_sum != arr_sum:\n        return False\n    i = 1\n    while i < n - 1:\n        if corner_elements[0] > corner_elements[1]:\n            corner_elements[0] = arr[i]\n        else:\n            corner_elements[1] = arr[i]\n        corner_sum = sum(corner_elements)\n        arr_sum -= arr[i]\n        if corner_sum != arr_sum:\n            return False\n        i += 1\n    return True",
+      "generated_tokens": 148,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check(arr, n):\n    \"\"\"\n    Checks whether an array can be sorted by picking only the corner elements.\n    \n    Parameters:\n    arr (list): The given array.\n    n (int): The length of the array.\n    \n    Returns:\n    bool: True if the array can be sorted, False otherwise.\n    \"\"\"\n    left = 0\n    right = n - 1\n    sorted_arr = sorted(arr)\n    \n    while left < right:\n        if arr[left] != sorted_arr[left] and arr[right] != sorted_arr[right]:\n            return False\n        if arr[left] == sorted_arr[left]:\n            left += 1\n        if arr[right] == sorted_arr[right]:\n            right -= 1\n    \n    return True",
+      "generated_tokens": 154,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check(arr, n):\n    if len(arr) <= 2:\n        return True\n    if arr[0] >= arr[-1]:\n        temp = arr[0]\n        arr[0] = arr[-1]\n        arr[-1] = temp\n    else:\n        return False\n    return check(arr[1:n-1], n-2)",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check(arr, n):\n    left = arr[0]\n    right = arr[-1]\n    while len(arr) > 2:\n        if arr[0] > arr[-1]:\n            arr.pop()\n        else:\n            arr.pop(0)\n    return arr[0] == left and arr[1] == right",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check(arr, n):\n    left = arr[0]\n    right = arr[-1]\n    while len(arr) > 0:\n        if len(arr) == 1:\n            return True\n        if arr[0] > left:\n            return False\n        if arr[-1] > right:\n            return False\n        left = arr.pop(0)\n        right = arr.pop()\n    return True",
+      "generated_tokens": 86,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7d165e75b1468e4fa14c6ecc873324fe942111ce7e56739ea55a3b4de6a2265c"
+}

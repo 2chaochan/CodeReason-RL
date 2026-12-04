@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_973",
+  "generation_sha256": "5841d18426843378742b9cd51884282c49e15e5a7923f11b1c43419261781c4b",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 4907.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 5110.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 4969.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 5188.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 4937.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 4797.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 4937.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_973",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'thonpy'",
+          "expected_preview": "'thonpy'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'databig'",
+          "expected_preview": "'databig'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'adooph'",
+          "expected_preview": "'adooph'"
+        }
+      ],
+      "tests_sha256": "7f06a4af4e6656d6410887556f78888ab876cb6e717934c1ca21e86685221221",
+      "duration_ms": 4797.0
+    }
+  ],
+  "results_sha256": "d0d6e60ccc929a87c41d11ebcac48a68b0bfbbcb55faafc59400aa317e2d73d1"
+}

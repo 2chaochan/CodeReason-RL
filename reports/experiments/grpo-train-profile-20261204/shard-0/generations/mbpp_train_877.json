@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_877",
+  "record_sha256": "b3c8243f252bc3522ac98b8507045ba51a43b5ca362a283611d83751631d4eb7",
+  "task_seed": 1839040178,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sort_String(str):\n    return ''.join(sorted(str))",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sort_String(str):\n    return ''.join(sorted(str))",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sort_String(str):\n    return ''.join(sorted(str))",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sort_String(str):\n    return ''.join(sorted(str))",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sort_String(str):\n    return ''.join(sorted(str))",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sort_String(str):\n    str_list = list(str)\n    str_list.sort()\n    sorted_str = \"\".join(str_list)\n    return sorted_str",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sort_String(str):\n    str_list = list(str)\n    str_list.sort()\n    return \"\".join(str_list)",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sort_String(str):\n    return ''.join(sorted(str))",
+      "generated_tokens": 13,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "cd1953244340edca373b2e2bbc59241c3797b9334a6f25cd77b95bc97c2e5896"
+}

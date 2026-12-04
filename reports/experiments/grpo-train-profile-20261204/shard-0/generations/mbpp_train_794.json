@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_794",
+  "record_sha256": "23d2b7d90b1d790ace35e6ccddb4b858d835587b0c7cbb88bd128afb3815d579",
+  "task_seed": 1287050865,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\ndef text_starta_endb(text):\n    return bool(re.search('a.*b', text))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef text_starta_endb(text):\n    return bool(re.search('^a.*b$', text))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def text_starta_endb(text):\n    import re\n    pattern = r'^a.*b$'\n    return bool(re.match(pattern, text))",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef text_starta_endb(text):\n    pattern = re.compile('a.*b$')\n    match = pattern.search(text)\n    return bool(match)",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\ndef text_starta_endb(text):\n    return bool(re.search('a.*b', text))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef text_starta_endb(text):\n    return bool(re.match(\"a.*b$\", text))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef text_starta_endb(text):\n    pattern = 'a.*b$'\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def text_starta_endb(text):\n    import re\n    return bool(re.match('a.*b', text))",
+      "generated_tokens": 25,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9f5f65b28c053959b88f6a682ebe34e41bcf7d3f8ab1cb4408185495b694db03"
+}

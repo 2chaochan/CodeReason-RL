@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_635",
+  "record_sha256": "22a6f238fe5c1356e6c0bdc8da4b55223873ae043d61709f233b0a9da6bef8ce",
+  "task_seed": 1702621679,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def heap_sort(iterable):\n    import heapq\n    return [heapq.heappop(iterable) for _ in range(len(iterable))]",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import heapq\ndef heap_sort(iterable):\n    heap = []\n    for item in iterable:\n        heapq.heappush(heap, item)\n    sorted_list = []\n    while heap:\n        sorted_list.append(heapq.heappop(heap))\n    return sorted_list",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def heap_sort(iterable):\n    import heapq\n    h = list(iterable)\n    heapq.heapify(h)\n    return [heapq.heappop(h) for _ in range(len(h))]",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import heapq\n\ndef heap_sort(iterable):\n    heap = []\n    for num in iterable:\n        heapq.heappush(heap, num)\n    sorted_list = []\n    while heap:\n        sorted_list.append(heapq.heappop(heap))\n    return sorted_list",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import heapq\n\ndef heap_sort(iterable):\n    min_heap = []\n    for item in iterable:\n        heapq.heappush(min_heap, item)\n    sorted_list = []\n    while min_heap:\n        sorted_list.append(heapq.heappop(min_heap))\n    return sorted_list",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import heapq\n\ndef heap_sort(iterable):\n    min_heap = []\n    for element in iterable:\n        heapq.heappush(min_heap, element)\n    result = []\n    while min_heap:\n        result.append(heapq.heappop(min_heap))\n    return result",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def heap_sort(iterable):\n    from heapq import heappush, heappop\n    heap = []\n    for value in iterable:\n        heappush(heap, value)\n    return [heappop(heap) for _ in range(len(heap))]",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import heapq\n\ndef heap_sort(iterable):\n    heap = []\n    for item in iterable:\n        heapq.heappush(heap, item)\n    result = []\n    while heap:\n        result.append(heapq.heappop(heap))\n    return result",
+      "generated_tokens": 50,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "0a7eca3943af9ff39319e7a0a0e2a8aff631764595d45178d0e9bdbc0c287e38"
+}

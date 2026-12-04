@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_938",
+  "record_sha256": "6cd696f04a4c02adc0f5b1c28877ff52253f80b1ce5d14efa117de6d6f66ed25",
+  "task_seed": 717061691,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    min_dist = float(\"inf\")\n    closest = None\n    for i in range(p):\n        for j in range(q):\n            for k in range(r):\n                dist = abs(A[i] - B[j]) + abs(B[j] - C[k]) + abs(C[k] - A[i])\n                if dist < min_dist:\n                    min_dist = dist\n                    closest = [A[i], B[j], C[k]]\n    return closest",
+      "generated_tokens": 110,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    min_diff = float('inf')\n    result = []\n    i = 0\n    j = 0\n    k = 0\n    while i < p and j < q and k < r:\n        min_diff = min(min_diff, abs(A[i] - B[j]), abs(B[j] - C[k]), abs(C[k] - A[i]))\n        if min_diff == abs(A[i] - B[j]):\n            result.append((A[i], B[j]))\n            i += 1\n        elif min_diff == abs(B[j] - C[k]):\n            result.append((B[j], C[k]))\n            j += 1\n        else:\n            result.append((C[k], A[i]))\n            k += 1\n    return result",
+      "generated_tokens": 174,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    min_dist = float('inf')\n    min_elements = []\n    i = j = k = 0\n\n    while i < p and j < q and k < r:\n        a, b, c = A[i], B[j], C[k]\n\n        min_dist = min(min_dist, abs(a - b), abs(a - c), abs(b - c))\n\n        if min_dist == abs(a - b):\n            min_elements = [a, b]\n            i += 1\n        elif min_dist == abs(a - c):\n            min_elements = [a, c]\n            i += 1\n        elif min_dist == abs(b - c):\n            min_elements = [b, c]\n            j += 1\n        else:\n            k += 1\n\n    return min_elements",
+      "generated_tokens": 182,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    import heapq\n    def dist(x, y):\n        return abs(x - y)\n\n    def distance(a, b, c):\n        return dist(a, b) + dist(b, c) + dist(c, a)\n\n    def next_index(a, i):\n        if i == len(a):\n            return 0\n        return i + 1\n\n    heap = [(distance(A[0], B[0], C[0]), 0, 0, 0)]\n    visited = set()\n    while heap:\n        cost, i, j, k = heapq.heappop(heap)\n        if (i, j, k) in visited:\n            continue\n        visited.add((i, j, k))\n        if i == p and j == q and k == r:\n            return cost\n        for ni, nj, nk in ((next_index(A, i), j, k),\n                           (i, next_index(B, j), k),\n                           (i, j, next_index(C, k))):\n            heapq.heappush(heap, (distance(A[ni], B[nj], C[nk]), ni, nj, nk))\n    return float('inf')",
+      "generated_tokens": 260,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    import heapq\n    heap = []\n    heapq.heappush(heap, (abs(A[0] - B[0]), 0, 0, 0))\n    best_dist = float(\"inf\")\n    best_x, best_y, best_z = None, None, None\n    while heap:\n        dist, x, y, z = heapq.heappop(heap)\n        if dist < best_dist:\n            best_dist = dist\n            best_x, best_y, best_z = A[x], B[y], C[z]\n        if x + 1 < p and dist + abs(A[x + 1] - B[y]) < best_dist:\n            heapq.heappush(heap, (dist + abs(A[x + 1] - B[y]), x + 1, y, z))\n        if y + 1 < q and dist + abs(B[y + 1] - A[x]) < best_dist:\n            heapq.heappush(heap, (dist + abs(B[y + 1] - A[x]), x, y + 1, z))\n        if z + 1 < r and dist + abs(C[z + 1] - A[x]) < best_dist:\n            heapq.heappush(heap, (dist + abs(C[z + 1] - A[x]), x, y, z + 1))\n    return best_x, best_y, best_z",
+      "generated_tokens": 306,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    # initialize min_dist to a large value\n    min_dist = float(\"inf\")\n    # initialize closest elements\n    closest_A, closest_B, closest_C = None, None, None\n    # iterate through all combinations of elements from A, B, and C\n    for i in range(len(A)):\n        for j in range(len(B)):\n            for k in range(len(C)):\n                # calculate the distance between the current elements\n                dist = abs(A[i] - B[j]) + abs(B[j] - C[k])\n                # if the distance is smaller than the current min_dist\n                if dist < min_dist:\n                    # update min_dist and closest elements\n                    min_dist = dist\n                    closest_A = A[i]\n                    closest_B = B[j]\n                    closest_C = C[k]\n    # return the closest elements\n    return closest_A, closest_B, closest_C",
+      "generated_tokens": 201,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    min_diff = float('inf')\n    min_triplet = None\n    i = 0\n    j = 0\n    k = 0\n    while i < p and j < q and k < r:\n        diff = abs(A[i] - B[j]) + abs(A[i] - C[k]) + abs(B[j] - C[k])\n        if diff < min_diff:\n            min_diff = diff\n            min_triplet = (A[i], B[j], C[k])\n        if A[i] < B[j]:\n            i += 1\n        elif B[j] < C[k]:\n            j += 1\n        else:\n            k += 1\n    return min_triplet",
+      "generated_tokens": 166,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_closet(A, B, C, p, q, r):\n    min_diff = float('inf')\n    closest_elements = []\n\n    i, j, k = 0, 0, 0\n    while i < p and j < q and k < r:\n        min_val = min(A[i], B[j], C[k])\n        max_val = max(A[i], B[j], C[k])\n        diff = max_val - min_val\n        if diff < min_diff:\n            min_diff = diff\n            closest_elements = [min_val, max_val]\n        if A[i] == min_val:\n            i += 1\n        elif B[j] == min_val:\n            j += 1\n        else:\n            k += 1\n    return closest_elements",
+      "generated_tokens": 165,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "2efbb5629c2e5ed490b7f81360f9790cce8885db18a207a809b2e39b5c32d56d"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_949",
+  "record_sha256": "0590fa4d59c77390ff13aafd1a978b6f6cbe8146942798538487b378db477e84",
+  "task_seed": 1815098159,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: len(str(x)))",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: len(str(x)))",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: sum(map(int, str(x))))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: len(str(sum(x))))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: sum(map(int, str(x))))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sort_list(test_list):\n    sorted_list = sorted(test_list, key=lambda x: sum(int(digit) for digit in str(x)))\n    return sorted_list",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: sum(len(str(num)) for num in x))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: sum(map(int, str(x))))",
+      "generated_tokens": 24,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "b2e2a508a277e221dbbddb64a07bb18d27fc4c8ca8f5bcf8209f586bc8fdb067"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_965",
+  "record_sha256": "19c0060ead369a35db222d9e3ea7d1ebb35a1cad4bfd34d8026c7480ec20da20",
+  "task_seed": 918548375,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def camel_to_snake(text):\n    import re\n    s1 = re.sub('(.)([A-Z][a-z]+)', r'\\1_\\2', text)\n    return re.sub('([a-z0-9])([A-Z])', r'\\1_\\2', s1).lower()",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def camel_to_snake(text):\n    import re\n    return re.sub('([a-z0-9])([A-Z])', r'\\1_\\2', text).lower()",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def camel_to_snake(text):\n    snake_text = \"\"\n    for char in text:\n        if char.isupper():\n            snake_text += \"_\" + char.lower()\n        else:\n            snake_text += char\n    return snake_text",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def camel_to_snake(text):\n    import re\n    return re.sub(r'(?<!^)(?=[A-Z])', '_', text).lower()",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def camel_to_snake(text):\n    import re\n    return re.sub('(.)([A-Z][a-z]+)', r'\\1_\\2', text).lower()",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def camel_to_snake(text):\n    import re\n    return re.sub(r'(?<!^)(?=[A-Z])', '_', text).lower()",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef camel_to_snake(text):\n    s1 = re.sub('(.)([A-Z][a-z]+)', r'\\1_\\2', text)\n    return re.sub('([a-z0-9])([A-Z])', r'\\1_\\2', s1).lower()",
+      "generated_tokens": 64,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def camel_to_snake(text):\n    import re\n    return re.sub(r'([A-Z])', r'_\\1', text).lower()",
+      "generated_tokens": 32,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8bf68368988b86066d1aa627115baf1c4643e81d054550f2c93a0549803b78a2"
+}

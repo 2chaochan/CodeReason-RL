@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_756",
+  "record_sha256": "2bac18ebdc2ff725f7133162b30685a9904b8596aa8269e99ad1a438c8b95a6c",
+  "task_seed": 1668285982,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    return bool(re.match('ab?', text))",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    pattern = 'ab?'\n    if re.search(pattern, text):\n        return True\n    else:\n        return False",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    pattern = r'ab?'\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    pattern = 'ab?'\n    match = re.match(pattern, text)\n    return bool(match)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    regex = 'ab?'\n    match = re.search(regex, text)\n    return bool(match)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    return bool(re.search(\"ab?\", text))",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    pattern = r\"^a(b?)$\"\n    return bool(re.match(pattern, text))",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef text_match_zero_one(text):\n    pattern = 'a[b]?'\n    if re.search(pattern, text):\n        return True\n    else:\n        return False",
+      "generated_tokens": 37,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "720f2ea33a6362393e1a38240718ff748aadf6c68bb8bd3d23912fca0ab2c718"
+}

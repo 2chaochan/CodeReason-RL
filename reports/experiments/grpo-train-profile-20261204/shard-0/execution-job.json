@@ -1,0 +1,24 @@
+{
+  "state": "finished",
+  "visible_device": "0",
+  "command": [
+    "/private/grpo-env-corex/bin/python",
+    "-m",
+    "grpo.profile_train",
+    "--model",
+    "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+    "--output",
+    "/private/outputs/grpo-train-profile-20261204/full/shard-0",
+    "--seed",
+    "42",
+    "--num-shards",
+    "2",
+    "--shard-index",
+    "0",
+    "--deferred-judge",
+    "/private/outputs/grpo-train-profile-20261204/judge-identity.json"
+  ],
+  "started_at": 1796379239.3646224,
+  "returncode": 0,
+  "finished_at": 1796379796.2974894
+}

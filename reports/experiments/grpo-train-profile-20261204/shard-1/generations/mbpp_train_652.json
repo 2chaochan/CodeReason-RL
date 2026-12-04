@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_652",
+  "record_sha256": "2f1127402f559482af425423df23424da172b85d5a7dabf5629112d3a24db9e4",
+  "task_seed": 1283670223,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def matrix_to_list(test_list):\n    column_list = []\n    for i in range(len(test_list[0])):\n        column = ()\n        for j in range(len(test_list)):\n            column += (test_list[j][i],)\n        column_list.append(column)\n    return column_list",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def matrix_to_list(test_list):\n    return [tuple(row[i] for row in test_list) for i in range(len(test_list[0]))]",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def matrix_to_list(test_list):\n    flattened_list = []\n    for col in zip(*test_list):\n        flattened_list.append(tuple(col))\n    return flattened_list",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def matrix_to_list(test_list):\n    return list(zip(*test_list))",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def matrix_to_list(test_list):\n    return [list(x) for x in zip(*test_list)]",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def matrix_to_list(test_list):\n    if not test_list:\n        return []\n\n    flat_list = []\n    for row in zip(*test_list):\n        flat_list.append(tuple(row))\n    return flat_list",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def matrix_to_list(test_list):\n    flattened_list = []\n    for i in range(len(test_list[0])):\n        col = []\n        for j in range(len(test_list)):\n            col.append(test_list[j][i])\n        flattened_list.append(tuple(col))\n    return flattened_list",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def matrix_to_list(test_list):\n    flattened_list = []\n    for i in range(len(test_list[0])):\n        temp_list = []\n        for j in range(len(test_list)):\n            temp_list.append(test_list[j][i])\n        flattened_list.append(tuple(temp_list))\n    return flattened_list",
+      "generated_tokens": 60,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "f169650f9c2e75f78e2495845ef62fde49baa9d6c7a9d68b61f9e3fc0bd6e367"
+}

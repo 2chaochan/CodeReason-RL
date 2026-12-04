@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_701",
+  "record_sha256": "9b9f53b4b6f4aef94722707e5a88559eaf763cf69f454456ff2358f2a2473412",
+  "task_seed": 195603163,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def equilibrium_index(arr):\n    left_sum = 0\n    right_sum = sum(arr[1:])\n    for i in range(len(arr)):\n        if left_sum == right_sum:\n            return i\n        left_sum += arr[i]\n        right_sum -= arr[i + 1]\n    return -1",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def equilibrium_index(arr):\n    left_sum = 0\n    right_sum = sum(arr)\n    for i in range(len(arr)):\n        right_sum -= arr[i]\n        if left_sum == right_sum:\n            return i\n        left_sum += arr[i]\n    return -1",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def equilibrium_index(arr):\n    \"\"\"\n    Returns the equilibrium index of the given array.\n    \"\"\"\n    total_sum = sum(arr)\n    left_sum = 0\n    for i, num in enumerate(arr):\n        right_sum = total_sum - left_sum - num\n        if left_sum == right_sum:\n            return i\n        left_sum += num\n    return -1",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def equilibrium_index(arr):\n    left_sum = 0\n    right_sum = sum(arr)\n    for i in range(len(arr)):\n        right_sum -= arr[i]\n        if left_sum == right_sum:\n            return i\n        left_sum += arr[i]\n    return -1",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def equilibrium_index(arr):\n    total_sum = sum(arr)\n    left_sum = 0\n    for i, num in enumerate(arr):\n        right_sum = total_sum - left_sum - num\n        if left_sum == right_sum:\n            return i\n        left_sum += num\n    return -1",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def equilibrium_index(arr):\n    left_sum = 0\n    right_sum = sum(arr[1:])\n    for i in range(len(arr)):\n        if left_sum == right_sum:\n            return i\n        left_sum += arr[i]\n        right_sum -= arr[i + 1]\n    return -1",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def equilibrium_index(arr):\n    total_sum = sum(arr)\n    left_sum = 0\n    for i in range(len(arr)):\n        total_sum -= arr[i]\n        if left_sum == total_sum:\n            return i\n        left_sum += arr[i]\n    return -1",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def equilibrium_index(arr):\n    prefix_sum = 0\n    suffix_sum = sum(arr)\n    for i in range(len(arr)):\n        suffix_sum -= arr[i]\n        if prefix_sum == suffix_sum:\n            return i\n        prefix_sum += arr[i]\n    return -1",
+      "generated_tokens": 58,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "d5d0f863b838c78d26f71760e04d8b32a80e08dd2f8544403f9e55bb47993d26"
+}

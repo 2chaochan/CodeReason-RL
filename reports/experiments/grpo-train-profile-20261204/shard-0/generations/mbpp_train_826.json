@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_826",
+  "record_sha256": "a54119349274fa2601125cf26d602d32d9162d59f83257a1c03ae96f1c72f513",
+  "task_seed": 32129866,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b == c:\n        return \"Equilateral\"\n    elif a == b or b == c or a == c:\n        return \"Isosceles\"\n    else:\n        return \"Scalene\"",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b == c:\n        return \"Equilateral\"\n    elif a == b or a == c or b == c:\n        return \"Isosceles\"\n    else:\n        return \"Scalene\"",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b and b == c:\n        return \"equilateral\"\n    elif a == b or b == c or a == c:\n        return \"isosceles\"\n    else:\n        return \"scalene\"",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b and b == c:\n        return \"Equilateral\"\n    elif a == b or b == c or a == c:\n        return \"Isosceles\"\n    else:\n        return \"Scalene\"",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b and b == c:\n        return \"equilateral triangle\"\n    elif a == b or b == c or a == c:\n        return \"isosceles triangle\"\n    else:\n        return \"scalene triangle\"",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b and b == c:\n        return \"equilateral\"\n    elif a == b or b == c or c == a:\n        return \"isosceles\"\n    else:\n        return \"scalene\"",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b == c:\n        return \"Equilateral\"\n    elif a == b or b == c or a == c:\n        return \"Isosceles\"\n    else:\n        return \"Scalene\"",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_Type_Of_Triangle(a, b, c):\n    if a == b == c:\n        return \"Equilateral\"\n    elif a == b or b == c or a == c:\n        return \"Isosceles\"\n    else:\n        return \"Scalene\"",
+      "generated_tokens": 59,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "907899e111ba61fe73c7b15d90e56927276e503052993d0d8dc966a16154a401"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_805",
+  "record_sha256": "f9be7e9b6fa222ada7778d06bbdc81afb9f8e2e73214b878a7b4c1f9d589f165",
+  "task_seed": 996066484,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_sum_list(lists):\n    max_sum = float('-inf')\n    max_list = []\n    for lst in lists:\n        current_sum = sum(lst)\n        if current_sum > max_sum:\n            max_sum = current_sum\n            max_list = lst\n    return max_list",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_sum_list(lists):\n    max_sum = float('-inf')\n    max_list = []\n    for lst in lists:\n        if sum(lst) > max_sum:\n            max_sum = sum(lst)\n            max_list = lst\n    return max_list",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_sum_list(lists):\n    max_sum = 0\n    max_list = []\n    for lst in lists:\n        sum_list = sum(lst)\n        if sum_list > max_sum:\n            max_sum = sum_list\n            max_list = lst\n    return max_list",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_sum_list(lists):\n    max_sum = float('-inf')\n    max_list = []\n    for lst in lists:\n        total = sum(lst)\n        if total > max_sum:\n            max_sum = total\n            max_list = lst\n    return max_list",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_sum_list(lists):\n    max_sum = float('-inf')\n    max_sum_list = None\n    for lst in lists:\n        curr_sum = sum(lst)\n        if curr_sum > max_sum:\n            max_sum = curr_sum\n            max_sum_list = lst\n    return max_sum_list",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_sum_list(lists):\n    return max(lists, key=lambda l: sum(l))",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_sum_list(lists):\n    max_sum = float('-inf')\n    max_sum_list = []\n    for lst in lists:\n        lst_sum = sum(lst)\n        if lst_sum > max_sum:\n            max_sum = lst_sum\n            max_sum_list = lst\n    return max_sum_list",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_sum_list(lists):\n    max_sum = -float('inf')\n    max_list = None\n    for l in lists:\n        s = sum(l)\n        if s > max_sum:\n            max_sum = s\n            max_list = l\n    return max_list",
+      "generated_tokens": 58,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "07a976568d298791222d98c9eca14ede59e00b07a89738ebe1e4a06ddbdb9071"
+}

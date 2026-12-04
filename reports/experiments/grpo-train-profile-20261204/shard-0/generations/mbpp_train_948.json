@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_948",
+  "record_sha256": "7d87169317c096dea6eab995e38befe2bd69c8b6d483c93833bf19dda9f11a7e",
+  "task_seed": 712624256,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def get_item(tup1, index):\n    return tup1[index]",
+      "generated_tokens": 16,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "d381621c3fdebbddcf3028c8691ab7c0b5e1f8b0ce5620108bdd9d4804b578e5"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_759",
+  "record_sha256": "86122ae8c1620b54ef63d04eed0c81f0ba1a9c4f4db7b5342453b8374cad1d5b",
+  "task_seed": 276790028,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def is_decimal(num):\n    return isinstance(num, float) and round(num, 2) == num",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_decimal(num):\n    return round(num, 2) == num",
+      "generated_tokens": 16,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def is_decimal(num):\n    return isinstance(num, float) and round(num, 2) == num",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def is_decimal(num):\n    return isinstance(num, float) and num.is_integer()",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def is_decimal(num):\n    if isinstance(num, float) and abs(num - round(num, 2)) < 1e-9:\n        return True\n    else:\n        return False",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def is_decimal(num):\n    return str(num).split('.')[1][:2].isdigit()",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def is_decimal(num):\n    num_str = str(num)\n    if '.' not in num_str:\n        return False\n    num_parts = num_str.split('.')\n    if len(num_parts) != 2:\n        return False\n    if len(num_parts[1]) > 2:\n        return False\n    return True",
+      "generated_tokens": 66,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def is_decimal(num):\n    \"\"\"Check a decimal with a precision of 2.\"\"\"\n    if type(num) is not float:\n        return False\n    return num.is_integer() or num % 1 == 0.0",
+      "generated_tokens": 47,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4e97135ca4653749c05f00ee6de6ec9bd131c2740656ee977db8b7541a3472ad"
+}

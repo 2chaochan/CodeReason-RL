@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_773",
+  "record_sha256": "5e69d600f01937c90dfb18e4f95c7f96116accba82a351f55fd2e5053766fe8c",
+  "task_seed": 2144189477,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def occurance_substring(text, pattern):\n    occurrences = []\n    for i in range(len(text)):\n        if text[i:i+len(pattern)] == pattern:\n            occurrences.append((i, i+len(pattern)-1))\n    return occurrences",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def occurance_substring(text, pattern):\n    if not pattern:\n        return 0, -1\n\n    occurrences = []\n    index = text.find(pattern)\n    while index != -1:\n        occurrences.append(index)\n        index = text.find(pattern, index + 1)\n    return len(occurrences), occurrences",
+      "generated_tokens": 66,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def occurance_substring(text, pattern):\n    occurances = []\n    start = 0\n    while True:\n        index = text.find(pattern, start)\n        if index == -1:\n            break\n        occurances.append((index, index + len(pattern)))\n        start = index + 1\n    return occurances",
+      "generated_tokens": 68,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def occurance_substring(text, pattern):\n    positions = []\n    for i in range(len(text)-len(pattern)+1):\n        if text[i:i+len(pattern)] == pattern:\n            positions.append(i)\n    return positions",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def occurance_substring(text, pattern):\n    \"\"\"Finds the occurrence and position of the substrings within a string.\"\"\"\n    matches = []\n    index = text.find(pattern)\n    while index != -1:\n        matches.append((index, index + len(pattern) - 1))\n        index = text.find(pattern, index + 1)\n    return matches",
+      "generated_tokens": 74,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def occurance_substring(text, pattern):\n    if not text or not pattern:\n        return []\n    indices = []\n    start = 0\n    while start < len(text):\n        pos = text.find(pattern, start)\n        if pos == -1:\n            break\n        indices.append(pos)\n        start = pos + 1\n    return indices",
+      "generated_tokens": 73,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef occurance_substring(text, pattern):\n    return [(m.start(), m.end()) for m in re.finditer(pattern, text)]",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def occurance_substring(text, pattern):\n    occurrences = []\n    start = 0\n    while start < len(text):\n        pos = text.find(pattern, start)\n        if pos == -1:\n            break\n        occurrences.append(pos)\n        start = pos + 1\n    return occurrences",
+      "generated_tokens": 62,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9f3f123a1b3fd453c9a48a91ad710dcc4ff064f13b9bf5ab571e948d7d31f072"
+}

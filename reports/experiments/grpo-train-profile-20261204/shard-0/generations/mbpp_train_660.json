@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_660",
+  "record_sha256": "0dcfc17fd66d89cd570259b3419ba6672ede7c5d9a060632b7ec73f76e955acb",
+  "task_seed": 460460978,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    points = set()\n    for i in range(l1, r1+1):\n        points.add(i)\n    for i in range(l2, r2+1):\n        if i not in points:\n            points.add(i)\n    return list(points)",
+      "generated_tokens": 70,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    points = []\n    for i in range(l1, r1+1):\n        if i not in range(l2, r2+1):\n            points.append(i)\n    return points",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    points = set()\n    for num in range(l1, r1 + 1):\n        if num not in range(l2, r2 + 1):\n            points.add(num)\n    return points",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    # List to store the chosen points\n    chosen_points = []\n\n    # Iterate over the first range\n    for i in range(l1, r1 + 1):\n        # Check if the point is not in the second range\n        if i not in range(l2, r2 + 1):\n            chosen_points.append(i)\n\n    # Return the chosen points\n    return chosen_points",
+      "generated_tokens": 98,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    \"\"\"\n    Function to find points from two ranges such that no point lies in both the ranges\n    \"\"\"\n\n    def generate_points(start, end):\n        \"\"\"\n        Helper function to generate points from a given range\n        \"\"\"\n        return [i for i in range(start, end + 1)]\n\n    points1 = generate_points(l1, r1)\n    points2 = generate_points(l2, r2)\n\n    return set(points1) ^ set(points2)",
+      "generated_tokens": 112,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    # Initialize the list of points\n    points = []\n    # Iterate through the first range\n    for i in range(l1, r1 + 1):\n        # Check if the current point is not in the second range\n        if i not in range(l2, r2 + 1):\n            # Add the point to the list\n            points.append(i)\n    # Return the list of points\n    return points",
+      "generated_tokens": 105,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    if r1 < l2 or r2 < l1:\n        return []\n    return list(range(min(l1, l2), max(r1, r2) + 1))",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_Points(l1, r1, l2, r2):\n    points = set()\n    for i in range(l1, r1+1):\n        points.add(i)\n    for i in range(l2, r2+1):\n        if i not in points:\n            points.add(i)\n    return points",
+      "generated_tokens": 68,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "5f7d6b3cf7932490820b16886b4506df07a34b4318c0e8d12ff3453f77a5042d"
+}

@@ -1,0 +1,272 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_861",
+  "generation_sha256": "7b3bbfb7accf60fab0cf2f49838c703dbad3425d374c445698f7b55e2ab898f3",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 5094.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 5078.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 4406.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 4984.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 4844.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 4625.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 4922.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_861",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['bcda', 'cbda', 'adcb']",
+          "expected_preview": "['bcda', 'cbda', 'adcb']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['recitals']",
+          "expected_preview": "['recitals']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "[' keep']",
+          "expected_preview": "[' keep']"
+        }
+      ],
+      "tests_sha256": "a795ae56a79f230a4cd5e2de88f76097bc54a5dde3b814b4726cc4cd933ef22b",
+      "duration_ms": 4859.0
+    }
+  ],
+  "results_sha256": "708297b2fcd99643197320ce26e3f266669ef28eb82d8dfcd6489027358ed408"
+}

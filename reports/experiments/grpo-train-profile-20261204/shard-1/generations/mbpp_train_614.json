@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_614",
+  "record_sha256": "269ddae725bb971d00ff2a5ababdd72c44c47bb274309ef935bd981cc46fa71f",
+  "task_seed": 8033401,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def cummulative_sum(test_list):\n    return list(map(sum, zip(*[iter(test_list)]*len(test_list))))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def cummulative_sum(test_list):\n    total = 0\n    for num in test_list:\n        total += num\n    return total",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def cummulative_sum(test_list):\n    result = []\n    temp = 0\n    for num in test_list:\n        temp += num\n        result.append(temp)\n    return result",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def cummulative_sum(test_list):\n    res = []\n    cur_sum = 0\n    for item in test_list:\n        cur_sum += item\n        res.append(cur_sum)\n    return res",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def cummulative_sum(test_list):\n    result = []\n    cumsum = 0\n    for i in test_list:\n        cumsum += i\n        result.append(cumsum)\n    return result",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def cummulative_sum(test_list):\n    cummulative_sum = 0\n    for element in test_list:\n        cummulative_sum += element\n    return cummulative_sum",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def cummulative_sum(test_list):\n    total = 0\n    cumulative_sum = []\n    for item in test_list:\n        total += item\n        cumulative_sum.append(total)\n    return cumulative_sum",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def cummulative_sum(test_list):\n    cumulative_sum = 0\n    cumulative_list = []\n    for num in test_list:\n        cumulative_sum += num\n        cumulative_list.append(cumulative_sum)\n    return cumulative_list",
+      "generated_tokens": 47,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a530d889865acddcdb96313b65e8673f5de7c6f5a5eaba7fd567fd8da7399fca"
+}

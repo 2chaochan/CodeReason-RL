@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_639",
+  "record_sha256": "8a8c9716cf50e74fbc3527d7bcd745cea10ed9ccab92ab05b1786df71f6bda3d",
+  "task_seed": 1509419570,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sample_nam(sample_names):\n    filtered_names = [name for name in sample_names if name[0].isupper()]\n    return sum(len(name) for name in filtered_names)",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sample_nam(sample_names):\n    return sum(len(name) for name in sample_names if not name[0].islower())",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sample_nam(sample_names):\n    return sum(len(name) for name in sample_names if name[0].isupper())",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sample_nam(sample_names):\n    return sum(len(name) for name in sample_names if name[0].isupper())",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sample_nam(sample_names):\n    return sum([len(name) for name in sample_names if name[0].isupper()])",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sample_nam(sample_names):\n    \"\"\"\n    Sums the length of the names of a given list of names after removing the names that start with a lowercase letter.\n    \"\"\"\n    return sum(len(name) for name in sample_names if name[0].isupper())",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sample_nam(sample_names):\n    result = 0\n    for name in sample_names:\n        if name[0].isupper():\n            result += len(name)\n    return result",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sample_nam(sample_names):\n    return sum(len(name) for name in sample_names if name[0].isupper())",
+      "generated_tokens": 27,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "e4c5aa2a0439e24305ab91f7ecc792329624e639c7c0039ca63da2c8b329e5e1"
+}

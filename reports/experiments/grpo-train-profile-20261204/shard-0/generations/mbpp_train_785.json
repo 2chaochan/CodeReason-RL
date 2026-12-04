@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_785",
+  "record_sha256": "f2ec34773315254eb9c5cbf4e3d8060c8e38604db80fa42aa99dd727ede4bf85",
+  "task_seed": 893102919,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def tuple_str_int(test_str):\n    return tuple(map(int, test_str.split(',')))",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def tuple_str_int(test_str):\n    return tuple(int(x) for x in test_str.split(','))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def tuple_str_int(test_str):\n    return tuple([int(i) for i in test_str.split(',')])",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def tuple_str_int(test_str):\n    return tuple(int(x) for x in test_str.split(','))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def tuple_str_int(test_str):\n    return tuple(map(int, test_str.split(\",\")))",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def tuple_str_int(test_str):\n    return tuple(int(i) for i in test_str.strip(\"()\").split(\",\"))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def tuple_str_int(test_str):\n    return tuple(map(int, test_str.split(',')))",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def tuple_str_int(test_str):\n    import re\n    return tuple(map(int, re.findall(r\"\\d+\", test_str)))",
+      "generated_tokens": 27,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "bbf0e2a9c314492478e7d9bd10faf57ff5f4c33236379d7a919eb25d8800e975"
+}

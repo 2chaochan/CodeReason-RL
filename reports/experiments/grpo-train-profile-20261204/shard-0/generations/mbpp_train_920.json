@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_920",
+  "record_sha256": "e0884b77449fbb75650646334ea5855a3486b87d71fd4e95009ac456c5d55d56",
+  "task_seed": 1073889735,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def remove_tuple(test_list):\n    return [tup for tup in test_list if all(x is not None for x in tup)]",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def remove_tuple(test_list):\n    filtered_list = [t for t in test_list if any(t)]\n    return filtered_list",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def remove_tuple(test_list):\n    return [t for t in test_list if any(t)]",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def remove_tuple(test_list):\n    new_list = []\n    for tup in test_list:\n        if any(tup):\n            new_list.append(tup)\n    return new_list",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def remove_tuple(test_list):\n    return [x for x in test_list if any(x)]",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def remove_tuple(test_list):\n    return [tup for tup in test_list if any(tup)]",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def remove_tuple(test_list):\n    return [item for item in test_list if any(item)]",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def remove_tuple(test_list):\n    return [t for t in test_list if any(v is not None for v in t)]",
+      "generated_tokens": 27,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "b914832023668b2943649a8e209f3b6b304e32d48dbe05dff28d0327256c8aa1"
+}

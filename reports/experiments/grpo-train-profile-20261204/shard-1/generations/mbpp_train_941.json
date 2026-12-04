@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_941",
+  "record_sha256": "49bba78ef9c0a010c848149d24e4829cc510b5e516664c5d60e5a433ae7f87f2",
+  "task_seed": 2086673025,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_elim(num):\n    count = 0\n    for elem in num:\n        if isinstance(elem, tuple):\n            break\n        count += 1\n    return count",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_elim(num):\n    count = 0\n    for n in num:\n        if type(n) == tuple:\n            break\n        count += 1\n    return count",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_elim(num):\n    count = 0\n    for item in num:\n        if isinstance(item, tuple):\n            break\n        count += 1\n    return count",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_elim(num):\n    count = 0\n    for x in num:\n        if type(x) == tuple:\n            break\n        count += 1\n    return count",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_elim(num):\n    count = 0\n    for item in num:\n        if isinstance(item, tuple):\n            break\n        count += 1\n    return count",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_elim(num):\n    count = 0\n    for item in num:\n        if isinstance(item, tuple):\n            break\n        count += 1\n    return count",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_elim(num):\n    count = 0\n    for element in num:\n        if isinstance(element, tuple):\n            break\n        count += 1\n    return count",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_elim(num):\n    count = 0\n    for element in num:\n        if isinstance(element, tuple):\n            break\n        count += 1\n    return count",
+      "generated_tokens": 37,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "05224292ea563457c53f3b1fc8fd2685d6df24087c42e64f14953aeca901dcc7"
+}

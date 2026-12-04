@@ -1,0 +1,272 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_788",
+  "generation_sha256": "dd4cb9b5b3924ea5d157e29fe360ae4334adc787cf67ae13d709652101824bae",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('WEB', 'is', 'best')",
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('We', 'are', 'Developers')",
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('Part', 'is', 'Wrong')",
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4453.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('WEB', 'is', 'best')",
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('We', 'are', 'Developers')",
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('Part', 'is', 'Wrong')",
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4547.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('WEB', 'is', 'best')",
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('We', 'are', 'Developers')",
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "('Part', 'is', 'Wrong')",
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4406.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "TypeError",
+          "actual_preview": null,
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "TypeError",
+          "actual_preview": null,
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "TypeError",
+          "actual_preview": null,
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4516.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('WEB', 'is', 'b', 'e', 's', 't')",
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('We', 'are', 'D', 'e', 'v', 'e', 'l', 'o', 'p', 'e', 'r', 's')",
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('Part', 'is', 'W', 'r', 'o', 'n', 'g')",
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4469.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "(['WEB', 'is'], 'best')",
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "(['We', 'are'], 'Developers')",
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "(['Part', 'is'], 'Wrong')",
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4672.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('WEB', 'is', 'b', 'e', 's', 't')",
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('We', 'are', 'D', 'e', 'v', 'e', 'l', 'o', 'p', 'e', 'r', 's')",
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('Part', 'is', 'W', 'r', 'o', 'n', 'g')",
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4437.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_788",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('WEB', 'is', 'b', 'e', 's', 't')",
+          "expected_preview": "('WEB', 'is', 'best')"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('We', 'are', 'D', 'e', 'v', 'e', 'l', 'o', 'p', 'e', 'r', 's')",
+          "expected_preview": "('We', 'are', 'Developers')"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "('Part', 'is', 'W', 'r', 'o', 'n', 'g')",
+          "expected_preview": "('Part', 'is', 'Wrong')"
+        }
+      ],
+      "tests_sha256": "992959e8c3e782771a8d801e05ef74dc173ed0e223f5c10d4e81580baf98863e",
+      "duration_ms": 4531.0
+    }
+  ],
+  "results_sha256": "baaffc6fd2465e074a1767a0662559e34129dc0d7d7683c72b74a74048159aaf"
+}

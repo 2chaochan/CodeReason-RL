@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_768",
+  "record_sha256": "5671debc383c809239b8d65c89cee86a7cbf700b7c938a31aa3a8c6d59e3ebab",
+  "task_seed": 800441701,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def check_Odd_Parity(x): \n    count = 0 \n    while x > 0: \n        count += x & 1\n        x >>= 1\n    return count % 2",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_Odd_Parity(x):\n    if x & 1: return True\n    return False",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check_Odd_Parity(x):\n    count = 0\n    while x:\n        count += x & 1\n        x >>= 1\n    return count % 2 == 1",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check_Odd_Parity(x):\n    \"\"\"Function to check for odd parity of a given number\"\"\"\n    binary = bin(x)[2:]\n    count = 0\n    for digit in binary:\n        if digit == '1':\n            count += 1\n    return count % 2 == 1",
+      "generated_tokens": 64,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check_Odd_Parity(x): \n    return bin(x).count('1') % 2 != 0",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_Odd_Parity(x):\n    return bin(x).count('1') % 2 != 0",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check_Odd_Parity(x):\n    \"\"\"Returns True if the number x has odd parity, False otherwise.\"\"\"\n    return bin(x).count('1') % 2 == 1",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_Odd_Parity(x):\n    count = 0\n    while x:\n        count += x & 1\n        x >>= 1\n    return count % 2 == 1",
+      "generated_tokens": 42,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "dfd37a04b699f5433d89add7c74e3caf08d894e2e08f984ff7fff710850ece22"
+}

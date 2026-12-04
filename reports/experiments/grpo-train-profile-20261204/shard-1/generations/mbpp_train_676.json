@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_676",
+  "record_sha256": "e78030192eebfac804e46d8f4617e4c5d31766f29275d5c4fb01738593888470",
+  "task_seed": 1795617379,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef remove_extra_char(text1):\n    return re.sub('[^a-zA-Z0-9]+', '', text1)",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef remove_extra_char(text1):\n    return re.sub('[^a-zA-Z0-9]','',text1)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n\ndef remove_extra_char(text1):\n    return re.sub('[^a-zA-Z0-9]','',text1)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef remove_extra_char(text1):\n    regex = re.compile('[^a-zA-Z0-9]')\n    return regex.sub('', text1)",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\ndef remove_extra_char(text1):\n    return re.sub('[^A-Za-z0-9]+', '', text1)",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef remove_extra_char(text1):\n    return re.sub(\"[^a-zA-Z0-9]\", \"\", text1)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef remove_extra_char(text1):\n    return re.sub('[^a-zA-Z0-9]', '', text1)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef remove_extra_char(text1):\n    return re.sub(r'[^a-zA-Z0-9]', '', text1)",
+      "generated_tokens": 29,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "5298304ea23b5259a47b7ccbd41029fc44a3ce50fe3b20822ad2950a7ff51602"
+}

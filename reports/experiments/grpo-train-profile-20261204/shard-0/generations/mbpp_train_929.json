@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_929",
+  "record_sha256": "0b8fdf2791d1948d11c542d88ae82616a9c47a710a4a60e1b7ba0bd15802bbcc",
+  "task_seed": 1911975516,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_tuplex(tuplex, value):\n    return sum(1 for x in tuplex if x == value)",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_tuplex(tuplex, value):\n    counter = 0\n    for item in tuplex:\n        if item == value:\n            counter += 1\n    return counter",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_tuplex(tuplex, value):\n    return sum(1 for x in tuplex if x == value)",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_tuplex(tuplex, value):\n    count = 0\n    for item in tuplex:\n        if item == value:\n            count += 1\n    return count",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_tuplex(tuplex, value):\n    return tuplex.count(value)",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_tuplex(tuplex, value):\n    return tuplex.count(value)",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_tuplex(tuplex, value):\n    count = 0\n    for item in tuplex:\n        if item == value:\n            count += 1\n    return count",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_tuplex(tuplex, value):\n    count = 0\n    for item in tuplex:\n        if item == value:\n            count += 1\n    return count",
+      "generated_tokens": 40,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "397954021a1cc28d9a8c6e210756fe8e89c1c359228b5fef86a3473f338e17be"
+}

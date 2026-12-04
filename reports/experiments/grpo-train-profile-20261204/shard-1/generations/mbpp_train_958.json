@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_958",
+  "record_sha256": "68760fed1f2f3aa7a5d043651523b773f906e43873e9ab76e0f24c54bdcf83ba",
+  "task_seed": 138891073,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def int_to_roman(num):\n    val = [\n        1000, 900, 500, 400,\n        100, 90, 50, 40,\n        10, 9, 5, 4,\n        1\n    ]\n    syms = [\n        \"M\", \"CM\", \"D\", \"CD\",\n        \"C\", \"XC\", \"L\", \"XL\",\n        \"X\", \"IX\", \"V\", \"IV\",\n        \"I\"\n    ]\n    roman_num = ''\n    i = 0\n    while num > 0:\n        div = num // val[i]\n        num %= val[i]\n        while div > 0:\n            roman_num += syms[i]\n            div -= 1\n        i += 1\n    return roman_num",
+      "generated_tokens": 185,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def int_to_roman(num):\n    roman_numerals = {\n        1000: 'M', 900: 'CM', 500: 'D', 400: 'CD', 100: 'C', 90: 'XC',\n        50: 'L', 40: 'XL', 10: 'X', 9: 'IX', 5: 'V', 4: 'IV', 1: 'I'\n    }\n    result = ''\n    for value, numeral in roman_numerals.items():\n        while num >= value:\n            result += numeral\n            num -= value\n    return result",
+      "generated_tokens": 145,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def int_to_roman(num):\n    roman_numerals = {\n        1000: 'M',\n        900: 'CM',\n        500: 'D',\n        400: 'CD',\n        100: 'C',\n        90: 'XC',\n        50: 'L',\n        40: 'XL',\n        10: 'X',\n        9: 'IX',\n        5: 'V',\n        4: 'IV',\n        1: 'I'\n    }\n    result = ''\n    for value, numeral in roman_numerals.items():\n        while num >= value:\n            result += numeral\n            num -= value\n    return result",
+      "generated_tokens": 156,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def int_to_roman(num):\n    roman_numerals = {1000: 'M', 900: 'CM', 500: 'D', 400: 'CD', 100: 'C', 90: 'XC',\n                      50: 'L', 40: 'XL', 10: 'X', 9: 'IX', 5: 'V', 4: 'IV', 1: 'I'}\n    \n    roman_numeral = \"\"\n    \n    for numeral, value in roman_numerals.items():\n        while num >= value:\n            roman_numeral += numeral\n            num -= value\n    \n    return roman_numeral",
+      "generated_tokens": 149,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def int_to_roman(num):\n    roman_numerals = [\n        (1000, 'M'),\n        (900, 'CM'),\n        (500, 'D'),\n        (400, 'CD'),\n        (100, 'C'),\n        (90, 'XC'),\n        (50, 'L'),\n        (40, 'XL'),\n        (10, 'X'),\n        (9, 'IX'),\n        (5, 'V'),\n        (4, 'IV'),\n        (1, 'I')\n    ]\n    result = ''\n    for value, numeral in roman_numerals:\n        while num >= value:\n            result += numeral\n            num -= value\n    return result",
+      "generated_tokens": 155,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def int_to_roman(num):\n    val = [\n        1000, 900, 500, 400,\n        100, 90, 50, 40,\n        10, 9, 5, 4,\n        1\n    ]\n    syms = [\n        \"M\", \"CM\", \"D\", \"CD\",\n        \"C\", \"XC\", \"L\", \"XL\",\n        \"X\", \"IX\", \"V\", \"IV\",\n        \"I\"\n    ]\n    roman_num = ''\n    i = 0\n    while num > 0:\n        div = num // val[i]\n        num %= val[i]\n        while div > 0:\n            roman_num += syms[i]\n            div -= 1\n        i += 1\n    return roman_num",
+      "generated_tokens": 185,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def int_to_roman(num):\n    roman_numerals = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    result = ''\n    i = 0\n    while num > 0:\n        if num - roman_numerals[list(roman_numerals.keys())[i]] >= 0:\n            result += list(roman_numerals.keys())[i]\n            num -= roman_numerals[list(roman_numerals.keys())[i]]\n        else:\n            i += 1\n    return result",
+      "generated_tokens": 140,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def int_to_roman(num):\n    roman_numerals = {\n        1: 'I',\n        4: 'IV',\n        5: 'V',\n        9: 'IX',\n        10: 'X',\n        40: 'XL',\n        50: 'L',\n        90: 'XC',\n        100: 'C',\n        400: 'CD',\n        500: 'D',\n        900: 'CM',\n        1000: 'M'\n    }\n    result = ''\n    for value in sorted(roman_numerals.keys(), reverse=True):\n        while num >= value:\n            result += roman_numerals[value]\n            num -= value\n    return result",
+      "generated_tokens": 162,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "2e00f8f3ae95116766ff575e80eddfc83c6b5da4e96b7fa8b002854e356c524b"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_618",
+  "record_sha256": "a8c19694c1a3c87964e300f462ea6a757914ed8ad4fd1feb580935841d92a49f",
+  "task_seed": 415633517,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda x,y: x/y, nums1, nums2))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda x, y: x / y, nums1, nums2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda x, y: x/y, nums1, nums2))",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda x, y: x / y, nums1, nums2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda x, y: x / y, nums1, nums2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda x, y: x / y, nums1, nums2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda x, y: x / y, nums1, nums2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def div_list(nums1, nums2):\n    return list(map(lambda num1, num2: num1/num2, nums1, nums2))",
+      "generated_tokens": 33,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a83a376c4daf45522e48d9a0dd6270c91621f14a136ad649184fd4462f74d205"
+}

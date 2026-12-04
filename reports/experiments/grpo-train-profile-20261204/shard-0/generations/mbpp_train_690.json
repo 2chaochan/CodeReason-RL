@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_690",
+  "record_sha256": "84b64c1e82e4d7605c6284eddfb106ebd9573ad15c3f6c2a3115008a82bdd85f",
+  "task_seed": 1218029320,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def mul_consecutive_nums(nums):\n    product = 1\n    for i in range(len(nums)-1):\n        product *= nums[i] * nums[i+1]\n    return product",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def mul_consecutive_nums(nums):\n    result = 1\n    for i in range(1, len(nums)):\n        result *= nums[i] * nums[i-1]\n    return result",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def mul_consecutive_nums(nums):\n    \"\"\"Multiply consecutive numbers of a given list.\"\"\"\n    product = 1\n    for i in range(len(nums)-1):\n        product *= nums[i] * nums[i+1]\n    return product",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def mul_consecutive_nums(nums):\n    result = 1\n    for num in nums:\n        result *= num\n    return result",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def mul_consecutive_nums(nums):\n    result = 1\n    for i in range(len(nums)-1):\n        result *= nums[i] * nums[i+1]\n    return result",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def mul_consecutive_nums(nums):\n    product = 1\n    for i in range(len(nums) - 1):\n        product *= nums[i] * nums[i + 1]\n    return product",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def mul_consecutive_nums(nums):\n    product = 1\n    for i in range(len(nums) - 1):\n        product *= nums[i] * nums[i + 1]\n    return product",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def mul_consecutive_nums(nums):\n    \"\"\"\n    Multiplies consecutive numbers in a given list.\n    :param nums: The list of numbers to multiply.\n    :return: The product of consecutive numbers in the list.\n    \"\"\"\n    product = 1\n    for i in range(0, len(nums)-1):\n        product *= nums[i] * nums[i+1]\n    return product",
+      "generated_tokens": 81,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "981da20c863c1d4f451415034d6dbb4c89088554066ad5fd56928f0dd721e118"
+}

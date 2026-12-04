@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_832",
+  "record_sha256": "953db887e4ba16583a88a70f8fe8a3ccb9ce83fab8d1a276d58543dcdab3a650",
+  "task_seed": 40485007,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef extract_max(input):\n    numbers = re.findall(r'\\d+', input)\n    return max(map(int, numbers))",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef extract_max(input):\n    numbers = re.findall(r'-?\\d+', input)\n    return max([int(num) for num in numbers])",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n\ndef extract_max(input):\n    numbers = re.findall(r'-?\\d+', input)\n    return max([int(num) for num in numbers])",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef extract_max(input):\n    return max([int(x) for x in re.findall(r'[-+]?\\d+', input)])",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\n\ndef extract_max(input):\n    return max([int(x) for x in re.findall(r'\\d+', input)])",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef extract_max(input):\n    return max([int(num) for num in re.findall('\\d+', input)])",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef extract_max(input):\n    max_num = -float('inf')\n    for num in re.findall(r'\\d+', input):\n        max_num = max(max_num, int(num))\n    return max_num",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef extract_max(input):\n    return max([int(s) for s in re.findall(r'[-+]?\\d+', input)])",
+      "generated_tokens": 30,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9a0dc96c4755ddbb35a824127bf4cdc853ccc4a683db386dc6b4bc5a30098c21"
+}

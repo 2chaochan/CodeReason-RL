@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_754",
+  "record_sha256": "19a26fdf91d5f1973e183db08bd80ad070952576c1b0503ddc85e16b6b876b0f",
+  "task_seed": 225590222,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def extract_index_list(l1, l2, l3):\n    return [i for i in range(len(l1)) if l1[i] in l2 and l1[i] in l3]",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def extract_index_list(l1, l2, l3):\n    return [i for i in range(len(l1)) if l1[i] in l2 and l1[i] in l3]",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def extract_index_list(l1, l2, l3):\n    return [idx for idx in range(len(l1)) if l1[idx] == l2[idx] == l3[idx]]",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def extract_index_list(l1, l2, l3):\n    index_list = []\n    for i in range(len(l1)):\n        if l1[i] == l2[i] == l3[i]:\n            index_list.append(i)\n    return index_list",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def extract_index_list(l1, l2, l3):\n    return [i for i in range(min(len(l1), len(l2), len(l3))) if l1[i] == l2[i] == l3[i]]",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def extract_index_list(l1, l2, l3):\n    common_elements = []\n    for i in range(len(l1)):\n        if l1[i] in l2 and l1[i] in l3:\n            common_elements.append(i)\n    return common_elements",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def extract_index_list(l1, l2, l3):\n    common_index = []\n    for i in range(min(len(l1), len(l2), len(l3))):\n        if l1[i] == l2[i] == l3[i]:\n            common_index.append(i)\n    return common_index",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def extract_index_list(l1, l2, l3):\n    index_list = []\n    for i in range(len(l1)):\n        if l1[i] == l2[i] and l2[i] == l3[i]:\n            index_list.append(i)\n    return index_list",
+      "generated_tokens": 59,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1db4088e25407c2dae3c9562afb3df7dbc16fe10898b9ba957a230a0dd075713"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_893",
+  "record_sha256": "8cd9a095e5c118ed7068d437cdd652b397c6a2a1beaa9f769ba73a8c14791d98",
+  "task_seed": 1324404167,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def Extract(lst):\n    return [sublist[-1] for sublist in lst]",
+      "generated_tokens": 18,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "f74649524f3bd6be7e7e976d1e5a6ccc7781922699efaa685233110c37044195"
+}

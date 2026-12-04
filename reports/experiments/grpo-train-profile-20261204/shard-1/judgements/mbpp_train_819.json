@@ -1,0 +1,272 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_819",
+  "generation_sha256": "12a5b86567002f64529681c93145ddf700edaefee0391797daca6b55a046bec6",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[(1, 1), (2, 3), (4, 3), (5, 4)]",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[(2, 2), (3, 1), (1, 1), (2, 1), (6, 1), (7, 1), (9, 1)]",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[(2, 1), (1, 1), (5, 1), (6, 1), (8, 1), (3, 1), (4, 1), (9, 1), (10, 1), (11, 1), (8, 1), (12, 1)]",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 4656.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "7",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "1",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "0",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 4734.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "7",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "1",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "0",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 4797.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "7",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "1",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "0",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 4859.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "3",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "0",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "0",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 4828.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "7",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "7",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "11",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 4829.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[(1, 1), (2, 3), (4, 3), (5, 4)]",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[(2, 2), (3, 1), (1, 1), (2, 1), (6, 1), (7, 1), (9, 1)]",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "[(2, 1), (1, 1), (5, 1), (6, 1), (8, 1), (3, 1), (4, 1), (9, 1), (10, 1), (11, 1), (8, 1), (12, 1)]",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 4859.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_819",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "{1: 1, 2: 3, 4: 3, 5: 4}",
+          "expected_preview": "([1, 2, 4, 5], [1, 3, 3, 4])"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "{2: 1, 3: 1, 1: 1, 6: 1, 7: 1, 9: 1}",
+          "expected_preview": "([2, 3, 1, 2, 6, 7, 9], [2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "{2: 1, 1: 1, 5: 1, 6: 1, 8: 1, 3: 1, 4: 1, 9: 1, 10: 1, 11: 1, 12: 1}",
+          "expected_preview": "([2, 1, 5, 6, 8, 3, 4, 9, 10, 11, 8, 12], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "tests_sha256": "c5b855330b1d9d181f86c601ec7fc216d1a1164f5d9f37ee3ad2af2c8826c5c4",
+      "duration_ms": 5031.0
+    }
+  ],
+  "results_sha256": "6db5b13a891b65ef1fcd36327efbfdb6de7b23f3e374bf4f429c19076797ec21"
+}

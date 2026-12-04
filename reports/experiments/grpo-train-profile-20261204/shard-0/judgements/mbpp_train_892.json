@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_892",
+  "generation_sha256": "5030f27e4196f336979450f86bd3a45700210c806051b6eea44dfa63185d4741",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python programming language'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 6344.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python programming language'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 5938.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python programming language'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 6391.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'pythonprogram'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'pythonprogramminglanguage'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'pythonprogram'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 6813.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python programming language'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 5968.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python programming language'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 6125.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python programming language'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 6015.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_892",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python programming language'",
+          "expected_preview": "'python programming language'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'python program'",
+          "expected_preview": "'python program'"
+        }
+      ],
+      "tests_sha256": "13e98d8bb8d61c33c766bbcd1234f76ea39af0cd4d9cfb65a46c19ade3ff07b1",
+      "duration_ms": 5890.0
+    }
+  ],
+  "results_sha256": "1a7dca3723efa9b11037c525cf8e6223858fcc8f3a122493b8c36ac77eb35639"
+}

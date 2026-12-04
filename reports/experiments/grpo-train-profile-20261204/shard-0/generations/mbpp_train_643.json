@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_643",
+  "record_sha256": "dbde41815b7c1b4325e726eca84a81a7f57b87731cf5dbc006ccb90a293bd1bf",
+  "task_seed": 948576504,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def text_match_wordz_middle(text):\n    import re\n    pattern = r'\\b[a-z]*z[a-z]*\\b'\n    matches = re.findall(pattern, text)\n    return matches",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef text_match_wordz_middle(text):\n    pattern = r\".*z.*\"\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def text_match_wordz_middle(text):\n    import re\n    return bool(re.search(r\".z.\", text))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef text_match_wordz_middle(text):\n    pattern = r'\\b\\w*z\\w+\\b'\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\n\ndef text_match_wordz_middle(text):\n    return bool(re.search(r'z(?!\\b|\\w)', text))",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef text_match_wordz_middle(text):\n    pattern = r'\\Bz\\B'\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef text_match_wordz_middle(text):\n    pattern = r'\\Bz\\B'\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def text_match_wordz_middle(text):\n    return bool(re.search(r'(?<![az]).*z.*(?<![z]).', text))",
+      "generated_tokens": 30,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c6bbcd7ab5dbd1d700b6acc45a264c0811b860779cb311c3237e8c84ac0990af"
+}

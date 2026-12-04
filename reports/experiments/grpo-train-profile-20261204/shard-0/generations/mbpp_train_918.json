@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_918",
+  "record_sha256": "4fded18f73ccaf9e733fa1e17943bc45b99c9e80f38f718ec3b415422d137d1e",
+  "task_seed": 542200504,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def coin_change(S, m, n):\n    if n == 0:\n        return 1\n    if n < 0:\n        return 0\n    if m <= 0 and n >= 1:\n        return 0\n    return coin_change(S, m-1, n) + coin_change(S, m, n-S[m-1])",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def coin_change(S, m, n):\n    table = [[0 for x in range(m)] for x in range(n + 1)]\n\n    # Base case\n    for i in range(m):\n        table[0][i] = 1\n\n    for i in range(1, n + 1):\n        for j in range(m):\n\n            # count is sum of solutions (including\n            # arr[j]) of problem S - arr[j] i.e. i is\n            # greater than or equal to arr[j]\n            if S[j] <= i:\n                table[i][j] = table[i - S[j]][j] + table[i][j - 1]\n            else:\n                table[i][j] = table[i][j - 1]\n    return table[n][m - 1]",
+      "generated_tokens": 171,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def coin_change(S, m, n):\n    T = [[0 for _ in range(n + 1)] for _ in range(m + 1)]\n \n    for i in range(m + 1):\n        T[i][0] = 1\n \n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            x = 0\n            if S[i - 1] <= j:\n                x = T[i - 1][j - S[i - 1]]\n            T[i][j] = T[i - 1][j] + x\n    return T[m][n]",
+      "generated_tokens": 139,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def coin_change(S, m, n):\n    dp = [[0 for x in range(n + 1)] for x in range(m)]\n\n    for i in range(m):\n        dp[i][0] = 1\n\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            x = dp[i - 1][j]\n            if j >= S[i - 1]:\n                x += dp[i][j - S[i - 1]]\n            dp[i][j] = x\n\n    return dp[m][n]",
+      "generated_tokens": 124,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def coin_change(S, m, n): \n    if (n == 0): \n        return 1\n    if (n < 0): \n        return 0\n    if (m <=0 and n >= 1): \n        return 0\n  \n    return coin_change(S, m - 1, n) + coin_change(S, m, n-S[m-1])",
+      "generated_tokens": 83,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def coin_change(S, m, n):\n    dp = [[0 for _ in range(m+1)] for _ in range(n+1)]\n\n    for i in range(n+1):\n        dp[i][0] = 1\n\n    for i in range(1, n+1):\n        for j in range(1, m+1):\n            dp[i][j] = dp[i][j-1]\n            if S[j-1] <= i:\n                dp[i][j] += dp[i-S[j-1]][j]\n\n    return dp[n][m]",
+      "generated_tokens": 121,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def coin_change(S, m, n):\n    table = [[0 for _ in range(n + 1)] for _ in range(m + 1)]\n\n    for i in range(m + 1):\n        table[i][0] = 1\n\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            if S[i - 1] > j:\n                table[i][j] = table[i - 1][j]\n            else:\n                table[i][j] = table[i - 1][j] + table[i][j - S[i - 1]]\n\n    return table[m][n]",
+      "generated_tokens": 142,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def coin_change(S, m, n):\n    if n == 0:\n        return 1\n    if n < 0:\n        return 0\n    if m <= 0 and n >= 1:\n        return 0\n    \n    return coin_change(S, m-1, n) + coin_change(S, m, n-S[m-1])",
+      "generated_tokens": 76,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "dd4552a9f39e3f154a3dbd15ad7d1403e17473e3b0b21918baa003ea63e3b36c"
+}

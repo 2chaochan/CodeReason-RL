@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_812",
+  "record_sha256": "36d36da530f8c1e56d866ebca3b8b3a74226b20470202f3d6b026cc0b327dbf5",
+  "task_seed": 1721762692,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def road_rd(street):\n    return street.replace(\" road \", \" rd. \")",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def road_rd(street):\n    return street.replace('road', 'rd.')",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n\ndef road_rd(street):\n    return re.sub(r'road$', 'rd.', street)",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def road_rd(street):\n    return street.replace(' road', ' rd.')",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def road_rd(street):\n    return street.replace(' road ', ' rd. ')",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def road_rd(street):\n    return street.replace(' road', ' rd.')",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def road_rd(street):\n    return street.replace(\"road\", \"rd.\")",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def road_rd(street):\n    return street.replace('road', 'rd.')",
+      "generated_tokens": 17,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9fa9970b2d57e73b4893f53facd1eddc25d3364f3956538fa0b7dc4d944bba5a"
+}

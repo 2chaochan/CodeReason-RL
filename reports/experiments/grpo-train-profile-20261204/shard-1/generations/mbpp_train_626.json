@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_626",
+  "record_sha256": "105fe63a010ada9836f2c1540ceca4ab39da977dc8ac4228afc42544956e045e",
+  "task_seed": 673866894,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import math\ndef triangle_area(r):\n    return r**2*math.pi/2",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import math\n\ndef triangle_area(r):\n    return (r**2) * math.pi",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\n\ndef triangle_area(r):\n    diameter = 2 * r\n    hypotenuse = math.sqrt((diameter ** 2) / 2)\n    area = (diameter * hypotenuse) / 4\n    return area",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import math\n\ndef triangle_area(r):\n    # base of triangle is diameter of semicircle\n    base = 2*r\n    # height of triangle is radius of semicircle\n    height = r\n    # area of triangle\n    area = 0.5 * base * height\n    return area",
+      "generated_tokens": 66,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def triangle_area(r):\n    return 0.5 * r**2 * 2",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def triangle_area(r):\n    \"\"\"Given the radius of a semicircle, this function returns the area of the largest triangle that can be inscribed in it\"\"\"\n    # Base is diameter of semicircle, height is radius\n    base = 2 * r\n    height = r\n    # Area of triangle\n    area = 0.5 * base * height\n    return area",
+      "generated_tokens": 82,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def triangle_area(r):\n    import math\n    return (math.sqrt(3)/2) * (r**2)",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef triangle_area(r):\n    # Calculate the diameter of the semicircle\n    d = 2 * r\n\n    # Calculate the base of the triangle\n    b = d * math.sin(math.pi / 3)\n\n    # Calculate the height of the triangle\n    h = r * math.cos(math.pi / 3)\n\n    # Calculate the area of the triangle\n    area = 0.5 * b * h\n\n    return area",
+      "generated_tokens": 96,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "12e15db3b1aa8f76db03f8ed20b63fb78630c03a6b1ea1bb0a4efb5d8a4ddf5a"
+}

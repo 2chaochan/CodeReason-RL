@@ -1,0 +1,272 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_676",
+  "generation_sha256": "4ebac6845292cf4926be3eafcaf331370f52d6a0aefac67a9e90a4442a4339b4",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 4656.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 4703.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 4860.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 4953.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 5375.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 5437.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 5625.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_676",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleAndroid12'",
+          "expected_preview": "'GoogleAndroid12'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFlutter36'",
+          "expected_preview": "'GoogleFlutter36'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'GoogleFirebase478'",
+          "expected_preview": "'GoogleFirebase478'"
+        }
+      ],
+      "tests_sha256": "8fc5a270d091aca7d9fe680947412555c6f8fe358507e27fb2ee18d1a58073ce",
+      "duration_ms": 5391.0
+    }
+  ],
+  "results_sha256": "228e78c17799e4c8e12ebc95d35986cbfebb2c771c5c59f09b56b343e294679f"
+}

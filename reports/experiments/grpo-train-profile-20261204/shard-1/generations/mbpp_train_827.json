@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_827",
+  "record_sha256": "f859e4125157f281309cc42f550e8ce3d4c9fedb560c8d8475d8990652ac2e7f",
+  "task_seed": 956877688,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_column(list1, C):\n    total = 0\n    for row in list1:\n        total += row[C]\n    return total",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_column(list1, C):\n    total = 0\n    for row in list1:\n        total += row[C]\n    return total",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_column(list1, C):\n    sum_col = 0\n    for row in list1:\n        sum_col += row[C]\n    return sum_col",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_column(list1, C):\n    return sum(row[C] for row in list1)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_column(list1, C):\n    return sum([row[C] for row in list1])",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_column(list1, C):\n    \"\"\"Return the sum of the elements in the given column of a list of lists.\n    \n    Arguments:\n        list1: a list of lists\n        C: the column to sum\n    Returns:\n        The sum of the elements in the given column.\n    \"\"\"\n    return sum([row[C] for row in list1])",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_column(list1, C):\n    total = 0\n    for row in list1:\n        total += row[C]\n    return total",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_column(list1, C):\n    total = 0\n    for row in list1:\n        total += row[C]\n    return total",
+      "generated_tokens": 31,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4a589c8d1048c862003f9200edc39860a02c01a9d34afcc74140ac7e56cf40d8"
+}

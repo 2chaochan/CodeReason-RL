@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_698",
+  "record_sha256": "a350f6751241d6d288f08e8c5dd834f1e389c45476e6140270ed155dc7aa7360",
+  "task_seed": 1307842326,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sort_dict_item(test_dict):\n    # Get the items of the dictionary\n    items = list(test_dict.items())\n    # Sort the items by the product of keys\n    items.sort(key=lambda x: x[0][0] * x[0][1])\n    # Return the sorted dictionary\n    return dict(items)",
+      "generated_tokens": 68,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sort_dict_item(test_dict):\n    return dict(sorted(test_dict.items(), key=lambda item: item[0][0] * item[0][1]))",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sort_dict_item(test_dict):\n    \"\"\"Sort dictionary items by tuple product of keys for the given dictionary with tuple keys.\"\"\"\n    # List of tuples to store dictionary items\n    list_of_tuples = list(test_dict.items())\n    \n    # Sort list of tuples by tuple product of keys\n    list_of_tuples.sort(key=lambda x: reduce(lambda a, b: a*b, x[0]))\n    \n    # Create dictionary from sorted list of tuples\n    sorted_dict = dict(list_of_tuples)\n    \n    return sorted_dict",
+      "generated_tokens": 106,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sort_dict_item(test_dict):\n    return {k: v for k, v in sorted(test_dict.items(), key=lambda item: item[0][0] * item[0][1])}",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sort_dict_item(test_dict):\n    return dict(sorted(test_dict.items(), key=lambda x: x[0][0]*x[0][1]))",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sort_dict_item(test_dict):\n    return dict(sorted(test_dict.items(), key=lambda item: item[0][0] * item[0][1]))",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sort_dict_item(test_dict):\n    return dict(sorted(test_dict.items(), key=lambda item: item[0][0] * item[0][1]))",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sort_dict_item(test_dict):\n    return dict(sorted(test_dict.items(), key=lambda item: item[0][0] * item[0][1]))",
+      "generated_tokens": 33,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7d03355a334e29d78d139f8d3859529659ca79d019da1e4ef993a90129aaea33"
+}

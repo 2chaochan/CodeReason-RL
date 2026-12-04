@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_735",
+  "record_sha256": "863e7c693201ed95621c50ad5edee871f8a4ded18ea3f8631e82a0fc07662943",
+  "task_seed": 1846344376,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def toggle_middle_bits(n):\n    first_bit = n & (1 << 0)\n    last_bit = n & (1 << (len(bin(n)) - 3))\n\n    middle_bits = n ^ (first_bit | last_bit)\n    \n    return middle_bits",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def toggle_middle_bits(n):\n    first_bit = 1\n    last_bit = 1 << (len(bin(n)) - 3)\n    middle_bits = ~0 ^ (first_bit | last_bit)\n    return n ^ middle_bits",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def toggle_middle_bits(n):\n    num_bits = n.bit_length()\n    first_bit = 1 << (num_bits - 1)\n    last_bit = 1\n    middle_bits = n & ~(first_bit | last_bit)\n    return (middle_bits << 1) | first_bit",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def toggle_middle_bits(n):\n    left_bit = 1 << (n.bit_length() - 2)\n    right_bit = 1\n    mask = left_bit | right_bit\n    return n ^ mask",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def toggle_middle_bits(n):\n    middle_bits = n & ~((1 << 1) | (1 << 0)) # mask to toggle middle bits\n    return n ^ middle_bits",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def toggle_middle_bits(n):\n    # Get the number of bits\n    bits = len(bin(n)) - 2\n    # Toggle all bits except the first and last bit\n    for i in range(1, bits - 1):\n        if n & (1 << i):\n            n ^= (1 << i)\n    return n",
+      "generated_tokens": 71,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def toggle_middle_bits(n):\n    # calculate the number of bits\n    num_bits = n.bit_length()\n    \n    # calculate the range of bits to toggle\n    start = 1\n    end = num_bits - 2\n    \n    # create a mask with 1s in the range of bits to toggle\n    mask = 0\n    for i in range(start, end + 1):\n        mask |= 1 << i\n    \n    # toggle the middle bits\n    n ^= mask\n    \n    return n",
+      "generated_tokens": 107,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def toggle_middle_bits(n):\n    first_bit = 1 << (len(bin(n)) - 3)\n    last_bit = 1 << (len(bin(n)) - 2)\n    return n ^ (first_bit ^ last_bit)",
+      "generated_tokens": 50,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "712f02af44faa294138d04424befe2128269a12d2ee2a3b3008fdf5cb6554134"
+}

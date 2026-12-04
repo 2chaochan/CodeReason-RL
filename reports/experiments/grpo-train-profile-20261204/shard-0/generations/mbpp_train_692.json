@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_692",
+  "record_sha256": "e1767ccfe9e47e28276d1e5e44fd5e530540cf7762b331b64a983809383ca49e",
+  "task_seed": 983920886,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def last_Two_Digits(N):\n    res = 1\n    for i in range(2, N+1):\n        res = (res * i) % 100\n    return res",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def last_Two_Digits(N):\n    product = 1\n    for i in range(1, N + 1):\n        product *= i\n    return product % 100",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def last_Two_Digits(N):\n    if N == 0:\n        return 1\n    return (N * last_Two_Digits(N - 1)) % 100",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def last_Two_Digits(N):\n    import math\n    return str(math.factorial(N))[-2:]",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def last_Two_Digits(N):\n    res = 1\n    for i in range(1, N + 1):\n        res = (res * i) % 100\n    return res",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def last_Two_Digits(N):\n    fact = 1\n    for i in range(1, N + 1):\n        fact = (fact * i) % 100\n    return fact",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def last_Two_Digits(N): \n    if N < 10:\n        return N%100\n    else:\n        return (last_Two_Digits(N-1) * N)%100",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def last_Two_Digits(N):\n    # Initialize result\n    res = 1\n    # Iterate from 1 to N\n    for i in range(1, N + 1):\n        # Update result\n        res = (res * i) % 100\n    # Return last two digits\n    return res",
+      "generated_tokens": 70,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "0351fca1d2783fddd8a59331ae8d97b5d5711cb12fa5fcdaed168c6c51f39908"
+}

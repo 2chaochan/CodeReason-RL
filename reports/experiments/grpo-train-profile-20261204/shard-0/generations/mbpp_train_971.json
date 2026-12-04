@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_971",
+  "record_sha256": "8bff1ffbb9856fdcff98c98b00da3e4a00c478fccbaee724f6a964029c77ce08",
+  "task_seed": 629846055,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def maximum_segments(n, a, b, c):\n    if a + b > n or a + c > n or b + c > n:\n        return 0\n    max_segments = 0\n    for x in range(n // a + 1):\n        for y in range(n // b + 1):\n            z = n - x * a - y * b\n            if z >= 0 and z % c == 0:\n                max_segments = max(max_segments, x + y + z // c)\n    return max_segments",
+      "generated_tokens": 115,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def maximum_segments(n, a, b, c):\n    count = 0\n    while n >= a:\n        n -= a\n        count += 1\n    while n >= b:\n        n -= b\n        count += 1\n    while n >= c:\n        n -= c\n        count += 1\n    return count",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def maximum_segments(n, a, b, c):\n    min_segment = min(a, b, c)\n    max_segment = max(a, b, c)\n    count = 0\n    while n >= max_segment:\n        count += n // max_segment\n        n -= max_segment\n    return min(count, n // min_segment)\n\nif __name__ == '__main__':\n    n = 10\n    a = 2\n    b = 3\n    c = 4\n    print(maximum_segments(n, a, b, c))",
+      "generated_tokens": 117,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def maximum_segments(n, a, b, c):\n    \"\"\"\n    Returns the maximum number of segments of lengths a, b, and c\n    that can be formed from n.\n    \"\"\"\n    max_segments = 0\n    while n >= max(a, b, c):\n        n -= max(a, b, c)\n        max_segments += 1\n    return max_segments",
+      "generated_tokens": 79,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def maximum_segments(n, a, b, c):\n    segments = 0\n    while n >= max(a, b, c):\n        if n >= a:\n            n -= a\n            segments += 1\n        elif n >= b:\n            n -= b\n            segments += 1\n        else:\n            n -= c\n            segments += 1\n    return segments",
+      "generated_tokens": 80,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def maximum_segments(n, a, b, c):\n    dp = [0] * (n + 1)\n    for i in range(1, n + 1):\n        if i >= a:\n            dp[i] = max(dp[i], dp[i - a] + 1)\n        if i >= b:\n            dp[i] = max(dp[i], dp[i - b] + 1)\n        if i >= c:\n            dp[i] = max(dp[i], dp[i - c] + 1)\n    return dp[n]",
+      "generated_tokens": 115,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def maximum_segments(n, a, b, c):\n    res = 0\n    while n >= a + b + c:\n        res += 1\n        n -= max(a, b, c)\n    if n >= a + b:\n        res += 1\n        n -= min(a, b)\n    if n >= a:\n        res += 1\n    return res",
+      "generated_tokens": 81,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def maximum_segments(n, a, b, c):\n    count = 0\n    while n >= max(a, b, c):\n        if n >= a:\n            n -= a\n            count += 1\n        elif n >= b:\n            n -= b\n            count += 1\n        else:\n            n -= c\n            count += 1\n    return count",
+      "generated_tokens": 80,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c48d9483a4d7517aa0c7f4742021f7dbd5112f2378b9101ff5168df289a4c367"
+}

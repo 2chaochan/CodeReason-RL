@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_902",
+  "record_sha256": "26a47c4b83594ed9390f69b5be0f8c21950cc7ce6066247fddf8c64e42443257",
+  "task_seed": 1740943503,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def add_dict(d1, d2):\n    result = d1.copy()\n    for key, value in d2.items():\n        if key in result:\n            result[key] += value\n        else:\n            result[key] = value\n    return result",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def add_dict(d1, d2):\n    result = d1.copy()\n    for k, v in d2.items():\n        result[k] = result.get(k, 0) + v\n    return result",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def add_dict(d1, d2):\n    res = {}\n    for k in set(list(d1.keys()) + list(d2.keys())):\n        res[k] = d1.get(k, 0) + d2.get(k, 0)\n    return res",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def add_dict(d1, d2):\n    for k in d2:\n        if k in d1:\n            d1[k] += d2[k]\n        else:\n            d1[k] = d2[k]\n    return d1",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def add_dict(d1, d2):\n    combined_dict = d1.copy() \n    for key, value in d2.items(): \n        if key in combined_dict: \n            combined_dict[key] += value \n        else: \n            combined_dict[key] = value \n    return combined_dict",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def add_dict(d1, d2):\n    combined_dict = d1.copy()\n    for key in d2:\n        if key in combined_dict:\n            combined_dict[key] += d2[key]\n        else:\n            combined_dict[key] = d2[key]\n    return combined_dict",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def add_dict(d1, d2):\n    new_dict = {}\n    for key in d1.keys() | d2.keys():\n        new_dict[key] = d1.get(key, 0) + d2.get(key, 0)\n    return new_dict",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def add_dict(d1, d2):\n    \"\"\"\n    Combines two dictionaries by adding values for common keys.\n    \"\"\"\n    d = d1.copy()\n    for k, v in d2.items():\n        if k in d:\n            d[k] += v\n        else:\n            d[k] = v\n    return d",
+      "generated_tokens": 69,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "716a21af348ed55ae5c2e213e38a811e871cc68852bb6f26ae2e3d223ad6ae2d"
+}

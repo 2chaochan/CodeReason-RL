@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_943",
+  "record_sha256": "86283eb46071fa7619c9be85a617f22f73118f2185ba15ef9c034e79b91dbf37",
+  "task_seed": 1860311704,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import heapq\n\ndef combine_lists(num1, num2):\n    return heapq.merge(num1, num2)",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def combine_lists(num1, num2):\n    import heapq\n    return list(heapq.merge(num1, num2))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import heapq\n\ndef combine_lists(num1, num2):\n    \"\"\"\n    Combine two sorted lists using heapq module.\n    \"\"\"\n    return heapq.merge(num1, num2)",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import heapq\n\ndef combine_lists(num1, num2):\n    heap = num1 + num2\n    heapq.heapify(heap)\n    return [heapq.heappop(heap) for _ in range(len(heap))]",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import heapq\n\ndef combine_lists(num1, num2):\n    heapq.heapify(num1)\n    heapq.heapify(num2)\n    combined_list = []\n    while num1 or num2:\n        if not num1:\n            combined_list += num2\n            break\n        if not num2:\n            combined_list += num1\n            break\n        if num1[0] <= num2[0]:\n            combined_list.append(heapq.heappop(num1))\n        else:\n            combined_list.append(heapq.heappop(num2))\n    return combined_list",
+      "generated_tokens": 116,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import heapq\n\ndef combine_lists(num1, num2):\n    combined_list = []\n    heapq.heapify(num1)\n    heapq.heapify(num2)\n    while num1 and num2:\n        if num1[0] < num2[0]:\n            combined_list.append(heapq.heappop(num1))\n        else:\n            combined_list.append(heapq.heappop(num2))\n    combined_list.extend(num1)\n    combined_list.extend(num2)\n    return combined_list",
+      "generated_tokens": 98,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import heapq\n\ndef combine_lists(num1, num2):\n    combined_list = []\n    heapq.heapify(num1)\n    heapq.heapify(num2)\n    while num1 or num2:\n        if not num1:\n            combined_list.append(heapq.heappop(num2))\n        elif not num2:\n            combined_list.append(heapq.heappop(num1))\n        else:\n            if num1[0] < num2[0]:\n                combined_list.append(heapq.heappop(num1))\n            else:\n                combined_list.append(heapq.heappop(num2))\n    return combined_list",
+      "generated_tokens": 123,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def combine_lists(num1, num2):\n    import heapq\n    merged_list = heapq.merge(num1, num2)\n    return list(merged_list)",
+      "generated_tokens": 33,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "40361d56fa151df5702026c13cd452214927e1c530f1f65502343ce80f33ba35"
+}

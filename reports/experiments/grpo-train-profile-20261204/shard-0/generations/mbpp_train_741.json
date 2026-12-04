@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_741",
+  "record_sha256": "d10b58dabb2beb096e5a93aac896fb35470a22391f28d8cd83ec2006f08320b2",
+  "task_seed": 1101469888,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def all_Characters_Same(s):\n    if len(s) == 0:\n        return True\n    c = s[0]\n    for i in range(1, len(s)):\n        if s[i] != c:\n            return False\n    return True",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def all_Characters_Same(s):\n    if len(s) == 0:\n        return True\n    first_char = s[0]\n    for c in s[1:]:\n        if c != first_char:\n            return False\n    return True",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def all_Characters_Same(s):\n    if len(s) <= 1:\n        return True\n    for i in range(1, len(s)):\n        if s[i] != s[0]:\n            return False\n    return True",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def all_Characters_Same(s):\n    return len(set(s)) == 1",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def all_Characters_Same(s):\n    return len(set(s)) == 1",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def all_Characters_Same(s):\n    first_char = s[0]\n    for c in s[1:]:\n        if c != first_char:\n            return False\n    return True",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def all_Characters_Same(s):\n    if len(s) == 0:\n        return True\n    ch = s[0]\n    for c in s:\n        if ch != c:\n            return False\n    return True",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def all_Characters_Same(s):\n    if len(s) < 2:\n        return True\n    char = s[0]\n    for c in s[1:]:\n        if c != char:\n            return False\n    return True",
+      "generated_tokens": 50,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "6d32ab0dacdb03015af089d581109b9083b664b677ac6be9ef23666350ecf3f4"
+}

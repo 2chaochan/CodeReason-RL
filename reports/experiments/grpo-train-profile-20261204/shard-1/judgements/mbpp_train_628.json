@@ -1,0 +1,272 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_628",
+  "generation_sha256": "0878c4791cb8e0875e91988f04625bf90c095304c876f8bd155ec4cb95182210",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 5812.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 5937.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 5750.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 6093.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 5578.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 6157.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 5969.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_628",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'My%20Name%20is%20Dawood'",
+          "expected_preview": "'My%20Name%20is%20Dawood'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20am%20a%20Programmer'",
+          "expected_preview": "'I%20am%20a%20Programmer'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'I%20love%20Coding'",
+          "expected_preview": "'I%20love%20Coding'"
+        }
+      ],
+      "tests_sha256": "2d4bf261f002d6590383a67f75f90b0d66fc48fc9b7292814b22d9519c922f0c",
+      "duration_ms": 5907.0
+    }
+  ],
+  "results_sha256": "c076e17e75026685bccf3911750e701f251b5b40ece41f132c9baedb000b485b"
+}

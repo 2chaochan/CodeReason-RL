@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_808",
+  "record_sha256": "0a706becfb95d68cec65202b584b87ae1adb4eca96b4062c8dea0eb8165ba590",
+  "task_seed": 2080892350,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def check_K(test_tup, K):\n    return K in test_tup",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_K(test_tup, K):\n    return K in test_tup",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check_K(test_tup, K):\n    for t in test_tup:\n        if K in t:\n            return True\n    return False",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check_K(test_tup, K):\n    return any(K in tup for tup in test_tup)",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check_K(test_tup, K):\n    for t in test_tup:\n        if K in t:\n            return True\n    return False",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_K(test_tup, K):\n    for tup in test_tup:\n        if K in tup:\n            return True\n    return False",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check_K(test_tup, K):\n    return any(K in item for item in test_tup)",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_K(test_tup, K):\n    return K in test_tup",
+      "generated_tokens": 17,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7ad806c8a35ebf0fc7cf9fa6dcbff166e3099f0159c0f50c8e52028f2b5d4cfd"
+}

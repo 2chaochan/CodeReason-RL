@@ -1,0 +1,11 @@
+{
+  "v2_sampling_slots": 457,
+  "slots_by_current_sft_difficulty": {
+    "Extreme Hard": 110,
+    "Hard": 97,
+    "Medium": 97,
+    "Easy": 86,
+    "Mastered": 67
+  },
+  "scope": "Existing integer schedule weights, not a forecast of online gradients"
+}

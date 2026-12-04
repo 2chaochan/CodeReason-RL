@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_761",
+  "record_sha256": "ab64fd228bde19fdaa152afe0ffb6585a43c3da0702ec654b0fc2b52181721e0",
+  "task_seed": 1910647004,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "from math import pi\n\ndef arc_length(d, a):\n    return d * a * pi / 180",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import math\n\ndef arc_length(d, a):\n    return d * a / 180 * math.pi",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\n\ndef arc_length(d, a):\n    \"\"\"\n    Calculate the length of an arc.\n    \"\"\"\n    return d * math.pi * a / 180",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import math\n\ndef arc_length(d, a):\n    return d * math.radians(a)",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef arc_length(d, a):\n    return d * math.radians(a)",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import math\n\ndef arc_length(d, a):\n    return d * a * math.pi / 180",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import math\n\ndef arc_length(d, a):\n    return d * math.radians(a)",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\ndef arc_length(d, a):\n    return (math.pi * d * a) / 180",
+      "generated_tokens": 26,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "0e0a221f6731bd1d9287480bd3bb86406aa7d597a1c68e380a0ca57847da5ea0"
+}

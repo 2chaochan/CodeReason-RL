@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "independent_train_tasks": 342,
+  "samples_per_task": 8,
+  "candidates": 2736,
+  "source_code_verified": true,
+  "local_report": "G:\\项目\\CodeReason-RL：代码推理模型后训练项目\\reports\\experiments\\grpo-train-profile-20261204",
+  "eligible_tasks": 341,
+  "quarantined": [
+    "mbpp_train_743"
+  ],
+  "difficulty_counts_eligible": {
+    "Extreme Hard": 93,
+    "Hard": 47,
+    "Medium": 36,
+    "Easy": 45,
+    "Mastered": 120
+  }
+}

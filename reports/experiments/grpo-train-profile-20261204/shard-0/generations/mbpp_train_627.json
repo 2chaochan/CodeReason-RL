@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_627",
+  "record_sha256": "48846c8c26ad50fee5bd6d0af395afb80a2a3027f49902f26eec8afdb01042d9",
+  "task_seed": 616259163,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_First_Missing(array, start, end):\n    mid = (start + end) // 2\n\n    if array[mid] == mid + 1:\n        if mid == start:\n            return start + 1\n        else:\n            return find_First_Missing(array, mid, end)\n\n    if array[mid] > mid + 1:\n        if mid == start:\n            return start + 1\n        else:\n            return find_First_Missing(array, start, mid - 1)\n    else:\n        return find_First_Missing(array, mid + 1, end)",
+      "generated_tokens": 123,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_First_Missing(array, start, end):\n    if start > end:\n        return end + 1\n\n    mid = start + (end - start) // 2\n\n    if array[mid] > mid + 1:\n        return find_First_Missing(array, start, mid - 1)\n\n    return find_First_Missing(array, mid + 1, end)",
+      "generated_tokens": 80,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_First_Missing(array, start, end):\n    \"\"\"\n    Finds the smallest missing number in a sorted array\n    \"\"\"\n    if end < start:\n        return start\n    \n    if start == end:\n        return array[start] + 1\n    \n    mid = (start + end) // 2\n    if array[mid] == mid:\n        return find_First_Missing(array, mid + 1, end)\n    else:\n        return find_First_Missing(array, start, mid)",
+      "generated_tokens": 102,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_First_Missing(array, start, end):\n    \"\"\"\n    Find the smallest missing positive number in the given array.\n    \"\"\"\n    if start > end:\n        return start\n    \n    for i in range(start, end + 1):\n        while array[i] > 0 and array[i] <= end and array[i] != array[array[i] - 1]:\n            array[array[i] - 1], array[i] = array[i], array[array[i] - 1]\n    \n    for i in range(start, end + 1):\n        if array[i] != i + 1:\n            return i + 1\n    return end + 1",
+      "generated_tokens": 138,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_First_Missing(array, start, end):\n    if start > end:\n        return start\n    \n    mid = start + (end - start) // 2\n    if array[mid] == mid:\n        return find_First_Missing(array, mid+1, end)\n    else:\n        return find_First_Missing(array, start, mid-1)",
+      "generated_tokens": 75,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_First_Missing(array, start, end):\n    if start > end:\n        return end+1\n    if start != array[start]:\n        return start\n    mid = (start + end) // 2\n    if array[mid] == mid:\n        return find_First_Missing(array, mid+1, end)\n    else:\n        return find_First_Missing(array, start, mid-1)",
+      "generated_tokens": 86,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_First_Missing(array, start, end):\n    if start > end:\n        return start\n\n    mid = start + (end-start)//2\n\n    if array[mid] == mid:\n        return find_First_Missing(array, mid+1, end)\n\n    return find_First_Missing(array, start, mid-1)",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_First_Missing(array, start, end):\n    if start > end: \n        return end + 1\n    if start != array[start]: \n        return array[start]\n    mid = int((start + end)/2)\n    if array[mid] == mid: \n        return find_First_Missing(array, mid+1, end) \n    else: \n        return find_First_Missing(array, start, mid-1)",
+      "generated_tokens": 92,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "ec83d3044f6293c94e09278a5614f9cf9679b48ebee1090da2d886817dbc7fa6"
+}

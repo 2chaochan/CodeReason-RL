@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_758",
+  "record_sha256": "48f98b4e8b9497b5718315c9ed5b6770d51a426c0a65f2a8dbe222555c8f6f42",
+  "task_seed": 985872453,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def unique_sublists(list1):\n    sublists = set()\n    for sublist in list1:\n        sublists.add(tuple(sublist))\n    return len(sublists)",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def unique_sublists(list1):\n    return len(set(frozenset(sublist) for sublist in list1))",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def unique_sublists(list1):\n    unique_sublists = set()\n    for sub in list1:\n        unique_sublists.add(tuple(sub))\n    return len(unique_sublists)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def unique_sublists(list1):\n    seen = set()\n    unique = []\n    for sublist in list1:\n        if tuple(sublist) not in seen:\n            seen.add(tuple(sublist))\n            unique.append(sublist)\n    return len(unique)",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def unique_sublists(list1):\n    seen = set()\n    unique = []\n    for sublist in list1:\n        if tuple(sublist) not in seen:\n            seen.add(tuple(sublist))\n            unique.append(sublist)\n    return len(unique)",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def unique_sublists(list1):\n    seen = set()\n    unique_list = []\n    for sublist in list1:\n        if tuple(sublist) not in seen:\n            seen.add(tuple(sublist))\n            unique_list.append(sublist)\n    return unique_list",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def unique_sublists(list1):\n    sublists = []\n    for sublist in list1:\n        if sublist not in sublists:\n            sublists.append(sublist)\n    return len(sublists)",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def unique_sublists(list1):\n    unique = []\n    for sublist in list1:\n        if sublist not in unique:\n            unique.append(sublist)\n    return len(unique)",
+      "generated_tokens": 37,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "ca3241df5a670fc0a4bc2c87396d3226b5eb1378cd3d4172c6b5f8e1d020f46e"
+}

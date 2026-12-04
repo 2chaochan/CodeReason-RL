@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_822",
+  "record_sha256": "9fe6951c12d452f22163a1e1add3c7b1866ad8583da269613dfcee64a1e657e6",
+  "task_seed": 1920543344,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def pass_validity(p):\n    import re\n    return len(p) >= 8 and re.search(r\"[a-z]\", p) and re.search(r\"[A-Z]\", p) and re.search(r\"[0-9]\", p) and re.search(r\"[!@#$%^&*()_+\\-=\\[\\]{};':\\\"\\\\|,.<>\\/?]\", p)",
+      "generated_tokens": 82,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def pass_validity(p):\n    \"\"\"This function checks if a given password is valid or not.\"\"\"\n    if len(p) < 8:\n        return False\n    has_uppercase = False\n    has_lowercase = False\n    has_number = False\n    for c in p:\n        if c.isupper():\n            has_uppercase = True\n        elif c.islower():\n            has_lowercase = True\n        elif c.isdigit():\n            has_number = True\n    return has_uppercase and has_lowercase and has_number",
+      "generated_tokens": 106,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def pass_validity(p):\n    if len(p) >= 8 and any(i.isdigit() for i in p) and any(i.isalpha() for i in p):\n        return True\n    return False",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef pass_validity(p):\n    # Regular expression to check password strength\n    regex = '^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*#?&])[A-Za-z\\d@$!#%*?&]{8,}$'\n    if (re.search(regex, p)):\n        return True\n    else:\n        return False",
+      "generated_tokens": 83,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def pass_validity(p):\n    if len(p) < 8:\n        return False\n    else:\n        has_uppercase = False\n        has_lowercase = False\n        has_number = False\n        for c in p:\n            if c.isupper():\n                has_uppercase = True\n            if c.islower():\n                has_lowercase = True\n            if c.isdigit():\n                has_number = True\n        return has_uppercase and has_lowercase and has_number",
+      "generated_tokens": 95,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def pass_validity(p):\n    \"\"\"Return True if the password is valid.\"\"\"\n    import re\n    regex = r\"^(?=.*[A-Z])(?=.*[a-z])(?=.*\\d)(?=.*[@$!%*#?&])[A-Za-z\\d@$!%*#?&]{8,}$\"\n    return bool(re.match(regex, p))",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def pass_validity(p):\n    if len(p) < 8:\n        return False\n    if not any(char.isdigit() for char in p):\n        return False\n    if not any(char.isalpha() for char in p):\n        return False\n    return True",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def pass_validity(p):\n    if len(p) < 8: return False\n    has_upper = False\n    has_lower = False\n    has_digit = False\n    for c in p:\n        if c.isupper():\n            has_upper = True\n        if c.islower():\n            has_lower = True\n        if c.isdigit():\n            has_digit = True\n    return has_upper and has_lower and has_digit",
+      "generated_tokens": 88,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "bdbe59008158b7ad73f9ee9541fa4436c3f513908b731e1f265152c88de11ad7"
+}

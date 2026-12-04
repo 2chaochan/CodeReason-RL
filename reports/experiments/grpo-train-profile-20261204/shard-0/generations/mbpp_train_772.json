@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_772",
+  "record_sha256": "4bd1a4980bbbbf4f2a449b6fe30bef01b0acdcd12a112df5c83e722c597ad805",
+  "task_seed": 316991524,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def remove_length(test_str, K):\n    return ' '.join([word for word in test_str.split() if len(word) != K])",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def remove_length(test_str, K):\n    return \" \".join([word for word in test_str.split() if len(word) != K])",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def remove_length(test_str, K):\n    words = test_str.split()\n    return ' '.join([word for word in words if len(word) != K])",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def remove_length(test_str, K):\n    words = test_str.split()\n    return ' '.join(word for word in words if len(word) != K)",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def remove_length(test_str, K):\n    \"\"\"Remove all the words with k length in the given string\"\"\"\n    return ' '.join([word for word in test_str.split() if len(word) != K])\n\nif __name__ == '__main__':\n    test_str = \"This is a sample string\"\n    K = 2\n    print(remove_length(test_str, K))",
+      "generated_tokens": 78,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def remove_length(test_str, K):\n    return ' '.join([word for word in test_str.split() if len(word) != K])",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def remove_length(test_str, K):\n    return ' '.join([word for word in test_str.split(' ') if len(word) != K])",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def remove_length(test_str, K):\n    \"\"\"\n    This function removes all words with k length in the given string.\n    \"\"\"\n    words = test_str.split()\n    result = []\n    for word in words:\n        if len(word) != K:\n            result.append(word)\n    return ' '.join(result)",
+      "generated_tokens": 64,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "aef4e694019499f63a52100fe121170c5317cbb9ecf4a62d38023f501486cf09"
+}

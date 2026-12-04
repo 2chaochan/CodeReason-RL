@@ -1,0 +1,272 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_679",
+  "generation_sha256": "a5b9fd669326ee43b9e1b4f015efdfb70e55cd15a166ea79574a5a084cd5961e",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "80",
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "30",
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "45",
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 5016.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "runtime_error",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "runtime_error",
+          "error_type": "KeyError",
+          "actual_preview": null,
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 5281.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "80",
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "30",
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "45",
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 5172.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "80",
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "30",
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "45",
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 5109.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'physics'",
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'C++'",
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'computer'",
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 4328.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "80",
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "30",
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "45",
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 4547.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "80",
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "30",
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "45",
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 4234.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_679",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "80",
+          "expected_preview": "'physics'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "30",
+          "expected_preview": "'C++'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "45",
+          "expected_preview": "'computer'"
+        }
+      ],
+      "tests_sha256": "125acf1a04df689de2b87464f0309f4f393ca01a1e4cfe5933366721c56b3b4e",
+      "duration_ms": 4375.0
+    }
+  ],
+  "results_sha256": "8a323c75abea9ad5691acce15cb4adf62dabcea19953cce32b46e33f1c0de8c8"
+}

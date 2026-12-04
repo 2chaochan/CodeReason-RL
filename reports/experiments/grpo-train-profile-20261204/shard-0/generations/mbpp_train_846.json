@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_846",
+  "record_sha256": "ba2d58f6c75f2cda5ee68d995038f42b1ee994eded81d179a7b1dca7c0a74bfe",
+  "task_seed": 905905141,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_platform(arr, dep, n):\n    arr.sort()\n    dep.sort()\n\n    platforms_needed = 1\n    result = 1\n    i = 1\n    j = 0\n\n    while i < n and j < n:\n        if arr[i] <= dep[j]:\n            platforms_needed += 1\n            i += 1\n        else:\n            platforms_needed -= 1\n            j += 1\n        result = max(result, platforms_needed)\n\n    return result",
+      "generated_tokens": 103,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_platform(arr, dep, n):\n    # Sort arrays\n    arr.sort()\n    dep.sort()\n    # Initialize result\n    res = 1\n    i = 1\n    j = 0\n    # Iterate through all events starting from first event of array\n    while (i < n and j < n):\n        # If next event in sorted order is a departure, increment j\n        if (arr[i] <= dep[j]):\n            res += 1\n            i += 1\n        # Else decrement result and decrement j\n        else:\n            res -= 1\n            j += 1\n    return res",
+      "generated_tokens": 134,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_platform(arr, dep, n):\n    # Sort the arrival and departure arrays\n    arr.sort()\n    dep.sort()\n\n    # Initialize the platform count and the minimum platform count\n    platform_count = 1\n    min_platform_count = 1\n\n    # Initialize the index for the arrival and departure arrays\n    i = 1\n    j = 0\n\n    # Traverse the arrival and departure arrays\n    while i < n and j < n:\n        # If the arrival time is less than the departure time\n        if arr[i] < dep[j]:\n            # Increment the platform count\n            platform_count += 1\n            # Update the minimum platform count\n            min_platform_count = max(min_platform_count, platform_count)\n            # Increment the index for the arrival array\n            i += 1\n        else:\n            # Decrement the platform count\n            platform_count -= 1\n            # Increment the index for the departure array\n            j += 1\n\n    # Return the minimum platform count\n    return min_platform_count",
+      "generated_tokens": 217,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_platform(arr, dep, n):\n    arr.sort()\n    dep.sort()\n    res = 1\n    i = 1\n    j = 0\n    while i < n and j < n:\n        if arr[i] <= dep[j]:\n            res += 1\n            i += 1\n        else:\n            res -= 1\n            j += 1\n    return res",
+      "generated_tokens": 85,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_platform(arr, dep, n):\n    arr.sort()\n    dep.sort()\n\n    platforms = 1\n    maxPlatforms = 1\n    i = 1\n    j = 0\n\n    while (i < n and j < n):\n        if (arr[i] <= dep[j]):\n            platforms += 1\n            i += 1\n        else:\n            platforms -= 1\n            j += 1\n\n        if (platforms > maxPlatforms):\n            maxPlatforms = platforms\n    return maxPlatforms",
+      "generated_tokens": 110,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_platform(arr, dep, n):\n    arr.sort()\n    dep.sort()\n    i = 1\n    j = 0\n    max_platforms = 1\n    platforms = 1\n    while i < n and j < n:\n        if arr[i] <= dep[j]:\n            platforms += 1\n            i += 1\n        else:\n            platforms -= 1\n            j += 1\n        max_platforms = max(max_platforms, platforms)\n    return max_platforms",
+      "generated_tokens": 107,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_platform(arr, dep, n):\n    arr.sort()\n    dep.sort()\n    result = 1\n    i = 1\n    j = 0\n    max_platforms = 1\n    while i < n and j < n:\n        if arr[i] <= dep[j]:\n            result += 1\n            i += 1\n        else:\n            result -= 1\n            j += 1\n        max_platforms = max(max_platforms, result)\n    return max_platforms",
+      "generated_tokens": 107,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_platform(arr, dep, n):\n    arr.sort()\n    dep.sort()\n    i = 1\n    j = 0\n    platforms = 1\n    result = 1\n    while i < n and j < n:\n        if arr[i] <= dep[j]:\n            platforms += 1\n            i += 1\n        else:\n            platforms -= 1\n            j += 1\n        result = max(result, platforms)\n    return result",
+      "generated_tokens": 99,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "fee90e5b95e2f2449430c3cc72dfdc6ed0303253c873e1e6b0e62369202661cc"
+}

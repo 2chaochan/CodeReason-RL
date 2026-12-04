@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_661",
+  "record_sha256": "405b095f3dde5d7957cd21c25682beb3bbde56bfbc57a364a9e048f0b61b88e0",
+  "task_seed": 2010480445,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    # Base cases\n    if n == 0:\n        return 0\n    if n == 1:\n        return arr[0]\n    if n == 2:\n        return max(arr[0], arr[1])\n\n    # Recursive case\n    dp = [0] * n\n    dp[0] = arr[0]\n    dp[1] = max(arr[0], arr[1])\n    dp[2] = max(arr[0] + arr[2], arr[1])\n\n    for i in range(3, n):\n        dp[i] = max(dp[i - 2] + arr[i], dp[i - 3] + arr[i - 1] + arr[i])\n\n    return dp[n - 1]",
+      "generated_tokens": 170,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    if n < 3:\n        return -1\n    max_sum = arr[0] + arr[1]\n    max_sum_of_2 = arr[0]\n    max_sum_of_1 = arr[0]\n    for i in range(2, n):\n        current_sum = arr[i] + max_sum_of_2\n        max_sum_of_2 = max(max_sum_of_1, max_sum_of_2)\n        max_sum_of_1 = max_sum\n        max_sum = max(max_sum, current_sum)\n    return max_sum",
+      "generated_tokens": 128,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    dp = [0]*n\n    dp[0] = arr[0]\n    dp[1] = max(arr[0], arr[1])\n    dp[2] = max(dp[1], arr[0] + arr[2])\n    for i in range(3, n):\n        dp[i] = max(dp[i-3] + arr[i], dp[i-2], dp[i-1])\n    return dp[n-1]",
+      "generated_tokens": 107,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    if n < 3:\n        return sum(arr)\n    dp = [0] * n\n    dp[0] = arr[0]\n    dp[1] = arr[1]\n    dp[2] = max(arr[0] + arr[2], arr[1] + arr[2])\n    for i in range(3, n):\n        dp[i] = max(dp[i-3] + arr[i], dp[i-2] + arr[i], dp[i-1])\n    return dp[-1]",
+      "generated_tokens": 123,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    if n < 3:\n        return sum(arr)\n\n    dp = [0] * n\n    dp[0] = arr[0]\n    dp[1] = max(arr[0], arr[1])\n    dp[2] = max(arr[0] + arr[2], arr[1])\n\n    for i in range(3, n):\n        dp[i] = max(dp[i-1], dp[i-2] + arr[i], dp[i-3] + arr[i-1] + arr[i])\n\n    return dp[n-1]",
+      "generated_tokens": 130,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    dp = [0] * (n + 1)\n    dp[1] = arr[0]\n    dp[2] = max(arr[0], arr[1])\n    for i in range(3, n + 1):\n        dp[i] = max(arr[i - 1] + dp[i - 2], dp[i - 1])\n    return dp[n]",
+      "generated_tokens": 93,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    dp = [0]*n\n    dp[0] = arr[0]\n    dp[1] = max(arr[0], arr[1])\n    dp[2] = max(arr[0] + arr[2], arr[1])\n\n    for i in range(3, n):\n        dp[i] = max(dp[i-1], dp[i-2] + arr[i], dp[i-3] + arr[i-1] + arr[i])\n    return dp[-1]",
+      "generated_tokens": 116,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_sum_of_three_consecutive(arr, n):\n    dp = [0 for _ in range(n)]\n    dp[0] = arr[0]\n    dp[1] = max(arr[0], arr[1])\n    dp[2] = max(arr[0] + arr[2], arr[1])\n\n    for i in range(3, n):\n        dp[i] = max(arr[i] + dp[i - 2], dp[i - 3] + arr[i])\n\n    return dp[n - 1]",
+      "generated_tokens": 112,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "e99905625461dd0d5d7d7aca12c510fdd96ed0791b16cf1c0f8acb5e863048c3"
+}

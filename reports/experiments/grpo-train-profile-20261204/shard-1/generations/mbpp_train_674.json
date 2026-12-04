@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_674",
+  "record_sha256": "e2d85e8b7d67a6936b04c57232186982ea6893845094865b76679c424fda2340",
+  "task_seed": 994156964,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def remove_duplicate(string):\n    \"\"\"Remove duplicate words from a given string\"\"\"\n    words = string.split()\n    seen = set()\n    result = []\n    for word in words:\n        if word not in seen:\n            result.append(word)\n            seen.add(word)\n    return ' '.join(result)",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import collections\n\ndef remove_duplicate(string):\n    words = string.split()\n    unique_words = set()\n    result = []\n\n    for word in words:\n        if word not in unique_words:\n            unique_words.add(word)\n            result.append(word)\n    return ' '.join(result)",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from collections import Counter\ndef remove_duplicate(string):\n    return ' '.join(Counter(string.split()).keys())",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "from collections import Counter\n\ndef remove_duplicate(string):\n    return ' '.join(k for k,v in Counter(string.split()).items())",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "from collections import Counter\n\ndef remove_duplicate(string):\n    word_list = string.split(\" \")\n    word_count = Counter(word_list)\n    return \" \".join([word for word in word_list if word_count[word] == 1])",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "from collections import Counter\n\ndef remove_duplicate(string):\n    words = string.split()\n    count = Counter(words)\n    unique_words = []\n    for word in count:\n        if count[word] == 1:\n            unique_words.append(word)\n    return ' '.join(unique_words)",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "from collections import Counter\n\ndef remove_duplicate(string):\n    word_list = string.split()\n    word_count = Counter(word_list)\n    return ' '.join(word for word in word_count.keys())",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "from collections import Counter\n\ndef remove_duplicate(string):\n    words = string.split()\n    counter = Counter(words)\n    unique_words = []\n    for word in words:\n        if counter[word] == 1:\n            unique_words.append(word)\n    return ' '.join(unique_words)",
+      "generated_tokens": 57,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1cef0e0bb1f172b6be42af8adba000a034a39515b48d865947b7abec499e5e79"
+}

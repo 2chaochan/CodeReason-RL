@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_861",
+  "record_sha256": "26c2e4596eeb307ee6fc26d35494f3ab460987303fc2e02e7f494cc060e3f12e",
+  "task_seed": 1452263708,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def anagram_lambda(texts, str):\n    return list(filter(lambda s: sorted(s) == sorted(str), texts))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def anagram_lambda(texts, str):\n    return list(filter(lambda t: sorted(t) == sorted(str), texts))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from itertools import permutations\ndef anagram_lambda(texts, str):\n    return [t for t in texts if sorted(t) == sorted(str)]",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def anagram_lambda(texts, str):\n    return list(filter(lambda x: sorted(x) == sorted(str), texts))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def anagram_lambda(texts, str):\n    return list(filter(lambda x: sorted(x) == sorted(str), texts))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def anagram_lambda(texts, str):\n    return list(filter(lambda x: sorted(x) == sorted(str), texts))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def anagram_lambda(texts, str):\n    return list(filter(lambda x: sorted(x) == sorted(str), texts))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def anagram_lambda(texts, str):\n    return list(filter(lambda x: sorted(x) == sorted(str), texts))",
+      "generated_tokens": 26,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8f3c08b28c5148bd7edd46540404dc0c051003d5e5cb49e15339937e8e537625"
+}

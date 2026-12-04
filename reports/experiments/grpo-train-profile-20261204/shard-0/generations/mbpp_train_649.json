@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_649",
+  "record_sha256": "b73c8a9aee438b4335ff6a5b35cef8329b1418a1c07c664be52417abebea10a1",
+  "task_seed": 827076723,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_Range_list(nums, m, n):\n    return sum(nums[m:n+1])",
+      "generated_tokens": 21,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "5551e6661cb9366a066bcb0156cf8f6c440e517896546d2124dfc32727b86654"
+}

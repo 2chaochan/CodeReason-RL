@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_686",
+  "record_sha256": "4704a8f67c4ce0e09ed85afa910266a04fb83a837c1138c1be3399e8130b86af",
+  "task_seed": 1425784927,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def freq_element(test_tup):\n    res = {}\n    for el in test_tup:\n        if el in res:\n            res[el] += 1\n        else:\n            res[el] = 1\n    return res",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def freq_element(test_tup):\n    freq_dict = {}\n    for item in test_tup:\n        if item in freq_dict:\n            freq_dict[item] += 1\n        else:\n            freq_dict[item] = 1\n    return freq_dict",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def freq_element(test_tup):\n    freq = {}\n    for item in test_tup:\n        if item in freq:\n            freq[item] += 1\n        else:\n            freq[item] = 1\n    return freq",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def freq_element(test_tup):\n    freq_dict = {}\n    for element in test_tup:\n        if element in freq_dict:\n            freq_dict[element] += 1\n        else:\n            freq_dict[element] = 1\n    return freq_dict",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "from collections import Counter\n    \ndef freq_element(test_tup):\n    return dict(Counter(test_tup))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def freq_element(test_tup):\n    dictt = {}\n    for element in test_tup:\n        if element in dictt:\n            dictt[element] += 1\n        else:\n            dictt[element] = 1\n    return dictt",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def freq_element(test_tup):\n    freq = {}\n    for ele in test_tup:\n        if ele in freq:\n            freq[ele] += 1\n        else:\n            freq[ele] = 1\n    return freq",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "from collections import Counter\n\ndef freq_element(test_tup):\n    return Counter(test_tup)",
+      "generated_tokens": 20,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8683a9d44c2463b7a4238ecd9cf7e1ab76d7cea48f9c3f73a40fe9399d9d4ab4"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_751",
+  "record_sha256": "1639038501224061260e746367bcd0d707461ccd6c9ed6b99684d8d8d3380c66",
+  "task_seed": 294320404,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def check_min_heap(arr, i):\n    left = 2 * i + 1\n    right = 2 * i + 2\n    if left >= len(arr) and right >= len(arr):\n        return True\n    elif left >= len(arr):\n        return arr[i] <= arr[right]\n    elif right >= len(arr):\n        return arr[i] <= arr[left]\n    else:\n        return arr[i] <= min(arr[left], arr[right]) and check_min_heap(arr, left) and check_min_heap(arr, right)",
+      "generated_tokens": 112,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_min_heap(arr, i):\n    if i >= len(arr): \n        return True\n    left = 2 * i + 1\n    right = 2 * i + 2\n    if left < len(arr) and arr[left] < arr[i]: \n        return False\n    if right < len(arr) and arr[right] < arr[i]: \n        return False\n    return check_min_heap(arr, left) and check_min_heap(arr, right)",
+      "generated_tokens": 100,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check_min_heap(arr, i):\n    left = 2 * i + 1\n    right = 2 * i + 2\n    if left < len(arr) and arr[i] > arr[left]:\n        return False\n    if right < len(arr) and arr[i] > arr[right]:\n        return False\n    return True",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check_min_heap(arr, i):\n    n = len(arr)\n    if i >= n: \n        return True\n    left = 2 * i + 1\n    right = 2 * i + 2\n    if arr[i] <= arr[left] and arr[i] <= arr[right] and check_min_heap(arr, left) and check_min_heap(arr, right): \n        return True\n    return False",
+      "generated_tokens": 89,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check_min_heap(arr, i):\n    n = len(arr)\n    if i >= n:\n        return True\n\n    if arr[i] >= min(arr[2 * i + 1], arr[2 * i + 2] if 2 * i + 2 < n else float('inf')):\n        return False\n\n    return check_min_heap(arr, 2 * i + 1) and check_min_heap(arr, 2 * i + 2)",
+      "generated_tokens": 98,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_min_heap(arr, i): \n    left = 2 * i + 1\n    right = 2 * i + 2\n    if left < len(arr) and arr[i] > arr[left]: \n        return False\n    if right < len(arr) and arr[i] > arr[right]: \n        return False\n    return True",
+      "generated_tokens": 75,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check_min_heap(arr, i):\n    n = len(arr)\n    if i >= n:\n        return True\n    left = 2 * i + 1\n    right = 2 * i + 2\n    if arr[i] <= arr[left] and arr[i] <= arr[right] and check_min_heap(arr, left) and check_min_heap(arr, right):\n        return True\n    return False",
+      "generated_tokens": 87,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_min_heap(arr, i):\n    left_child = 2*i + 1\n    right_child = 2*i + 2\n    if left_child < len(arr) and arr[i] > arr[left_child]:\n        return False\n    if right_child < len(arr) and arr[i] > arr[right_child]:\n        return False\n    return True",
+      "generated_tokens": 76,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c28b25b5b10b6b673860e45aa7320ab70f080c7f088c18851dd3ac2327948e5e"
+}

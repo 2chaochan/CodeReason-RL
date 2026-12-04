@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_742",
+  "record_sha256": "a52c9f557a7bac5e9455fbd3022c63c12c9ac4f74d17f36fb9c0efda4ec069ba",
+  "task_seed": 144859161,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def area_tetrahedron(side):\n    return (side**2 * (3**0.5) / 4)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def area_tetrahedron(side):\n    return (side**2 * 3**0.5) / 4",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def area_tetrahedron(side):\n    return (side**2 * (3**0.5))/4",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "from math import sqrt\n\ndef area_tetrahedron(side):\n    return sqrt(3) * side ** 2",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def area_tetrahedron(side):\n    return (side ** 2 * (3 ** 0.5) / 4)",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import math\ndef area_tetrahedron(side):\n    return (math.sqrt(3) / 4) * (side ** 2)",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import math\n\ndef area_tetrahedron(side):\n    return (math.sqrt(3) * side**2) / 4",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef area_tetrahedron(side):\n    \"\"\"\n    Calculate the surface area of a tetrahedron.\n    \"\"\"\n    return math.sqrt(3) * side ** 2",
+      "generated_tokens": 41,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7916cc462f733ece65bec3854e5392a2244ed9be33eca90777897381f4751b45"
+}

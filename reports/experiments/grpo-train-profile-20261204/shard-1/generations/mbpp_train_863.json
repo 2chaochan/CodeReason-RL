@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_863",
+  "record_sha256": "df8777a5649aec6885e91ec2da774f8fecb3812470860d250ee74dc3501c2c2b",
+  "task_seed": 928126148,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_longest_conseq_subseq(arr, n):\n    seen = set(arr)\n    longest_streak = 0\n    for num in arr:\n        if num - 1 not in seen:\n            current_num = num\n            current_streak = 1\n            while current_num + 1 in seen:\n                current_num += 1\n                current_streak += 1\n            longest_streak = max(longest_streak, current_streak)\n    return longest_streak",
+      "generated_tokens": 102,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_longest_conseq_subseq(arr, n):\n    # Initialize the answer variable\n    ans = 0\n    \n    # Initialize the set\n    s = set()\n    for i in range(n):\n        s.add(arr[i])\n    \n    # Iterate over the set\n    for i in range(n):\n        # If the current element is the start of a subsequence\n        if (arr[i]-1) not in s:\n            # Initialize the count\n            count = 1\n            # Iterate over the next elements\n            x = arr[i]\n            while (x+1) in s:\n                x += 1\n                count += 1\n            # Update the answer\n            ans = max(ans, count)\n    # Return the answer\n    return ans",
+      "generated_tokens": 162,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_longest_conseq_subseq(arr, n): \n  \n    # Creates an empty hashset \n    s = set() \n  \n    # Traverse through the given array \n    for ele in arr: \n        s.add(ele) \n  \n    # Initialize result \n    max_length = 0 \n  \n    # Traverse through the given array \n    for i in range(n): \n  \n        # If current element is the starting \n        # element of a sequence \n        if (arr[i] - 1) not in s: \n  \n            # Then check for next elements in \n            # the sequence \n            j = arr[i] \n            while(j in s): \n                j += 1\n  \n            # Update length if length calculated \n            # is more \n            max_length = max(max_length, j - arr[i]) \n  \n    return max_length",
+      "generated_tokens": 173,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_longest_conseq_subseq(arr, n):\n    s = set(arr)\n    longest_streak = 0\n\n    for i in range(n):\n        if arr[i] - 1 not in s:\n            current_num = arr[i]\n            current_streak = 1\n\n            while current_num + 1 in s:\n                current_num += 1\n                current_streak += 1\n\n            longest_streak = max(longest_streak, current_streak)\n\n    return longest_streak",
+      "generated_tokens": 106,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_longest_conseq_subseq(arr, n):\n    arr.sort() \n    max_length = 1\n    current_length = 1\n    for i in range(1, n):\n        if arr[i] == arr[i-1] + 1:\n            current_length += 1\n        elif arr[i] != arr[i-1]:\n            current_length = 1\n        max_length = max(max_length, current_length)\n    return max_length",
+      "generated_tokens": 97,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_longest_conseq_subseq(arr, n): \n    arr.sort() \n    longest_streak = 1\n    current_streak = 1\n\n    for i in range(1, n): \n        if arr[i] != arr[i-1]: \n            if arr[i] == arr[i-1] + 1: \n                current_streak += 1\n            else: \n                longest_streak = max(longest_streak, current_streak) \n                current_streak = 1\n    return max(longest_streak, current_streak)",
+      "generated_tokens": 122,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_longest_conseq_subseq(arr, n):\n    longest_streak = 0\n    s = set(arr)\n\n    for num in arr:\n        if (num - 1) not in s:\n            current_streak = 1\n            while (num + 1) in s:\n                current_streak += 1\n                num += 1\n            longest_streak = max(longest_streak, current_streak)\n    return longest_streak",
+      "generated_tokens": 98,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_longest_conseq_subseq(arr, n):\n    s = set(arr)\n    max_length = 0\n    for i in range(n):\n        if arr[i]-1 not in s:\n            j = arr[i]\n            while j in s:\n                j += 1\n            max_length = max(max_length, j-arr[i])\n    return max_length",
+      "generated_tokens": 78,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "2a04256658e154d53e7ba2378059db42e8d5fc487eb2bfa24f0fd9d785154cf1"
+}

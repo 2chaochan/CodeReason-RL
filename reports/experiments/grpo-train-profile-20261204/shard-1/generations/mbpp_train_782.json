@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_782",
+  "record_sha256": "809001b341ed3726407aee78ce5ed3cb8af27bea74c9c5b69ae5b0d0a3e18f01",
+  "task_seed": 1480904358,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def Odd_Length_Sum(arr):\n    total = 0\n    for i in range(len(arr)):\n        for j in range(i, len(arr)):\n            if (j-i + 1) % 2 == 1:\n                total += sum(arr[i:j+1])\n    return total",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def Odd_Length_Sum(arr):\n    sum = 0\n    for i in range(len(arr)):\n        for j in range(i, len(arr), 2):\n            sum += sum(arr[i:j+1])\n    return sum",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def Odd_Length_Sum(arr):\n    n = len(arr)\n    total_sum = 0\n    for i in range(n):\n        for j in range(i, n, 2):\n            total_sum += sum(arr[i:j+1])\n    return total_sum",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def Odd_Length_Sum(arr): \n    n = len(arr) \n    sum = 0\n    for i in range(n): \n        for j in range(i, n): \n            if (j - i + 1) % 2 != 0: \n                for k in range(i, j + 1): \n                    sum += arr[k] \n    return sum",
+      "generated_tokens": 81,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def Odd_Length_Sum(arr):\n    total = 0\n    for i in range(len(arr)):\n        for j in range(i, len(arr), 2):\n            total += sum(arr[i:j+1])\n    return total",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def Odd_Length_Sum(arr):\n    total_sum = 0\n    for i in range(len(arr)):\n        for j in range(i, len(arr), 2):\n            total_sum += sum(arr[i:j+1])\n    return total_sum",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def Odd_Length_Sum(arr):\n    sum = 0\n    for i in range(len(arr)):\n        for j in range(i, len(arr)):\n            if (j - i + 1) % 2 != 0:\n                for k in range(i, j + 1):\n                    sum += arr[k]\n    return sum",
+      "generated_tokens": 70,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def Odd_Length_Sum(arr):\n    total = 0\n    for i in range(len(arr)):\n        for j in range(i, len(arr), 2):\n            total += sum(arr[i:j+1])\n    return total",
+      "generated_tokens": 48,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "441c8b520e7ac66aa867c936c5402fab8c5ff42edeb086e1f7c300119b4008e5"
+}

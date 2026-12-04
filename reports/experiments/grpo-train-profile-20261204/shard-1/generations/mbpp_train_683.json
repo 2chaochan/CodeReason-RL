@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_683",
+  "record_sha256": "c4536cc3281b6e19485443c4e18a99708a0fc67d3c3c4a9074103636584a176e",
+  "task_seed": 1201843929,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_Square(n):\n    for i in range(0, n+1):\n        for j in range(0, n+1):\n            if i*i + j*j == n:\n                return True\n    return False",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_Square(n): \n    for i in range(1, n): \n        j = n - i*i \n        if j <= 0: \n            break\n        if int(j**0.5)**2 == j: \n            return True\n    return False",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_Square(n):\n    \"\"\"\n    Return True if the given number can be represented by sum of two squares, False otherwise.\n    \"\"\"\n    import math\n    for i in range(int(math.sqrt(n)) + 1):\n        if (math.sqrt(n - i**2)).is_integer():\n            return True\n    return False",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_Square(n):\n    for i in range(int(n**0.5) + 1):\n        if (n - i**2) > 0 and int((n - i**2)**0.5)**2 == (n - i**2):\n            return True\n    return False",
+      "generated_tokens": 64,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_Square(n):\n    for i in range(int(n**0.5)+1):\n        j = n - i**2\n        if j < 0:\n            break\n        if int(j**0.5)**2 == j:\n            return True\n    return False",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_Square(n):\n    \"\"\"\n    Checks if a given number can be represented by sum of two squares or not\n    \"\"\"\n    for i in range(1, n+1):\n        for j in range(1, n+1):\n            if i*i + j*j == n:\n                return True\n    return False",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_Square(n):\n    for i in range(0, n + 1):\n        for j in range(i, n + 1):\n            if i * i + j * j == n:\n                return True\n    return False",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_Square(n):\n    for i in range(int(n**0.5) + 1):\n        if (n - i**2) >= 0 and (n - i**2)**0.5 % 1 == 0:\n            return True\n    return False",
+      "generated_tokens": 60,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "df68adbdce23c79e82fe7ae1f13b4f8ef1df7abc1c5edfa65601f5992c39c11b"
+}

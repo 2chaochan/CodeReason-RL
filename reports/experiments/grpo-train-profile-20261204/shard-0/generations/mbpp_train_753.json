@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_753",
+  "record_sha256": "febd5d8834f0529873325a5478b31a382fb1a32b4421c0c0081a010cdd535771",
+  "task_seed": 1736617774,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def min_k(test_list, K):\n    return sorted(test_list)[:K]",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def min_k(test_list, K):\n    return sorted(test_list)[:K]",
+      "generated_tokens": 17,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def min_k(test_list, K):\n    return sorted(test_list, key = lambda x: x[0])[:K]",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def min_k(test_list, K):\n    return sorted(test_list, key=lambda x: x[0])[:K]",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def min_k(test_list, K): \n    return sorted(test_list)[:K]",
+      "generated_tokens": 18,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def min_k(test_list, K):\n    sorted_list = sorted(test_list, key = lambda x : x[1])\n    return sorted_list[:K]",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def min_k(test_list, K):\n    return sorted(test_list, key=lambda x: x[0])[:K]",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def min_k(test_list, K):\n    return sorted(test_list)[:K]",
+      "generated_tokens": 17,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "81ade1164343fcb081e84acdef3260bd9b73b95dcc3b31069b1e81332e1f066a"
+}

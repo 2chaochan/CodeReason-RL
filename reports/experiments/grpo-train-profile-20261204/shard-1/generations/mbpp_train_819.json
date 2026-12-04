@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_819",
+  "record_sha256": "63cbdcbad854770e46b85e11a5529a9642682c9356e09e05c4744753ce3fd6ac",
+  "task_seed": 1729753302,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_duplic(lists): \n    if not lists: \n        return [] \n    count = 1\n    result = [] \n    for i in range(1, len(lists)): \n        if lists[i] == lists[i-1]: \n            count += 1\n        else: \n            result.append((lists[i-1], count)) \n            count = 1\n    result.append((lists[-1], count)) \n    return result",
+      "generated_tokens": 97,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_duplic(lists):\n    count = 0\n    for i in range(len(lists)-1):\n        if lists[i] == lists[i+1]:\n            count += 1\n    return count",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_duplic(lists):\n    count = 0\n    for i in range(1, len(lists)):\n        if lists[i] == lists[i-1]:\n            count += 1\n    return count",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_duplic(lists):\n    count = 0\n    for i in range(1, len(lists)):\n        if lists[i] == lists[i-1]:\n            count += 1\n    return count",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_duplic(lists):\n    count = 0\n    prev = None\n    for num in lists:\n        if num == prev:\n            count += 1\n        else:\n            count = 0\n        prev = num\n    return count",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_duplic(lists):\n    count = 1\n    consecutive_count = 0\n    for i in range(1, len(lists)):\n        if lists[i] == lists[i-1]:\n            count += 1\n        else:\n            consecutive_count += count\n            count = 1\n    return consecutive_count",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_duplic(lists):\n    if not lists:\n        return []\n    count = 0\n    result = []\n    prev = lists[0]\n    for num in lists:\n        if num == prev:\n            count += 1\n        else:\n            result.append((prev, count))\n            count = 1\n        prev = num\n    result.append((prev, count))\n    return result",
+      "generated_tokens": 84,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_duplic(lists):\n    count = 0\n    freq = {}\n    for i in range(1, len(lists)):\n        if lists[i] == lists[i-1]:\n            count += 1\n        else:\n            freq[lists[i-1]] = count + 1\n            count = 0\n    freq[lists[-1]] = count + 1\n    return freq",
+      "generated_tokens": 86,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "6399694f6ecb0fb2303db897b6a7c725a792d74ebbb4fd5d34e98728a3e4d715"
+}

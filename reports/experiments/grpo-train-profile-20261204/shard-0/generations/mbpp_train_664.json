@@ -1,0 +1,65 @@
+{
+  "binding": "71f4a2e06651cfa0546fa8560e29bb59a439c57062f54ab2eaa3355e80b0d147",
+  "task_id": "mbpp_train_664",
+  "record_sha256": "e45a83d3f4cdcd6ce66710187a87e719020015608af808456095f85a820c4992",
+  "task_seed": 1611286906,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def average_Even(n):\n    s = 0\n    count = 0\n    for i in range(2, n+1, 2):\n        s += i\n        count += 1\n    return s / count",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def average_Even(n):\n    sum = 0\n    count = 0\n    for i in range(2, n+1, 2):\n        sum += i\n        count += 1\n    return sum/count",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def average_Even(n):\n    sum_even = 0\n    count_even = 0\n\n    for i in range(2, n+1, 2):\n        sum_even += i\n        count_even += 1\n\n    return sum_even / count_even",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def average_Even(n):\n    sum = 0\n    count = 0\n    for i in range(2, n+1, 2):\n        sum += i\n        count += 1\n    return sum/count",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def average_Even(n):\n    sum = 0\n    count = 0\n    for i in range(2, n+1, 2):\n        sum += i\n        count += 1\n    return sum / count",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def average_Even(n):\n    sum = 0\n    count = 0\n    for i in range(2, n+1, 2):\n        sum += i\n        count += 1\n    return sum / count",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def average_Even(n):\n    even_list = [i for i in range(2, n + 1, 2)]\n    return sum(even_list) / len(even_list)",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def average_Even(n):\n    \"\"\"\n    Finds the average of even numbers till a given even number.\n    \n    Parameters:\n    n (int): The given even number.\n    \n    Returns:\n    float: The average of even numbers till the given even number.\n    \"\"\"\n    even_numbers = []\n    for i in range(2, n+1, 2):\n        even_numbers.append(i)\n    return sum(even_numbers)/len(even_numbers)",
+      "generated_tokens": 94,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "11214631937077172cb7fc15905d041fbac9ab3ba6f851e87846f4dcd7b92b5a"
+}

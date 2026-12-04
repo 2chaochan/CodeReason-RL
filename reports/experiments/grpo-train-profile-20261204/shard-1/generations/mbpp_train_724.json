@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_724",
+  "record_sha256": "021ccb8e73f6dc0f923ba8111ca287f11f0ef509ee089b685e6d01557b5acdc7",
+  "task_seed": 335225351,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def power_base_sum(base, power):\n    return sum(int(x) for x in str(pow(base, power)))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def power_base_sum(base, power):\n    return sum(int(digit) for digit in str(base**power))",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def power_base_sum(base, power):\n    \"\"\"\n    Calculate the sum of all digits of the base to the specified power.\n    \n    Parameters:\n    base (int): The base number.\n    power (int): The power to raise the base to.\n    \n    Returns:\n    int: The sum of all digits of the base to the specified power.\n    \"\"\"\n    \n    def sum_digits(number):\n        \"\"\"\n        Helper function to calculate the sum of all digits of a given number.\n        \n        Parameters:\n        number (int): The number to calculate the sum of digits for.\n        \n        Returns:\n        int: The sum of all digits of the given number.\n        \"\"\"\n        sum_digits = 0\n        while number > 0:\n            sum_digits += number % 10\n            number //= 10\n        return sum_digits\n    \n    return sum_digits(base**power)",
+      "generated_tokens": 180,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def power_base_sum(base, power):\n    \"\"\"\n    Calculates the sum of all digits of base to the specified power.\n    \"\"\"\n    result = str(base**power)\n    sum_digits = 0\n    for digit in result:\n        sum_digits += int(digit)\n    return sum_digits",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def power_base_sum(base, power):\n    sum = 0\n    for digit in str(base**power):\n        sum += int(digit)\n    return sum",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def power_base_sum(base, power):\n    total = 0\n    for i in range(power + 1):\n        total += int(str(base**i)[len(str(base**i))-1])\n    return total",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def power_base_sum(base, power):\n    sum_digits = 0\n    for digit in str(base ** power):\n        sum_digits += int(digit)\n    return sum_digits",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def power_base_sum(base, power):\n    total_sum = 0\n    num = base**power\n    while num > 0:\n        digit = num % 10\n        total_sum += digit\n        num //= 10\n    return total_sum",
+      "generated_tokens": 56,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4e4550894364df652dc2f7b4a3ec31333e8321525adceb51206056c2c1293c18"
+}

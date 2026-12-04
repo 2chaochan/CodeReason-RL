@@ -1,0 +1,65 @@
+{
+  "binding": "2548926dcb527245b7429051f6679ccb4dbb62e946c5d458426e1291074c80ba",
+  "task_id": "mbpp_train_829",
+  "record_sha256": "94926c944aca90dd29401ee4fe24a09767b1cb0cb045a894c6942f5ff978da85",
+  "task_seed": 201458576,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def second_frequent(input):\n    count_dict = {}\n    for item in input:\n        if item in count_dict:\n            count_dict[item] += 1\n        else:\n            count_dict[item] = 1\n    sorted_count_dict = sorted(count_dict.items(), key=lambda x: x[1], reverse=True)\n    return sorted_count_dict[1][0]",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def second_frequent(input):\n    freq_dict = {}\n    max_freq = 0\n    second_max_freq = 0\n    second_most_freq = None\n    for s in input:\n        if s in freq_dict:\n            freq_dict[s] += 1\n        else:\n            freq_dict[s] = 1\n        if freq_dict[s] > max_freq:\n            second_max_freq = max_freq\n            max_freq = freq_dict[s]\n            second_most_freq = s\n        elif freq_dict[s] > second_max_freq and freq_dict[s] < max_freq:\n            second_max_freq = freq_dict[s]\n    return second_most_freq",
+      "generated_tokens": 134,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from collections import Counter\n\ndef second_frequent(input):\n    \"\"\"\n    Given a sequence, find out the second most repeated string\n    :param input: a sequence\n    :return: the second most repeated string\n    \"\"\"\n    counter = Counter(input)\n    sorted_counter = sorted(counter.items(), key=lambda x: x[1], reverse=True)\n    return sorted_counter[1][0]",
+      "generated_tokens": 81,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def second_frequent(input):\n    freq = {}\n    max_count = 0\n    second_max_count = 0\n    second_max = None\n    \n    for s in input:\n        if s in freq:\n            freq[s] += 1\n        else:\n            freq[s] = 1\n        if freq[s] > max_count:\n            second_max_count = max_count\n            second_max = max_count\n            max_count = freq[s]\n        elif freq[s] > second_max_count:\n            second_max_count = freq[s]\n    return second_max",
+      "generated_tokens": 116,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def second_frequent(input):\n    \"\"\"\n    Finds the second most frequent string in a given sequence.\n    \"\"\"\n    seen = {}\n    for item in input:\n        if item not in seen:\n            seen[item] = 1\n        else:\n            seen[item] += 1\n\n    freqs = list(seen.values())\n    freqs.sort(reverse=True)\n    second_most_frequent = freqs[1]\n\n    for item in seen:\n        if seen[item] == second_most_frequent:\n            return item",
+      "generated_tokens": 106,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def second_frequent(input):\n    counts = {}\n    for elem in input:\n        if elem not in counts:\n            counts[elem] = 1\n        else:\n            counts[elem] += 1\n    sorted_counts = sorted(counts.values(), reverse=True)\n    if len(sorted_counts) < 2:\n        return None\n    return sorted_counts[1]",
+      "generated_tokens": 78,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def second_frequent(input):\n    counts = {}\n    for i in input:\n        counts[i] = counts.get(i, 0) + 1\n    sorted_counts = sorted(counts.items(), key=lambda x: x[1], reverse=True)\n    return sorted_counts[1][0]",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def second_frequent(input):\n    count = {}\n    for string in input:\n        if string in count:\n            count[string] += 1\n        else:\n            count[string] = 1\n    \n    sorted_count = sorted(count.items(), key=lambda x: x[1], reverse=True)\n    \n    return sorted_count[1][0] if len(sorted_count) > 1 else None",
+      "generated_tokens": 81,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "31524936f07d61a942a46db0c324a13a7e9fa289dfbefc91942a3dd49f729015"
+}
