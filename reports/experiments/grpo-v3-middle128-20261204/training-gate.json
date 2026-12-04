@@ -1,0 +1,42 @@
+{
+  "baseline_verified": true,
+  "baseline": {
+    "rows": 87,
+    "passed": 52,
+    "pass_at_1": 0.5977011494252874,
+    "protocol": "one greedy completion per verified MBPP validation task",
+    "wall_seconds": 286.27558627794497
+  },
+  "smoke_real_rewards_verified": true,
+  "smoke": {
+    "train_runtime": 65.2954,
+    "train_samples_per_second": 0.368,
+    "train_steps_per_second": 0.046,
+    "total_flos": 0.0,
+    "train_loss": 4.010895888010661e-06,
+    "stage": "smoke",
+    "reward_mapping": "dense",
+    "optimizer_steps": 3,
+    "adapter_parameters_changed": true,
+    "frozen_sft_reference_unchanged": true,
+    "groups": 3,
+    "nonzero_groups": 3,
+    "rollouts": 24,
+    "unique_tasks": 3,
+    "best_validation": {
+      "step": 3,
+      "adapter_directory": "best_adapter/step-000003-attempt-0",
+      "adapter_sha256": "85953278abe258430220375b89c25ab0f4677bb2723d23678df6fa484d4b9f2b",
+      "rows": 8,
+      "passed": 4,
+      "pass_at_1": 0.5,
+      "protocol": "one greedy completion per verified MBPP validation task",
+      "wall_seconds": 43.72789090999868
+    },
+    "wall_seconds": 111.48393916001078,
+    "peak_allocated_bytes": 8865221120,
+    "peak_reserved_bytes": 9277800448,
+    "counts_scope": "current invocation; append logs preserve earlier resume segments"
+  },
+  "fresh_sft_initialization": true
+}

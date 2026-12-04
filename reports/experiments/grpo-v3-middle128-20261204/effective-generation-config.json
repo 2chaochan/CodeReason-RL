@@ -1,0 +1,14 @@
+{
+  "measured_from": "installed TRL 0.28.0 and grpo.train.training_arguments with unchanged v3 config; CPU config probe",
+  "generation": {
+    "top_k": 0,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "num_generations": 8,
+    "generation_batch_size": 8,
+    "gradient_accumulation_steps": 8,
+    "max_completion_length": 512,
+    "learning_rate": 5e-06,
+    "beta": 0.01
+  }
+}

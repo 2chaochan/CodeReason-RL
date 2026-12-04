@@ -1,0 +1,37 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 104.05it/s]
+[2026-12-04 19:51:38,813] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+/usr/local/lib/python3.12/site-packages/torch/jit/_script.py:1480: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/deepspeed/runtime/config_utils.py:100: PydanticDeprecatedSince211: Accessing the 'model_fields' attribute on the instance is deprecated. Instead, you should access this attribute from the model class. Deprecated in Pydantic V2.11 to be removed in V3.0.
+  fields = self.model_fields
+Detected kernel version 5.4.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+
+  0%|          | 0/3 [00:00<?, ?it/s]/private/grpo-env-corex/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Optional attn_mask_ param is not recommended to use. For better performance,1.Assuming causal attention masking, 'is_causal' parameter can be selected.2.Assuming alibi attention masking, 'PT_SDPA_USE_ALIBI_MASK' env can be selected. (Triggered internally at /home/corex/sw_home/apps/pytorch/aten/src/ATen/native/transformers/cuda/flash_attn/flash_api.cpp:1817.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+
+ 33%|███▎      | 1/3 [00:20<00:40, 20.03s/it]
+
+{'loss': 0.0, 'grad_norm': 0.5104526877403259, 'learning_rate': 5e-06, 'num_tokens': 881.0, 'completions/mean_length': 43.125, 'completions/min_length': 31.0, 'completions/max_length': 60.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 43.125, 'completions/min_terminated_length': 31.0, 'completions/max_terminated_length': 60.0, 'rewards/execution_reward/mean': 0.550000011920929, 'rewards/execution_reward/std': 0.48107025027275085, 'reward': 0.550000011920929, 'reward_std': 0.48107022047042847, 'frac_reward_zero_std': 0.0, 'kl': 0.0, 'entropy': 0.23134173825383186, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'step_time': 19.868438533041626, 'epoch': 0.05}
+
+ 33%|███▎      | 1/3 [00:20<00:40, 20.03s/it]
+ 67%|██████▋   | 2/3 [00:43<00:22, 22.05s/it]
+
+{'loss': 0.0, 'grad_norm': 0.5024498701095581, 'learning_rate': 5e-06, 'num_tokens': 1845.0, 'completions/mean_length': 57.5, 'completions/min_length': 15.0, 'completions/max_length': 84.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 57.5, 'completions/min_terminated_length': 15.0, 'completions/max_terminated_length': 84.0, 'rewards/execution_reward/mean': 0.4375, 'rewards/execution_reward/std': 0.46579426527023315, 'reward': 0.4375, 'reward_std': 0.46579423546791077, 'frac_reward_zero_std': 0.0, 'kl': 0.00030994887492852286, 'entropy': 0.2063243631273508, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'step_time': 23.352290964103304, 'epoch': 0.1}
+
+ 67%|██████▋   | 2/3 [00:43<00:22, 22.05s/it]
+100%|██████████| 3/3 [01:03<00:00, 21.13s/it]
+
+{'loss': 0.0, 'grad_norm': 0.8729720711708069, 'learning_rate': 5e-06, 'num_tokens': 2601.0, 'completions/mean_length': 31.5, 'completions/min_length': 23.0, 'completions/max_length': 42.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 31.5, 'completions/min_terminated_length': 23.0, 'completions/max_terminated_length': 42.0, 'rewards/execution_reward/mean': 0.4166666865348816, 'rewards/execution_reward/std': 0.2357022762298584, 'reward': 0.4166666865348816, 'reward_std': 0.235702246427536, 'frac_reward_zero_std': 0.0, 'kl': 0.0008814799102765392, 'entropy': 0.20202842354774475, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'step_time': 19.91782684798818, 'epoch': 0.15}
+
+100%|██████████| 3/3 [01:03<00:00, 21.13s/it]
+
+{'train_runtime': 65.2954, 'train_samples_per_second': 0.368, 'train_steps_per_second': 0.046, 'train_loss': 4.010895888010661e-06, 'epoch': 0.15}
+
+100%|██████████| 3/3 [01:04<00:00, 21.13s/it]
+100%|██████████| 3/3 [01:49<00:00, 36.50s/it]
+{'train_runtime': 65.2954, 'train_samples_per_second': 0.368, 'train_steps_per_second': 0.046, 'total_flos': 0.0, 'train_loss': 4.010895888010661e-06, 'stage': 'smoke', 'reward_mapping': 'dense', 'optimizer_steps': 3, 'adapter_parameters_changed': True, 'frozen_sft_reference_unchanged': True, 'groups': 3, 'nonzero_groups': 3, 'rollouts': 24, 'unique_tasks': 3, 'best_validation': {'step': 3, 'adapter_directory': 'best_adapter/step-000003-attempt-0', 'adapter_sha256': '85953278abe258430220375b89c25ab0f4677bb2723d23678df6fa484d4b9f2b', 'rows': 8, 'passed': 4, 'pass_at_1': 0.5, 'protocol': 'one greedy completion per verified MBPP validation task', 'wall_seconds': 43.72789090999868}, 'wall_seconds': 111.48393916001078, 'peak_allocated_bytes': 8865221120, 'peak_reserved_bytes': 9277800448, 'counts_scope': 'current invocation; append logs preserve earlier resume segments'}

@@ -1,0 +1,25 @@
+{
+  "state": "finished",
+  "label": "baseline",
+  "gpu": "1",
+  "command": [
+    "/private/grpo-env-corex/bin/python",
+    "-m",
+    "grpo.evaluate",
+    "--model",
+    "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+    "--config",
+    "grpo/configs/v3-middle128.json",
+    "--data-version",
+    "v3",
+    "--judge",
+    "relay",
+    "--relay-dir",
+    "/private/outputs/grpo-v3-middle128-20261204/queue",
+    "--output",
+    "/private/outputs/grpo-v3-middle128-20261204/baseline"
+  ],
+  "started_at": 1796385071.5382679,
+  "returncode": 0,
+  "finished_at": 1796385387.5897422
+}

@@ -1,0 +1,12 @@
+{
+  "train": {
+    "rows": 128,
+    "max_tokens": 85,
+    "limit": 512
+  },
+  "validation": {
+    "rows": 87,
+    "max_tokens": 87,
+    "limit": 512
+  }
+}

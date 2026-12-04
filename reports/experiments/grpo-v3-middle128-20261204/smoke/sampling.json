@@ -1,0 +1,27 @@
+{
+  "unique_training_tasks": 20,
+  "slots": 20,
+  "schedule_sha256": "8fdcd89b9ab8cf51ee530ecce0d29dbc8fc07bfce8b6fcdbc457286483a1534d",
+  "slot_counts": {
+    "mbpp_train_604": 1,
+    "mbpp_train_610": 1,
+    "mbpp_train_619": 1,
+    "mbpp_train_622": 1,
+    "mbpp_train_627": 1,
+    "mbpp_train_629": 1,
+    "mbpp_train_631": 1,
+    "mbpp_train_632": 1,
+    "mbpp_train_633": 1,
+    "mbpp_train_634": 1,
+    "mbpp_train_635": 1,
+    "mbpp_train_641": 1,
+    "mbpp_train_645": 1,
+    "mbpp_train_646": 1,
+    "mbpp_train_647": 1,
+    "mbpp_train_656": 1,
+    "mbpp_train_657": 1,
+    "mbpp_train_659": 1,
+    "mbpp_train_662": 1,
+    "mbpp_train_663": 1
+  }
+}

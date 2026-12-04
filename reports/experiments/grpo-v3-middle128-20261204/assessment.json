@@ -1,0 +1,94 @@
+{
+  "baseline": {
+    "rows": 87,
+    "passed": 52,
+    "pass_at_1": 0.5977011494252874,
+    "protocol": "one greedy completion per verified MBPP validation task",
+    "wall_seconds": 286.27558627794497
+  },
+  "validations": [
+    {
+      "step": 64,
+      "metrics": {
+        "rows": 87,
+        "passed": 52,
+        "pass_at_1": 0.5977011494252874,
+        "protocol": "one greedy completion per verified MBPP validation task",
+        "wall_seconds": 429.20854367502034
+      },
+      "improved": [],
+      "regressed": []
+    },
+    {
+      "step": 128,
+      "metrics": {
+        "rows": 87,
+        "passed": 51,
+        "pass_at_1": 0.5862068965517241,
+        "protocol": "one greedy completion per verified MBPP validation task",
+        "wall_seconds": 376.20518500206526
+      },
+      "improved": [],
+      "regressed": [
+        "mbpp_validation_525"
+      ]
+    }
+  ],
+  "best": {
+    "step": 64,
+    "adapter_directory": "best_adapter/step-000064-attempt-0",
+    "adapter_sha256": "bc01f71aa9e168278e821d73324616069860ab7dd9c472bf18b2d6154709876b",
+    "rows": 87,
+    "passed": 52,
+    "pass_at_1": 0.5977011494252874,
+    "protocol": "one greedy completion per verified MBPP validation task",
+    "wall_seconds": 429.20854367502034
+  },
+  "train": {
+    "train_runtime": 4870.616,
+    "train_samples_per_second": 0.21,
+    "train_steps_per_second": 0.026,
+    "total_flos": 0.0,
+    "train_loss": 4.448408129187342e-06,
+    "stage": "pilot",
+    "reward_mapping": "dense",
+    "optimizer_steps": 128,
+    "adapter_parameters_changed": true,
+    "frozen_sft_reference_unchanged": true,
+    "groups": 128,
+    "nonzero_groups": 99,
+    "rollouts": 1024,
+    "unique_tasks": 128,
+    "best_validation": {
+      "step": 64,
+      "adapter_directory": "best_adapter/step-000064-attempt-0",
+      "adapter_sha256": "bc01f71aa9e168278e821d73324616069860ab7dd9c472bf18b2d6154709876b",
+      "rows": 87,
+      "passed": 52,
+      "pass_at_1": 0.5977011494252874,
+      "protocol": "one greedy completion per verified MBPP validation task",
+      "wall_seconds": 429.20854367502034
+    },
+    "wall_seconds": 4872.004745900049,
+    "peak_allocated_bytes": 9384449536,
+    "peak_reserved_bytes": 10286530560,
+    "counts_scope": "current invocation; append logs preserve earlier resume segments"
+  },
+  "post_training": {
+    "optimizer_steps": 128,
+    "groups": 128,
+    "unique_tasks": 128,
+    "expected_training_tasks": 128,
+    "all_training_tasks_covered": true,
+    "adapter_parameters_changed": true,
+    "frozen_sft_reference_unchanged": true,
+    "merged_model_files_unchanged": true,
+    "source_code_unchanged": true,
+    "final_adapter_sha256": "445838cef00d060b3e7a9836536d8c115f092d7777fe28b1c9b3db732fdc8413",
+    "best_adapter_sha256": "bc01f71aa9e168278e821d73324616069860ab7dd9c472bf18b2d6154709876b",
+    "best_step": 64,
+    "best_validation_passed": 52,
+    "passed": true
+  },
+  "scope": "Frozen validation only; no final benchmark access; selected data and uniform weights tested together."
+}

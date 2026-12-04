@@ -1,0 +1,23 @@
+{
+  "code_commit": "3d6bc3a31da9ca709067faa26c33f16e40dc257e",
+  "unit_tests": "....\n----------------------------------------------------------------------\nRan 4 tests in 1.060s\n\nOK\n",
+  "v3_data": {
+    "manifest_sha256": "23efe542da1f3ac1364e0a5d8b0b2c26b27605f25200158130fb1cbe14610496",
+    "reference_fingerprint": "e2c3f72bd59ce35a65f08c59c101c2e8b9c5856e09ea432217dcbdf59b9487d3",
+    "split_hashes": {
+      "train": "982d229b74918fbc37fd6648ab2294c5d8c8ad2b7b0b675ac1dc332ad608b200",
+      "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+    }
+  },
+  "plan": {
+    "training_tasks": 128,
+    "max_steps": 128,
+    "samples_per_task": 8,
+    "reward": "dense",
+    "learning_rate": 5e-06,
+    "eval_steps": [
+      64,
+      128
+    ]
+  }
+}
