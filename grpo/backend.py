@@ -17,9 +17,10 @@ from codereason.sandbox.judge import evaluate
 
 
 def options(parser):
-    parser.add_argument("--data-version", choices=("v1", "v2"), default="v1",
+    parser.add_argument("--data-version", choices=("v1", "v2", "v3"), default="v1",
                         help="Explicit frozen curriculum; v1 is retained for prior experiments")
-    parser.add_argument("--judge", choices=("docker", "ssh", "http"), default="docker")
+    parser.add_argument("--judge", choices=("docker", "ssh", "http", "relay"), default="docker")
+    parser.add_argument("--relay-dir", type=Path, help="Private Jupyter request/response queue directory")
     parser.add_argument("--ssh-target", help="SSH config alias; existing host key and key-based login required")
     parser.add_argument("--ssh-repo", help="Absolute Linux repo path on CPU host")
     parser.add_argument("--ssh-python", default="python3")
@@ -103,6 +104,9 @@ def create_backend(args):
         return LocalJudge()
     if args.judge == "ssh":
         return SSHJudge(args.ssh_target, args.ssh_repo, args.ssh_python, args.data_version)
+    if args.judge == "relay":
+        from grpo.relay import QueueJudge
+        return QueueJudge(args.relay_dir,args.data_version)
     return HTTPJudge(args.http_url, args.judge_token_file, args.data_version)
 
 

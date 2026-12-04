@@ -188,6 +188,8 @@ def main():
     if args.stage in ("smoke", "mock"):
         train, validation = train[:20], validation[:8]
     identity_model = merged_identity(args.model)
+    if args.data_version == "v3" and read_json(ROOT/"data/manifests/mbpp_grpo.v3.json")["binding"]["profile_model_manifest_sha256"] != identity_model["manifest_sha256"]:
+        raise ValueError("V3 difficulty profile belongs to a different SFT initialization")
     backend = None if args.stage == "mock" else create_backend(args)
     if args.stage == "full":
         if not args.baseline or not args.pilot_run:
