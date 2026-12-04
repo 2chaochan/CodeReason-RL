@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_585",
+  "record_sha256": "b46e052bebed8cff4547771d722072f69a2265233e4d65de1f1ba102e2ec2f3a",
+  "task_seed": 669029777,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    return heapq.nlargest(n, items, key=lambda x: x[1])",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    max_heap = [-price for price, _ in items]\n    heapq.heapify(max_heap)\n    for _ in range(n):\n        _, item = heapq.heappop(max_heap)\n        yield item",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    heapq.heapify(items)\n    result = []\n    while len(result) < n and items:\n        result.append(heapq.heappop(items))\n    return result",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    min_heap = []\n    for item in items:\n        heapq.heappush(min_heap, item)\n        if len(min_heap) > n:\n            heapq.heappop(min_heap)\n    return [x for _, x in sorted(min_heap)]",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    heap = []\n    for item in items:\n        heapq.heappush(heap, item)\n        if len(heap) > n:\n            heapq.heappop(heap)\n    return heap",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    return heapq.nlargest(n, items)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    heap = []\n    for item in items:\n        heapq.heappush(heap, (-item.price, item))\n    return [heapq.heappop(heap)[1] for _ in range(n)]",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    heap = []\n    for item in items:\n        heapq.heappush(heap, -item)\n        if len(heap) > n:\n            heapq.heappop(heap)\n    return [-x for x in heap]",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import heapq\n\ndef expensive_items(items, n):\n    heap = []\n    for item in items:\n        heapq.heappush(heap, (-item, item))\n        if len(heap) > n:\n            heapq.heappop(heap)\n    return [item for (_, item) in heap]",
+      "generated_tokens": 59,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7e0ec847aa7400cf671e15773a0b49ab0f9c017f86998527660a21201aaba37a"
+}

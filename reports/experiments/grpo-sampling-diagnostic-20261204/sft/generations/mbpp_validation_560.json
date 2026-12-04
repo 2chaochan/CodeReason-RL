@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_560",
+  "record_sha256": "15253c7f4e358bde548dde249b44b5f6a5665dfd8b6a14a660443741b8c044a9",
+  "task_seed": 615206715,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1).union(set(test_tup2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    set1 = set(test_tup1)\n    set2 = set(test_tup2)\n    return list(set1.union(set2))",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1).union(set(test_tup2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    res = set(test_tup1)\n    res.update(set(test_tup2))\n    return res",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1 + test_tup2)",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1).union(set(test_tup2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1 + test_tup2)",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1).union(set(test_tup2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1).union(set(test_tup2))",
+      "generated_tokens": 29,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "d767f4de1eb282d14a9e5e3f09391f0752607f5d6532730a6ba46b4320dda788"
+}

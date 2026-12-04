@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_524",
+  "record_sha256": "8b18bb8ec838481b8eb0ecd4d6277b3200858e8c8cd007885746918221604f79",
+  "task_seed": 1382543338,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    dp = [0] * n\n    dp[0] = arr[0]\n    for i in range(1, n):\n        dp[i] = arr[i]\n        for j in range(i):\n            if arr[i] > arr[j] and dp[i] < dp[j] + arr[i]:\n                dp[i] = dp[j] + arr[i]\n    return max(dp)",
+      "generated_tokens": 94,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_sum_increasing_subsequence(arr, n): \n    max_sum = [0] * n \n  \n    max_sum[0] = arr[0] \n  \n    for i in range(1, n): \n        max_sum[i] = arr[i] \n        for j in range(0, i): \n            if arr[i] > arr[j] and max_sum[i] < max_sum[j] + arr[i]: \n                max_sum[i] = max_sum[j] + arr[i] \n  \n    return max(max_sum)",
+      "generated_tokens": 112,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    \"\"\"Returns the sum of the maximum increasing subsequence of arr.\"\"\"\n    dp = [0] * n \n    dp[0] = arr[0]\n    max_sum = arr[0]\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j] and dp[i] < dp[j] + arr[i]:\n                dp[i] = dp[j] + arr[i]\n        max_sum = max(max_sum, dp[i])\n    return max_sum",
+      "generated_tokens": 118,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    if n == 0:\n        return 0\n    if n == 1:\n        return arr[0]\n    dp = [0] * n\n    dp[0] = arr[0]\n    for i in range(1, n):\n        dp[i] = arr[i]\n        for j in range(i):\n            if arr[i] > arr[j]:\n                dp[i] = max(dp[i], dp[j] + arr[i])\n    return max(dp)\n\n# Test\narr = [1, 101, 2, 3, 100, 4, 5]\nprint(max_sum_increasing_subsequence(arr, len(arr))) # Output: 106",
+      "generated_tokens": 160,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    # base case\n    if n == 1:\n        return arr[0]\n\n    # build a dp array\n    dp = [0] * n\n    dp[0] = arr[0]\n    for i in range(1, n):\n        max_sum = -float(\"inf\")\n        for j in range(i):\n            if arr[i] > arr[j]:\n                max_sum = max(max_sum, dp[j])\n        dp[i] = max_sum + arr[i]\n\n    return max(dp)",
+      "generated_tokens": 118,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    max_sum = 0\n    dp = [0] * n\n    dp[0] = arr[0]\n    for i in range(1, n):\n        max_val = 0\n        for j in range(0, i):\n            if arr[i] > arr[j] and dp[j] > max_val:\n                max_val = dp[j]\n        dp[i] = max_val + arr[i]\n        if dp[i] > max_sum:\n            max_sum = dp[i]\n    return max_sum",
+      "generated_tokens": 120,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    if n == 0: \n        return 0\n  \n    # Table to store results of subproblems\n    max_sum = [0] * n\n  \n    # Initialize max_sum for all indexes\n    max_sum[0] = arr[0]\n  \n    # Fill max_sum in bottom-up manner\n    for i in range(1, n): \n        max_sum[i] = arr[i] \n        for j in range(0, i): \n            if arr[i] > arr[j] and max_sum[i] < max_sum[j] + arr[i]: \n                max_sum[i] = max_sum[j] + arr[i] \n  \n    # Return maximum of all \n    return max(max_sum)",
+      "generated_tokens": 160,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    if n == 1:\n        return arr[0]\n    dp = [0] * n\n    dp[0] = arr[0]\n    for i in range(1, n):\n        dp[i] = arr[i]\n        for j in range(i):\n            if arr[j] < arr[i] and dp[j] + arr[i] > dp[i]:\n                dp[i] = dp[j] + arr[i]\n    return max(dp)",
+      "generated_tokens": 107,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_sum_increasing_subsequence(arr, n):\n    max_sum = [0] * n\n    max_sum[0] = arr[0]\n    for i in range(1, n):\n        for j in range(0, i):\n            if arr[i] > arr[j] and max_sum[i] < max_sum[j] + arr[i]:\n                max_sum[i] = max_sum[j] + arr[i]\n    return max(max_sum)",
+      "generated_tokens": 96,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "eaad982156d52decf65dbcd45552ef1fbba68ba53d95bf2b829b84315deb26f4"
+}

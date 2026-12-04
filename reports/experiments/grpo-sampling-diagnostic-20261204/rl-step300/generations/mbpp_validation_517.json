@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_517",
+  "record_sha256": "efdeccbcf62c177ed75be48c23aa29d442d09651d097d76403a7e16ed823b9a6",
+  "task_seed": 116007127,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def largest_pos(list1):\n    max_num = float('-inf')\n    for num in list1:\n        if num > 0 and num > max_num:\n            max_num = num\n    return max_num",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def largest_pos(list1):\n    largest = 0\n    for num in list1:\n        if num > 0 and num > largest:\n            largest = num\n    return largest",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def largest_pos(list1):\n    max_num = -float('inf')\n    for num in list1:\n        if num > 0 and num > max_num:\n            max_num = num\n    return max_num",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def largest_pos(list1):\n    max_num = 0\n    for num in list1:\n        if num > max_num:\n            max_num = num\n    return max_num",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def largest_pos(list1):\n    largest = 0\n    for num in list1:\n        if num > 0 and num > largest:\n            largest = num\n    return largest",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def largest_pos(list1):\n    max_num = 0\n    for i in list1:\n        if i > 0 and i > max_num:\n            max_num = i\n    return max_num",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def largest_pos(list1):\n    largest = 0\n    for num in list1:\n        if num > 0 and num > largest:\n            largest = num\n    return largest",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def largest_pos(list1):\n    max_num = 0\n    for num in list1:\n        if num > 0 and num > max_num:\n            max_num = num\n    return max_num",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def largest_pos(list1):\n    max_val = float('-inf')\n    for num in list1:\n        if num > 0 and num > max_val:\n            max_val = num\n    return max_val",
+      "generated_tokens": 44,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "ee5b6ba4ad69c670f57b539e3fc2c4b4e7d5f9fd956bfea0b3e57f2289c061cf"
+}

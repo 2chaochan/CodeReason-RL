@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_548",
+  "record_sha256": "84e7bdd7a4083cc0b2c524c903aa2e8afd31114f7e3abb5afd5b7b02b925109a",
+  "task_seed": 1041981334,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def longest_increasing_subsequence(arr):\n    n = len(arr)\n    dp = [1] * n\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j] and dp[i] < dp[j] + 1:\n                dp[i] = dp[j] + 1\n    return max(dp)",
+      "generated_tokens": 79,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def longest_increasing_subsequence(arr):\n    n = len(arr)\n    lis = [1]*n\n    for i in range(1,n):\n        for j in range(0,i):\n            if arr[i]>arr[j] and lis[i]<lis[j]+1:\n                lis[i] = lis[j]+1\n    return max(lis)",
+      "generated_tokens": 74,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def longest_increasing_subsequence(arr):\n    if len(arr) == 0:\n        return 0\n\n    n = len(arr)\n    dp = [1] * n\n\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j]:\n                dp[i] = max(dp[i], dp[j] + 1)\n\n    return max(dp)",
+      "generated_tokens": 85,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def longest_increasing_subsequence(arr):\n    n = len(arr)\n    lis = [1]*n\n    for i in range (1 , n):\n        for j in range(0 , i):\n            if arr[i] > arr[j] and lis[i]< lis[j] + 1 :\n                lis[i] = lis[j]+1\n    maximum = 0\n    for i in range(n):\n        maximum = max(maximum , lis[i])\n    return maximum",
+      "generated_tokens": 99,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def longest_increasing_subsequence(arr):\n    n = len(arr)\n    lis = [1]*n\n\n    for i in range(1, n):\n        for j in range(0, i):\n            if arr[i] > arr[j] and lis[i]< lis[j] + 1 :\n                lis[i] = lis[j]+1\n    maximum = 0\n    for i in range(n):\n        maximum = max(maximum, lis[i])\n\n    return maximum",
+      "generated_tokens": 99,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def longest_increasing_subsequence(arr):\n    n = len(arr)\n    lis = [1]*n\n    for i in range(1, n):\n        for j in range(0, i):\n            if arr[i] > arr[j] and lis[i] < lis[j] + 1:\n                lis[i] = lis[j]+1\n    return max(lis)",
+      "generated_tokens": 80,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def longest_increasing_subsequence(arr):\n    if len(arr) == 0:\n        return 0\n\n    n = len(arr)\n    dp = [1] * n\n\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j] and dp[i] < dp[j] + 1:\n                dp[i] = dp[j] + 1\n\n    return max(dp)",
+      "generated_tokens": 93,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def longest_increasing_subsequence(arr):\n    lis = [1]*len(arr)\n    for i in range(1,len(arr)):\n        for j in range(i):\n            if arr[i] > arr[j] and lis[i] < lis[j] + 1:\n                lis[i] = lis[j]+1\n    return max(lis)",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def longest_increasing_subsequence(arr):\n    n = len(arr)\n    lis = [1]*n\n    for i in range (1 , n):\n        for j in range(0 , i):\n            if arr[i] > arr[j] and lis[i]< lis[j] + 1 :\n                lis[i] = lis[j]+1\n    maximum = 0\n    for i in range(n):\n        maximum = max(maximum , lis[i])\n    return maximum",
+      "generated_tokens": 99,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "eacb6b8587bfaab4ea1a56eb70814bf4b67f29180ced1a3ffad4252d499562b5"
+}

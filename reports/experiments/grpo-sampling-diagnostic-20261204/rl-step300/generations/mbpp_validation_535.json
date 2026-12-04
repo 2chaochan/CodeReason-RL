@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_535",
+  "record_sha256": "4c123d47bbd3d63eca1af2874ff88668949d4d3c8bce5ccbddace2edb0b1bffe",
+  "task_seed": 745982089,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2 * math.pi * r**2",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2 * math.pi * r * r",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2 * math.pi * r**2",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2*math.pi*r**2",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2*math.pi*r**2",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2*math.pi*r**2",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2 * math.pi * r * r",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    \"\"\" \n    Calculate the surface area of the top and bottom of a cylinder with radius r.\n    \"\"\"\n    return 2 * math.pi * r**2",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef topbottom_surfacearea(r):\n    \"\"\"Calculate the top or bottom surface area of a cylinder given the radius.\"\"\"\n    return 2 * math.pi * r**2",
+      "generated_tokens": 38,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "79ee4411768087b1d7309961271dab531f8282975198ecbe5c17231c446d3889"
+}

@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_577",
+  "record_sha256": "37dea180a259c665a49285431d03e12dd51a26d043ff4a4536ff2ff722dee692",
+  "task_seed": 1118970213,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def last_Digit_Factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return (n % 10) * last_Digit_Factorial(n-1) % 10",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def last_Digit_Factorial(n):\n    result = 1\n    for i in range(1, n + 1):\n        result = (result * i) % 10\n    return result",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def last_Digit_Factorial(n):\n    if n == 0 or n == 1:\n        return 1\n    else:\n        return (last_Digit_Factorial(n-1) * n) % 10",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def last_Digit_Factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return (n % 10) * last_Digit_Factorial(n - 1)",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def last_Digit_Factorial(n):\n    factorial = 1\n    for i in range(2, n + 1):\n        factorial *= i\n    return int(str(factorial)[-1])",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def last_Digit_Factorial(n):\n    if n == 0 or n == 1:\n        return 1\n    else:\n        return (last_Digit_Factorial(n-1) * n) % 10",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def last_Digit_Factorial(n):\n    if n < 0:\n        return -1\n    \n    last_digit = 1\n    for i in range(2, n + 1):\n        last_digit = (last_digit * i) % 10\n    return last_digit",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def last_Digit_Factorial(n):\n    \"\"\"Compute last digit in factorial of a given number\"\"\"\n    if n == 0:\n        return 1\n    else:\n        fact = 1\n        for i in range(1, n+1):\n            fact *= i\n            fact %= 10\n        return fact\n\nif __name__ == '__main__':\n    n = int(input())\n    print(last_Digit_Factorial(n))",
+      "generated_tokens": 95,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def last_Digit_Factorial(n):\n    fact = 1\n    for i in range(1, n + 1):\n        fact = fact * i\n    return str(fact)[-1]",
+      "generated_tokens": 44,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "43c925813e05510ddd96c3885ad3fb91bda488db11853825e248b32fc4d4069f"
+}

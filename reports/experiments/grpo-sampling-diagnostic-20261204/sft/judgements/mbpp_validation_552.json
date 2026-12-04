@@ -1,0 +1,305 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_552",
+  "generation_sha256": "23b6ccdd075860666bdadf9e035f852bed0e1300b142461b7dfbca8553ebc358",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 4250.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 4531.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 4375.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 4484.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 5875.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 6391.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 6375.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 6344.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_552",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "True",
+          "expected_preview": "'Linear Sequence'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "False",
+          "expected_preview": "'Non Linear Sequence'"
+        }
+      ],
+      "tests_sha256": "590a72ebf95a46879753296c019301af7d9f6dfa3cdef0fbd9b409471eedd5cf",
+      "duration_ms": 3000.0
+    }
+  ],
+  "results_sha256": "faec9293fd1a69c4843399b1890ad17f695cb8ea810d5271afa00b2b12f0fd53"
+}

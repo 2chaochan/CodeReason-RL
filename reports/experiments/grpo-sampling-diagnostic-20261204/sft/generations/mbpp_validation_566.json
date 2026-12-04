@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_566",
+  "record_sha256": "57b4bd00a99683c05a9c6ce4eaed2da3b44d2bd87b5bcb830f9988c7d772bc82",
+  "task_seed": 807659714,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def sum_digits(n):\n    if n == 0:\n        return 0\n    else:\n        return n % 10 + sum_digits(n // 10)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_digits(n):\n    if n == 0:\n        return 0\n    return n % 10 + sum_digits(n // 10)",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_digits(n):\n    return sum(int(digit) for digit in str(n))",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_digits(n):\n    if n == 0:\n        return 0\n    else:\n        return n % 10 + sum_digits(n // 10)",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_digits(n):\n    \"\"\"Return the sum of digits of a non-negative integer.\"\"\"\n    total = 0\n    while n > 0:\n        total += n % 10\n        n //= 10\n    return total",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_digits(n):\n    total = 0\n    while n > 0:\n        total += n % 10\n        n //= 10\n    return total",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_digits(n): \n    if n == 0: \n        return 0\n    else: \n        return n % 10 + sum_digits(n//10)",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_digits(n):\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer\")\n    if n == 0:\n        return 0\n    return n % 10 + sum_digits(n // 10)",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_digits(n):\n    if n == 0:\n        return 0\n    return n % 10 + sum_digits(n // 10)",
+      "generated_tokens": 34,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "fb206aa553d7e2fae7271109537ecc9f425025fbe2edbcad0a5ac2a5122c81cd"
+}

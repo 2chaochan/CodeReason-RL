@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_563",
+  "record_sha256": "2c06cae733ca861b8e364209693e4567948bb8dc8a8e4fe576233fc4eb64d129",
+  "task_seed": 164073849,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "import re\n\ndef extract_values(text):\n    return re.findall(r'\"([^\"]*)\"', text)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef extract_values(text):\n    return re.findall(r'\"(.*?)\"', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def extract_values(text):\n    import re\n    return re.findall(r'\"(.*?)\"', text)",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n\ndef extract_values(text):\n    return re.findall(r'\"(.*?)\"', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef extract_values(text):\n    matches = re.findall('\"([^\"]*)\"', text)\n    return matches",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def extract_values(text):\n    import re\n    return re.findall(r'\"([^\"]*)\"', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef extract_values(text):\n    return re.findall(r'\"(.*?)\"', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def extract_values(text):\n    values = []\n    start_index = text.find('\"')\n    while start_index != -1:\n        end_index = text.find('\"', start_index + 1)\n        if end_index != -1:\n            values.append(text[start_index + 1:end_index])\n        start_index = text.find('\"', end_index + 1)\n    return values",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef extract_values(text):\n    return re.findall('\\\"(.*?)\\\"', text)",
+      "generated_tokens": 21,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "45264d922f0ba77db1181f93d8d5e672682e973ce6121e13525bb563ec522bb7"
+}

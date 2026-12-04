@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_515",
+  "record_sha256": "7028db0ffefa71a6806812922018e5a7c828d41f109c772bacb4c006bf09f88e",
+  "task_seed": 1175231740,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def modular_sum(arr, n, m):\n    dp = [[False for _ in range(m)] for _ in range(n+1)]\n    dp[0][0] = True\n    for i in range(1, n+1):\n        for j in range(m):\n            dp[i][j] = dp[i-1][j]\n            if j >= arr[i-1]:\n                dp[i][j] = dp[i][j] or dp[i-1][j-arr[i-1]]\n    for j in range(m):\n        if dp[n][j]:\n            return True\n    return False",
+      "generated_tokens": 127,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def modular_sum(arr, n, m):\n    sum = 0\n    for i in range(n):\n        sum += arr[i]\n    if (sum % m == 0):\n        return True\n    return False",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def modular_sum(arr, n, m):\n    dp = [[False for _ in range(m + 1)] for _ in range(n + 1)]\n    dp[0][0] = True\n\n    for i in range(1, n + 1):\n        for j in range(m + 1):\n            if j >= arr[i - 1]:\n                dp[i][j] = dp[i - 1][j] or dp[i - 1][j - arr[i - 1]]\n            else:\n                dp[i][j] = dp[i - 1][j]\n\n    for j in range(m, -1, -1):\n        if dp[n][j]:\n            return True\n\n    return False",
+      "generated_tokens": 151,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from collections import defaultdict\n\ndef modular_sum(arr, n, m):\n    mod_values = defaultdict(int)\n    mod_values[0] = 1\n    mod_sum = 0\n    for i in range(n):\n        mod_sum += arr[i]\n        mod_sum %= m\n        if mod_values[mod_sum] > 0:\n            return True\n        mod_values[mod_sum] += 1\n    return False",
+      "generated_tokens": 89,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def modular_sum(arr, n, m):\n    total_sum = sum(arr)\n    if total_sum % m == 0:\n        return True\n    else:\n        subset_sum = set()\n        subset_sum.add(0)\n        for num in arr:\n            new_subset_sum = set()\n            for s in subset_sum:\n                new_subset_sum.add(s + num)\n                if (s + num) % m == 0:\n                    return True\n            subset_sum |= new_subset_sum\n        return False",
+      "generated_tokens": 104,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def modular_sum(arr, n, m):\n    if m == 0:\n        return True\n    dp = [[False for _ in range(m)] for _ in range(n+1)]\n    dp[0][0] = True\n    for i in range(1, n+1):\n        for j in range(m):\n            dp[i][j] = dp[i-1][j]\n            if j >= arr[i-1]:\n                dp[i][j] |= dp[i-1][j-arr[i-1]]\n    return dp[n][0]",
+      "generated_tokens": 118,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def modular_sum(arr, n, m):\n    \"\"\"\n    Checks if there is a subset with sum divisible by m.\n    \"\"\"\n    sum = 0\n    for num in arr:\n        sum += num\n    if sum % m == 0:\n        return True\n    else:\n        return False",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def modular_sum(arr, n, m):\n    total_sum = sum(arr)\n    if total_sum % m == 0:\n        return True\n    return False",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def modular_sum(arr, n, m):\n    sum = 0\n    for i in range(n):\n        sum += arr[i]\n    return (sum % m == 0)",
+      "generated_tokens": 39,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "6a257ddb49e54801c4f703921bbf0196085e998180753c6c3195b8bed8c3a9f9"
+}

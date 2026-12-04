@@ -1,0 +1,305 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_592",
+  "generation_sha256": "4837d71e973f048f08095a4a693ee27ea0a42900e7718c3ba15cce8f4ea8f3d4",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "64",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "256",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "4",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4328.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 1,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "11",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "26",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "1",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4484.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "20",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "70",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "2",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4500.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "20",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "70",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "2",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4250.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "20",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "70",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "2",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4266.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "20",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "70",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "2",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4391.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "20",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "70",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "2",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4407.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "20",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "70",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "2",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 4469.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_592",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "20",
+          "expected_preview": "15"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "70",
+          "expected_preview": "56"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "2",
+          "expected_preview": "1"
+        }
+      ],
+      "tests_sha256": "0fb9db054171bf1986e3b13d42662bffa227963042d815664d39c937cf4e5b8a",
+      "duration_ms": 2672.0
+    }
+  ],
+  "results_sha256": "93fbfc21eef94826bfcfff0db6cc012a14c26a62f4d52c132b4ebd33e0ac1bdc"
+}

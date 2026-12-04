@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_540",
+  "record_sha256": "0fee46a9384c39a3add108ba23763b5c8aee8a27766db38be6bb444c32acc958",
+  "task_seed": 1459041652,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def find_Diff(arr, n):\n    freq = {}\n    for i in range(n):\n        if arr[i] in freq:\n            freq[arr[i]] += 1\n        else:\n            freq[arr[i]] = 1\n    max_freq = max(freq.values())\n    min_freq = min(freq.values())\n    return max_freq - min_freq",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_Diff(arr, n):\n    max_count = 0\n    min_count = float('inf')\n    freq_dict = {}\n    for num in arr:\n        if num not in freq_dict:\n            freq_dict[num] = 1\n        else:\n            freq_dict[num] += 1\n    for num in freq_dict:\n        max_count = max(max_count, freq_dict[num])\n        min_count = min(min_count, freq_dict[num])\n    return max_count - min_count",
+      "generated_tokens": 102,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_Diff(arr, n):\n    freq = {}\n    for i in arr:\n        if i in freq:\n            freq[i] += 1\n        else:\n            freq[i] = 1\n    max_freq = max(freq.values())\n    min_freq = min(freq.values())\n    return max_freq - min_freq",
+      "generated_tokens": 67,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_Diff(arr, n):\n    from collections import Counter\n    freq = Counter(arr)\n    max_freq = max(freq.values())\n    min_freq = min(freq.values())\n    return max_freq - min_freq",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "from collections import Counter\ndef find_Diff(arr, n):\n    counter = Counter(arr)\n    max_freq = max(counter.values())\n    min_freq = min(counter.values())\n    return max_freq - min_freq",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_Diff(arr, n):\n    freq = [0]*n\n    for i in range(n):\n        freq[arr[i]] += 1\n    max_freq = max(freq)\n    min_freq = min(freq)\n    return max_freq - min_freq",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_Diff(arr, n):\n    d = dict()\n    for i in range(n):\n        if arr[i] in d:\n            d[arr[i]] += 1\n        else:\n            d[arr[i]] = 1\n    max_freq = max(d.values())\n    min_freq = min(d.values())\n    return max_freq - min_freq",
+      "generated_tokens": 73,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_Diff(arr, n):\n    freq = {}\n    for i in arr:\n        if i in freq:\n            freq[i] += 1\n        else:\n            freq[i] = 1\n    max_freq = max(freq.values())\n    min_freq = min(freq.values())\n    return max_freq - min_freq",
+      "generated_tokens": 67,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_Diff(arr, n):\n    frequencies = {}\n    for i in arr:\n        if i not in frequencies:\n            frequencies[i] = 1\n        else:\n            frequencies[i] += 1\n\n    max_freq = 0\n    min_freq = float(\"inf\")\n    for freq in frequencies.values():\n        if freq > max_freq:\n            max_freq = freq\n        if freq < min_freq:\n            min_freq = freq\n\n    return max_freq - min_freq",
+      "generated_tokens": 100,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "02b4928c31b841f22f90ed81c831d57630c9e423eee4006b5b1335a69273236a"
+}

@@ -1,0 +1,305 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_570",
+  "generation_sha256": "2be7ce73c44660e27208db4171dfcea67685bee54dfb7359aef0e8843552f519",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6078.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6343.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6250.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6063.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6437.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6375.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6110.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 6188.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_570",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Green', 'White']",
+          "expected_preview": "['Red', '', 'Green', 'Orange', 'White']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['Red &', 'Orange+', 'Green', 'White']",
+          "expected_preview": "['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+        }
+      ],
+      "tests_sha256": "935f1baadd23855d005b1d4dd46ea346019b6248a547e4159840d39ef50d7b5a",
+      "duration_ms": 3250.0
+    }
+  ],
+  "results_sha256": "cd7a7b93ad2dbfb7234d8cb8203eca200946c07355926d3d3c0e18016a50a2c1"
+}

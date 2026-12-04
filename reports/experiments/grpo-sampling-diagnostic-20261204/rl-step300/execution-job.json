@@ -1,0 +1,25 @@
+{
+  "state": "finished",
+  "returncode": 0,
+  "visible_device": "1",
+  "command": [
+    "/private/grpo-env-corex/bin/python",
+    "-m",
+    "grpo.sample_diagnostic",
+    "--model",
+    "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+    "--data-version",
+    "v2",
+    "--samples",
+    "8",
+    "--seed",
+    "42",
+    "--deferred-judge",
+    "/private/outputs/grpo-sampling-diagnostic-20261204/judge-identity.json",
+    "--output",
+    "/private/outputs/grpo-sampling-diagnostic-20261204/full/rl-step300",
+    "--adapter",
+    "/private/CodeReason-migration/outputs/grpo-v2/dense/best_adapter"
+  ],
+  "finished_at": 1796373168.6023533
+}

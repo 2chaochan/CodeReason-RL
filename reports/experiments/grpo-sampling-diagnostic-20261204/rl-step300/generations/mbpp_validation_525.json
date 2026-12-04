@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_525",
+  "record_sha256": "814432ba7f35ccd980d72e6122ade831a4757db6b7bbfa3c4351bf24ad1c5412",
+  "task_seed": 1126474179,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def parallel_lines(line1, line2):\n    m1 = line1[1] / line1[0]\n    m2 = line2[1] / line2[0]\n    return m1 == m2",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def parallel_lines(line1, line2):\n    def slope(line):\n        x1, y1 = line[0]\n        x2, y2 = line[1]\n        return (y2 - y1) / (x2 - x1)\n    return slope(line1) == slope(line2)",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def parallel_lines(line1, line2):\n    slope1 = (line1[1][1] - line1[0][1]) / (line1[1][0] - line1[0][0])\n    slope2 = (line2[1][1] - line2[0][1]) / (line2[1][0] - line2[0][0])\n    return abs(slope1 - slope2) < 1e-9",
+      "generated_tokens": 100,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def parallel_lines(line1, line2):\n    x1, y1, x2, y2 = line1\n    x3, y3, x4, y4 = line2\n    m1 = (y2 - y1) / (x2 - x1)\n    m2 = (y4 - y3) / (x4 - x3)\n    return m1 == m2",
+      "generated_tokens": 87,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def parallel_lines(line1, line2):\n    \"\"\"\n    Check whether two given lines are parallel or not.\n    \"\"\"\n    x1, y1, x2, y2 = line1\n    x3, y3, x4, y4 = line2\n\n    # Calculate slopes\n    slope1 = (y2 - y1) / (x2 - x1)\n    slope2 = (y4 - y3) / (x4 - x3)\n\n    # Check if slopes are equal\n    if abs(slope1 - slope2) < 1e-9: \n        return True\n    else:\n        return False",
+      "generated_tokens": 136,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef parallel_lines(line1, line2):\n    if len(line1) != 2 or len(line2) != 2:\n        return False\n    slope1 = math.atan2(line1[1]-line1[0][1], line1[0][0]-line1[0][0])\n    slope2 = math.atan2(line2[1]-line2[0][1], line2[0][0]-line2[0][0])\n    return math.isclose(slope1, slope2)",
+      "generated_tokens": 113,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def parallel_lines(line1, line2):\n    slope1 = (line1[1] - line1[0][1]) / (line1[0][0] - line1[1][0])\n    slope2 = (line2[1] - line2[0][1]) / (line2[0][0] - line2[1][0])\n    return slope1 == slope2",
+      "generated_tokens": 87,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import math\n\ndef parallel_lines(line1, line2):\n    slope1 = line1[1]/line1[0]\n    slope2 = line2[1]/line2[0]\n\n    if math.isclose(slope1, slope2, rel_tol=1e-9):\n        return True\n    else:\n        return False",
+      "generated_tokens": 71,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def parallel_lines(line1, line2):\n    m1 = (line1[1] - line1[0][1]) / (line1[0][0] - line1[1][0])\n    m2 = (line2[1] - line2[0][1]) / (line2[0][0] - line2[1][0])\n    return m1 == m2",
+      "generated_tokens": 87,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "82ec418604430e17988b114465b9da0f27e6a8f7df6878dc03e696d8973bd116"
+}

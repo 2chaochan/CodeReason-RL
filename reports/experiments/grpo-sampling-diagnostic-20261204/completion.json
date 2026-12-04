@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "models": 2,
+  "validation_tasks_per_model": 87,
+  "sampled_candidates": 1392,
+  "greedy_candidates": 174,
+  "source_code_verified": true,
+  "local_report": "G:\\项目\\CodeReason-RL：代码推理模型后训练项目\\reports\\experiments\\grpo-sampling-diagnostic-20261204"
+}

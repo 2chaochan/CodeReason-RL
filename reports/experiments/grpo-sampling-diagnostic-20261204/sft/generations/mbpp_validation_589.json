@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_589",
+  "record_sha256": "33fbe545d9954f30cd7eebf0cf18b28cb63232b7ab594c5b02e2487032edadf8",
+  "task_seed": 1777078508,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def perfect_squares(a, b):\n    return [i**2 for i in range(int(a**0.5), int(b**0.5)+1)]",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def perfect_squares(a, b):\n    return [i**2 for i in range(int(a**0.5), int(b**0.5)+1)]",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def perfect_squares(a, b):\n    perfect_squares = []\n    for num in range(a, b + 1):\n        root = int(num**0.5)\n        if root*root == num:\n            perfect_squares.append(num)\n    return perfect_squares",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def perfect_squares(a, b):\n    \"\"\"Find perfect squares between two given numbers.\"\"\"\n    return [i*i for i in range(int(a**0.5)+1, int(b**0.5)+1) if i*i <= b]",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def perfect_squares(a, b):\n    perfect_squares = []\n    for i in range(a, b+1):\n        root = int(i**0.5)\n        if root * root == i:\n            perfect_squares.append(i)\n    return perfect_squares",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def perfect_squares(a, b):\n    return [i**2 for i in range(a, b+1) if i**2 <= b]",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def perfect_squares(a, b):\n    squares = []\n    for i in range(a, b + 1):\n        if int(i ** 0.5) ** 2 == i:\n            squares.append(i)\n    return squares",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def perfect_squares(a, b):\n    \"\"\"Returns a list of perfect squares between two given numbers\"\"\"\n    return [num**2 for num in range(int(a**0.5), int(b**0.5)+1)]",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def perfect_squares(a, b):\n    \"\"\"\n    Find perfect squares between two given numbers\n    \"\"\"\n    results = []\n    for i in range(a, b + 1):\n        sqrt = int(i ** 0.5)\n        if sqrt * sqrt == i:\n            results.append(i)\n    return results",
+      "generated_tokens": 65,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "dcf8696d4e7b0458dea8e13b707438c4a5dc144a3debf53080aec7f0852c857d"
+}

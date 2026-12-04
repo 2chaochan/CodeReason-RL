@@ -1,0 +1,96 @@
+Traceback (most recent call last):
+  File "/private/outputs/grpo-sampling-diagnostic-20261204/run-diagnostic-job.py", line 3, in <module>
+    from grpo.common import write_json
+ModuleNotFoundError: No module named 'grpo'
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 92.42it/s]
+The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+`generation_config` default values have been modified to match model-specific defaults: {'bos_token_id': 151643}. If this is not desired, please set these values explicitly.
+{"generated": 1, "judged": 0, "tasks": 87, "seconds": 7.0}
+{"generated": 2, "judged": 0, "tasks": 87, "seconds": 18.2}
+{"generated": 3, "judged": 0, "tasks": 87, "seconds": 20.9}
+{"generated": 4, "judged": 0, "tasks": 87, "seconds": 23.8}
+{"generated": 5, "judged": 1, "tasks": 87, "seconds": 37.6}
+{"generated": 6, "judged": 1, "tasks": 87, "seconds": 42.0}
+{"generated": 7, "judged": 1, "tasks": 87, "seconds": 51.6}
+{"generated": 8, "judged": 1, "tasks": 87, "seconds": 55.2}
+{"generated": 9, "judged": 1, "tasks": 87, "seconds": 61.5}
+{"generated": 10, "judged": 1, "tasks": 87, "seconds": 65.0}
+{"generated": 11, "judged": 2, "tasks": 87, "seconds": 81.1}
+{"generated": 12, "judged": 2, "tasks": 87, "seconds": 87.2}
+{"generated": 13, "judged": 3, "tasks": 87, "seconds": 98.3}
+{"generated": 14, "judged": 3, "tasks": 87, "seconds": 107.9}
+{"generated": 15, "judged": 4, "tasks": 87, "seconds": 114.5}
+{"generated": 16, "judged": 4, "tasks": 87, "seconds": 122.8}
+{"generated": 17, "judged": 4, "tasks": 87, "seconds": 128.4}
+{"generated": 18, "judged": 5, "tasks": 87, "seconds": 136.1}
+{"generated": 19, "judged": 5, "tasks": 87, "seconds": 139.4}
+{"generated": 20, "judged": 6, "tasks": 87, "seconds": 150.0}
+{"generated": 21, "judged": 6, "tasks": 87, "seconds": 158.7}
+{"generated": 22, "judged": 6, "tasks": 87, "seconds": 161.2}
+{"generated": 23, "judged": 7, "tasks": 87, "seconds": 165.7}
+{"generated": 24, "judged": 7, "tasks": 87, "seconds": 167.6}
+{"generated": 25, "judged": 7, "tasks": 87, "seconds": 169.8}
+{"generated": 26, "judged": 7, "tasks": 87, "seconds": 173.5}
+{"generated": 27, "judged": 7, "tasks": 87, "seconds": 176.0}
+{"generated": 28, "judged": 7, "tasks": 87, "seconds": 182.5}
+{"generated": 29, "judged": 8, "tasks": 87, "seconds": 187.2}
+{"generated": 30, "judged": 8, "tasks": 87, "seconds": 189.3}
+{"generated": 31, "judged": 8, "tasks": 87, "seconds": 193.3}
+{"generated": 32, "judged": 8, "tasks": 87, "seconds": 196.7}
+{"generated": 33, "judged": 8, "tasks": 87, "seconds": 201.4}
+{"generated": 34, "judged": 8, "tasks": 87, "seconds": 204.2}
+{"generated": 35, "judged": 8, "tasks": 87, "seconds": 210.9}
+{"generated": 36, "judged": 8, "tasks": 87, "seconds": 217.3}
+{"generated": 37, "judged": 8, "tasks": 87, "seconds": 220.7}
+{"generated": 38, "judged": 8, "tasks": 87, "seconds": 230.1}
+{"generated": 39, "judged": 8, "tasks": 87, "seconds": 231.8}
+{"generated": 40, "judged": 8, "tasks": 87, "seconds": 236.5}
+{"generated": 41, "judged": 8, "tasks": 87, "seconds": 238.8}
+{"generated": 42, "judged": 8, "tasks": 87, "seconds": 241.7}
+{"generated": 43, "judged": 8, "tasks": 87, "seconds": 246.5}
+{"generated": 44, "judged": 8, "tasks": 87, "seconds": 251.3}
+{"generated": 45, "judged": 8, "tasks": 87, "seconds": 254.3}
+{"generated": 46, "judged": 8, "tasks": 87, "seconds": 261.0}
+{"generated": 47, "judged": 8, "tasks": 87, "seconds": 268.9}
+{"generated": 48, "judged": 8, "tasks": 87, "seconds": 271.7}
+{"generated": 49, "judged": 8, "tasks": 87, "seconds": 275.6}
+{"generated": 50, "judged": 8, "tasks": 87, "seconds": 281.4}
+{"generated": 51, "judged": 8, "tasks": 87, "seconds": 285.2}
+{"generated": 52, "judged": 8, "tasks": 87, "seconds": 289.2}
+{"generated": 53, "judged": 8, "tasks": 87, "seconds": 290.2}
+{"generated": 54, "judged": 8, "tasks": 87, "seconds": 293.6}
+{"generated": 55, "judged": 8, "tasks": 87, "seconds": 297.3}
+{"generated": 56, "judged": 8, "tasks": 87, "seconds": 298.6}
+{"generated": 57, "judged": 8, "tasks": 87, "seconds": 300.6}
+{"generated": 58, "judged": 8, "tasks": 87, "seconds": 303.9}
+{"generated": 59, "judged": 8, "tasks": 87, "seconds": 312.2}
+{"generated": 60, "judged": 8, "tasks": 87, "seconds": 316.2}
+{"generated": 61, "judged": 8, "tasks": 87, "seconds": 319.3}
+{"generated": 62, "judged": 8, "tasks": 87, "seconds": 322.1}
+{"generated": 63, "judged": 8, "tasks": 87, "seconds": 329.5}
+{"generated": 64, "judged": 8, "tasks": 87, "seconds": 335.9}
+{"generated": 65, "judged": 8, "tasks": 87, "seconds": 341.5}
+{"generated": 66, "judged": 8, "tasks": 87, "seconds": 348.9}
+{"generated": 67, "judged": 8, "tasks": 87, "seconds": 354.1}
+{"generated": 68, "judged": 9, "tasks": 87, "seconds": 358.8}
+{"generated": 69, "judged": 9, "tasks": 87, "seconds": 360.5}
+{"generated": 70, "judged": 9, "tasks": 87, "seconds": 362.3}
+{"generated": 71, "judged": 10, "tasks": 87, "seconds": 370.1}
+{"generated": 72, "judged": 10, "tasks": 87, "seconds": 373.8}
+{"generated": 73, "judged": 10, "tasks": 87, "seconds": 377.7}
+{"generated": 74, "judged": 10, "tasks": 87, "seconds": 378.9}
+{"generated": 75, "judged": 10, "tasks": 87, "seconds": 380.8}
+{"generated": 76, "judged": 11, "tasks": 87, "seconds": 384.7}
+{"generated": 77, "judged": 11, "tasks": 87, "seconds": 390.0}
+{"generated": 78, "judged": 12, "tasks": 87, "seconds": 393.7}
+{"generated": 79, "judged": 12, "tasks": 87, "seconds": 400.0}
+{"generated": 80, "judged": 12, "tasks": 87, "seconds": 402.6}
+{"generated": 81, "judged": 13, "tasks": 87, "seconds": 407.6}
+{"generated": 82, "judged": 14, "tasks": 87, "seconds": 419.0}
+{"generated": 83, "judged": 14, "tasks": 87, "seconds": 420.7}
+{"generated": 84, "judged": 15, "tasks": 87, "seconds": 433.7}
+{"generated": 85, "judged": 15, "tasks": 87, "seconds": 438.8}
+{"generated": 86, "judged": 16, "tasks": 87, "seconds": 443.2}
+{"generated": 87, "judged": 16, "tasks": 87, "seconds": 444.8}
+{"protocol": "validation-sampling-diagnostic-v1", "complete": false, "debug_subset": false, "expected_tasks": 87, "generated_tasks": 87, "judged_tasks": 16, "greedy_passed": 7, "greedy_pass_at_1": 0.4375, "sampled_candidates": 128, "sampled_passed": 55, "sampled_candidate_accuracy": 0.4296875, "tasks_with_any_sample_pass": 10, "empirical_any_success_at_n": 0.625, "candidate_statuses": {"runtime_error": 21, "wrong_answer": 61, "pass": 62}, "interpretation": "Greedy is the primary score. N-draw success is diagnostic, not a deployment score; zero/N does not prove inability. No selection of sampled answers for greedy scoring."}

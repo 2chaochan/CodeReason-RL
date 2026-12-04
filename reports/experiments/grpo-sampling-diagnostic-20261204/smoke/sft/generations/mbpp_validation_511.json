@@ -1,0 +1,72 @@
+{
+  "binding": "57183f8fbe3497f4536e165fb648bc06b9bf86e9794c5fdad5c6c48b17cd6912",
+  "task_id": "mbpp_validation_511",
+  "record_sha256": "98be6fd1af9ade05b06cbc7e3f508430987a81702db8d4238a2febdec1d0cf14",
+  "task_seed": 1033954434,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def find_Min_Sum(num):\n    min_sum = float('inf')\n    for i in range(1, num+1):\n        if num % i == 0:\n            min_sum = min(min_sum, i + find_Min_Sum(num//i))\n    return min_sum",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_Min_Sum(num): \n    min_sum = 0\n    for i in range(1, num+1):\n        if num%i == 0:\n            min_sum += i\n    return min_sum",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_Min_Sum(num):\n    \"\"\"\n    Returns the minimum sum of factors of a given number.\n    \"\"\"\n    min_sum = float(\"inf\")\n    for i in range(1, num + 1):\n        if num % i == 0:\n            min_sum = min(min_sum, find_Min_Sum(i - 1) + i)\n    return min_sum",
+      "generated_tokens": 78,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_Min_Sum(num): \n    MinSum = 0\n    i = 2\n    while (i * i <= num): \n        while (num % i == 0): \n            MinSum += i \n            num = num / i\n        i += 1\n    MinSum += num\n    return MinSum",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_Min_Sum(num): \n    res = 0\n    i = 2\n    while i * i <= num: \n        while num % i == 0: \n            res += i \n            num //= i \n        i += 1\n    return res + num",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_Min_Sum(num):\n    factors = []\n    for i in range(1, int(num**0.5)+1):\n        if num % i == 0:\n            factors.append(i)\n            factors.append(num // i)\n    return min(factors)",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_Min_Sum(num):\n    factors = []\n    i = 2\n    while i * i <= num:\n        while num % i == 0:\n            factors.append(i)\n            num //= i\n        i += 1\n    if num > 1:\n        factors.append(num)\n    return sum(factors)",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_Min_Sum(num):\n    if num == 1:\n        return 0\n    min_sum = float(\"inf\")\n    for i in range(2, num+1):\n        if num % i == 0:\n            sum_of_factors = i + find_Min_Sum(num // i)\n            if sum_of_factors < min_sum:\n                min_sum = sum_of_factors\n    return min_sum",
+      "generated_tokens": 85,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_Min_Sum(num):\n    factors = []\n    for i in range(1, int(num**0.5)+1):\n        if num % i == 0:\n            factors.append(i)\n            factors.append(num//i)\n    return sum(factors)",
+      "generated_tokens": 56,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "b2e854be71325df4372d49d331aca5b9e164a153fa98be859aab1b226e7a43ee"
+}

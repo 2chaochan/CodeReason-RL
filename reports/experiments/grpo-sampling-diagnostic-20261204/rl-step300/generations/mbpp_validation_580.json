@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_580",
+  "record_sha256": "baabbc2f3333a0f6d46ffab0d007a41fbea6c77f5f00406a6f1e4c30ecc19f9d",
+  "task_seed": 833420390,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def extract_even(test_tuple):\n    even_elements = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            even_elements.extend(extract_even(item))\n        elif isinstance(item, int) and item % 2 == 0:\n            even_elements.append(item)\n    return even_elements",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def extract_even(test_tuple):\n    even_elements = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            even_elements += extract_even(item)\n        elif isinstance(item, int) and item % 2 == 0:\n            even_elements.append(item)\n    return even_elements",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def extract_even(test_tuple):\n    even_elements = []\n    for element in test_tuple:\n        if isinstance(element, tuple):\n            even_elements.extend(extract_even(element))\n        elif isinstance(element, int) and element % 2 == 0:\n            even_elements.append(element)\n    return even_elements",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def extract_even(test_tuple):\n    even_elements = []\n    for t in test_tuple:\n        if isinstance(t, tuple):\n            even_elements.extend(extract_even(t))\n        elif isinstance(t, int) and t % 2 == 0:\n            even_elements.append(t)\n    return even_elements",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def extract_even(test_tuple):\n    result = []\n    for elem in test_tuple:\n        if isinstance(elem, tuple):\n            result.extend(extract_even(elem))\n        elif isinstance(elem, int) and elem % 2 == 0:\n            result.append(elem)\n    return result",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def extract_even(test_tuple):\n    even_elements = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            even_elements.extend(extract_even(item))\n        elif isinstance(item, int) and item % 2 == 0:\n            even_elements.append(item)\n    return even_elements",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def extract_even(test_tuple):\n    res = []\n    for sub_tuple in test_tuple:\n        for item in sub_tuple:\n            if isinstance(item, int) and item % 2 == 0:\n                res.append(item)\n    return tuple(res)",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def extract_even(test_tuple):\n    res = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            res.extend(extract_even(item))\n        elif isinstance(item, int) and item % 2 == 0:\n            res.append(item)\n    return res",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def extract_even(test_tuple):\n    result = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            result.extend(extract_even(item))\n        elif isinstance(item, int) and item % 2 == 0:\n            result.append(item)\n    return result",
+      "generated_tokens": 57,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4d8a9c3187982bab4814f72201f328141daded83a031fa9cdc43e4e3389edfaf"
+}

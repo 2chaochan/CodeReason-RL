@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_587",
+  "record_sha256": "165069378f93410fa5652315d09d28cead9b3a6410b3401dbf05ef180cb3fc95",
+  "task_seed": 1525708073,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def list_tuple(listx):\n    return tuple(listx)",
+      "generated_tokens": 13,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a26a171e82375a00f1f21c574a2fb46c29d96aaedb611ed8179623fd47a209cd"
+}

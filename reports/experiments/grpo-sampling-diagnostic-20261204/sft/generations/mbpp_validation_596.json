@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_596",
+  "record_sha256": "6476ea035ff925cec1283ef2282d2ac1a482f27a7f45b429e1ba8ca8a761038a",
+  "task_seed": 311378697,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def tuple_size(tuple_list):\n    size = 0\n    for t in tuple_list:\n        size += len(t)\n    return size",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def tuple_size(tuple_list):\n    size = 0\n    for i in tuple_list:\n        size += len(i)\n    return size",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def tuple_size(tuple_list):\n    return sum(len(t) for t in tuple_list)",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)",
+      "generated_tokens": 13,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "f5a28f915942b4a43812fa7fc4c2ff6c8bd68e5fa6a054acfec65a18ed44a209"
+}

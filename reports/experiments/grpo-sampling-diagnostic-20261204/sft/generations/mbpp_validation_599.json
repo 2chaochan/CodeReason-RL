@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_599",
+  "record_sha256": "b83a94c11f9d11685998bd8e73918e91552c741070045495b4d109d962841ec5",
+  "task_seed": 511636443,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def sum_average(number):\n    sum = 0\n    for i in range(1, number + 1):\n        sum += i\n    average = sum / number\n    return sum, average",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_average(number):\n    if number < 1:\n        return 0\n    return (number * (number + 1)) // 2, (number * (number + 1)) // (2 * number)",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_average(number):\n    # Calculate the sum of first n natural numbers\n    sum_natural = 0\n    for i in range(1, number+1):\n        sum_natural += i\n    \n    # Calculate the average\n    avg_natural = sum_natural / number\n    \n    return sum_natural, avg_natural",
+      "generated_tokens": 70,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_average(number):\n    if number <= 0:\n        return 0, 0\n    else:\n        total = (number * (number + 1)) // 2\n        avg = total / number\n        return total, avg",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_average(number):\n    sum = 0\n    for i in range(1, number+1):\n        sum += i\n    average = sum/number\n    return sum, average",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_average(number):\n    sum = 0\n    for i in range(1, number + 1):\n        sum += i\n    return sum, sum / number",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_average(number):\n    total = 0\n    for i in range(1, number + 1):\n        total += i\n    avg = total / number\n    return total, avg",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_average(number):\n    total = 0\n    for i in range(1, number + 1):\n        total += i\n    average = total / number\n    return total, average",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_average(number):\n    total = 0\n    for i in range(1, number+1):\n        total += i\n    return total, total / number",
+      "generated_tokens": 36,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "efd182c4d6e44f5b50a89c152773d26a1672efdb86b0de793e8a9058e677fbdd"
+}

@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_513",
+  "record_sha256": "9c3aa3e6e350b2d8638127235947adddc488260e9c1a3f4c5b59caf85a28d4b7",
+  "task_seed": 1516198167,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def add_str(test_tup, K):\n    return [str(x) + K for x in test_tup]",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def add_str(test_tup, K):\n    return [str(item) + K for item in test_tup]",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def add_str(test_tup, K):\n    result = []\n    for i in test_tup:\n        result.append(i+K)\n    return result",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def add_str(test_tup, K):\n    return [str(item) + K for item in test_tup]",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def add_str(test_tup, K):\n    return [str(K) + str(x) for x in test_tup]",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def add_str(test_tup, K):\n    return [str(elem)+K for elem in test_tup]",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def add_str(test_tup, K):\n    result = []\n    for item in test_tup:\n        result.append(item + K)\n    return result",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def add_str(test_tup, K):\n    return [x + K for x in test_tup]",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def add_str(test_tup, K):\n    return [str(elem) + K for elem in test_tup]",
+      "generated_tokens": 25,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c4cf99e1ad15417fa7fedea7a1c22e6dac4785b5ba002d0fd935f4728227bfd3"
+}

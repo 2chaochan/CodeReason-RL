@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_514",
+  "record_sha256": "e07e8f2defb47569600a665a3bba3d950020400a70cc482a09f58ce4cf6071c9",
+  "task_seed": 144676897,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def sum_elements(test_tup):\n    return sum(sum(t) for t in test_tup)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_elements(test_tup):\n    return sum(sum(t) for t in test_tup)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_elements(test_tup):\n    return sum(sum(x) for x in test_tup)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_elements(test_tup):\n    return sum([sum(t) for t in test_tup])",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_elements(test_tup):\n    summation = 0\n    for tup in test_tup:\n        for num in tup:\n            summation += num\n    return summation",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_elements(test_tup):\n    return sum(sum(tup) for tup in test_tup)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_elements(test_tup):\n    result = 0\n    for tup in test_tup:\n        result += sum(tup)\n    return result",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_elements(test_tup):\n    return sum(element for element in sum(test_tup, ()))",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def sum_elements(test_tup):\n    return sum(sum(x) for x in test_tup)",
+      "generated_tokens": 21,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "71bde04a30e35edc5b963316869f4516b1856f03751a71cfe5e0ce28e041626f"
+}

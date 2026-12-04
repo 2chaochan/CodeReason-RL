@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_515",
+  "record_sha256": "7028db0ffefa71a6806812922018e5a7c828d41f109c772bacb4c006bf09f88e",
+  "task_seed": 1175231740,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def modular_sum(arr, n, m):\n    dp = [[False for _ in range(m)] for _ in range(n+1)]\n    dp[0][0] = True\n    for i in range(1, n+1):\n        for j in range(m):\n            dp[i][j] = dp[i-1][j]\n            if j >= arr[i-1]:\n                dp[i][j] = dp[i][j] or dp[i-1][j-arr[i-1]]\n    return dp[n][m-1]",
+      "generated_tokens": 115,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def modular_sum(arr, n, m):\n    sum = 0\n    for i in range(n):\n        sum += arr[i]\n    if (sum % m == 0):\n        return True\n    return False",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def modular_sum(arr, n, m):\n    dp = [[False for i in range(m + 1)] for j in range(n + 1)]\n    dp[0][0] = True\n\n    for i in range(1, n + 1):\n        for j in range(m + 1):\n            if j >= arr[i - 1]:\n                dp[i][j] = dp[i - 1][j] or dp[i - 1][j - arr[i - 1]]\n            else:\n                dp[i][j] = dp[i - 1][j]\n\n    return dp[n][m]",
+      "generated_tokens": 131,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def modular_sum(arr, n, m):\n    \"\"\"\n    Check if there is a subset with sum divisible by m.\n    \"\"\"\n    # dp[i][j] will be True if there is a subset with sum j that can be made up of the first i elements\n    dp = [[False for _ in range(m)] for _ in range(n + 1)]\n\n    # Empty set is always divisible by m\n    dp[0][0] = True\n\n    for i in range(1, n + 1):\n        for j in range(m):\n            # If the current element is greater than the sum, then we can't include it\n            if arr[i - 1] > j:\n                dp[i][j] = dp[i - 1][j]\n            else:\n                # Otherwise, we can either include it or exclude it\n                dp[i][j] = dp[i - 1][j] or dp[i - 1][(j - arr[i - 1]) % m]\n\n    return dp[n][0]",
+      "generated_tokens": 217,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def modular_sum(arr, n, m):\n    total_sum = sum(arr)\n    if total_sum % m == 0:\n        return True\n    else:\n        return False",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def modular_sum(arr, n, m):\n    if m == 0:\n        return True\n    dp = [[False for _ in range(m)] for _ in range(n+1)]\n    dp[0][0] = True\n    for i in range(1, n+1):\n        for j in range(m):\n            dp[i][j] = dp[i-1][j]\n            if j >= arr[i-1]:\n                dp[i][j] |= dp[i-1][j-arr[i-1]]\n    return dp[n][0]",
+      "generated_tokens": 118,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def modular_sum(arr, n, m):\n    \"\"\"\n    Checks if there is a subset with sum divisible by m.\n    \"\"\"\n    sum = 0\n    for num in arr:\n        sum += num\n    if sum % m == 0:\n        return True\n    else:\n        return False",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def modular_sum(arr, n, m):\n    total_sum = sum(arr)\n    if total_sum % m == 0:\n        return True\n    return False",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def modular_sum(arr, n, m):\n    sum = 0\n    for i in range(n):\n        sum += arr[i]\n    return (sum % m == 0)",
+      "generated_tokens": 39,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "243b9d04106227a46795120678c3a9d408033b9b1c854d72b6e9c4f2a16d73ef"
+}

@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_557",
+  "record_sha256": "a13af79e6bca1eeaa8a14e4400ce02529d0d125ebade0e61816f20937dd74f72",
+  "task_seed": 81453535,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def toggle_string(string):\n    return ''.join([char.lower() if char.isupper() else char.upper() for char in string])",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def toggle_string(string):\n    new_string = \"\"\n    for char in string:\n        if char.islower():\n            new_string += char.upper()\n        else:\n            new_string += char.lower()\n    return new_string",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def toggle_string(string):\n    return ''.join([char.lower() if char.isupper() else char.upper() for char in string])",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def toggle_string(string):\n    return \"\".join([char.lower() if char.isupper() else char.upper() for char in string])",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def toggle_string(string):\n    return ''.join(char.swapcase() for char in string)",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def toggle_string(string):\n    return string.swapcase()",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def toggle_string(string):\n    return string.swapcase()",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def toggle_string(string):\n    return ''.join([char.lower() if char.isupper() else char.upper() for char in string])",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def toggle_string(string):\n    result = \"\"\n    for char in string:\n        if char.islower():\n            result += char.upper()\n        elif char.isupper():\n            result += char.lower()\n        else:\n            result += char\n    return result",
+      "generated_tokens": 51,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1271685add50cef54695444cf67fb7b0df424c2ea04a61bd99ceee8877b42649"
+}

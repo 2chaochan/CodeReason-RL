@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_562",
+  "record_sha256": "3a0de39faf60167fd7716a2ae8de8f4a20b33300a5341c03a4e7a3e29bf18f75",
+  "task_seed": 938785388,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def Find_Max_Length(lst):\n    max_length = 0\n    for i in range(len(lst)):\n        for j in range(i+1, len(lst)+1):\n            sublist = lst[i:j]\n            if len(sublist) > max_length:\n                max_length = len(sublist)\n    return max_length",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def Find_Max_Length(lst):\n    max_length = 0\n    current_length = 0\n    for i in range(len(lst)):\n        if len(lst[i]) > current_length:\n            current_length = len(lst[i])\n        if len(lst[i]) > max_length:\n            max_length = len(lst[i])\n    return max_length",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def Find_Max_Length(lst):\n    max_length = 0\n    current_length = 0\n    for i in range(len(lst)):\n        if i == 0 or lst[i] == lst[i-1] + 1:\n            current_length += 1\n        else:\n            current_length = 1\n        if current_length > max_length:\n            max_length = current_length\n    return max_length",
+      "generated_tokens": 85,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def Find_Max_Length(lst):\n    max_length = 0\n    for i in range(len(lst)):\n        for j in range(i+1, len(lst)+1):\n            current_length = len(lst[i:j])\n            if current_length > max_length:\n                max_length = current_length\n    return max_length",
+      "generated_tokens": 64,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def Find_Max_Length(lst):\n    max_len = 0\n    for i in range(len(lst)):\n        for j in range(i+1, len(lst)+1):\n            sublist = lst[i:j]\n            max_len = max(max_len, len(sublist))\n    return max_len",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def Find_Max_Length(lst):\n    return max([len(x) for x in lst])",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def Find_Max_Length(lst):\n    if not lst:\n        return 0\n\n    max_length = 0\n    current_length = 0\n\n    for item in lst:\n        if item == []:\n            current_length = 0\n        else:\n            current_length += len(item)\n            max_length = max(max_length, current_length)\n\n    return max_length",
+      "generated_tokens": 74,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def Find_Max_Length(lst):\n    max_length = 0\n    for sublist in lst:\n        if len(sublist) > max_length:\n            max_length = len(sublist)\n    return max_length",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def Find_Max_Length(lst):\n    if len(lst) == 0:\n        return 0\n    max_length = 1\n    curr_length = 1\n    for i in range(1, len(lst)):\n        if lst[i] > lst[i-1]:\n            curr_length += 1\n            if curr_length > max_length:\n                max_length = curr_length\n        else:\n            curr_length = 1\n    return max_length",
+      "generated_tokens": 93,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "95bf4143a6c4763a2b528c8b735e89c22bc8df59d799421fed825d78721bf766"
+}

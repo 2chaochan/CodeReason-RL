@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_518",
+  "record_sha256": "3df8a7cb10e0fc4fb51f5048ba44fd5438bba77283d7fcfeb61b77b1f4f7e61f",
+  "task_seed": 477313535,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def sqrt_root(num):\n    if num < 0:\n        return None\n    if num == 0 or num == 1:\n        return num\n    left, right = 1, num\n    while left <= right:\n        mid = (left + right) // 2\n        if mid * mid == num:\n            return mid\n        elif mid * mid < num:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return right",
+      "generated_tokens": 103,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sqrt_root(num):\n    if num < 0:\n        return None\n    elif num == 0:\n        return 0\n    low = 1\n    high = num\n    while low <= high:\n        mid = (low + high) // 2\n        if mid * mid == num:\n            return mid\n        elif mid * mid < num:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return None",
+      "generated_tokens": 100,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sqrt_root(num):\n    if num < 0:\n        return None\n\n    sqrt = num**0.5\n    if sqrt.is_integer():\n        return int(sqrt)\n    else:\n        return None",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sqrt_root(num):\n    \"\"\"Return the square root of a perfect number\"\"\"\n    if num <= 0:\n        return 0\n    \n    low, high = 1, num\n    while low <= high:\n        mid = (low + high) // 2\n        if mid*mid == num:\n            return mid\n        elif mid*mid < num:\n            low = mid + 1\n        else:\n            high = mid - 1\n    \n    return low - 1",
+      "generated_tokens": 102,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sqrt_root(num):\n    for i in range(1, num//2+1):\n        if i*i == num:\n            return i\n    return None",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sqrt_root(num):\n    if num <= 0:\n        return -1\n    \n    start = 1\n    end = num\n    while start <= end:\n        mid = start + (end - start) // 2\n        if mid * mid == num:\n            return mid\n        elif mid * mid < num:\n            start = mid + 1\n        else:\n            end = mid - 1\n    return -1",
+      "generated_tokens": 92,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sqrt_root(num):\n    if num < 0:\n        return None\n    for i in range(1, num+1):\n        if i*i == num:\n            return i\n    return None",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sqrt_root(num):\n    \"\"\"\n    Finds the square root of a perfect number.\n    \"\"\"\n    if num < 0:\n        return None\n    if num == 0:\n        return 0\n    start = 1\n    end = num\n    while start <= end:\n        mid = (start + end) // 2\n        if mid * mid == num:\n            return mid\n        elif mid * mid < num:\n            start = mid + 1\n        else:\n            end = mid - 1\n    return None",
+      "generated_tokens": 114,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef sqrt_root(num):\n    if num < 0:\n        raise ValueError(\"Input must be a non-negative number.\")\n    return int(math.sqrt(num))",
+      "generated_tokens": 35,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "74ff9348e793af9d162f877bf2b9bc79ae6121bbb3a595b05dfb4ac18d0dc4a2"
+}

@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_534",
+  "record_sha256": "428b48a5aba2b298b66527e7ee24f3567e0f6499354f912aa7f6a3054b57b411",
+  "task_seed": 141760306,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def search_literal(pattern, text):\n    index = text.find(pattern)\n    if index == -1:\n        return None\n    return index",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef search_literal(pattern, text):\n    # Compile regex pattern\n    regex = re.compile(pattern)\n    # Search for pattern in text\n    match = regex.search(text)\n    # If match found, return match object and its start position\n    if match:\n        return match, match.start()\n    # If no match found, return None\n    return None",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef search_literal(pattern, text):\n    match = re.search(pattern, text)\n    if match:\n        return match.start(), match.group()\n    return -1, \"\"",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def search_literal(pattern, text):\n    start = 0\n    for i in range(len(text) - len(pattern) + 1):\n        if text[i:i+len(pattern)] == pattern:\n            return i\n    return -1",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def search_literal(pattern, text):\n    import re\n    match = re.search(pattern, text)\n    if match:\n        return match.group(), match.start()\n    else:\n        return None, None",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def search_literal(pattern, text):\n    position = 0\n    while position < len(text):\n        if text[position:position+len(pattern)] == pattern:\n            return position\n        position += 1\n    return -1",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def search_literal(pattern, text):\n    \"\"\"\n    Search a literals string in a string and also find the location within the original string where the pattern occurs\n    :param pattern: string to search for\n    :param text: string to search in\n    :return: tuple containing the boolean result of search and the index of the first occurrence of the pattern\n    \"\"\"\n    pos = text.find(pattern)\n    return pos != -1, pos",
+      "generated_tokens": 91,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def search_literal(pattern, text):\n    pos = 0\n    found = False\n    while not found and pos < len(text):\n        pos = text.find(pattern, pos)\n        if pos != -1:\n            found = True\n    return pos",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def search_literal(pattern, text):\n    pattern_length = len(pattern)\n    text_length = len(text)\n    for i in range(text_length - pattern_length + 1):\n        if text[i:i+pattern_length] == pattern:\n            return i\n    return -1",
+      "generated_tokens": 56,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "94a61f2d17a8623eb01ae27e649c8f10b90af01728703e3c5e8e3b7d1b9c6da8"
+}

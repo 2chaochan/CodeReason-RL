@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_543",
+  "record_sha256": "2c9d20c9dc015dd54bf50eb8d1022a2c3f14bb8291b659aa6bd689f1a807f06e",
+  "task_seed": 351189271,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def count_digits(num1, num2):\n    sum = num1 + num2\n    count = 0\n    while sum > 0:\n        sum //= 10\n        count += 1\n    return count",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_digits(num1, num2):\n    sum_num = num1 + num2\n    count = 0\n    while sum_num > 0:\n        count += 1\n        sum_num //= 10\n    print(count)",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_digits(num1, num2):\n    sum_of_nums = num1 + num2\n    count = 0\n    while sum_of_nums > 0:\n        sum_of_nums //= 10\n        count += 1\n    return count",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_digits(num1, num2):\n    sum = num1 + num2\n    return len(str(sum))",
+      "generated_tokens": 25,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_digits(num1, num2):\n    sum_num = num1 + num2\n    return len(str(sum_num))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_digits(num1, num2):\n    sum = num1 + num2\n    count = 0\n    while sum > 0:\n        sum //= 10\n        count += 1\n    print(count)",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_digits(num1, num2):\n    return len(str(num1 + num2))",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_digits(num1, num2):\n    sum_num = num1 + num2\n    return len(str(sum_num))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_digits(num1, num2):\n    \"\"\"Add two numbers and print number of digits of sum.\"\"\"\n    sum_num = num1 + num2\n    print(len(str(sum_num)))\n    return len(str(sum_num))",
+      "generated_tokens": 47,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9da1738a748fe08c1db77e9200b825d86be078bd8dba273ee8655cbee67bbac6"
+}

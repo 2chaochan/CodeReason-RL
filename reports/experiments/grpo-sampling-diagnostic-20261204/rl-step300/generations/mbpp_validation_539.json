@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_539",
+  "record_sha256": "a04665df90bc805a003efd6ea148c8e37df02883aaa830d9d0f8f16ea929e63d",
+  "task_seed": 950579962,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda x: x**index, bases_num))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda x: bases_num ** x, index))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda base, index: base**index, bases_num, index))",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from functools import partial\n\ndef basesnum_coresspondingnum(bases_num, index):\n    return list(map(partial(pow, bases_num), index))",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda x: x ** index[x], zip(bases_num, index)))",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda x: bases_num**x, index))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda x, y: x**y, bases_num, index))",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda x: x**index, bases_num))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda base, ind: base ** ind, bases_num, index))",
+      "generated_tokens": 33,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "372534ae3b034b66524c5d2d10629e86cf63276a0812fd79fe5e272bae387b89"
+}

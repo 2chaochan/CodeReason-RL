@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_552",
+  "record_sha256": "87cfc6d0fb06f9cb85aeae8eae9f3bbe88d858e70e1a5042534509dce6bd3fd5",
+  "task_seed": 312789301,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def Seq_Linear(seq_nums):\n    for i in range(len(seq_nums)-1):\n        if seq_nums[i+1] - seq_nums[i] != seq_nums[1] - seq_nums[0]:\n            return False\n    return True",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def Seq_Linear(seq_nums):\n    for i in range(1, len(seq_nums)):\n        if seq_nums[i] != seq_nums[i - 1] + 1:\n            return False\n    return True",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def Seq_Linear(seq_nums):\n    \"\"\"Check whether a given sequence is linear or not.\"\"\"\n    prev_num = None\n    for num in seq_nums:\n        if prev_num is not None and num - prev_num != 1:\n            return False\n        prev_num = num\n    return True",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import numpy as np\n\ndef Seq_Linear(seq_nums):\n    return np.all(np.diff(seq_nums) != 0)",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def Seq_Linear(seq_nums):\n    if len(seq_nums) <= 1:\n        return True\n    for i in range(1, len(seq_nums)):\n        if seq_nums[i] - seq_nums[i-1] != seq_nums[1] - seq_nums[0]:\n            return False\n    return True",
+      "generated_tokens": 66,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def Seq_Linear(seq_nums):\n    for i in range(len(seq_nums)-2):\n        if seq_nums[i+1] - seq_nums[i] != seq_nums[i+2] - seq_nums[i+1]:\n            return False\n    return True",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def Seq_Linear(seq_nums):\n    for i in range(1, len(seq_nums)):\n        if seq_nums[i] - seq_nums[i-1] != seq_nums[1] - seq_nums[0]:\n            return False\n    return True",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def Seq_Linear(seq_nums):\n    if len(seq_nums) < 2:\n        return True\n    diff = seq_nums[1] - seq_nums[0]\n    for i in range(2, len(seq_nums)):\n        if seq_nums[i] - seq_nums[i-1] != diff:\n            return False\n    return True",
+      "generated_tokens": 71,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def Seq_Linear(seq_nums):\n    if len(seq_nums) < 3:\n        return True\n    for i in range(1, len(seq_nums)-1):\n        if (seq_nums[i] - seq_nums[i-1]) != (seq_nums[i+1] - seq_nums[i]):\n            return False\n    return True",
+      "generated_tokens": 70,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "979fb323ea66da8b2a393379618849f6ad7374d5032d2083267cffdef1fa26a4"
+}

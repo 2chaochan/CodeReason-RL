@@ -1,0 +1,305 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_557",
+  "generation_sha256": "41e722202701d37032735faae13bc3a8070d7d0579a5c6fcabecd5752ee37b8b",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 6532.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 6032.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 6141.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 6422.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 8125.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 7734.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 8219.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 8218.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_557",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pYTHON'",
+          "expected_preview": "'pYTHON'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'pANGRAM'",
+          "expected_preview": "'pANGRAM'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'liTTle'",
+          "expected_preview": "'liTTle'"
+        }
+      ],
+      "tests_sha256": "bfebb0a855f095e8d50256f5f4c21c94fa38ff021cf1196b7f0d5d43555d21ac",
+      "duration_ms": 4047.0
+    }
+  ],
+  "results_sha256": "0712337679ab1617d2319da061fc84c99d12c1c6554b96f24a74e77eebe485df"
+}

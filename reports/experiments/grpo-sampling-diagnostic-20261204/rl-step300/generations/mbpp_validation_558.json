@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_558",
+  "record_sha256": "789cc59899a632ccd02d354cc2f99031bfd4554b5383354f1e718f57bd722ba1",
+  "task_seed": 1854799208,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def digit_distance_nums(n1, n2):\n    str1 = str(n1)\n    str2 = str(n2)\n    distance = 0\n    for i in range(len(str1)):\n        distance += abs(int(str1[i]) - int(str2[i]))\n    return distance",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def digit_distance_nums(n1, n2):\n    return sum(abs(int(a) - int(b)) for a, b in zip(str(n1), str(n2)))",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def digit_distance_nums(n1, n2):\n    s1 = str(n1)\n    s2 = str(n2)\n    if len(s1) < len(s2):\n        s1, s2 = s2, s1\n    dist = 0\n    for i in range(len(s2)):\n        dist += abs(int(s1[i]) - int(s2[i]))\n    for i in range(len(s2), len(s1)):\n        dist += abs(int(s1[i]) - 0)\n    return dist",
+      "generated_tokens": 110,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def digit_distance_nums(n1, n2):\n    return sum([abs(int(d1) - int(d2)) for d1, d2 in zip(str(n1), str(n2))])",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def digit_distance_nums(n1, n2):\n    return sum(abs(int(d1) - int(d2)) for d1, d2 in zip(str(n1), str(n2)))",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def digit_distance_nums(n1, n2):\n    num1 = str(n1)\n    num2 = str(n2)\n    distance = 0\n    for i in range(len(num1)):\n        distance += abs(int(num1[i]) - int(num2[i]))\n    return distance",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def digit_distance_nums(n1, n2):\n    n1 = str(n1)\n    n2 = str(n2)\n    distance = 0\n    for i in range(len(n1)):\n        distance += abs(int(n1[i]) - int(n2[i]))\n    return distance",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def digit_distance_nums(n1, n2):\n    s1 = str(n1)\n    s2 = str(n2)\n    distance = 0\n    for i in range(len(s1)):\n        distance += abs(int(s1[i]) - int(s2[i]))\n    return distance",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def digit_distance_nums(n1, n2):\n    n1_list = list(str(n1))\n    n2_list = list(str(n2))\n    max_len = max(len(n1_list), len(n2_list))\n    n1_list += [0] * (max_len - len(n1_list))\n    n2_list += [0] * (max_len - len(n2_list))\n    distance = 0\n    for i in range(max_len):\n        distance += abs(int(n1_list[i]) - int(n2_list[i]))\n    return distance",
+      "generated_tokens": 116,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "0654aa08176b55a77e9e25688af2376fd23af4a384753391046ef8054188cf9a"
+}

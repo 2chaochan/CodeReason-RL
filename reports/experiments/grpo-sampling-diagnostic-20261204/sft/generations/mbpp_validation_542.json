@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_542",
+  "record_sha256": "1e7bd59055630cbb2fbc102d2265fbb7fd803d2feafbb5cad0b7a89ad873c085",
+  "task_seed": 1874855439,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub(r'[ ,.]', ':', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub(r'[ ,.]', ':', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub(\"[ ,.]\", \":\", text)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n\ndef fill_spaces(text):\n    pattern = r\"[ ,.]+\"\n    return re.sub(pattern, \":\", text)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub('[ ,.]+', ':', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub('[ ,.]+', ':', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub(\"[ ,.]\", \":\", text)",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\n\ndef fill_spaces(text):\n    pattern = re.compile(r\"[ ,.]\")\n    return pattern.sub(\":\", text)",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub(r'[ ,.]', ':', text)",
+      "generated_tokens": 22,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "0c117ec167e5aecd34d0bc22b8511e47809ef7672416a957cb285b01528bad44"
+}

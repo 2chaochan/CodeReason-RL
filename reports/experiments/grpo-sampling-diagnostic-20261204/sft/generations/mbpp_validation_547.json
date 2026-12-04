@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_547",
+  "record_sha256": "7bb188192745c1d12b51470823fafee3d6648346dd2f507aadc053f5ac6584b8",
+  "task_seed": 1650996355,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def Total_Hamming_Distance(n):\n    total = 0\n    for i in range(n+1):\n        for j in range(i+1, n+1):\n            total += bin(i^j).count('1')\n    return total",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def Total_Hamming_Distance(n):\n    res = 0\n    for i in range(1, n+1):\n        res += hamming_distance(i, i-1)\n    return res\n\ndef hamming_distance(x, y):\n    return bin(x^y).count('1')",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def Total_Hamming_Distance(n):\n    total = 0\n    for i in range(n+1):\n        for j in range(i+1, n+1):\n            total += bin(i ^ j).count('1')\n    return total",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def Total_Hamming_Distance(n):\n    \"\"\"Sum of hamming distances of all consecutive numbers from 0 to n\"\"\"\n    res = 0\n    for i in range(n+1):\n        for j in range(i+1, n+1):\n            res += hamming_distance(i, j)\n    return res\n\ndef hamming_distance(i, j):\n    \"\"\"Count of bits that differ in two given numbers\"\"\"\n    xor = i ^ j\n    count = 0\n    while xor:\n        count += xor & 1\n        xor >>= 1\n    return count",
+      "generated_tokens": 123,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def Total_Hamming_Distance(n):\n    \"\"\"\n    Return the sum of Hamming distances of all consecutive numbers from 0 to n.\n    \"\"\"\n    total_distance = 0\n    for i in range(n + 1):\n        for j in range(i + 1, n + 1):\n            total_distance += bin(i ^ j).count('1')\n    return total_distance",
+      "generated_tokens": 81,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def Total_Hamming_Distance(n):\n    def hamming_distance(a, b):\n        xor = a^b\n        return bin(xor).count('1')\n    result = 0\n    for i in range(n+1):\n        for j in range(i+1, n+1):\n            result += hamming_distance(i, j)\n    return result",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def Total_Hamming_Distance(n):\n    total_distance = 0\n    for i in range(n):\n        for j in range(i+1, n+1):\n            xor = i ^ j\n            distance = 0\n            while xor > 0:\n                distance += xor & 1\n                xor >>= 1\n            total_distance += distance\n    return total_distance",
+      "generated_tokens": 81,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def Total_Hamming_Distance(n):\n    \"\"\"\n    This function calculates the sum of hamming distances of all consecutive numbers from 0 to n\n    \"\"\"\n    def hamming_distance(x, y):\n        return bin(x^y).count('1')\n    \n    total_dist = 0\n    for i in range(n+1):\n        for j in range(i+1, n+1):\n            total_dist += hamming_distance(i, j)\n    return total_dist",
+      "generated_tokens": 99,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def Total_Hamming_Distance(n):\n    total_distance = 0\n    for i in range(n):\n        for j in range(i + 1, n + 1):\n            distance = 0\n            while i > 0 and j > 0:\n                if i % 2 != j % 2:\n                    distance += 1\n                i //= 2\n                j //= 2\n            total_distance += distance\n    return total_distance",
+      "generated_tokens": 97,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1918afa21160cff48fd4d5416ed9e43ba7c48d5ec1d93533eed07db22c737aa1"
+}

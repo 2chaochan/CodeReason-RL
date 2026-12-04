@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_581",
+  "record_sha256": "8bdefd03005fe51314d542a4ed1fa6959378d5e51948f94e2b5983219d533598",
+  "task_seed": 1890699187,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def surface_Area(b, s):\n    return b**2 + 2*b*s",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def surface_Area(b, s):\n    return b**2 + 2 * b * s",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def surface_Area(b, s):\n    return 2*b*s + b**2",
+      "generated_tokens": 19,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def surface_Area(b, s):\n    return b**2 + 2 * b * s",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def surface_Area(b, s):\n    return b**2 + 2 * b * s",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def surface_Area(b, s):\n    return (b**2) + (2*b*s)",
+      "generated_tokens": 22,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def surface_Area(b, s):\n    return  b**2 + 2*b*s",
+      "generated_tokens": 20,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def surface_Area(b, s):\n    return 2 * b * s + b**2",
+      "generated_tokens": 21,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def surface_Area(b, s):\n    return b * b + 2 * b * s",
+      "generated_tokens": 21,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "d6a1606d7c5064975a533b4c52d123d8412ed07270a8098f1a81a27fa96d2893"
+}

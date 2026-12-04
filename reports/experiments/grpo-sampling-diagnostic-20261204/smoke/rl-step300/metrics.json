@@ -1,0 +1,31 @@
+{
+  "protocol": "validation-sampling-diagnostic-v1",
+  "complete": true,
+  "debug_subset": true,
+  "expected_tasks": 1,
+  "generated_tasks": 1,
+  "judged_tasks": 1,
+  "greedy_passed": 0,
+  "greedy_pass_at_1": 0.0,
+  "sampled_candidates": 8,
+  "sampled_passed": 4,
+  "sampled_candidate_accuracy": 0.5,
+  "tasks_with_any_sample_pass": 1,
+  "empirical_any_success_at_n": 1.0,
+  "candidate_statuses": {
+    "wrong_answer": 5,
+    "pass": 4
+  },
+  "tasks": [
+    {
+      "task_id": "mbpp_validation_511",
+      "greedy_pass": false,
+      "sample_pass_count": 4,
+      "sample_count": 8,
+      "sample_success_fraction": 0.5,
+      "any_sample_pass": true,
+      "truncated_samples": 0
+    }
+  ],
+  "interpretation": "Greedy is the primary score. N-draw success is diagnostic, not a deployment score; zero/N does not prove inability. No selection of sampled answers for greedy scoring."
+}

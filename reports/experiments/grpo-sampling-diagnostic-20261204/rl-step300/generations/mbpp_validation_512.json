@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_512",
+  "record_sha256": "e08204e6ef1fc3d3473bb574e27a7c235f541ad64f721ed917c47acc10bd8434",
+  "task_seed": 1152276528,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def count_element_freq(test_tuple):\n    freq_dict = {}\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            for sub_item in item:\n                if isinstance(sub_item, tuple):\n                    for sub_sub_item in sub_sub_item:\n                        if sub_sub_item in freq_dict:\n                            freq_dict[sub_sub_item] += 1\n                        else:\n                            freq_dict[sub_sub_item] = 1\n                else:\n                    if sub_item in freq_dict:\n                        freq_dict[sub_item] += 1\n                    else:\n                        freq_dict[sub_item] = 1\n        else:\n            if item in freq_dict:\n                freq_dict[item] += 1\n            else:\n                freq_dict[item] = 1\n    return freq_dict",
+      "generated_tokens": 155,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_element_freq(test_tuple):\n    freq_dict = {}\n    for element in test_tuple:\n        if isinstance(element, tuple):\n            freq_dict.update(count_element_freq(element))\n        elif isinstance(element, list):\n            freq_dict.update(count_element_freq(tuple(element)))\n        else:\n            if element in freq_dict:\n                freq_dict[element] += 1\n            else:\n                freq_dict[element] = 1\n    return freq_dict",
+      "generated_tokens": 88,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_element_freq(test_tuple):\n    freq = {}\n    for elem in test_tuple:\n        if isinstance(elem, tuple):\n            for sub_elem in elem:\n                freq[sub_elem] = freq.get(sub_elem, 0) + 1\n        else:\n            freq[elem] = freq.get(elem, 0) + 1\n    return freq",
+      "generated_tokens": 74,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_element_freq(test_tuple):\n    from collections import Counter\n\n    flat_list = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            flat_list.extend(count_element_freq(item))\n        else:\n            flat_list.append(item)\n\n    return Counter(flat_list)",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_element_freq(test_tuple):\n    freq_dict = {}\n    for elem in test_tuple:\n        if isinstance(elem, tuple):\n            for sub_elem in elem:\n                if sub_elem in freq_dict:\n                    freq_dict[sub_elem] += 1\n                else:\n                    freq_dict[sub_elem] = 1\n        elif elem in freq_dict:\n            freq_dict[elem] += 1\n        else:\n            freq_dict[elem] = 1\n    return freq_dict",
+      "generated_tokens": 99,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "from collections import Counter\n\ndef count_element_freq(test_tuple):\n    flat_list = [item for sublist in test_tuple for item in (sublist if isinstance(sublist, tuple) else [sublist])]\n    return dict(Counter(flat_list))",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_element_freq(test_tuple):\n    freq_dict = {}\n    for element in test_tuple:\n        if type(element) is tuple:\n            for sub_element in element:\n                if sub_element in freq_dict:\n                    freq_dict[sub_element] += 1\n                else:\n                    freq_dict[sub_element] = 1\n        else:\n            if element in freq_dict:\n                freq_dict[element] += 1\n            else:\n                freq_dict[element] = 1\n    return freq_dict",
+      "generated_tokens": 101,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_element_freq(test_tuple):\n    count_dict = {}\n    for elem in test_tuple:\n        if type(elem) is tuple:\n            for sub_elem in elem:\n                if sub_elem in count_dict:\n                    count_dict[sub_elem] += 1\n                else:\n                    count_dict[sub_elem] = 1\n        else:\n            if elem in count_dict:\n                count_dict[elem] += 1\n            else:\n                count_dict[elem] = 1\n    return count_dict",
+      "generated_tokens": 103,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_element_freq(test_tuple):\n    freq_dict = {}\n    for element in test_tuple:\n        if isinstance(element, tuple):\n            for sub_element in element:\n                if isinstance(sub_element, tuple):\n                    for sub_sub_element in sub_element:\n                        if sub_sub_element not in freq_dict:\n                            freq_dict[sub_sub_element] = 1\n                        else:\n                            freq_dict[sub_sub_element] += 1\n                else:\n                    if sub_element not in freq_dict:\n                        freq_dict[sub_element] = 1\n                    else:\n                        freq_dict[sub_element] += 1\n        else:\n            if element not in freq_dict:\n                freq_dict[element] = 1\n            else:\n                freq_dict[element] += 1\n    return freq_dict",
+      "generated_tokens": 157,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "b81bb7491453dc78ccea12b9ff73ed8c3741ed4afcb004edf0c9e3ad4ba6f98e"
+}

@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_590",
+  "record_sha256": "2c7c03892e7f87df2183357ebf72d4d56a5b9e1ce102c944a4538bb2bf9def5d",
+  "task_seed": 447046301,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x**2 + y**2)\n    theta = math.atan2(y, x)\n    return (r, theta)",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import math\n\ndef polar_rect(r, theta):\n    x = r * math.cos(theta)\n    y = r * math.sin(theta)\n    return x, y",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import math\n\ndef polar_rect(x, y):\n    \"\"\"\n    Converts polar coordinates to rectangular coordinates.\n\n    Parameters:\n    x (float): The radial distance of the polar coordinate.\n    y (float): The angular position of the polar coordinate.\n\n    Returns:\n    tuple: A tuple containing the rectangular coordinates (real, imaginary).\n    \"\"\"\n\n    real = x * math.cos(y)\n    imaginary = x * math.sin(y)\n    return (real, imaginary)",
+      "generated_tokens": 94,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\n\ndef polar_rect(x, y):\n    \"\"\"\n    Convert polar coordinates to rectangular coordinates.\n    \n    Parameters:\n    x (float): The angle in radians.\n    y (float): The radius.\n    \n    Returns:\n    tuple: The rectangular coordinates (x, y).\n    \"\"\"\n    return (y * math.cos(x), y * math.sin(x))",
+      "generated_tokens": 75,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import math\n\ndef polar_rect(x, y):\n    return (x * math.cos(y), x * math.sin(y))",
+      "generated_tokens": 26,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x**2 + y**2)\n    angle = math.atan2(y, x)\n    return (r, angle)",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import math\n\ndef polar_rect(x, y):\n    \"\"\"\n    Convert polar coordinates to rectangular coordinates.\n    \"\"\"\n    return (x * math.cos(y), x * math.sin(y))",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x*x + y*y)\n    theta = math.atan2(y, x)\n    return (r, theta)",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\ndef polar_rect(x, y):\n    \"\"\"Convert polar coordinates to rectangular coordinates.\"\"\"\n    r = math.sqrt(x**2 + y**2)\n    theta = math.atan2(y, x)\n    return (r * math.cos(theta), r * math.sin(theta))",
+      "generated_tokens": 58,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "4676956444e351a8234ed2c9dc02b866ef567ae2171ceddebc7d117141ccb391"
+}

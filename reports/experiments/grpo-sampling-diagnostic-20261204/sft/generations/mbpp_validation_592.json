@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_592",
+  "record_sha256": "6832c9843fdd368c91e3ccd70c17afd8bf1f81eaa06c4932fdbfe67b54dbec6a",
+  "task_seed": 612423175,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def sum_Of_product(n):\n    from math import comb\n    return sum(comb(n, i) * comb(n, j) for i in range(n+1) for j in range(n+1))",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def sum_Of_product(n):\n    def binomial_coefficient(n, k):\n        if k > n:\n            return 0\n        if k == 0 or k == n:\n            return 1\n        return binomial_coefficient(n - 1, k - 1) + binomial_coefficient(n - 1, k)\n    sum_product = 0\n    for i in range(n + 1):\n        sum_product += binomial_coefficient(n, i) * binomial_coefficient(n, n - i)\n    return sum_product",
+      "generated_tokens": 116,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def sum_Of_product(n):\n    res = 0\n    for i in range(n + 1):\n        res += binom(n, i)\n    return res",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def sum_Of_product(n):\n    sum = 0\n    for i in range(n+1):\n        sum += binom_coeff(n, i) * binom_coeff(n, n-i)\n    return sum\n\ndef binom_coeff(n, k):\n    if k > n:\n        return 0\n    if k == 0 or k == n:\n        return 1\n    k = min(k, n-k)\n    res = 1\n    for i in range(k):\n        res *= (n - i)\n        res //= (i + 1)\n    return res",
+      "generated_tokens": 122,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def sum_Of_product(n):\n    sum = 0\n    for i in range(n+1):\n        sum += binomialCoeff(i, n)\n    return sum\n\ndef binomialCoeff(n, k):\n    res = 1\n    if (k > n - k):\n        k = n - k\n    for i in range(k):\n        res *= (n - i)\n        res //= (i + 1)\n    return res",
+      "generated_tokens": 93,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def sum_Of_product(n):\n    sum = 0\n    for i in range(n + 1):\n        sum += binomial_coefficient(n, i) * binomial_coefficient(n, n - i)\n    return sum\n\ndef binomial_coefficient(n, k):\n    if k == 0 or k == n:\n        return 1\n    else:\n        return binomial_coefficient(n - 1, k - 1) + binomial_coefficient(n - 1, k)",
+      "generated_tokens": 105,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def sum_Of_product(n): \n    result = 1\n    for i in range(n+1): \n        result *= (i+1) \n    return result \n\nn = 5\nprint(sum_Of_product(n))",
+      "generated_tokens": 48,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def sum_Of_product(n):\n    def fact(x):\n        if x == 0:\n            return 1\n        else:\n            return x * fact(x-1)\n    return sum([fact(i) * fact(n-i) for i in range(0,n+1)])",
+      "generated_tokens": 58,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "from math import comb\n\ndef sum_Of_product(n):\n    total = 0\n    for i in range(n+1):\n        total += comb(n, i) * comb(n, i)\n    return total",
+      "generated_tokens": 44,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "25c83b9485bfb09fa6b9b581650e42a4a6a4391cdfdc3acb756087d7705825d4"
+}

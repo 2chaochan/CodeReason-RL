@@ -1,0 +1,787 @@
+{
+  "historical_focus": {
+    "tasks": [
+      "mbpp_validation_511",
+      "mbpp_validation_513",
+      "mbpp_validation_514",
+      "mbpp_validation_519",
+      "mbpp_validation_521",
+      "mbpp_validation_523",
+      "mbpp_validation_528",
+      "mbpp_validation_530",
+      "mbpp_validation_533",
+      "mbpp_validation_534",
+      "mbpp_validation_535",
+      "mbpp_validation_537",
+      "mbpp_validation_539",
+      "mbpp_validation_544",
+      "mbpp_validation_546",
+      "mbpp_validation_547",
+      "mbpp_validation_552",
+      "mbpp_validation_553",
+      "mbpp_validation_560",
+      "mbpp_validation_561",
+      "mbpp_validation_570",
+      "mbpp_validation_571",
+      "mbpp_validation_574",
+      "mbpp_validation_575",
+      "mbpp_validation_579",
+      "mbpp_validation_580",
+      "mbpp_validation_585",
+      "mbpp_validation_590",
+      "mbpp_validation_592",
+      "mbpp_validation_594",
+      "mbpp_validation_595",
+      "mbpp_validation_596"
+    ],
+    "source_sha256": {
+      "reports/experiments/grpo4090-v2-20261203/sft-baseline/predictions.jsonl": "7c754adc388693462786d70bfaf05a680fd9bb21690cd8234edf6c726111f0b6",
+      "reports/experiments/grpo4090-v2-20261203/dense/validation/step-000050/attempt-0/predictions.jsonl": "94e0f95e7dfe2119d7d65cdd6c5f20f685730f37e76ee7adecd0e32fa6eae4f0",
+      "reports/experiments/grpo4090-v2-20261203/dense/validation/step-000100/attempt-0/predictions.jsonl": "c24d959620d5f71c356079de04eece7c9392985849abaaa9bc21de53816a6fb2",
+      "reports/experiments/grpo4090-v2-20261203/dense/validation/step-000150/attempt-0/predictions.jsonl": "407cedb973bd88a259c7d9af58da864ca83d33c7bbaa45fcff23f029065b4693",
+      "reports/experiments/grpo4090-v2-20261203/dense/validation/step-000200/attempt-0/predictions.jsonl": "9052e99eb8824e74a53a402a9d75137f3a0a1bdc68778929b64fb2bf1e8ac04d",
+      "reports/experiments/grpo4090-v2-20261203/dense/validation/step-000250/attempt-0/predictions.jsonl": "9dea821938a74f0607e038de73837541f09e67a1312455f52dda0d4311ba0f75",
+      "reports/experiments/grpo4090-v2-20261203/dense/validation/step-000300/attempt-0/predictions.jsonl": "1d497d955cb596cfb77cf24f352a0a2855d021fc15b6d32e0fd79842eadfa4f8"
+    },
+    "scope": "Historical greedy failure stratification only, not a generation filter or training source."
+  },
+  "sft_focus_tasks_with_any_correct": 7,
+  "rl_focus_tasks_with_any_correct": 9,
+  "focus_both_zero_of_eight": [
+    "mbpp_validation_513",
+    "mbpp_validation_514",
+    "mbpp_validation_519",
+    "mbpp_validation_523",
+    "mbpp_validation_528",
+    "mbpp_validation_530",
+    "mbpp_validation_533",
+    "mbpp_validation_534",
+    "mbpp_validation_535",
+    "mbpp_validation_537",
+    "mbpp_validation_544",
+    "mbpp_validation_546",
+    "mbpp_validation_552",
+    "mbpp_validation_561",
+    "mbpp_validation_570",
+    "mbpp_validation_571",
+    "mbpp_validation_574",
+    "mbpp_validation_580",
+    "mbpp_validation_585",
+    "mbpp_validation_590",
+    "mbpp_validation_592",
+    "mbpp_validation_595",
+    "mbpp_validation_596"
+  ],
+  "focus_sft_zero_rl_positive": [
+    "mbpp_validation_560",
+    "mbpp_validation_575"
+  ],
+  "focus_sft_positive_rl_zero": [],
+  "focus_tasks": [
+    {
+      "task_id": "mbpp_validation_511",
+      "sft": {
+        "task_id": "mbpp_validation_511",
+        "greedy_pass": false,
+        "sample_pass_count": 4,
+        "sample_count": 8,
+        "sample_success_fraction": 0.5,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_511",
+        "greedy_pass": false,
+        "sample_pass_count": 4,
+        "sample_count": 8,
+        "sample_success_fraction": 0.5,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_513",
+      "sft": {
+        "task_id": "mbpp_validation_513",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_513",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_514",
+      "sft": {
+        "task_id": "mbpp_validation_514",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_514",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_519",
+      "sft": {
+        "task_id": "mbpp_validation_519",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_519",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_521",
+      "sft": {
+        "task_id": "mbpp_validation_521",
+        "greedy_pass": false,
+        "sample_pass_count": 4,
+        "sample_count": 8,
+        "sample_success_fraction": 0.5,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_521",
+        "greedy_pass": false,
+        "sample_pass_count": 4,
+        "sample_count": 8,
+        "sample_success_fraction": 0.5,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_523",
+      "sft": {
+        "task_id": "mbpp_validation_523",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_523",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_528",
+      "sft": {
+        "task_id": "mbpp_validation_528",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_528",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_530",
+      "sft": {
+        "task_id": "mbpp_validation_530",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_530",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_533",
+      "sft": {
+        "task_id": "mbpp_validation_533",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_533",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_534",
+      "sft": {
+        "task_id": "mbpp_validation_534",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_534",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_535",
+      "sft": {
+        "task_id": "mbpp_validation_535",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_535",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_537",
+      "sft": {
+        "task_id": "mbpp_validation_537",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_537",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_539",
+      "sft": {
+        "task_id": "mbpp_validation_539",
+        "greedy_pass": false,
+        "sample_pass_count": 3,
+        "sample_count": 8,
+        "sample_success_fraction": 0.375,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_539",
+        "greedy_pass": false,
+        "sample_pass_count": 3,
+        "sample_count": 8,
+        "sample_success_fraction": 0.375,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_544",
+      "sft": {
+        "task_id": "mbpp_validation_544",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_544",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_546",
+      "sft": {
+        "task_id": "mbpp_validation_546",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_546",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_547",
+      "sft": {
+        "task_id": "mbpp_validation_547",
+        "greedy_pass": false,
+        "sample_pass_count": 1,
+        "sample_count": 8,
+        "sample_success_fraction": 0.125,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_547",
+        "greedy_pass": false,
+        "sample_pass_count": 2,
+        "sample_count": 8,
+        "sample_success_fraction": 0.25,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 1
+    },
+    {
+      "task_id": "mbpp_validation_552",
+      "sft": {
+        "task_id": "mbpp_validation_552",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_552",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_553",
+      "sft": {
+        "task_id": "mbpp_validation_553",
+        "greedy_pass": false,
+        "sample_pass_count": 1,
+        "sample_count": 8,
+        "sample_success_fraction": 0.125,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_553",
+        "greedy_pass": false,
+        "sample_pass_count": 1,
+        "sample_count": 8,
+        "sample_success_fraction": 0.125,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_560",
+      "sft": {
+        "task_id": "mbpp_validation_560",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_560",
+        "greedy_pass": false,
+        "sample_pass_count": 3,
+        "sample_count": 8,
+        "sample_success_fraction": 0.375,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 3
+    },
+    {
+      "task_id": "mbpp_validation_561",
+      "sft": {
+        "task_id": "mbpp_validation_561",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_561",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_570",
+      "sft": {
+        "task_id": "mbpp_validation_570",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_570",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_571",
+      "sft": {
+        "task_id": "mbpp_validation_571",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_571",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_574",
+      "sft": {
+        "task_id": "mbpp_validation_574",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_574",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_575",
+      "sft": {
+        "task_id": "mbpp_validation_575",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_575",
+        "greedy_pass": false,
+        "sample_pass_count": 1,
+        "sample_count": 8,
+        "sample_success_fraction": 0.125,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 1
+    },
+    {
+      "task_id": "mbpp_validation_579",
+      "sft": {
+        "task_id": "mbpp_validation_579",
+        "greedy_pass": false,
+        "sample_pass_count": 1,
+        "sample_count": 8,
+        "sample_success_fraction": 0.125,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_579",
+        "greedy_pass": false,
+        "sample_pass_count": 2,
+        "sample_count": 8,
+        "sample_success_fraction": 0.25,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 1
+    },
+    {
+      "task_id": "mbpp_validation_580",
+      "sft": {
+        "task_id": "mbpp_validation_580",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_580",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_585",
+      "sft": {
+        "task_id": "mbpp_validation_585",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_585",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_590",
+      "sft": {
+        "task_id": "mbpp_validation_590",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_590",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_592",
+      "sft": {
+        "task_id": "mbpp_validation_592",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_592",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_594",
+      "sft": {
+        "task_id": "mbpp_validation_594",
+        "greedy_pass": false,
+        "sample_pass_count": 1,
+        "sample_count": 8,
+        "sample_success_fraction": 0.125,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_594",
+        "greedy_pass": false,
+        "sample_pass_count": 2,
+        "sample_count": 8,
+        "sample_success_fraction": 0.25,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 1
+    },
+    {
+      "task_id": "mbpp_validation_595",
+      "sft": {
+        "task_id": "mbpp_validation_595",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_595",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    },
+    {
+      "task_id": "mbpp_validation_596",
+      "sft": {
+        "task_id": "mbpp_validation_596",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_596",
+        "greedy_pass": false,
+        "sample_pass_count": 0,
+        "sample_count": 8,
+        "sample_success_fraction": 0.0,
+        "any_sample_pass": false,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    }
+  ],
+  "interpretation": "Single-seed descriptive result only. 0/8 is budget-limited evidence, not proof of inability; successes need a new-seed replication before selecting a new training recipe."
+}

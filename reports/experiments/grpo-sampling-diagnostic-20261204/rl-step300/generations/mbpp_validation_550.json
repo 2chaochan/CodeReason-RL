@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_550",
+  "record_sha256": "9a0a70d2e5c02808f912152ae93397af706c1fa7805e6791f14528420e1df86e",
+  "task_seed": 1691208283,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return arr[0]\n    if high == low:\n        return arr[low]\n    mid = low + (high - low) // 2\n    if mid < high and arr[mid] > arr[mid + 1]:\n        return arr[mid]\n    if mid > low and arr[mid] < arr[mid - 1]:\n        return find_Max(arr, low, mid - 1)\n    if arr[high] > arr[mid]:\n        return find_Max(arr, low, mid - 1)\n    return find_Max(arr, mid + 1, high)",
+      "generated_tokens": 134,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return arr[0]\n    if high == low:\n        return arr[low]\n\n    mid = int((low + high)/2)\n\n    if mid < high and arr[mid] > arr[mid + 1]:\n        return arr[mid]\n    if mid > low and arr[mid] < arr[mid - 1]:\n        return find_Max(arr, low, mid-1)\n    if arr[high] > arr[mid]:\n        return find_Max(arr, low, mid-1)\n    return find_Max(arr, mid+1, high)",
+      "generated_tokens": 128,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return arr[0]\n    if high == low:\n        return arr[low]\n    mid = (low + high)//2\n    if mid < high and arr[mid + 1] > arr[mid]:\n        return find_Max(arr, mid + 1, high)\n    if mid > low and arr[mid - 1] > arr[mid]:\n        return find_Max(arr, low, mid - 1)\n    return arr[mid]",
+      "generated_tokens": 107,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_Max(arr, low, high):\n    mid = low + (high - low) // 2\n    if high < low:\n        return arr[0]\n    if high == low:\n        return arr[low]\n    if arr[mid] > arr[mid + 1] and arr[mid] > arr[mid - 1]:\n        return arr[mid]\n    if arr[high] > arr[mid]:\n        return find_Max(arr, mid + 1, high)\n    return find_Max(arr, low, mid - 1)",
+      "generated_tokens": 112,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return arr[0]\n    if high == low:\n        return arr[low]\n    mid = int((low + high) / 2)\n    if mid < high and arr[mid + 1] > arr[mid]:\n        return find_Max(arr, mid + 1, high)\n    if mid > low and arr[mid] < arr[mid - 1]:\n        return find_Max(arr, low, mid - 1)\n    return arr[mid]",
+      "generated_tokens": 110,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return arr[0]\n\n    if high == low:\n        return arr[low]\n\n    mid = int((low + high) / 2)\n \n    if mid < high and arr[mid] > arr[mid + 1]:\n        return arr[mid]\n \n    if mid > low and arr[mid - 1] > arr[mid]:\n        return find_Max(arr, (mid - 1), high)\n \n    if arr[high] > arr[mid]:\n        return find_Max(arr, low, (mid - 1))\n    return find_Max(arr, (mid + 1), high)",
+      "generated_tokens": 139,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return -1\n \n    if high == low:\n        return arr[low]\n \n    mid = int((low + high)/2)\n \n    if mid < high and arr[mid] > arr[mid + 1]:\n        return arr[mid]\n    if mid > low and arr[mid] < arr[mid - 1]:\n        return find_Max(arr, low, mid-1)\n    if arr[high] > arr[mid]:\n        return find_Max(arr, low, mid-1)\n    return find_Max(arr, mid + 1, high)",
+      "generated_tokens": 130,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return arr[0]\n    if high == low:\n        return arr[low]\n    mid = low + (high - low) // 2\n    if mid < high and arr[mid + 1] < arr[mid]:\n        return arr[mid]\n    if mid > low and arr[mid] < arr[mid - 1]:\n        return arr[mid - 1]\n    if arr[high] > arr[mid]:\n        return find_Max(arr, mid + 1, high)\n    return find_Max(arr, low, mid - 1)",
+      "generated_tokens": 129,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_Max(arr, low, high): \n    # find pivot element \n    pivot = arr[high] \n  \n    # initialize index of smaller element \n    i = low - 1\n  \n    for j in range(low, high): \n  \n        # If current element is smaller than or equal to pivot \n        if arr[j] <= pivot: \n  \n            # increment index of smaller element \n            i = i + 1\n            arr[i], arr[j] = arr[j], arr[i] \n  \n    arr[i + 1], arr[high] = arr[high], arr[i + 1] \n  \n    return i + 1",
+      "generated_tokens": 133,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "6c2566c92fdcd127e070e7f196fdb66d4c11560dc60bece2a52d1e3e9c9fe346"
+}

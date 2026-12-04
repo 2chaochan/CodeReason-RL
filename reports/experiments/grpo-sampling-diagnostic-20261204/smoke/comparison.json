@@ -1,0 +1,89 @@
+{
+  "protocol": "validation-sampling-diagnostic-v1",
+  "complete": true,
+  "data": {
+    "manifest_sha256": "c8cf3d042c6392a98cbcee1d0883dfb3191bdddb44e8a5b9883abcd2b04bb98b",
+    "reference_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+    "split_hashes": {
+      "train": "a24bad96c9585c4de8bed7ee2648c41741191606c91e6d262bc0dcaea755b786",
+      "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+    }
+  },
+  "sampling": {
+    "samples": 8,
+    "seed": 42,
+    "task_seed_rule": "sha256(seed,task_id) first32bits modulo 2**31",
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "max_completion_length": 512,
+    "dtype": "bf16",
+    "batching": "one greedy then one N-return-sequences sampled batch per task"
+  },
+  "sft": {
+    "protocol": "validation-sampling-diagnostic-v1",
+    "complete": true,
+    "debug_subset": true,
+    "expected_tasks": 1,
+    "generated_tasks": 1,
+    "judged_tasks": 1,
+    "greedy_passed": 0,
+    "greedy_pass_at_1": 0.0,
+    "sampled_candidates": 8,
+    "sampled_passed": 4,
+    "sampled_candidate_accuracy": 0.5,
+    "tasks_with_any_sample_pass": 1,
+    "empirical_any_success_at_n": 1.0,
+    "candidate_statuses": {
+      "runtime_error": 1,
+      "wrong_answer": 4,
+      "pass": 4
+    },
+    "interpretation": "Greedy is the primary score. N-draw success is diagnostic, not a deployment score; zero/N does not prove inability. No selection of sampled answers for greedy scoring."
+  },
+  "rl": {
+    "protocol": "validation-sampling-diagnostic-v1",
+    "complete": true,
+    "debug_subset": true,
+    "expected_tasks": 1,
+    "generated_tasks": 1,
+    "judged_tasks": 1,
+    "greedy_passed": 0,
+    "greedy_pass_at_1": 0.0,
+    "sampled_candidates": 8,
+    "sampled_passed": 4,
+    "sampled_candidate_accuracy": 0.5,
+    "tasks_with_any_sample_pass": 1,
+    "empirical_any_success_at_n": 1.0,
+    "candidate_statuses": {
+      "wrong_answer": 5,
+      "pass": 4
+    },
+    "interpretation": "Greedy is the primary score. N-draw success is diagnostic, not a deployment score; zero/N does not prove inability. No selection of sampled answers for greedy scoring."
+  },
+  "paired_tasks": [
+    {
+      "task_id": "mbpp_validation_511",
+      "sft": {
+        "task_id": "mbpp_validation_511",
+        "greedy_pass": false,
+        "sample_pass_count": 4,
+        "sample_count": 8,
+        "sample_success_fraction": 0.5,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "rl": {
+        "task_id": "mbpp_validation_511",
+        "greedy_pass": false,
+        "sample_pass_count": 4,
+        "sample_count": 8,
+        "sample_success_fraction": 0.5,
+        "any_sample_pass": true,
+        "truncated_samples": 0
+      },
+      "sample_pass_count_delta": 0
+    }
+  ],
+  "scope": "Frozen validation only. Descriptive single-seed diagnostic; do not recycle validation solutions into training."
+}

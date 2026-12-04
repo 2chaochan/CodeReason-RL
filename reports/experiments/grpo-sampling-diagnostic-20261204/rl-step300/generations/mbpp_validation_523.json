@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_523",
+  "record_sha256": "b89cfc3f94a2d85e31ddb6449f89d9cc88f50e6198a2000ea24d18d70582b9b4",
+  "task_seed": 1204484207,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "import re\n\ndef check_string(str1):\n    return bool(re.search('[A-Z]', str1) and re.search('[a-z]', str1) and re.search('[0-9]', str1) and len(str1) == 10)",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "from functools import reduce\n\ndef check_string(str1):\n    capital = lambda x: x.isupper()\n    lower = lambda x: x.islower()\n    number = lambda x: x.isdigit()\n    length = lambda x: len(x)\n    check_list = [capital, lower, number, length]\n    return reduce(lambda acc, f: acc and f(str1), check_list, True)",
+      "generated_tokens": 82,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "check_string = lambda str1: len(str1) == 4 and any(c.isupper() for c in str1) and any(c.islower() for c in str1) and any(c.isdigit() for c in str1)",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "from functools import reduce\n\ndef check_string(str1):\n    has_upper = reduce(lambda x, y: x or y.isupper(), str1, False)\n    has_lower = reduce(lambda x, y: x or y.islower(), str1, False)\n    has_digit = reduce(lambda x, y: x or y.isdigit(), str1, False)\n    return len(str1) == len(str1) and has_upper and has_lower and has_digit",
+      "generated_tokens": 94,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check_string(str1):\n    return len(str1) > 0 and any(c.isupper() for c in str1) and any(c.islower() for c in str1) and any(c.isdigit() for c in str1)",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\n\ndef check_string(str1):\n    if len(str1) != 0:\n        return bool(re.search(\"[a-z]\", str1)) and bool(re.search(\"[A-Z]\", str1)) and bool(re.search(\"[0-9]\", str1)) and len(str1) == len(str1)\n    else:\n        return False",
+      "generated_tokens": 71,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_string(str1):\n    return lambda: all([any(c.isupper() for c in str1), any(c.islower() for c in str1), any(c.isdigit() for c in str1), len(str1) == 8])",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check_string(str1):\n    return (lambda s: len(s) >= 4 and any(c.isupper() for c in s) and any(c.islower() for c in s) and any(c.isdigit() for c in s))(str1)",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_string(str1):\n    return lambda str1: all((any(c.isupper() for c in str1), any(c.islower() for c in str1), any(c.isdigit() for c in str1), len(str1) == 10))",
+      "generated_tokens": 56,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "8e99b6ded9b4ee0c7387549f44de353cdab985cf74c90c4117a795e4a8ab05a8"
+}

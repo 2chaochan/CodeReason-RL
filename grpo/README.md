@@ -1,5 +1,7 @@
 # GRPO 云端运行指南
 
+2026-12-04 已在北航 BI-V150 完成 [SFT 与 step 300 的八次采样诊断](../reports/experiments/grpo-sampling-diagnostic-20261204/README.md)，入口见 [采样诊断说明](SAMPLING_DIAGNOSTIC.md)。迁移到 CoreX 时保留厂商 Torch，不能直接套用本页 AutoDL 的 NVIDIA wheel 安装命令；新平台贪心对照为 52/87 对 52/87。
+
 首轮 Dense 300 步已在 RTX 4090 完成，验证最佳为 52/87，最后一步为 51/87，详情见[实验记录](../reports/experiments/grpo4090-20261202/README.md)。后续采用改进训练数据时，请从 [v2 数据与云端续做指南](RUN_V2.md) 开始；以下默认命令仍绑定原 v1 数据。
 
 本目录只负责 Stage 2。`sft/` 保留原 SFT 训练代码；本轮不修改它，也不覆盖 SFT 模型、adapter 或 checkpoint。共享判题实现仍在 `src/codereason/sandbox/`、奖励在 `src/codereason/rewards/`，不复制两份实现。

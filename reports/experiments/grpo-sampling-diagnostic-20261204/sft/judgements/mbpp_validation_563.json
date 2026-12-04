@@ -1,0 +1,305 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_563",
+  "generation_sha256": "f394c0e43b9e22d31fe4f26a83efd7770dddd16a7220611c9039198c6e283b25",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 7110.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 6813.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 6406.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 6953.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 6063.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 6093.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 6437.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 6359.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_validation_563",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Python', 'PHP', 'Java']",
+          "expected_preview": "['Python', 'PHP', 'Java']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['python', 'program', 'language']",
+          "expected_preview": "['python', 'program', 'language']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['red', 'blue', 'green', 'yellow']",
+          "expected_preview": "['red', 'blue', 'green', 'yellow']"
+        }
+      ],
+      "tests_sha256": "16d3ffdc302f447fc4808ac2d72cec2f457f2ad70e004f70bfe909179ffb32b6",
+      "duration_ms": 3875.0
+    }
+  ],
+  "results_sha256": "7e6695f6bf49852877097aa1c7bc259df656f3a09643f02f8a53100769617014"
+}

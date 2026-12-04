@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_549",
+  "record_sha256": "27407509c50da2b0f8d128f49e252d5cd0a66c55d9a7e849af3ef4974ee9eb60",
+  "task_seed": 587485329,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, 2*n, 2):\n        sum += i**5\n    return sum",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def odd_Num_Sum(n):\n    total = 0\n    for i in range(1, n+1):\n        total += (2*i - 1)**5\n    return total",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def odd_Num_Sum(n): \n    sum = 0\n    for i in range(1, n*2, 2): \n        sum += i**5 \n    return sum",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def odd_Num_Sum(n):\n    res = 0\n    for i in range(1, 2*n, 2):\n        res += i**5\n    return res",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, 2*n, 2):\n        sum += i**5\n    return sum",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, n + 1):\n        sum += (2 * i - 1) ** 5\n    return sum",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, 2*n, 2):\n        sum += i**5\n    return sum",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, 2*n, 2):\n        sum += i**5\n    return sum",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, 2*n+1, 2):\n        sum += i**5\n    return sum",
+      "generated_tokens": 41,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a76beab0485e73152a5d2010ab7ed2899632c2b05d0c12541dceb499addb1ff3"
+}

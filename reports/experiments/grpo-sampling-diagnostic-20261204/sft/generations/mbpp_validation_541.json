@@ -1,0 +1,72 @@
+{
+  "binding": "15fef8ba6150a9c3808864aee260908123db54435ff042bc73766dd8019fb3d2",
+  "task_id": "mbpp_validation_541",
+  "record_sha256": "d493e79b3408adefabd92695ee90bf1a6dae67ebf340cc5bf2ae12784da44b07",
+  "task_seed": 550158264,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "def check_abundant(n):\n    sum_divisors = 0\n    for i in range(1, n):\n        if n % i == 0:\n            sum_divisors += i\n    return sum_divisors > n",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def check_abundant(n):\n    sum_divisors = 1  # Start with 1, since it's always a divisor\n    for i in range(2, n):  # Check from 2 to n-1\n        if n % i == 0:\n            sum_divisors += i\n    return sum_divisors > n",
+      "generated_tokens": 73,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_abundant(n):\n    sum_divisors = 0\n    for i in range(1, n):\n        if n % i == 0:\n            sum_divisors += i\n    return sum_divisors > n",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check_abundant(n):\n    sum_divisors = 0\n    for i in range(1, n):\n        if n % i == 0:\n            sum_divisors += i\n    return sum_divisors > n",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check_abundant(n):\n    return sum(i for i in range(1, n) if n % i == 0) > n",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check_abundant(n):\n    sum_of_factors = sum([i for i in range(1, n) if n % i == 0])\n    return sum_of_factors > n",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_abundant(n):\n    \"\"\"This function returns True if the given number is abundant, False otherwise.\"\"\"\n    divisors_sum = 0\n    for i in range(1, n):\n        if n % i == 0:\n            divisors_sum += i\n    return divisors_sum > n",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check_abundant(n):\n    if n < 1:\n        return False\n\n    divisors_sum = 0\n    for i in range(1, n):\n        if n % i == 0:\n            divisors_sum += i\n\n    return divisors_sum > n",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_abundant(n):\n    divisors_sum = 0\n    for i in range(1, n):\n        if n % i == 0:\n            divisors_sum += i\n    return divisors_sum > n",
+      "generated_tokens": 49,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "7825352ef0a13ddbd3be7189135124137c89180f9d0ac85070b13e38874d1b06"
+}

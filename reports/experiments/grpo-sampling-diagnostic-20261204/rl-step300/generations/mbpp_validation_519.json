@@ -1,0 +1,72 @@
+{
+  "binding": "879cc26010fa647630c7cf2c5add463d40c28302ebdf7b9dc94c36d327e0a90c",
+  "task_id": "mbpp_validation_519",
+  "record_sha256": "510c3ae598adc270c0ba5be1193a095abead848c975e2c66e201f8e996665bfd",
+  "task_seed": 912771260,
+  "candidates": [
+    {
+      "kind": "greedy",
+      "sample_index": null,
+      "completion": "import math\n\ndef volume_tetrahedron(num):\n    return (num**3) / (6 * math.sqrt(2))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def volume_tetrahedron(num):\n    return (num**3) / (6 * (3 ** (1/2)))",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "from math import *\n\ndef volume_tetrahedron(num):\n    \"\"\" Calculate the volume of a tetrahedron given side length \"\"\"\n    return (num**3) / (6 * sqrt(2))",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\n\ndef volume_tetrahedron(num):\n    return math.pow(num, 3) / (6 * math.sqrt(2))",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def volume_tetrahedron(num):\n    import math\n    return (num**3)/6 * math.sqrt(2)",
+      "generated_tokens": 28,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "from math import sqrt\n\ndef volume_tetrahedron(num):\n    return (num**3 * sqrt(2)) / 12",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def volume_tetrahedron(num):\n    import math\n    return (num ** 3) / (6 * math.sqrt(2))",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def volume_tetrahedron(num):\n    import math\n    return round((num ** 3) / (6 * math.sqrt(2)), 3)",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef volume_tetrahedron(num):\n    return (num**3) / (6 * math.sqrt(2))",
+      "generated_tokens": 29,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "3770373c306fcf3381ae08cae3ce9783dfb9958417fed56ab97cd3127e984c88"
+}
