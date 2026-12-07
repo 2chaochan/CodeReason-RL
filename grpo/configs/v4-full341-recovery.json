@@ -1,0 +1,20 @@
+{
+  "dtype": "bf16",
+  "learning_rate": 5e-06,
+  "max_steps": 341,
+  "pilot_steps": 341,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "generation_batch_size": 8,
+  "num_generations": 8,
+  "max_completion_length": 512,
+  "max_prompt_tokens": 512,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "beta": 0.01,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "save_steps": 50,
+  "eval_steps": 170,
+  "seed": 42
+}

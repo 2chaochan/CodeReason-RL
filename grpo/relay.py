@@ -17,7 +17,7 @@ class QueueJudge:
         self.binding=fingerprint(frozen)
         if self.rpc({'op':'health'},60)!=frozen:
             raise InfrastructureError('Queue worker health identity differs')
-        self.identity={'kind':'jupyter-queue-local-docker','data_version':data_version,'data':data,**frozen}
+        self.identity={**frozen,'kind':'jupyter-queue-local-docker','data_version':data_version,'data':data}
 
     def rpc(self,payload,timeout):
         request={'binding':self.binding,'payload':payload,'nonce':uuid.uuid4().hex}

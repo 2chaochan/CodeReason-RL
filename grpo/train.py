@@ -12,6 +12,7 @@ from grpo.common import (ROOT, append_json, check_lengths, digest, environment, 
                          source_hashes, training_schedule, write_json)
 from grpo.backend import create_backend, options
 from codereason.rewards.execution import group_metrics, rewards
+from grpo.recovery import verify_checkpoint,rollback_journals,preserved_rng,reliable_trainer_class
 
 
 class ExecutionReward:
@@ -113,6 +114,10 @@ def make_monitor(tokenizer, validation, backend, out, cfg, mock=False):
             self.reference_logits = self.anchor(model)
             if not self.tracked or any(p.requires_grad for n,p in model.named_parameters() if "lora_" not in n):
                 raise RuntimeError("Expected only new RL LoRA parameters to be trainable")
+            # A checkpoint saved before an interrupted validation can finish that
+            # validation after reload. Evaluation never consumes training RNG.
+            if not mock and state.global_step and (state.global_step % cfg['eval_steps']==0 or state.global_step==args.max_steps):
+                self.validate(model,state.global_step)
 
         def on_log(self, args, state, control, logs=None, **kwargs):
             if any(not math.isfinite(v) for v in (logs or {}).values() if isinstance(v, (int, float))):
@@ -123,7 +128,8 @@ def make_monitor(tokenizer, validation, backend, out, cfg, mock=False):
             attempt = 0
             while (directory / f"attempt-{attempt}").exists():
                 attempt += 1
-            metrics = evaluate_model(model, tokenizer, validation, backend, directory / f"attempt-{attempt}", cfg["max_completion_length"])
+            with preserved_rng():
+                metrics = evaluate_model(model, tokenizer, validation, backend, directory / f"attempt-{attempt}", cfg["max_completion_length"])
             self.last_eval = step
             if self.best is None or metrics["pass_at_1"] > self.best["pass_at_1"]:
                 # Immutable weight directories + atomic pointer: interruption while
@@ -136,7 +142,12 @@ def make_monitor(tokenizer, validation, backend, out, cfg, mock=False):
                 write_json(out / "best.json", self.best)
 
         def on_step_end(self, args, state, control, model=None, **kwargs):
-            if not mock and state.global_step % cfg["eval_steps"] == 0:
+            if state.global_step==args.max_steps or (not mock and state.global_step % cfg['eval_steps']==0):
+                control.should_save=True
+
+        def on_save(self,args,state,control,model=None,**kwargs):
+            verify_checkpoint(out/f'checkpoint-{state.global_step}',read_json(out/'run.json')['fingerprint'])
+            if not mock and (state.global_step % cfg['eval_steps']==0 or state.global_step==args.max_steps):
                 self.validate(model, state.global_step)
 
         def on_train_end(self, args, state, control, model=None, **kwargs):
@@ -213,6 +224,8 @@ def main():
         if (previous["fingerprint"] != run_fingerprint or checkpoint.parent != out
                 or not all((checkpoint / name).exists() for name in ("trainer_state.json", "optimizer.pt", "scheduler.pt", "rng_state.pth"))):
             raise ValueError("Resume requires identical configuration and an optimizer checkpoint in this run")
+        step=verify_checkpoint(checkpoint,run_fingerprint)
+        rollback_journals(out,step)
     elif out.exists() and any(out.iterdir()):
         raise FileExistsError(out)
     out.mkdir(parents=True, exist_ok=True)
@@ -236,10 +249,16 @@ def main():
                                       "schedule_sha256": fingerprint(schedule),
                                       "slot_counts": dict(Counter(r["task_id"] for r in schedule))})
     reward = ExecutionReward(train, backend, args.reward, cfg["num_generations"], out, tokenizer.eos_token_id, args.stage == "mock")
+    if args.resume_from_checkpoint:
+        import json
+        for line in (out/'groups.jsonl').read_text(encoding='utf8').splitlines():
+            group=json.loads(line);reward.groups+=1;reward.nonzero_groups+=not group['zero_variance'];reward.unique_tasks.add(group['task_id'])
+        reward.rollouts=sum(1 for _ in (out/'rollouts.jsonl').open(encoding='utf8'))
+    prior_nonzero=reward.nonzero_groups
     monitor = make_monitor(tokenizer, validation, backend, out, cfg, args.stage == "mock")
     # Pass an unwrapped merged SFT base + NEW PEFT config. TRL disables this new
     # adapter for reference logits, yielding SFT rather than the original Base.
-    trainer = GRPOTrainer(model=model, args=training_arguments(cfg, out), reward_funcs=reward,
+    trainer = reliable_trainer_class(GRPOTrainer)(model=model, args=training_arguments(cfg, out), reward_funcs=reward,
                           train_dataset=Dataset.from_list(schedule),
                           processing_class=tokenizer, peft_config=lora_configuration(cfg), callbacks=[monitor])
     if trainer.ref_model is not None or set(trainer.model.peft_config) != {"default"}:
@@ -247,7 +266,7 @@ def main():
     torch.cuda.reset_peak_memory_stats()
     started = time.monotonic()
     result = trainer.train(resume_from_checkpoint=str(args.resume_from_checkpoint) if args.resume_from_checkpoint else None)
-    if reward.nonzero_groups and not monitor.updated:
+    if reward.nonzero_groups>prior_nonzero and not monitor.updated:
         raise RuntimeError("Nonzero-advantage groups produced no LoRA parameter update")
     trainer.save_model(out / "adapter")
     tokenizer.save_pretrained(out / "adapter")
@@ -260,7 +279,7 @@ def main():
                "wall_seconds": time.monotonic()-started,
                "peak_allocated_bytes": torch.cuda.max_memory_allocated(),
                "peak_reserved_bytes": torch.cuda.max_memory_reserved(),
-               "counts_scope": "current invocation; append logs preserve earlier resume segments"}
+               "counts_scope": "committed optimizer history; rolled-back journal tails preserved under resume-history"}
     write_json(out / "metrics.json", metrics)
     print(metrics)
 

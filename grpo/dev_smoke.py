@@ -11,6 +11,7 @@ def main():
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--report", required=True, type=Path)
     parser.add_argument("--weighted-data", action="store_true", help="Exercise repeated curriculum slots through real TRL sampling")
+    parser.add_argument('--validation-failure',action='store_true',help='Inject validation failure after checkpoint save, then verify exact recovery')
     args = parser.parse_args()
     os.environ["HF_HUB_OFFLINE"] = "1"
     os.environ["TOKENIZERS_PARALLELISM"] = "false"
@@ -23,6 +24,7 @@ def main():
     from peft import PeftModel
     from trl import GRPOTrainer
     from grpo.train import ExecutionReward, training_arguments, lora_configuration, make_monitor
+    from grpo.recovery import reliable_trainer_class
     torch.set_num_threads(2)
     set_seed(123)
     out = fresh_directory(args.output)
@@ -45,12 +47,22 @@ def main():
         for row, weight in zip(rows, (3, 2, 1, 1)):
             row["sampling_weight"] = weight
     schedule = training_schedule(rows)
+    write_json(out/'run.json',{'fingerprint':'tiny-development-fixture'})
     started = time.monotonic()
-    def build():
+    def build(fail_validation=False):
         base = AutoModelForCausalLM.from_pretrained(out / "base", local_files_only=True)
         bridge = ExecutionReward(rows, None, "dense", 2, out, tokenizer.eos_token_id, mock=True)
-        monitor = make_monitor(tokenizer, rows[:1], None, out, cfg, mock=True)
-        trainer = GRPOTrainer(model=base, args=training_arguments(cfg, out, cpu=True), reward_funcs=bridge,
+        monitor = make_monitor(tokenizer, rows[:1], None, out, cfg, mock=not args.validation_failure)
+        if args.validation_failure:
+            from grpo.recovery import verify_checkpoint,preserved_rng
+            def validate(model,step):
+                verify_checkpoint(out/f'checkpoint-{step}','tiny-development-fixture')
+                with preserved_rng():
+                    torch.rand(3)
+                    if fail_validation:raise RuntimeError('INJECTED_VALIDATION_OUTAGE')
+                monitor.last_eval=step
+            monitor.validate=validate
+        trainer = reliable_trainer_class(GRPOTrainer)(model=base, args=training_arguments(cfg, out, cpu=True), reward_funcs=bridge,
                               train_dataset=Dataset.from_list(schedule), processing_class=tokenizer,
                               peft_config=lora_configuration(cfg), callbacks=[monitor])
         if trainer.ref_model is not None or set(trainer.model.peft_config) != {"default"}:
@@ -73,6 +85,15 @@ def main():
         after_merge = merged(**anchor, logits_to_keep=1).logits
     assert torch.allclose(before_merge, after_merge, atol=1e-6, rtol=1e-5)
     del trainer, reloaded
+    if args.validation_failure:
+        failed,_,_=build(fail_validation=True)
+        try:failed.train()
+        except RuntimeError as error:
+            if str(error)!='INJECTED_VALIDATION_OUTAGE':raise
+        else:raise AssertionError('Expected injected validation outage')
+        from grpo.recovery import verify_checkpoint
+        assert verify_checkpoint(out/'checkpoint-1','tiny-development-fixture')==1
+        del failed
     trainer, resumed_bridge, resumed_monitor = build()
     trainer.train(resume_from_checkpoint=str(out / "checkpoint-1"))
     assert trainer.state.global_step == 2 and resumed_monitor.updated and resumed_monitor.reference_unchanged
@@ -80,6 +101,7 @@ def main():
     if max(differences) > 1e-6:
         raise AssertionError(f"Resume differs from uninterrupted training: {max(differences)}")
     report = {"passed": True, "kind": "random tiny Qwen3 / CPU / mock rewards only",
+              'validation_failure_after_complete_checkpoint_tested':args.validation_failure,
               "weighted_sampling": args.weighted_data, "unique_tasks": len(rows), "sampling_slots": len(schedule),
               "optimizer_steps": 2, "num_generations": 2, "adapter_updated": True,
               "saved_adapter_reloaded": True, "resume_from_step": 1, "resume_final_step": 2,

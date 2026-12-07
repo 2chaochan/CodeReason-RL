@@ -1,5 +1,15 @@
 # v4 完整可用训练池
 
+## 断连后的修复运行
+
+旧目录 `grpo-v4-full341-20261207` 在170步验证前因本地Jupyter请求超时退出而中断，没有可恢复的旧checkpoint，保留原样。修复运行使用新目录 `grpo-v4-full341-recovery-20261207`，配置为 `grpo/configs/v4-full341-recovery.json`，从同一SFT重新开始，数据与奖励不变。
+
+每50步保存完整checkpoint；170/340步及最终步强制先保存再验证。模型、optimizer、scheduler、RNG和Trainer状态均写完后，以哈希收据 `recovery_complete.json` 标记可恢复性；不把仅有adapter的目录当作可续训checkpoint。验证保持训练RNG不变，验证中断后从同一完整节点重载并重做验证。
+
+本地同步worker入口为 `python -m grpo.queue_worker --session-file <本地私有会话JSON> --queue outputs/grpo-v4-full341-recovery-20261207/queue --cache outputs/corex-control/v4-recovery-queue-cache --stop-file outputs/corex-control/v4-recovery-stop-judge`。GET/PUT的短暂网络错误自动退避重试；原子重命名丢失响应时读取最终文件确认，避免重复判题。响应先以哈希缓存到本地，重启worker后仍可回传；身份、内容或判题错误保持失败，不伪造零奖励。
+
+恢复使用相同训练命令、相同输出目录并增加 `--resume-from-checkpoint <输出目录>/checkpoint-N`。程序先核验收据和全部状态哈希，再回退晚于该checkpoint的日志尾段；旧日志保存在 `resume-history/`。
+
 从已审核 MBPP 训练池恢复全部可用 341 题，仅排除既有规格异常题743；不按难度筛选，不将验证或测试题加入训练。原始374题中被排除的重复/重叠/需接口适配题仍保留原审核结论。不是将 MBPP 所有划分混合训练。
 
 题目、参考代码及测试继承已通过 Docker 验证的 v1/v2 父记录，20题继续使用已有扩充测试。每题权重统一1；v4清单绑定父记录指纹和精确题目成员。87题验证文件字节与原v1一致，500题正式测试不参与训练和checkpoint选择。

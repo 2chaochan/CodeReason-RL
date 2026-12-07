@@ -183,8 +183,8 @@ def load_config(path):
         raise ValueError("Invalid dtype/sampling/learning rate")
     if (cfg["num_generations"] < 2 or cfg["generation_batch_size"] % cfg["num_generations"]
             or cfg["generation_batch_size"] != cfg["batch_size"] * cfg["gradient_accumulation_steps"]
-            or cfg["save_steps"] != cfg["eval_steps"]):
-        raise ValueError("Require complete groups, one generation batch per optimizer step and aligned save/eval")
+            ):
+        raise ValueError("Require complete groups and one generation batch per optimizer step")
     return cfg
 
 
