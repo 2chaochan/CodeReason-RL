@@ -8,6 +8,12 @@ from grpo.jupyter_transport import ContentsTransport,PublicationUncertain
 from grpo.queue_worker import durable_reply
 
 class RecoveryChecks(unittest.TestCase):
+    def test_cpu_environment_with_corex_available_but_zero_devices(self):
+        from unittest.mock import patch
+        from grpo.common import environment
+        fake=Mock();fake.cuda.is_available.return_value=True;fake.cuda.device_count.return_value=0
+        with patch.dict('sys.modules',{'torch':fake}):self.assertIsNone(environment(require_cuda=False,strict=False)['gpu'])
+        fake.cuda.get_device_name.assert_not_called()
     def test_receipt_requires_complete_unchanged_optimizer_and_rng(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'checkpoint-50';p.mkdir()

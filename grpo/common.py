@@ -79,7 +79,7 @@ def environment(require_cuda=True, strict=True):
         commit = "unknown"
     return {"python": platform.python_version(), "packages": packages, "git_commit": commit,
             "cuda_runtime": torch.version.cuda,
-            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else None}
+            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() and torch.cuda.device_count()>0 else None}
 
 
 DATA_VERSIONS = {"v1": ("mbpp_grpo.verified.json", "MBPP-GRPO-Verified"),
