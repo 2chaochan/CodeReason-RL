@@ -1,0 +1,12 @@
+{
+  "run_fingerprint": "3be7c7020f1e9271f6bee1831b32db08b0fb4cb88b5618cd38ca047f8f1ef6f8",
+  "step": 300,
+  "files": {
+    "adapter_model.safetensors": "dfa47fa752ff50021f6de9a7116fe188753bcf79923b56df7eb04657f7b0aa68",
+    "adapter_config.json": "6816c67777cf1c663c79e146731abb2c6a99ef3bbd3683ecf22834ec27688622",
+    "optimizer.pt": "67bfafc7c8c1b61cb989bd250cdc973bbafe0ebd31bf0b4c4fc66aa02dd6c0d8",
+    "scheduler.pt": "3c24ebab0b5e09df55f7e89df494df96ee6280966603dffa47e8d449a9f89962",
+    "rng_state.pth": "a45458a1fb2a1f1fa183a8db2c500c3039b1556e08a56c802c2a24aa9e693583",
+    "trainer_state.json": "7cca74225f51b1a4a3bd3d6a11f29a112ba5a5c4b639ac2926604aa476967472"
+  }
+}

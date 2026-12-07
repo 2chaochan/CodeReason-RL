@@ -1,0 +1,16 @@
+{
+  "optimizer_steps": 341,
+  "groups": 341,
+  "unique_tasks": 341,
+  "expected_training_tasks": 341,
+  "all_training_tasks_covered": true,
+  "adapter_parameters_changed": true,
+  "frozen_sft_reference_unchanged": true,
+  "merged_model_files_unchanged": true,
+  "source_code_unchanged": true,
+  "final_adapter_sha256": "27903dcc79d0fd90ecc6b5b0886ba847c7aa1c2e61e4164cd5daa64e79fdbff2",
+  "best_adapter_sha256": "31f20e6edfd98a848dbf520e50185630177ffd9eac99f61dd1aeb0940e906271",
+  "best_step": 170,
+  "best_validation_passed": 53,
+  "passed": true
+}

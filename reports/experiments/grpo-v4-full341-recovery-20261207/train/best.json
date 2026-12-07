@@ -1,0 +1,10 @@
+{
+  "step": 170,
+  "adapter_directory": "best_adapter/step-000170-attempt-0",
+  "adapter_sha256": "31f20e6edfd98a848dbf520e50185630177ffd9eac99f61dd1aeb0940e906271",
+  "rows": 87,
+  "passed": 53,
+  "pass_at_1": 0.6091954022988506,
+  "protocol": "one greedy completion per verified MBPP validation task",
+  "wall_seconds": 331.84700127504766
+}

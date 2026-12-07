@@ -1,0 +1,42 @@
+{
+  "baseline_verified": true,
+  "baseline": {
+    "rows": 87,
+    "passed": 52,
+    "pass_at_1": 0.5977011494252874,
+    "protocol": "one greedy completion per verified MBPP validation task",
+    "wall_seconds": 263.2722699800506
+  },
+  "smoke_real_rewards_verified": true,
+  "smoke": {
+    "train_runtime": 108.4953,
+    "train_samples_per_second": 0.221,
+    "train_steps_per_second": 0.028,
+    "total_flos": 0.0,
+    "train_loss": 2.1021797162272074e-07,
+    "stage": "smoke",
+    "reward_mapping": "dense",
+    "optimizer_steps": 3,
+    "adapter_parameters_changed": true,
+    "frozen_sft_reference_unchanged": true,
+    "groups": 3,
+    "nonzero_groups": 1,
+    "rollouts": 24,
+    "unique_tasks": 3,
+    "best_validation": {
+      "step": 3,
+      "adapter_directory": "best_adapter/step-000003-attempt-0",
+      "adapter_sha256": "d9f39a4763f77714b503667c97ae159dec3e31834e68168251a415a7916f95da",
+      "rows": 8,
+      "passed": 4,
+      "pass_at_1": 0.5,
+      "protocol": "one greedy completion per verified MBPP validation task",
+      "wall_seconds": 41.35200093500316
+    },
+    "wall_seconds": 109.94167916895822,
+    "peak_allocated_bytes": 8790152192,
+    "peak_reserved_bytes": 9057599488,
+    "counts_scope": "committed optimizer history; rolled-back journal tails preserved under resume-history"
+  },
+  "fresh_sft_initialization": true
+}

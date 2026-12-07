@@ -1,0 +1,3 @@
+{"optimizer_step_before_update": 0, "task_id": "mbpp_train_605", "reward_mapping": "dense", "mock": false, "count": 8, "mean": 1.0, "variance": 0.0, "zero_variance": true}
+{"optimizer_step_before_update": 1, "task_id": "mbpp_train_619", "reward_mapping": "dense", "mock": false, "count": 8, "mean": 0.6625, "variance": 0.18984375, "zero_variance": false}
+{"optimizer_step_before_update": 2, "task_id": "mbpp_train_623", "reward_mapping": "dense", "mock": false, "count": 8, "mean": 1.0, "variance": 0.0, "zero_variance": true}

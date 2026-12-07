@@ -1,0 +1,190 @@
+accelerate==1.10.1
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+aniso8601==10.0.1
+annotated-doc==0.0.5
+annotated-types==0.8.0
+antlr4-python3-runtime==4.9.3
+anyio==4.15.1
+apex @ file:///tmp/apex-0.1.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=7595fadcda818b7d42c9d89d0bae48190c9f590cce9da6cb0a33be1a998eb809
+argon2-cffi==25.1.0
+argon2-cffi-bindings==26.1.0
+arrow==1.4.0
+asttokens==3.0.2
+async-lru==2.4.0
+attrs==26.1.0
+babel==2.18.0
+beautifulsoup4==4.15.0
+black==26.5.1
+bleach==6.4.0
+blinker==1.9.0
+certifi==2026.7.22
+cffi==2.1.1
+charset-normalizer==3.5.1
+click==8.5.0
+comm==0.2.3
+dali @ file:///tmp/dali-1.21.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=5d48f62d1188f194bd73824339623b9fcd713400b35fc2d5218f89999a1e06fb
+datasets==4.5.0
+debugpy==1.8.22
+deepspeed @ file:///tmp/deepspeed-0.16.4%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=c69cb233e154f346742a97d00c7fb851eb72b82769261761dc46ed862e7b59ef
+defusedxml==0.7.1
+dill==0.4.0
+einops==0.8.2
+et_xmlfile==2.0.0
+executing==2.3.0
+fastjsonschema==2.22.3
+filelock==3.32.5
+flash_attn @ file:///tmp/flash_attn-2.8.3%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=3800120ea7486d20db7303638e209a05d86cb4d065a98dced614f75178e14461
+Flask==3.1.3
+Flask-RESTful==0.3.10
+fqdn==1.6.0
+frozendict==2.4.7
+frozenlist==1.8.0
+fsspec==2025.10.0
+gitdb==4.0.12
+GitPython==3.1.62
+h11==0.16.0
+hf-xet==1.6.0
+hjson==3.1.0
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==0.36.2
+idna==3.19
+ipykernel==7.4.0
+ipython==9.18.0
+ipython_pygments_lexers==1.1.1
+ipywidgets==8.1.9
+isoduration==20.11.0
+itsdangerous==2.2.0
+ixmegatron @ file:///tmp/ixmegatron-5.0.0%2Bcorex.5.0.0-py3-none-any.whl#sha256=186d2956d04c287d7b38511ad3e490b1feda24a84a99782e897c1a16ecb32387
+ixte @ file:///tmp/ixte-5.0.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=aafc2a82a0efa67ef01137700e5bb73f1f2ca8e102c40b100d827c4dadbb0652
+ixtriturbo @ file:///tmp/ixtriturbo-0.2.3-cp312-cp312-linux_x86_64.whl#sha256=edc3e7bce8d138b1609d458a49c90f7c32d752bf6ce6812256eb58333c6c73d0
+jedi==0.20.1
+Jinja2==3.1.6
+json5==0.17.3
+jsonpointer==3.7
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter==1.1.1
+jupyter-console==6.6.3
+jupyter-events==0.12.1
+jupyter-lsp==2.3.1
+jupyter_builder==1.2.4
+jupyter_client==8.10.0
+jupyter_core==5.9.1
+jupyter_server==2.21.1
+jupyter_server_terminals==0.5.4
+jupyterlab==4.6.5
+jupyterlab_pygments==0.3.0
+jupyterlab_server==2.28.1
+jupyterlab_widgets==3.0.17
+lark==1.3.1
+markdown-it-py==4.2.0
+MarkupSafe==3.0.3
+matplotlib-inline==0.2.2
+mdurl==0.1.2
+megatron-lm @ file:///tmp/megatron_lm-0.18.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=c30d0cf4ad6af410a7a50fe8ac6dfb20c0763c57226a3977263e505deef0c60e
+mistune==3.4.0
+mpmath==1.3.0
+msgpack==1.2.2
+multidict==7.2.1
+multiprocess==0.70.18
+mypy_extensions==1.1.0
+nbclient==0.11.0
+nbconvert==7.17.2
+nbformat==5.11.1
+nest-asyncio2==1.7.4
+networkx==3.6.1
+ninja==1.13.2
+notebook==7.6.4
+notebook_shim==0.2.4
+numpy==1.26.4
+omegaconf==2.3.1
+openpyxl==3.1.5
+opentelemetry-api==1.44.0
+packaging==26.3
+pandas==2.3.2
+pandocfilters==1.5.1
+parso==0.8.7
+pathspec==1.1.1
+peft==0.17.1
+pexpect==4.9.0
+pillow==12.3.0
+platformdirs==4.11.7
+prettytable==3.18.0
+prometheus_client==0.26.0
+prompt_toolkit==3.0.53
+propcache==0.5.4
+protobuf==7.36.1
+psutil==7.2.2
+ptyprocess==0.7.0
+PuLP==3.3.2
+pure_eval==0.2.4
+py-cpuinfo==9.0.0
+pyarrow==23.0.0
+pycparser==3.12
+pydantic==2.13.5
+pydantic_core==2.46.5
+pyg_lib @ file:///tmp/pyg_lib-0.2.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=94030eaf366ad739d59cf48f6840bc836a50cfd2f4107845bbd79d0d9fe28b92
+Pygments==2.21.0
+python-dateutil==2.9.0.post0
+python-json-logger==4.2.0
+pytokens==0.4.1
+pytz==2026.3.post1
+PyYAML==6.0.3
+pyzmq==27.2.0
+referencing==0.37.0
+regex==2026.9.3
+requests==2.34.2
+rfc3339-validator==0.1.4
+rfc3986-validator==0.1.1
+rfc3987-syntax==1.1.0
+rich==15.0.0
+rpds-py==2026.9.1
+safetensors==0.8.0
+scipy==1.17.1
+Send2Trash==2.1.0
+sentencepiece==0.2.2
+sentry-sdk==2.68.1
+setuptools==81.0.0
+shellingham==1.5.4
+six==1.17.0
+smmap==5.0.3
+soupsieve==3.0.4
+stack-data==0.6.3
+sympy==1.14.0
+terminado==0.18.1
+tiktoken==0.14.0
+tinycss2==1.5.1
+tokenizers==0.22.2
+torch @ file:///tmp/torch-2.10.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=a635f3529e42d352ad7e1c69c00f27a46947637c76c4a37f8a343e8d9b1f2ea9
+torch_cluster @ file:///tmp/torch_cluster-1.6.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=efb2a413513c54f69383995c0420d770591ff9179103274e19785a5e4074c9e2
+torch_quiver @ file:///tmp/torch_quiver-0.1.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=136859de49ab71a8266a2a7d4cee1d8799ed8ecb4a3b19385c9ec22c95ecd549
+torch_scatter @ file:///tmp/torch_scatter-2.1.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=384afc5c309a01786dcffb4def802230a1137a6fe651151ae4b71fb88c8e2a4e
+torch_sparse @ file:///tmp/torch_sparse-0.6.16%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=28389e7edbd9d994e2f6607166bbe198cf7a170eed767614427499f5014c1332
+torchaudio @ file:///tmp/torchaudio-2.10.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=8594af89bd3e889453f06443bb89dd11ef5b8a02d5c34828e4c38e4738c03210
+torchdebug @ file:///tmp/torchdebug-5.0.0%2Bcorex.5.0.0-py3-none-any.whl#sha256=4d404d77db0d70a0338994087b7f81530b6e8da7b4041b2864bfa169ab5769f8
+torchvision @ file:///tmp/torchvision-0.25.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=bc1fdb5638766d57d847f3b909626de843470f469da8e99ab230a01e303f8af5
+tornado==6.6
+tqdm==4.70.0
+traitlets==5.16.1
+transformers==4.57.1
+triton @ file:///tmp/triton-3.2.0%2Bcorex.5.0.0-cp312-cp312-linux_x86_64.whl#sha256=c18873f2ce74d94a2ecbbb666bb8d1b1f575b65e5088224d301968d1a92d7696
+trl==0.28.0
+typer==0.27.2
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+tzdata==2026.3
+uri-template==1.3.0
+urllib3==2.7.0
+wandb==0.29.0
+wcwidth==0.8.3
+webcolors==25.10.0
+webencodings==0.6.1
+websocket-client==1.9.2
+Werkzeug==3.1.8
+widgetsnbextension==4.0.16
+xxhash==4.0.1
+yarl==1.25.1
+zstandard==0.25.0

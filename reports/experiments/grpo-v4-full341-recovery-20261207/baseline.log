@@ -1,0 +1,6 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:00<00:00, 29.36it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 35.04it/s]
+{'rows': 87, 'passed': 52, 'pass_at_1': 0.5977011494252874, 'protocol': 'one greedy completion per verified MBPP validation task', 'wall_seconds': 263.2722699800506}
