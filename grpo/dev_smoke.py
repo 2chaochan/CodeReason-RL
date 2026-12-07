@@ -50,6 +50,7 @@ def main():
     write_json(out/'run.json',{'fingerprint':'tiny-development-fixture'})
     started = time.monotonic()
     def build(fail_validation=False):
+        set_seed(123)  # Every independent comparison starts from identical LoRA initialization.
         base = AutoModelForCausalLM.from_pretrained(out / "base", local_files_only=True)
         bridge = ExecutionReward(rows, None, "dense", 2, out, tokenizer.eos_token_id, mock=True)
         monitor = make_monitor(tokenizer, rows[:1], None, out, cfg, mock=not args.validation_failure)
