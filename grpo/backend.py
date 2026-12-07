@@ -17,7 +17,7 @@ from codereason.sandbox.judge import evaluate
 
 
 def options(parser):
-    parser.add_argument("--data-version", choices=("v1", "v2", "v3"), default="v1",
+    parser.add_argument("--data-version", choices=("v1", "v2", "v3", "v4"), default="v1",
                         help="Explicit frozen curriculum; v1 is retained for prior experiments")
     parser.add_argument("--judge", choices=("docker", "ssh", "http", "relay"), default="docker")
     parser.add_argument("--relay-dir", type=Path, help="Private Jupyter request/response queue directory")

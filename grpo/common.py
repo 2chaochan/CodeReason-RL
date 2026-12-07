@@ -84,7 +84,8 @@ def environment(require_cuda=True, strict=True):
 
 DATA_VERSIONS = {"v1": ("mbpp_grpo.verified.json", "MBPP-GRPO-Verified"),
                  "v2": ("mbpp_grpo.v2.json", "MBPP-GRPO-v2"),
-                 "v3": ("mbpp_grpo.v3.json", "MBPP-GRPO-v3")}
+                 "v3": ("mbpp_grpo.v3.json", "MBPP-GRPO-v3"),
+                 "v4": ("mbpp_grpo.v4.json", "MBPP-GRPO-v4")}
 
 
 def training_schedule(rows):
@@ -116,19 +117,19 @@ def load_data(data_version="v1"):
         rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
         if len(rows) != manifest["counts"][split] or len({r["task_id"] for r in rows}) != len(rows):
             raise ValueError("Wrong split count/duplicate identifiers")
-        expected_status = ("inherited_verified_training_tests" if data_version == "v3" and split == "train"
+        expected_status = ("inherited_verified_training_tests" if data_version in ("v3","v4") and split == "train"
                            else "all_training_tests_passed" if data_version == "v2" and split == "train" else "all_original_tests_passed")
         expected_fingerprint = (manifest["validation_reference_fingerprint"]
-                                if data_version in ("v2","v3") and split == "validation" else manifest["fingerprint"])
+                                if data_version in ("v2","v3","v4") and split == "validation" else manifest["fingerprint"])
         for row in rows:
             if (not row["ready_for_training"] or row["reference_validation"] != expected_status
                     or row["split"] != split or row["reference_validation_fingerprint"] != expected_fingerprint):
                 raise ValueError("Unverified or wrong-split record")
         outputs[split] = rows
-    if data_version in ("v2","v3"):
+    if data_version in ("v2","v3","v4"):
         if len(training_schedule(outputs["train"])) != manifest["sampling_slots"]:
             raise ValueError("Wrong weighted schedule size")
-        expected_validation = (manifest["binding"]["validation_fingerprint"] if data_version == "v3"
+        expected_validation = (manifest["binding"]["validation_fingerprint"] if data_version in ("v3","v4")
                                else manifest["binding"]["parent"]["split_hashes"]["validation"])
         if fingerprint(outputs["validation"]) != expected_validation:
             raise ValueError("V2 validation must remain identical to frozen v1")
@@ -146,6 +147,20 @@ def load_data(data_version="v1"):
                     or any(row[key]!=parent[key] for key in ("prompt","tests","reference_code"))
                     or row["curriculum_stratum"]!=("Hard" if k<=2 else "Medium" if k<=5 else "Easy")):
                 raise ValueError("V3 must preserve verified parent and middle-only uniform selection")
+    if data_version == "v4":
+        from grpo.profile_train import load_pool
+        parent_rows,pool=load_pool();parents={r["task_id"]:r for r in parent_rows if r["task_id"] not in pool["quarantined"]}
+        binding=manifest["binding"]
+        if (fingerprint(binding)!=manifest["fingerprint"] or binding["parent_pool"]!=pool
+                or {r["task_id"] for r in outputs["train"]}!=set(parents)
+                or set(binding["selected_task_ids"])!=set(parents)):
+            raise ValueError("V4 must include the complete usable parent training pool")
+        for row in outputs["train"]:
+            parent=parents[row["task_id"]]
+            if (row["sampling_weight"]!=1 or row["dataset_version"]!="v4" or row["curriculum_stratum"]!="full_pool"
+                or row["parent_record_sha256"]!=fingerprint(parent) or binding["parent_records"][row["task_id"]]!=fingerprint(parent)
+                or any(row[k]!=parent[k] for k in ("prompt","tests","reference_code"))):
+                raise ValueError("V4 parent code/tests or uniform schedule changed")
     return outputs, {"manifest_sha256": digest(manifest_path), "reference_fingerprint": manifest["fingerprint"],
                      "split_hashes": {s: fingerprint(r) for s, r in outputs.items()}}
 
