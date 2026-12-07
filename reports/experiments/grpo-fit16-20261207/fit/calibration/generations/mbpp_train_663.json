@@ -1,0 +1,65 @@
+{
+  "binding": "a597208c48f62db901903348bcb5368799e74a6a974782139f842c9278d266b5",
+  "task_id": "mbpp_train_663",
+  "record_sha256": "3c64066fadf4e1cedef93858689ec533451d93dbc58c8c065bf8237bcba40aec",
+  "task_seed": 1250727558,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_max_val(n, x, y):\n    # initialize max_val to 0\n    max_val = 0\n    \n    # loop through all numbers from 0 to n\n    for i in range(n+1):\n        # calculate the modulo\n        mod = i % x\n        \n        # if mod is equal to y, update max_val\n        if mod == y:\n            max_val = max(max_val, i)\n    \n    # return max_val\n    return max_val",
+      "generated_tokens": 101,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_max_val(n, x, y):\n    if y > x:\n        return -1\n    \n    # Find largest possible value of k\n    k = n * x + y\n    if k % x != y:\n        k -= x\n    \n    return k",
+      "generated_tokens": 56,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_max_val(n, x, y):\n    \"\"\"\n    Find the largest possible value of k such that k modulo x is y\n    \"\"\"\n    max_val = -1\n    for k in range(n, -1, -1):\n        if k % x == y:\n            max_val = k\n            break\n    return max_val",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_max_val(n, x, y):\n    if n < 0 or x <= 0 or y < 0:\n        return -1\n\n    # Calculate the greatest possible value\n    max_val = n - (n % x) + x - 1\n\n    # Check if the maximum value satisfies the condition\n    if max_val % x == y:\n        return max_val\n    else:\n        return -1",
+      "generated_tokens": 90,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_max_val(n, x, y):\n    \"\"\"\n    Given an integer n, a non-zero integer x, and an integer y, find the largest possible value of k such that k modulo x is y.\n    \"\"\"\n    if x == 0:\n        return None\n    if y > n or y < 0:\n        return None\n    return n - (n % x) + y",
+      "generated_tokens": 84,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_max_val(n, x, y):\n    \"\"\"\n    Find the largest possible value of k such that k % x == y.\n    \"\"\"\n    return n * x + y",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_max_val(n, x, y):\n    max_val = 0\n    for i in range(n):\n        if i % x == y:\n            max_val = max(max_val, i)\n    return max_val",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_max_val(n, x, y):\n    max_val = 0\n    for i in range(n, -1, -1):\n        if i % x == y:\n            max_val = i\n            break\n    return max_val",
+      "generated_tokens": 52,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1f94598e897ce9ca79c77592a096b7d4acd94ca2ff4f528d67873c4895919c15"
+}

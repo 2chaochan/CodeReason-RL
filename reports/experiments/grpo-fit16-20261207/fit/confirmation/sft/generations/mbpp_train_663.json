@@ -1,0 +1,65 @@
+{
+  "binding": "41a1a0ee7749947e1bbb65d02be1cdc9ca86d5695e835ef311175b382871d237",
+  "task_id": "mbpp_train_663",
+  "record_sha256": "3c64066fadf4e1cedef93858689ec533451d93dbc58c8c065bf8237bcba40aec",
+  "task_seed": 1054590538,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_max_val(n, x, y):\n    # Check if y is valid\n    if y >= x:\n        return -1\n    \n    # Iterate through numbers from n to 0, find the largest number that satisfies the condition\n    for num in range(n, -1, -1):\n        if num % x == y:\n            return num\n\n    # If no such number is found\n    return -1",
+      "generated_tokens": 88,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_max_val(n, x, y):\n    return (n - n % x) - (n % x - y)\n\nif __name__ == '__main__':\n    n, x, y = map(int, input().split())\n    print(find_max_val(n, x, y))",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_max_val(n, x, y):\n    k = n\n    while k % x != y:\n        k -= 1\n    return k",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_max_val(n, x, y):\n    k = (n//x)*x + y\n    if k % x != y:\n        return -1\n    return k",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_max_val(n, x, y):\n    return n - (n % x - y) if (n % x - y >= 0) else n",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_max_val(n, x, y):\n    for i in range(n, 0, -1):\n        if i % x == y:\n            return i\n    return -1",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_max_val(n, x, y):\n    for i in range(n, -1, -1):\n        if i % x == y:\n            return i\n    return -1",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_max_val(n, x, y):\n    if y >= x:\n        return -1\n    k = n\n    while k % x != y:\n        k -= 1\n    return k",
+      "generated_tokens": 44,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "0ab630ab525eea3fad2515cf86acd5bd8f3d175bf6122030fefa42b09ade2f43"
+}

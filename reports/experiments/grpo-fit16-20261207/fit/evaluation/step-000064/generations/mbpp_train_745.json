@@ -1,0 +1,65 @@
+{
+  "binding": "17aad82ac6650c9635d08c0ba2a9460a6d939a110b20910156cfc64ce9f7f217",
+  "task_id": "mbpp_train_745",
+  "record_sha256": "c9f0f6830b9dc4f1a1c6eb560f210fbcfa51dfa9e56205cd15a521f2ba00d071",
+  "task_seed": 70499706,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(num):\n        num_str = str(num)\n        for digit in num_str:\n            if digit == '0' or num % int(digit) != 0:\n                return False\n        return True\n    \n    res = []\n    for num in range(startnum, endnum+1):\n        if is_divisible_by_digits(num):\n            res.append(num)\n    return res",
+      "generated_tokens": 94,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(num):\n        digits = [int(d) for d in str(num)]\n        for digit in digits:\n            if digit == 0 or num % digit != 0:\n                return False\n        return True\n    \n    divisible_nums = []\n    for num in range(startnum, endnum+1):\n        if is_divisible_by_digits(num):\n            divisible_nums.append(num)\n    return divisible_nums",
+      "generated_tokens": 98,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    \"\"\"\n    Find numbers within a given range where every number is divisible by every digit it contains.\n    \"\"\"\n    def is_divisible_by_digits(num):\n        \"\"\"\n        Check if a number is divisible by every digit it contains.\n        \"\"\"\n        digits = set(str(num))\n        for digit in digits:\n            if digit == '0' or num % int(digit) != 0:\n                return False\n        return True\n    \n    return [num for num in range(startnum, endnum+1) if is_divisible_by_digits(num)]\n\nif __name__ == '__main__':\n    print(divisible_by_digits(1, 100))",
+      "generated_tokens": 144,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(num):\n        digits = set(str(num))\n        for digit in digits:\n            if digit == '0' or num % int(digit) != 0:\n                return False\n        return True\n    return [num for num in range(startnum, endnum+1) if is_divisible_by_digits(num)]",
+      "generated_tokens": 83,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(n):\n        digits = set()\n        for digit in str(n):\n            digits.add(int(digit))\n        for digit in digits:\n            if digit == 0 or n % digit != 0:\n                return False\n        return True\n    \n    res = []\n    for num in range(startnum, endnum+1):\n        if is_divisible_by_digits(num):\n            res.append(num)\n    return res",
+      "generated_tokens": 104,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    res = []\n    for num in range(startnum, endnum+1):\n        if all(int(digit) != 0 and num % int(digit) == 0 for digit in str(num)):\n            res.append(num)\n    return res",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(num):\n        num_str = str(num)\n        for digit in num_str:\n            if digit == '0' or num % int(digit) != 0:\n                return False\n        return True\n\n    result = []\n    for num in range(startnum, endnum + 1):\n        if is_divisible_by_digits(num):\n            result.append(num)\n    return result",
+      "generated_tokens": 95,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    res = []\n    for num in range(startnum, endnum+1):\n        digits = set(str(num))\n        if '0' in digits:\n            continue\n        if all(num % int(digit) == 0 for digit in digits):\n            res.append(num)\n    return res",
+      "generated_tokens": 71,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "fb2f49e49a079d80efa3db9e9e3d4bf6e588e4b78ffd171f6d7cfbde736ecc3f"
+}

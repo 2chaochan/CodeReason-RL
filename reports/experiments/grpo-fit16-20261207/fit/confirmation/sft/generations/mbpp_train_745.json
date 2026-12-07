@@ -1,0 +1,65 @@
+{
+  "binding": "41a1a0ee7749947e1bbb65d02be1cdc9ca86d5695e835ef311175b382871d237",
+  "task_id": "mbpp_train_745",
+  "record_sha256": "c9f0f6830b9dc4f1a1c6eb560f210fbcfa51dfa9e56205cd15a521f2ba00d071",
+  "task_seed": 1430536789,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(n):\n        digits = [int(d) for d in str(n)]\n        for d in digits:\n            if d == 0 or n % d != 0:\n                return False\n        return True\n\n    return [num for num in range(startnum, endnum + 1) if is_divisible_by_digits(num)]",
+      "generated_tokens": 86,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    res = []\n    for num in range(startnum, endnum + 1):\n        if all(num % int(digit) == 0 for digit in str(num) if digit != '0'):\n            res.append(num)\n    return res",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_valid(num):\n        num_str = str(num)\n        for digit in num_str:\n            if num % int(digit) != 0:\n                return False\n        return True\n\n    valid_nums = []\n    for num in range(startnum, endnum + 1):\n        if is_valid(num):\n            valid_nums.append(num)\n    return valid_nums",
+      "generated_tokens": 86,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(n):\n        num = str(n)\n        for digit in num:\n            if digit == '0':\n                return False\n            if n % int(digit) != 0:\n                return False\n        return True\n    \n    return [i for i in range(startnum, endnum+1) if is_divisible_by_digits(i)]",
+      "generated_tokens": 87,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(num):\n        num_str = str(num)\n        for digit in num_str:\n            if int(digit) == 0 or num % int(digit) != 0:\n                return False\n        return True\n\n    return [num for num in range(startnum, endnum + 1) if is_divisible_by_digits(num)]",
+      "generated_tokens": 87,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    res = []\n    for i in range(startnum, endnum+1):\n        digits = [int(d) for d in str(i)]\n        if all(i%j==0 for j in digits):\n            res.append(i)\n    return res",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(num):\n        digits = [int(d) for d in str(num)]\n        for d in digits:\n            if d == 0 or num % d != 0:\n                return False\n        return True\n\n    return [num for num in range(startnum, endnum + 1) if is_divisible_by_digits(num)]",
+      "generated_tokens": 86,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def divisible_by_digits(startnum, endnum):\n    def is_divisible_by_digits(num):\n        digits = [int(d) for d in str(num)]\n        for d in digits:\n            if d == 0 or num % d != 0:\n                return False\n        return True\n    return [num for num in range(startnum, endnum + 1) if is_divisible_by_digits(num)]",
+      "generated_tokens": 86,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "25efb2ca08af6b807a3de8d06ef4df09220822b067e7846ca6bd5dd170a50e3d"
+}

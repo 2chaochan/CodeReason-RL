@@ -1,0 +1,12 @@
+{
+  "steps": 128,
+  "rounds": 8,
+  "tasks": 16,
+  "rollouts": 1024,
+  "adapter_parameters_changed": true,
+  "frozen_sft_reference_unchanged": true,
+  "source_unchanged": true,
+  "model_unchanged": true,
+  "adapter_sha256": "e1c73352e3a11950ea56e3c91f048d138cc608c0a631f170958497fb9aa184d6",
+  "passed": true
+}

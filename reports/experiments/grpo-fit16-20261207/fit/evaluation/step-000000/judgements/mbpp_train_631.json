@@ -1,0 +1,272 @@
+{
+  "binding": "be88f0ab1379ad2e5256cc97055ed8730bcd1c34f2b75e8ac797ae45e17396be",
+  "task_id": "mbpp_train_631",
+  "generation_sha256": "fa040fd60912b38c484b819633c8c34fc96e30bedc00976a19287d7925c2bf3b",
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Jumanji The_Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'The Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Fast and_Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3875.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Jumanji_The_Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'The_Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Fast_and_Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3938.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Jumanji The Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'The Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Fast and Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3688.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Jumanji_The_Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'The_Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Fast_and_Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3829.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Jumanji_The_Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'The_Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Fast_and_Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3719.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Jumanji_The_Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'The_Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Fast_and_Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3843.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Jumanji The Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'The Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Fast and Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3860.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_631",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Jumanji_The_Jungle'",
+          "expected_preview": "'Jumanji_The_Jungle'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'The_Avengers'",
+          "expected_preview": "'The_Avengers'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Fast_and_Furious'",
+          "expected_preview": "'Fast_and_Furious'"
+        }
+      ],
+      "tests_sha256": "f70a0ed2f179aba4a38b226368dc7e042c476f3960802fd4fa162f84d9739904",
+      "duration_ms": 3875.0
+    }
+  ],
+  "results_sha256": "b200772a63cf2b9e0a5ff06b46b794b4159780878b8c3a1b6bbd9fd5a368ff3d"
+}

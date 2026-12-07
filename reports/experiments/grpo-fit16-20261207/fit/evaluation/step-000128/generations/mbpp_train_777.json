@@ -1,0 +1,65 @@
+{
+  "binding": "91f81f708351bc57be1c5f4d9fa30589575d6b0e10868b71849c8ffd04fd6744",
+  "task_id": "mbpp_train_777",
+  "record_sha256": "6ab614eb9b272681223450bb7745f9d70cf44938fe73dfa8debefe0d66b17502",
+  "task_seed": 907567765,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_Sum(arr, n):\n    unique_elements = set(arr)\n    sum_of_elements = sum(unique_elements)\n    return sum_of_elements",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_Sum(arr, n):\n    unique_nums = set(arr)\n    sum = 0\n    for num in unique_nums:\n        sum += num\n    return sum",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_Sum(arr, n):\n    s = set()\n    total = 0\n    for num in arr:\n        if num not in s:\n            total += num\n            s.add(num)\n    return total",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_Sum(arr, n):\n    seen = set()\n    total_sum = 0\n    for num in arr:\n        if num not in seen:\n            total_sum += num\n            seen.add(num)\n    return total_sum",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_Sum(arr, n):\n    seen = set()\n    total = 0\n    for num in arr:\n        if num not in seen:\n            total += num\n            seen.add(num)\n    return total",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_Sum(arr, n):\n    seen = set()\n    res = 0\n    for num in arr:\n        if num not in seen:\n            res += num\n            seen.add(num)\n    return res",
+      "generated_tokens": 46,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_Sum(arr, n):\n    unique_nums = set(arr)\n    sum = 0\n    for num in unique_nums:\n        sum += num\n    return sum",
+      "generated_tokens": 37,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_Sum(arr, n): \n    result = 0\n    seen = set()\n    for num in arr: \n        if num not in seen: \n            result += num\n            seen.add(num)\n    return result",
+      "generated_tokens": 49,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "6a5ef1577738bb94a7825a6b8840662bbc09fc3f82085b361b021728a3385283"
+}

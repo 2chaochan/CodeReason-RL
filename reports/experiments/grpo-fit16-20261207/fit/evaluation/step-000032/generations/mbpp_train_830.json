@@ -1,0 +1,65 @@
+{
+  "binding": "0fd1d52f1c00cecdfec66429965e85ea4b39634852d21f7e405d115ccf0989e5",
+  "task_id": "mbpp_train_830",
+  "record_sha256": "2645623dc092caf48eba79dca0b816f4443a5bf35eb9eb9c33a0730852a400f4",
+  "task_seed": 1764673038,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def round_up(a, digits):\n    if a == 0:\n        return 0\n    power = 10 ** digits\n    return int(a * power + 0.5) / power",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def round_up(a, digits):\n    multiplier = 10**digits\n    return int(a * multiplier + 0.5) / multiplier",
+      "generated_tokens": 31,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import math\n\ndef round_up(a, digits):\n    factor = 10 ** digits\n    return math.ceil(a * factor) / factor",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def round_up(a, digits):\n    if digits == 0:\n        return int(a)\n\n    factor = 10**digits\n    return int(a * factor + 0.5) / factor",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import math\n\ndef round_up(a, digits):\n    power = 10 ** digits\n    return math.ceil(a * power) / power",
+      "generated_tokens": 30,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def round_up(a, digits):\n    return round(a * 10**digits + 0.5, 0) / 10**digits",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import math\n\ndef round_up(a, digits):\n    return math.ceil(a * 10 ** digits) / 10 ** digits",
+      "generated_tokens": 29,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import math\n\ndef round_up(a, digits):\n    factor = 10**digits\n    return math.ceil(a*factor)/factor",
+      "generated_tokens": 29,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "582f7429e69b8c8caa460baf0cd33da4ca3f78c35011342c3d379e6100e8df2e"
+}

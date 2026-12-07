@@ -1,0 +1,65 @@
+{
+  "binding": "41a1a0ee7749947e1bbb65d02be1cdc9ca86d5695e835ef311175b382871d237",
+  "task_id": "mbpp_train_750",
+  "record_sha256": "bb31e8e7e54119e0ccc24e0027634d228999cfd3982abcce6c143912fca9f9a7",
+  "task_seed": 1533473249,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list += list(test_tup)\n    return test_list",
+      "generated_tokens": 24,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list.append(test_tup)\n    return test_list",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list += test_tup\n    return test_list",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list += test_tup\n    return test_list",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list.append(test_tup)\n    return test_list",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list.append(test_tup)\n    return test_list",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list += test_tup\n    return test_list",
+      "generated_tokens": 23,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def add_tuple(test_list, test_tup):\n    test_list.append(test_tup)\n    return test_list",
+      "generated_tokens": 23,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "6fe62a7581e18b07492ddaf6662964b83178dfab9a29e8657e101871c3661fb5"
+}

@@ -1,0 +1,11 @@
+{
+  "stable_fit_demonstrated": true,
+  "last_three_accuracy_deltas": [
+    0.453125,
+    0.515625,
+    0.515625
+  ],
+  "independent_seed_delta": 0.4140625,
+  "criterion": "Last three predeclared checkpoints each >=10 percentage points above SFT; independent-seed final comparison also >=10 points.",
+  "scope": "Same sixteen training tasks and tests only. This is a fit diagnostic, not held-out or generalization performance."
+}

@@ -1,0 +1,349 @@
+{
+  "per_task": [
+    {
+      "task_id": "mbpp_train_925",
+      "calibration_of_8": 4,
+      "step_0_of_8": 3,
+      "step_32_of_8": 8,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 2,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_752",
+      "calibration_of_8": 4,
+      "step_0_of_8": 1,
+      "step_32_of_8": 3,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 3,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_691",
+      "calibration_of_8": 5,
+      "step_0_of_8": 5,
+      "step_32_of_8": 8,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 7,
+      "independent_final_of_8": 7
+    },
+    {
+      "task_id": "mbpp_train_631",
+      "calibration_of_8": 4,
+      "step_0_of_8": 5,
+      "step_32_of_8": 8,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 5,
+      "independent_final_of_8": 6
+    },
+    {
+      "task_id": "mbpp_train_750",
+      "calibration_of_8": 3,
+      "step_0_of_8": 1,
+      "step_32_of_8": 6,
+      "step_64_of_8": 5,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 4,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_816",
+      "calibration_of_8": 5,
+      "step_0_of_8": 6,
+      "step_32_of_8": 7,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 6,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_808",
+      "calibration_of_8": 3,
+      "step_0_of_8": 3,
+      "step_32_of_8": 8,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 5,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "calibration_of_8": 4,
+      "step_0_of_8": 3,
+      "step_32_of_8": 7,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 4,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_830",
+      "calibration_of_8": 5,
+      "step_0_of_8": 5,
+      "step_32_of_8": 5,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 5,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_847",
+      "calibration_of_8": 5,
+      "step_0_of_8": 5,
+      "step_32_of_8": 6,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 3,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_645",
+      "calibration_of_8": 5,
+      "step_0_of_8": 6,
+      "step_32_of_8": 0,
+      "step_64_of_8": 7,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 5,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_745",
+      "calibration_of_8": 3,
+      "step_0_of_8": 6,
+      "step_32_of_8": 8,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 5,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_868",
+      "calibration_of_8": 3,
+      "step_0_of_8": 2,
+      "step_32_of_8": 8,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 3,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_707",
+      "calibration_of_8": 4,
+      "step_0_of_8": 4,
+      "step_32_of_8": 2,
+      "step_64_of_8": 4,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 3,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_777",
+      "calibration_of_8": 3,
+      "step_0_of_8": 3,
+      "step_32_of_8": 5,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 5,
+      "independent_final_of_8": 8
+    },
+    {
+      "task_id": "mbpp_train_663",
+      "calibration_of_8": 4,
+      "step_0_of_8": 4,
+      "step_32_of_8": 8,
+      "step_64_of_8": 8,
+      "step_96_of_8": 8,
+      "step_128_of_8": 8,
+      "independent_sft_of_8": 7,
+      "independent_final_of_8": 8
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 64,
+      "nonzero_groups": 14,
+      "all_pass_groups": 1,
+      "all_fail_groups": 1
+    },
+    {
+      "round": 2,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 97,
+      "nonzero_groups": 9,
+      "all_pass_groups": 6,
+      "all_fail_groups": 1
+    },
+    {
+      "round": 3,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 98,
+      "nonzero_groups": 9,
+      "all_pass_groups": 6,
+      "all_fail_groups": 1
+    },
+    {
+      "round": 4,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 116,
+      "nonzero_groups": 3,
+      "all_pass_groups": 13,
+      "all_fail_groups": 0
+    },
+    {
+      "round": 5,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 120,
+      "nonzero_groups": 7,
+      "all_pass_groups": 9,
+      "all_fail_groups": 0
+    },
+    {
+      "round": 6,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 125,
+      "nonzero_groups": 2,
+      "all_pass_groups": 14,
+      "all_fail_groups": 0
+    },
+    {
+      "round": 7,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 126,
+      "nonzero_groups": 2,
+      "all_pass_groups": 14,
+      "all_fail_groups": 0
+    },
+    {
+      "round": 8,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 126,
+      "nonzero_groups": 2,
+      "all_pass_groups": 14,
+      "all_fail_groups": 0
+    }
+  ],
+  "curve": [
+    {
+      "fully_passed": 62,
+      "candidates": 128,
+      "candidate_accuracy": 0.484375,
+      "zero_of_eight": 0,
+      "eight_of_eight": 0,
+      "seed": 1001,
+      "step": 0
+    },
+    {
+      "fully_passed": 97,
+      "candidates": 128,
+      "candidate_accuracy": 0.7578125,
+      "zero_of_eight": 1,
+      "eight_of_eight": 7,
+      "seed": 1001,
+      "step": 32
+    },
+    {
+      "fully_passed": 120,
+      "candidates": 128,
+      "candidate_accuracy": 0.9375,
+      "zero_of_eight": 0,
+      "eight_of_eight": 13,
+      "seed": 1001,
+      "step": 64
+    },
+    {
+      "fully_passed": 128,
+      "candidates": 128,
+      "candidate_accuracy": 1.0,
+      "zero_of_eight": 0,
+      "eight_of_eight": 16,
+      "seed": 1001,
+      "step": 96
+    },
+    {
+      "fully_passed": 128,
+      "candidates": 128,
+      "candidate_accuracy": 1.0,
+      "zero_of_eight": 0,
+      "eight_of_eight": 16,
+      "seed": 1001,
+      "step": 128
+    }
+  ],
+  "main_seed_improved_tasks": [
+    "mbpp_train_925",
+    "mbpp_train_752",
+    "mbpp_train_691",
+    "mbpp_train_631",
+    "mbpp_train_750",
+    "mbpp_train_816",
+    "mbpp_train_808",
+    "mbpp_train_957",
+    "mbpp_train_830",
+    "mbpp_train_847",
+    "mbpp_train_645",
+    "mbpp_train_745",
+    "mbpp_train_868",
+    "mbpp_train_707",
+    "mbpp_train_777",
+    "mbpp_train_663"
+  ],
+  "main_seed_regressed_tasks": [],
+  "independent_seed_improved_tasks": [
+    "mbpp_train_925",
+    "mbpp_train_752",
+    "mbpp_train_631",
+    "mbpp_train_750",
+    "mbpp_train_816",
+    "mbpp_train_808",
+    "mbpp_train_957",
+    "mbpp_train_830",
+    "mbpp_train_847",
+    "mbpp_train_645",
+    "mbpp_train_745",
+    "mbpp_train_868",
+    "mbpp_train_707",
+    "mbpp_train_777",
+    "mbpp_train_663"
+  ],
+  "independent_seed_regressed_tasks": [],
+  "assessment": {
+    "stable_fit_demonstrated": true,
+    "last_three_accuracy_deltas": [
+      0.453125,
+      0.515625,
+      0.515625
+    ],
+    "independent_seed_delta": 0.4140625,
+    "criterion": "Last three predeclared checkpoints each >=10 percentage points above SFT; independent-seed final comparison also >=10 points.",
+    "scope": "Same sixteen training tasks and tests only. This is a fit diagnostic, not held-out or generalization performance."
+  }
+}

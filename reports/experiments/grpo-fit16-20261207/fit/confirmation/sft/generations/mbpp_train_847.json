@@ -1,0 +1,65 @@
+{
+  "binding": "41a1a0ee7749947e1bbb65d02be1cdc9ca86d5695e835ef311175b382871d237",
+  "task_id": "mbpp_train_847",
+  "record_sha256": "c901ed50e871890971f62759c7596c21f90b180abfbe63628558a94872ac3980",
+  "task_seed": 994046521,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def lcopy(xs):\n    return [xs[0]]",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def lcopy(xs):\n    if not isinstance(xs, tuple) or len(xs) != 1:\n        raise TypeError('Expected a singleton tuple, got {}'.format(xs))\n    return list(xs[0])",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def lcopy(xs):\n    return xs[0]",
+      "generated_tokens": 12,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def lcopy(xs):\n    return list(xs[0])",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def lcopy(xs):\n    return list(xs[0])",
+      "generated_tokens": 13,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def lcopy(xs):\n    if isinstance(xs, tuple) and len(xs) == 1:\n        return list(xs[0])\n    else:\n        return list(xs)",
+      "generated_tokens": 36,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "2b1e902d726c651468e00a8d2fb6be6944000cf32e6386f719f94ebf37a78e0d"
+}

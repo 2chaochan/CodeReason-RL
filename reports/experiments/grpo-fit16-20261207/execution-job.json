@@ -1,0 +1,21 @@
+{
+  "state": "finished",
+  "command": [
+    "/private/grpo-env-corex/bin/python",
+    "-m",
+    "grpo.fit16",
+    "--model",
+    "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+    "--output",
+    "/private/outputs/grpo-fit16-20261207/fit",
+    "--data-version",
+    "v4",
+    "--judge",
+    "relay",
+    "--relay-dir",
+    "/private/outputs/grpo-fit16-20261207/queue"
+  ],
+  "started_at": 1796656542.0877485,
+  "returncode": 0,
+  "finished_at": 1796662971.238286
+}

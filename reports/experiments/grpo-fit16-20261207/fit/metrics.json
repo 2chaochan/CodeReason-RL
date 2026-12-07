@@ -1,0 +1,83 @@
+{
+  "train_runtime": 4993.4828,
+  "train_samples_per_second": 0.205,
+  "train_steps_per_second": 0.026,
+  "total_flos": 0.0,
+  "train_loss": 4.685716703534126e-09,
+  "optimizer_steps": 128,
+  "training_rounds": [
+    {
+      "round": 1,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 64,
+      "nonzero_groups": 14
+    },
+    {
+      "round": 2,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 97,
+      "nonzero_groups": 9
+    },
+    {
+      "round": 3,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 98,
+      "nonzero_groups": 9
+    },
+    {
+      "round": 4,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 116,
+      "nonzero_groups": 3
+    },
+    {
+      "round": 5,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 120,
+      "nonzero_groups": 7
+    },
+    {
+      "round": 6,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 125,
+      "nonzero_groups": 2
+    },
+    {
+      "round": 7,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 126,
+      "nonzero_groups": 2
+    },
+    {
+      "round": 8,
+      "tasks": 16,
+      "candidates": 128,
+      "passed": 126,
+      "nonzero_groups": 2
+    }
+  ],
+  "unique_tasks": 16,
+  "rollouts": 1024,
+  "adapter_parameters_changed": true,
+  "segment_adapter_parameters_changed": true,
+  "frozen_sft_reference_unchanged": true,
+  "wall_seconds": 5330.80193481734,
+  "assessment": {
+    "stable_fit_demonstrated": true,
+    "last_three_accuracy_deltas": [
+      0.453125,
+      0.515625,
+      0.515625
+    ],
+    "independent_seed_delta": 0.4140625,
+    "criterion": "Last three predeclared checkpoints each >=10 percentage points above SFT; independent-seed final comparison also >=10 points.",
+    "scope": "Same sixteen training tasks and tests only. This is a fit diagnostic, not held-out or generalization performance."
+  }
+}

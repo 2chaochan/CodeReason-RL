@@ -1,0 +1,65 @@
+{
+  "binding": "91f81f708351bc57be1c5f4d9fa30589575d6b0e10868b71849c8ffd04fd6744",
+  "task_id": "mbpp_train_847",
+  "record_sha256": "c901ed50e871890971f62759c7596c21f90b180abfbe63628558a94872ac3980",
+  "task_seed": 533732412,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def lcopy(xs):\n    return list(xs)",
+      "generated_tokens": 11,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "22518d5d0ddbe0213822a113a08d7d1b666ed605264dda283292289fdb350fe0"
+}

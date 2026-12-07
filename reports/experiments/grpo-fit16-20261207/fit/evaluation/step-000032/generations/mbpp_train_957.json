@@ -1,0 +1,65 @@
+{
+  "binding": "0fd1d52f1c00cecdfec66429965e85ea4b39634852d21f7e405d115ccf0989e5",
+  "task_id": "mbpp_train_957",
+  "record_sha256": "8adf915148df0f0408e05d9915bbb1380f90ed4af6776444766297822c1b3d36",
+  "task_seed": 1950896581,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    position = 1\n    while (n & 1) == 0:\n        n >>= 1\n        position += 1\n    return position",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 1\n    while n & 1 == 0:\n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 41,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 0\n    while n > 0:\n        if n & 1:\n            return pos\n        pos += 1\n        n >>= 1\n    return 0",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 0\n    while not n & 1:\n        n >>= 1\n        pos += 1\n    return pos + 1",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    \"\"\"Return position of rightmost set bit in a given integer.\n    \n    Parameters\n    ----------\n    n : int\n        A non-negative integer\n\n    Returns\n    -------\n    int\n        Position of rightmost set bit. If no set bit, returns 0.\n    \"\"\"\n    if n == 0:\n        return 0\n    pos = 1\n    while (n & 1) == 0:\n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 113,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    \"\"\"Returns the position of the rightmost set bit in n.\"\"\"\n    if n == 0:\n        return -1\n    pos = 0\n    while (n & 1) == 0:\n        n >>= 1\n        pos += 1\n    return pos + 1",
+      "generated_tokens": 72,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 0\n    while n:\n        if n & 1:\n            break\n        n = n >> 1\n        pos += 1\n    return pos+1",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 1\n    while (n & 1) == 0:\n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 43,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a278efa7d10aee197859b7b0847052102f47e9bfd592b5bace42812d2b3f0cba"
+}

@@ -1,0 +1,65 @@
+{
+  "binding": "17aad82ac6650c9635d08c0ba2a9460a6d939a110b20910156cfc64ce9f7f217",
+  "task_id": "mbpp_train_691",
+  "record_sha256": "960ce8802663b68aee011cbc9f2baf79fb1b256385ccf9dc491600345e3d9033",
+  "task_seed": 516709921,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def group_element(test_list):\n    dict_ = {}\n    for item in test_list:\n        if item[1] in dict_:\n            dict_[item[1]].append(item[0])\n        else:\n            dict_[item[1]] = [item[0]]\n    return dict_",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def group_element(test_list):\n    import collections\n    grouped_list = collections.defaultdict(list)\n    for item in test_list:\n        grouped_list[item[1]].append(item[0])\n    return grouped_list",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def group_element(test_list):\n    grouped_dict = {}\n    for item in test_list:\n        key = item[1]\n        if key not in grouped_dict:\n            grouped_dict[key] = []\n        grouped_dict[key].append(item[0])\n    return grouped_dict",
+      "generated_tokens": 55,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def group_element(test_list):\n    groups = {}\n    for item in test_list:\n        key = item[1]\n        value = item[0]\n        if key in groups:\n            groups[key].append(value)\n        else:\n            groups[key] = [value]\n    return groups",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def group_element(test_list):\n    from collections import defaultdict\n    grouped_list = defaultdict(list)\n    for elem in test_list:\n        grouped_list[elem[1]].append(elem[0])\n    return grouped_list",
+      "generated_tokens": 44,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "from collections import defaultdict \n\ndef group_element(test_list):\n    grouped_dict = defaultdict(list)\n    for item in test_list:\n        grouped_dict[item[1]].append(item[0])\n    return grouped_dict",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def group_element(test_list):\n    from collections import defaultdict\n    grouped_dict = defaultdict(list)\n    for t in test_list:\n        grouped_dict[t[1]].append(t[0])\n    return grouped_dict",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def group_element(test_list):\n    from collections import defaultdict\n    group_dict = defaultdict(list)\n    for element in test_list:\n        group_dict[element[1]].append(element[0])\n    return dict(group_dict)",
+      "generated_tokens": 45,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "cd66b043babdc0452d51c99444f1b837a60a1170a1eeb30414114d170e479c46"
+}

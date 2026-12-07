@@ -1,0 +1,65 @@
+{
+  "binding": "0fd1d52f1c00cecdfec66429965e85ea4b39634852d21f7e405d115ccf0989e5",
+  "task_id": "mbpp_train_663",
+  "record_sha256": "3c64066fadf4e1cedef93858689ec533451d93dbc58c8c065bf8237bcba40aec",
+  "task_seed": 1727874573,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def find_max_val(n, x, y):\n    res = -1\n    for i in range(n, 0, -1):\n        if i % x == y:\n            res = i\n            break\n    return res",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def find_max_val(n, x, y):\n    for k in range(n, -1, -1):\n        if k % x == y:\n            return k\n    return None",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def find_max_val(n, x, y):\n    max_val = 0\n    for i in range(1, n + 1):\n        if i % x == y:\n            max_val = max(max_val, i)\n    return max_val",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def find_max_val(n, x, y):\n    # Initialize max_val as -1\n    max_val = -1\n    # Iterate through all values from 0 to n\n    for i in range(n + 1):\n        # Calculate the remainder of i divided by x\n        remainder = i % x\n        # Check if the remainder is equal to y\n        if remainder == y:\n            # Update max_val if i is greater than max_val\n            max_val = max(max_val, i)\n    # Return max_val\n    return max_val",
+      "generated_tokens": 117,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def find_max_val(n, x, y):\n    max_val = -1\n    for i in range(n, -1, -1):\n        if i % x == y:\n            max_val = i\n            break\n    return max_val",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def find_max_val(n, x, y):\n    if n < y:\n        return -1\n    ans = -1\n    for i in range(y, n + 1, x):\n        ans = max(ans, i)\n    return ans",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def find_max_val(n, x, y):\n    max_val = 0\n    for i in range(n, 0, -1):\n        if i % x == y:\n            max_val = i\n            break\n    return max_val",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def find_max_val(n, x, y):\n    if x == 0:\n        return y if y < n else n\n\n    if y >= x:\n        return x * (n // x) + y\n\n    ans = 0\n    for i in range(n, -1, -1):\n        if i % x == y:\n            ans = i\n            break\n    return ans",
+      "generated_tokens": 84,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "b6ef54824a9d65241a607f1f23ed52f495e38c94169db24eeda5585570152e59"
+}

@@ -1,0 +1,89 @@
+{
+  "task_ids": [
+    "mbpp_train_925",
+    "mbpp_train_752",
+    "mbpp_train_691",
+    "mbpp_train_631",
+    "mbpp_train_750",
+    "mbpp_train_816",
+    "mbpp_train_808",
+    "mbpp_train_957",
+    "mbpp_train_830",
+    "mbpp_train_847",
+    "mbpp_train_645",
+    "mbpp_train_745",
+    "mbpp_train_868",
+    "mbpp_train_707",
+    "mbpp_train_777",
+    "mbpp_train_663"
+  ],
+  "screened": [
+    {
+      "task_id": "mbpp_train_925",
+      "passed": 4
+    },
+    {
+      "task_id": "mbpp_train_752",
+      "passed": 4
+    },
+    {
+      "task_id": "mbpp_train_691",
+      "passed": 5
+    },
+    {
+      "task_id": "mbpp_train_631",
+      "passed": 4
+    },
+    {
+      "task_id": "mbpp_train_750",
+      "passed": 3
+    },
+    {
+      "task_id": "mbpp_train_816",
+      "passed": 5
+    },
+    {
+      "task_id": "mbpp_train_808",
+      "passed": 3
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "passed": 4
+    },
+    {
+      "task_id": "mbpp_train_830",
+      "passed": 5
+    },
+    {
+      "task_id": "mbpp_train_847",
+      "passed": 5
+    },
+    {
+      "task_id": "mbpp_train_645",
+      "passed": 5
+    },
+    {
+      "task_id": "mbpp_train_745",
+      "passed": 3
+    },
+    {
+      "task_id": "mbpp_train_868",
+      "passed": 3
+    },
+    {
+      "task_id": "mbpp_train_707",
+      "passed": 4
+    },
+    {
+      "task_id": "mbpp_train_777",
+      "passed": 3
+    },
+    {
+      "task_id": "mbpp_train_663",
+      "passed": 4
+    }
+  ],
+  "each_selected_has_correct_and_incorrect": true,
+  "records_sha256": "e797af657603f436c8bceb91c268f9f35994ac1a83d4c96eb990db961e943f87",
+  "run_fingerprint": "daa6bd75f7082d5e017e5dd9958de3cef664374cd6952b1924d3bc7eb1189d6a"
+}

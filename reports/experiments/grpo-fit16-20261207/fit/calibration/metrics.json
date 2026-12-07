@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {
+      "task_id": "mbpp_train_663",
+      "passed": 4,
+      "samples": 8
+    }
+  ],
+  "fully_passed": 4,
+  "candidates": 8,
+  "candidate_accuracy": 0.5,
+  "zero_of_eight": 0,
+  "eight_of_eight": 0,
+  "seed": 42
+}

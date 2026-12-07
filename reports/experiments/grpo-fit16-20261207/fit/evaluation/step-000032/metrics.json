@@ -1,0 +1,90 @@
+{
+  "tasks": [
+    {
+      "task_id": "mbpp_train_925",
+      "passed": 8,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_752",
+      "passed": 3,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_691",
+      "passed": 8,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_631",
+      "passed": 8,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_750",
+      "passed": 6,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_816",
+      "passed": 7,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_808",
+      "passed": 8,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "passed": 7,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_830",
+      "passed": 5,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_847",
+      "passed": 6,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_645",
+      "passed": 0,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_745",
+      "passed": 8,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_868",
+      "passed": 8,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_707",
+      "passed": 2,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_777",
+      "passed": 5,
+      "samples": 8
+    },
+    {
+      "task_id": "mbpp_train_663",
+      "passed": 8,
+      "samples": 8
+    }
+  ],
+  "fully_passed": 97,
+  "candidates": 128,
+  "candidate_accuracy": 0.7578125,
+  "zero_of_eight": 1,
+  "eight_of_eight": 7,
+  "seed": 1001
+}

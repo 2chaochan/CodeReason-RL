@@ -1,0 +1,65 @@
+{
+  "binding": "cbe4365811b63ecfb694b1f26b8dc52ebcdcea39e86b6b113215b701fcaaee9e",
+  "task_id": "mbpp_train_957",
+  "record_sha256": "8adf915148df0f0408e05d9915bbb1380f90ed4af6776444766297822c1b3d36",
+  "task_seed": 304517422,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 1\n    while (n & 1) == 0:\n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 1\n    while n & 1 == 0:\n        n = n >> 1\n        pos += 1\n    return pos",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 1\n    while (n & 1) == 0:\n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 1\n    while (n & 1) == 0 and n:\n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 45,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    position = 1\n    while not (n & 1):\n        n >>= 1\n        position += 1\n    return position",
+      "generated_tokens": 40,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def get_First_Set_Bit_Pos(n):\n    pos = 1\n    while (n & 1) == 0:\n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 43,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def get_First_Set_Bit_Pos(n): \n    pos = 1\n    while not (n & 1): \n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def get_First_Set_Bit_Pos(n): \n    pos = 1\n    while not n & 1: \n        n >>= 1\n        pos += 1\n    return pos",
+      "generated_tokens": 41,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "795cb9cb0e4ee9d0915a5ea415b275a1e27eb32dec1a7a746976bb96808f2bec"
+}

@@ -1,0 +1,17 @@
+﻿task_id,calibration_of_8,step_0_of_8,step_32_of_8,step_64_of_8,step_96_of_8,step_128_of_8,independent_sft_of_8,independent_final_of_8
+mbpp_train_925,4,3,8,8,8,8,2,8
+mbpp_train_752,4,1,3,8,8,8,3,8
+mbpp_train_691,5,5,8,8,8,8,7,7
+mbpp_train_631,4,5,8,8,8,8,5,6
+mbpp_train_750,3,1,6,5,8,8,4,8
+mbpp_train_816,5,6,7,8,8,8,6,8
+mbpp_train_808,3,3,8,8,8,8,5,8
+mbpp_train_957,4,3,7,8,8,8,4,8
+mbpp_train_830,5,5,5,8,8,8,5,8
+mbpp_train_847,5,5,6,8,8,8,3,8
+mbpp_train_645,5,6,0,7,8,8,5,8
+mbpp_train_745,3,6,8,8,8,8,5,8
+mbpp_train_868,3,2,8,8,8,8,3,8
+mbpp_train_707,4,4,2,4,8,8,3,8
+mbpp_train_777,3,3,5,8,8,8,5,8
+mbpp_train_663,4,4,8,8,8,8,7,8

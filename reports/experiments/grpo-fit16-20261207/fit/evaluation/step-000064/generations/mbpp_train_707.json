@@ -1,0 +1,65 @@
+{
+  "binding": "17aad82ac6650c9635d08c0ba2a9460a6d939a110b20910156cfc64ce9f7f217",
+  "task_id": "mbpp_train_707",
+  "record_sha256": "76575bec598588cced9395ece3adca0e5fe0f4795fbda6f1e75acc626d2e2626",
+  "task_seed": 259569038,
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def count_Set_Bits(n):\n    count = 0\n    for i in range(1, n+1):\n        num = bin(i).replace(\"0b\", \"\")\n        for bit in num:\n            if bit == '1':\n                count += 1\n    return count",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def count_Set_Bits(n):\n    count = 0\n    while n > 0:\n        count += n & 1\n        n >>= 1\n    return count",
+      "generated_tokens": 38,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def count_Set_Bits(n):\n    # Initialize count to 0\n    count = 0\n    \n    # Loop over each number from 1 to n\n    for num in range(1, n+1):\n        # Convert the number to binary\n        binary_num = bin(num)\n        \n        # Loop over each bit in the binary number\n        for bit in binary_num[2:]:\n            # If the bit is 1, increment count\n            if bit == '1':\n                count += 1\n                \n    # Return the count\n    return count",
+      "generated_tokens": 116,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def count_Set_Bits(n):\n    count = 0\n    while n:\n        count += n & 1\n        n >>= 1\n    return count",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def count_Set_Bits(n):\n    count = 0\n    while n:\n        count += n & 1\n        n >>= 1\n    return count",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def count_Set_Bits(n):\n    count = 0\n    for i in range(1, n+1):\n        count += bin(i).count('1')\n    return count",
+      "generated_tokens": 39,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def count_Set_Bits(n):\n    count = 0\n    while n:\n        count += n & 1\n        n >>= 1\n    return count",
+      "generated_tokens": 35,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def count_Set_Bits(n):\n    def countBits(num):\n        count = 0\n        while num:\n            count += num & 1\n            num >>= 1\n        return count\n    total = 0\n    for i in range(1, n + 1):\n        total += countBits(i)\n    return total",
+      "generated_tokens": 71,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "9eb9277481fafdc21c675e9e19f57a98c91395a25b012b3f7000b706264808f6"
+}
