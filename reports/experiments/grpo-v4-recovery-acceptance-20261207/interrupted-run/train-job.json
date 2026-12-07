@@ -1,0 +1,33 @@
+{
+  "state": "failed",
+  "label": "train",
+  "gpu": "0",
+  "command": [
+    "/private/grpo-env-corex/bin/python",
+    "-m",
+    "grpo.train",
+    "--stage",
+    "pilot",
+    "--reward",
+    "dense",
+    "--model",
+    "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+    "--config",
+    "grpo/configs/v4-full341.json",
+    "--data-version",
+    "v4",
+    "--judge",
+    "relay",
+    "--relay-dir",
+    "/private/outputs/grpo-v4-full341-20261207/queue",
+    "--output",
+    "/private/outputs/grpo-v4-full341-20261207/train",
+    "--max-steps",
+    "341",
+    "--baseline",
+    "/private/outputs/grpo-v4-full341-20261207/baseline"
+  ],
+  "started_at": 1796629954.8153756,
+  "returncode": 1,
+  "finished_at": 1796644154.1392362
+}

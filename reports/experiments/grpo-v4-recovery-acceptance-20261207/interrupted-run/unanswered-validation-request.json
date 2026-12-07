@@ -1,0 +1,358 @@
+{
+  "binding": "bfa88d41980e8bda92a89c7ab27235cc4e2e82366821764e57709502d2618ebe",
+  "payload": {
+    "op": "evaluate",
+    "items": [
+      {
+        "task_id": "mbpp_validation_511",
+        "completion": "def find_Min_Sum(num):\n    min_sum = float('inf')\n    for i in range(1, num+1):\n        if num % i == 0:\n            min_sum = min(min_sum, i + find_Min_Sum(num//i))\n    return min_sum"
+      },
+      {
+        "task_id": "mbpp_validation_512",
+        "completion": "def count_element_freq(test_tuple):\n    freq_dict = {}\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            for sub_item in item:\n                if sub_item in freq_dict:\n                    freq_dict[sub_item] += 1\n                else:\n                    freq_dict[sub_item] = 1\n        else:\n            if item in freq_dict:\n                freq_dict[item] += 1\n            else:\n                freq_dict[item] = 1\n    return freq_dict"
+      },
+      {
+        "task_id": "mbpp_validation_513",
+        "completion": "def add_str(test_tup, K):\n    return [str(elem) + K for elem in test_tup]"
+      },
+      {
+        "task_id": "mbpp_validation_514",
+        "completion": "def sum_elements(test_tup):\n    return sum(sum(t) for t in test_tup)"
+      },
+      {
+        "task_id": "mbpp_validation_515",
+        "completion": "def modular_sum(arr, n, m):\n    dp = [[False for _ in range(m)] for _ in range(n+1)]\n    dp[0][0] = True\n    for i in range(1, n+1):\n        for j in range(m):\n            dp[i][j] = dp[i-1][j]\n            if j >= arr[i-1]:\n                dp[i][j] = dp[i][j] or dp[i-1][j-arr[i-1]]\n    return dp[n][m-1]"
+      },
+      {
+        "task_id": "mbpp_validation_517",
+        "completion": "def largest_pos(list1):\n    max_num = 0\n    for num in list1:\n        if num > 0 and num > max_num:\n            max_num = num\n    return max_num"
+      },
+      {
+        "task_id": "mbpp_validation_518",
+        "completion": "def sqrt_root(num):\n    if num < 0:\n        return None\n    if num == 0:\n        return 0\n    if num == 1:\n        return 1\n    left, right = 1, num\n    while left <= right:\n        mid = (left + right) // 2\n        if mid * mid == num:\n            return mid\n        elif mid * mid < num:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return right"
+      },
+      {
+        "task_id": "mbpp_validation_519",
+        "completion": "def volume_tetrahedron(num):\n    return (num**3) / (6 * 3**0.5)"
+      },
+      {
+        "task_id": "mbpp_validation_520",
+        "completion": "def get_lcm(l):\n    from math import gcd\n    lcm = l[0]\n    for i in range(1, len(l)):\n        lcm = lcm * l[i] // gcd(lcm, l[i])\n    return lcm"
+      },
+      {
+        "task_id": "mbpp_validation_521",
+        "completion": "def check_isosceles(x, y, z):\n    if x == y or y == z or x == z:\n        return True\n    else:\n        return False"
+      },
+      {
+        "task_id": "mbpp_validation_522",
+        "completion": "def lbs(arr):\n    n = len(arr)\n    inc = [1] * n\n    dec = [1] * n\n\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j] and inc[i] < inc[j] + 1:\n                inc[i] = inc[j] + 1\n\n    for i in range(n-2, -1, -1):\n        for j in range(n-1, i, -1):\n            if arr[i] > arr[j] and dec[i] < dec[j] + 1:\n                dec[i] = dec[j] + 1\n\n    max_length = 0\n    for i in range(n):\n        max_length = max(max_length, inc[i] + dec[i] - 1)\n\n    return max_length"
+      },
+      {
+        "task_id": "mbpp_validation_523",
+        "completion": "def check_string(str1):\n    return len(str1) > 0 and any(c.isupper() for c in str1) and any(c.islower() for c in str1) and any(c.isdigit() for c in str1)"
+      },
+      {
+        "task_id": "mbpp_validation_524",
+        "completion": "def max_sum_increasing_subsequence(arr, n):\n    dp = [0] * n\n    dp[0] = arr[0]\n    for i in range(1, n):\n        dp[i] = arr[i]\n        for j in range(i):\n            if arr[i] > arr[j] and dp[i] < dp[j] + arr[i]:\n                dp[i] = dp[j] + arr[i]\n    return max(dp)"
+      },
+      {
+        "task_id": "mbpp_validation_525",
+        "completion": "def parallel_lines(line1, line2):\n    m1 = line1[1] / line1[0]\n    m2 = line2[1] / line2[0]\n    return m1 == m2"
+      },
+      {
+        "task_id": "mbpp_validation_526",
+        "completion": "def capitalize_first_last_letters(str1):\n    words = str1.split()\n    capitalized_words = []\n    for word in words:\n        if len(word) > 1:\n            capitalized_words.append(word[0].upper() + word[1:-1] + word[-1].upper())\n        else:\n            capitalized_words.append(word.upper())\n    return ' '.join(capitalized_words)"
+      },
+      {
+        "task_id": "mbpp_validation_527",
+        "completion": "def get_pairs_count(arr, n, sum):\n    count = 0\n    for i in range(0, n):\n        for j in range(i + 1, n):\n            if arr[i] + arr[j] == sum:\n                count += 1\n    return count"
+      },
+      {
+        "task_id": "mbpp_validation_528",
+        "completion": "def min_length(list1):\n    min_length = float('inf')\n    min_list = []\n    for lst in list1:\n        if len(lst) < min_length:\n            min_length = len(lst)\n            min_list = lst\n    return min_list"
+      },
+      {
+        "task_id": "mbpp_validation_529",
+        "completion": "def jacobsthal_lucas(n):\n    if n == 0:\n        return 2\n    elif n == 1:\n        return 1\n    else:\n        a, b = 2, 1\n        for i in range(2, n+1):\n            a, b = b, 2*a + b\n        return b"
+      },
+      {
+        "task_id": "mbpp_validation_530",
+        "completion": "def negative_count(nums):\n    count = 0\n    for num in nums:\n        if num < 0:\n            count += 1\n    return count / len(nums)"
+      },
+      {
+        "task_id": "mbpp_validation_531",
+        "completion": "def min_coins(coins, m, V):\n    table = [float('inf')] * (V + 1)\n    table[0] = 0\n    for i in range(1, V + 1):\n        for j in range(m):\n            if coins[j] <= i:\n                sub_res = table[i - coins[j]]\n                if sub_res != float('inf') and sub_res + 1 < table[i]:\n                    table[i] = sub_res + 1\n    return table[V]"
+      },
+      {
+        "task_id": "mbpp_validation_532",
+        "completion": "def check_permutation(str1, str2):\n    if len(str1) != len(str2):\n        return False\n    char_count = {}\n    for char in str1:\n        if char in char_count:\n            char_count[char] += 1\n        else:\n            char_count[char] = 1\n    for char in str2:\n        if char not in char_count:\n            return False\n        char_count[char] -= 1\n        if char_count[char] < 0:\n            return False\n    return True"
+      },
+      {
+        "task_id": "mbpp_validation_533",
+        "completion": "def remove_datatype(test_tuple, data_type):\n    return tuple(x for x in test_tuple if not isinstance(x, data_type))"
+      },
+      {
+        "task_id": "mbpp_validation_534",
+        "completion": "def search_literal(pattern, text):\n    index = text.find(pattern)\n    if index == -1:\n        return None\n    return index"
+      },
+      {
+        "task_id": "mbpp_validation_535",
+        "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2 * math.pi * r**2"
+      },
+      {
+        "task_id": "mbpp_validation_536",
+        "completion": "def nth_items(list, n):\n    return [item for i, item in enumerate(list) if i % n == 0]"
+      },
+      {
+        "task_id": "mbpp_validation_537",
+        "completion": "def first_repeated_word(str1):\n    words = str1.split()\n    seen = set()\n    for word in words:\n        if word in seen:\n            return word\n        seen.add(word)\n    return None"
+      },
+      {
+        "task_id": "mbpp_validation_539",
+        "completion": "def basesnum_coresspondingnum(bases_num, index):\n    return list(map(lambda x: x**index, bases_num))"
+      },
+      {
+        "task_id": "mbpp_validation_540",
+        "completion": "def find_Diff(arr, n):\n    freq = {}\n    for i in range(n):\n        if arr[i] in freq:\n            freq[arr[i]] += 1\n        else:\n            freq[arr[i]] = 1\n    max_freq = max(freq.values())\n    min_freq = min(freq.values())\n    return max_freq - min_freq"
+      },
+      {
+        "task_id": "mbpp_validation_541",
+        "completion": "def check_abundant(n):\n    sum_divisors = 0\n    for i in range(1, n):\n        if n % i == 0:\n            sum_divisors += i\n    return sum_divisors > n"
+      },
+      {
+        "task_id": "mbpp_validation_542",
+        "completion": "import re\n\ndef fill_spaces(text):\n    return re.sub(r'[ ,.]', ':', text)"
+      },
+      {
+        "task_id": "mbpp_validation_543",
+        "completion": "def count_digits(num1, num2):\n    sum = num1 + num2\n    return len(str(sum))"
+      },
+      {
+        "task_id": "mbpp_validation_544",
+        "completion": "def flatten_tuple(test_list):\n    return ''.join(str(item) for item in test_list)"
+      },
+      {
+        "task_id": "mbpp_validation_545",
+        "completion": "def toggle_F_and_L_bits(n):\n    return n ^ 1"
+      },
+      {
+        "task_id": "mbpp_validation_546",
+        "completion": "def last_occurence_char(string, char):\n    return string.rfind(char)"
+      },
+      {
+        "task_id": "mbpp_validation_547",
+        "completion": "def Total_Hamming_Distance(n):\n    total_distance = 0\n    for i in range(n+1):\n        for j in range(i+1, n+1):\n            total_distance += bin(i^j).count('1')\n    return total_distance"
+      },
+      {
+        "task_id": "mbpp_validation_548",
+        "completion": "def longest_increasing_subsequence(arr):\n    n = len(arr)\n    dp = [1] * n\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j]:\n                dp[i] = max(dp[i], dp[j] + 1)\n    return max(dp)"
+      },
+      {
+        "task_id": "mbpp_validation_549",
+        "completion": "def odd_Num_Sum(n):\n    sum = 0\n    for i in range(1, n*2, 2):\n        sum += i**5\n    return sum"
+      },
+      {
+        "task_id": "mbpp_validation_550",
+        "completion": "def find_Max(arr, low, high):\n    if high < low:\n        return arr[0]\n    if high == low:\n        return arr[low]\n    mid = int((low + high) / 2)\n    if mid < high and arr[mid + 1] < arr[mid]:\n        return arr[mid]\n    if mid > low and arr[mid] < arr[mid - 1]:\n        return find_Max(arr, low, mid - 1)\n    if arr[high] > arr[mid]:\n        return find_Max(arr, mid + 1, high)\n    return find_Max(arr, low, mid - 1)"
+      },
+      {
+        "task_id": "mbpp_validation_551",
+        "completion": "def extract_column(list1, n):\n    return [row[n] for row in list1]"
+      },
+      {
+        "task_id": "mbpp_validation_552",
+        "completion": "def Seq_Linear(seq_nums):\n    for i in range(len(seq_nums)-1):\n        if seq_nums[i+1] - seq_nums[i] != seq_nums[1] - seq_nums[0]:\n            return False\n    return True"
+      },
+      {
+        "task_id": "mbpp_validation_553",
+        "completion": "def tuple_to_float(test_tup):\n    return float(''.join(str(x) for x in test_tup))"
+      },
+      {
+        "task_id": "mbpp_validation_554",
+        "completion": "def Split(list):\n    odd_numbers = []\n    for num in list:\n        if num % 2 != 0:\n            odd_numbers.append(num)\n    return odd_numbers"
+      },
+      {
+        "task_id": "mbpp_validation_555",
+        "completion": "def difference(n):\n    sum_of_cubes = sum([i**3 for i in range(1, n+1)])\n    sum_of_numbers = sum(range(1, n+1))\n    return sum_of_cubes - sum_of_numbers"
+      },
+      {
+        "task_id": "mbpp_validation_556",
+        "completion": "def find_Odd_Pair(A, N):\n    count = 0\n    for i in range(N):\n        for j in range(i+1, N):\n            if (A[i] ^ A[j]) % 2 == 1:\n                count += 1\n    return count"
+      },
+      {
+        "task_id": "mbpp_validation_557",
+        "completion": "def toggle_string(string):\n    return ''.join([char.lower() if char.isupper() else char.upper() for char in string])"
+      },
+      {
+        "task_id": "mbpp_validation_558",
+        "completion": "def digit_distance_nums(n1, n2):\n    str1 = str(n1)\n    str2 = str(n2)\n    distance = 0\n    for i in range(len(str1)):\n        distance += abs(int(str1[i]) - int(str2[i]))\n    return distance"
+      },
+      {
+        "task_id": "mbpp_validation_559",
+        "completion": "def max_sub_array_sum(a, size):\n    max_so_far = a[0]\n    max_ending_here = 0\n    for i in range(0, size):\n        max_ending_here = max_ending_here + a[i]\n        if max_ending_here < 0:\n            max_ending_here = 0\n        if (max_so_far < max_ending_here):\n            max_so_far = max_ending_here\n    return max_so_far"
+      },
+      {
+        "task_id": "mbpp_validation_560",
+        "completion": "def union_elements(test_tup1, test_tup2):\n    return set(test_tup1).union(set(test_tup2))"
+      },
+      {
+        "task_id": "mbpp_validation_561",
+        "completion": "def assign_elements(test_list):\n    return [(x, y) for x, y in zip(test_list, test_list[1:])]"
+      },
+      {
+        "task_id": "mbpp_validation_562",
+        "completion": "def Find_Max_Length(lst):\n    max_length = 0\n    for sublist in lst:\n        if len(sublist) > max_length:\n            max_length = len(sublist)\n    return max_length"
+      },
+      {
+        "task_id": "mbpp_validation_563",
+        "completion": "import re\n\ndef extract_values(text):\n    return re.findall(r'\"(.*?)\"', text)"
+      },
+      {
+        "task_id": "mbpp_validation_564",
+        "completion": "def count_Pairs(arr, n):\n    count = 0\n    for i in range(n):\n        for j in range(i+1, n):\n            if arr[i] != arr[j]:\n                count += 1\n    return count"
+      },
+      {
+        "task_id": "mbpp_validation_565",
+        "completion": "def split(word):\n    return list(word)"
+      },
+      {
+        "task_id": "mbpp_validation_566",
+        "completion": "def sum_digits(n):\n    if n == 0:\n        return 0\n    else:\n        return n % 10 + sum_digits(n // 10)"
+      },
+      {
+        "task_id": "mbpp_validation_567",
+        "completion": "def issort_list(list1):\n    for i in range(len(list1)-1):\n        if list1[i] > list1[i+1]:\n            return False\n    return True"
+      },
+      {
+        "task_id": "mbpp_validation_568",
+        "completion": "def empty_list(length):\n    return [{} for _ in range(length)]"
+      },
+      {
+        "task_id": "mbpp_validation_569",
+        "completion": "def sort_sublists(list1):\n    return [sorted(sublist) for sublist in list1]"
+      },
+      {
+        "task_id": "mbpp_validation_570",
+        "completion": "def remove_words(list1, charlist):\n    return [word for word in list1 if not any(char in word for char in charlist)]"
+      },
+      {
+        "task_id": "mbpp_validation_571",
+        "completion": "def max_sum_pair_diff_lessthan_K(arr, N, K):\n    arr.sort()\n    max_sum = 0\n    i = 0\n    j = 1\n    while j < N:\n        if arr[j] - arr[i] < K:\n            max_sum += arr[j] + arr[i]\n            i += 2\n            j += 2\n        else:\n            j += 1\n    return max_sum"
+      },
+      {
+        "task_id": "mbpp_validation_572",
+        "completion": "def two_unique_nums(nums):\n    seen = set()\n    for num in nums:\n        if num in seen:\n            seen.remove(num)\n        else:\n            seen.add(num)\n    return list(seen)"
+      },
+      {
+        "task_id": "mbpp_validation_573",
+        "completion": "def unique_product(list_data):\n    unique_numbers = set(list_data)\n    product = 1\n    for num in unique_numbers:\n        product *= num\n    return product"
+      },
+      {
+        "task_id": "mbpp_validation_574",
+        "completion": "import math\n\ndef surfacearea_cylinder(r, h):\n    return 2 * math.pi * r * (r + h)"
+      },
+      {
+        "task_id": "mbpp_validation_575",
+        "completion": "def count_no(A, N, L, R):\n    count = 0\n    for i in range(L, R+1):\n        if i % A != 0:\n            count += 1\n    return count"
+      },
+      {
+        "task_id": "mbpp_validation_576",
+        "completion": "def is_Sub_Array(A, B, n, m):\n    for i in range(n - m + 1):\n        for j in range(m):\n            if A[i + j] != B[j]:\n                break\n        else:\n            return True\n    return False"
+      },
+      {
+        "task_id": "mbpp_validation_577",
+        "completion": "def last_Digit_Factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return (n % 10) * last_Digit_Factorial(n-1) % 10"
+      },
+      {
+        "task_id": "mbpp_validation_578",
+        "completion": "def interleave_lists(list1, list2, list3):\n    result = []\n    for i in range(len(list1)):\n        result.append(list1[i])\n        result.append(list2[i])\n        result.append(list3[i])\n    return result"
+      },
+      {
+        "task_id": "mbpp_validation_579",
+        "completion": "def find_dissimilar(test_tup1, test_tup2):\n    dissimilar = []\n    for i in range(len(test_tup1)):\n        if test_tup1[i] != test_tup2[i]:\n            dissimilar.append(test_tup1[i])\n    return dissimilar"
+      },
+      {
+        "task_id": "mbpp_validation_580",
+        "completion": "def extract_even(test_tuple):\n    even_elements = []\n    for element in test_tuple:\n        if isinstance(element, tuple):\n            even_elements.extend(extract_even(element))\n        elif isinstance(element, int) and element % 2 == 0:\n            even_elements.append(element)\n    return even_elements"
+      },
+      {
+        "task_id": "mbpp_validation_581",
+        "completion": "def surface_Area(b, s):\n    return b**2 + 2*b*s"
+      },
+      {
+        "task_id": "mbpp_validation_582",
+        "completion": "def my_dict(dict1):\n    return len(dict1) == 0"
+      },
+      {
+        "task_id": "mbpp_validation_583",
+        "completion": "def catalan_number(num):\n    if num <= 1:\n        return 1\n    catalan = [0] * (num + 1)\n    catalan[0] = 1\n    catalan[1] = 1\n    for i in range(2, num + 1):\n        for j in range(i):\n            catalan[i] += catalan[j] * catalan[i - j - 1]\n    return catalan[num]"
+      },
+      {
+        "task_id": "mbpp_validation_585",
+        "completion": "import heapq\n\ndef expensive_items(items, n):\n    return heapq.nlargest(n, items, key=lambda x: x[1])"
+      },
+      {
+        "task_id": "mbpp_validation_586",
+        "completion": "def split_Arr(a, n, k):\n    return a[k:] + a[:k]"
+      },
+      {
+        "task_id": "mbpp_validation_587",
+        "completion": "def list_tuple(listx):\n    return tuple(listx)"
+      },
+      {
+        "task_id": "mbpp_validation_588",
+        "completion": "def big_diff(nums):\n    return max(nums) - min(nums)"
+      },
+      {
+        "task_id": "mbpp_validation_589",
+        "completion": "def perfect_squares(a, b):\n    return [i**2 for i in range(int(a**0.5), int(b**0.5)+1)]"
+      },
+      {
+        "task_id": "mbpp_validation_590",
+        "completion": "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x**2 + y**2)\n    theta = math.atan2(y, x)\n    return (r, theta)"
+      },
+      {
+        "task_id": "mbpp_validation_591",
+        "completion": "def swap_List(newList):\n    temp = newList[0]\n    newList[0] = newList[-1]\n    newList[-1] = temp\n    return newList"
+      },
+      {
+        "task_id": "mbpp_validation_592",
+        "completion": "def sum_Of_product(n):\n    from math import comb\n    return sum(comb(n, i) * comb(n, j) for i in range(n+1) for j in range(n+1))"
+      },
+      {
+        "task_id": "mbpp_validation_593",
+        "completion": "def removezero_ip(ip):\n    return '.'.join([str(int(x)) for x in ip.split('.')])"
+      },
+      {
+        "task_id": "mbpp_validation_594",
+        "completion": "def diff_even_odd(list1):\n    even = 0\n    odd = 0\n    for num in list1:\n        if num % 2 == 0:\n            even += num\n        else:\n            odd += num\n    return even - odd"
+      },
+      {
+        "task_id": "mbpp_validation_595",
+        "completion": "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count // 2"
+      },
+      {
+        "task_id": "mbpp_validation_596",
+        "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)"
+      },
+      {
+        "task_id": "mbpp_validation_597",
+        "completion": "def find_kth(arr1, arr2, m, n, k):\n    i = 0\n    j = 0\n    while i < m and j < n:\n        if arr1[i] < arr2[j]:\n            k -= 1\n            if k == 0:\n                return arr1[i]\n            i += 1\n        else:\n            k -= 1\n            if k == 0:\n                return arr2[j]\n            j += 1\n    while i < m:\n        k -= 1\n        if k == 0:\n            return arr1[i]\n        i += 1\n    while j < n:\n        k -= 1\n        if k == 0:\n            return arr2[j]\n        j += 1"
+      },
+      {
+        "task_id": "mbpp_validation_598",
+        "completion": "def armstrong_number(number):\n    num_str = str(number)\n    num_digits = len(num_str)\n    sum_of_powers = 0\n    for digit in num_str:\n        sum_of_powers += int(digit) ** num_digits\n    return sum_of_powers == number"
+      },
+      {
+        "task_id": "mbpp_validation_599",
+        "completion": "def sum_average(number):\n    sum = 0\n    for i in range(1, number + 1):\n        sum += i\n    average = sum / number\n    return sum, average"
+      },
+      {
+        "task_id": "mbpp_validation_600",
+        "completion": "def is_Even(n):\n    return (n & 1) == 0"
+      }
+    ],
+    "data_version": "v4"
+  },
+  "nonce": "f2f2a8cb588b4181a643cd7c68f776f8"
+}
