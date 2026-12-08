@@ -1,0 +1,67 @@
+{
+  "dataset": "CodeAlpaca-7646-Recovered",
+  "rows": 7646,
+  "original_test_passed": 3069,
+  "restored_needs_review": 4577,
+  "review_categories": {
+    "INTERFACE_BINDING": 463,
+    "NO_RELIABLE_ORACLE": 2512,
+    "DISPUTED_TEST_FAILURE": 1079,
+    "ENVIRONMENT_OR_OBSERVATION": 516,
+    "RESOURCE_LIMIT": 7
+  },
+  "historical_execution_statuses": {
+    "REVIEW": 3498,
+    "FAIL": 1079
+  },
+  "sources": {
+    "data/processed/CodeAlpaca-20k/code_alpaca_20k_case5_logic.json": "3e116808b1c6a4635c06dd644429473f85e6b8d768d79af939107a00979d0bb8",
+    "outputs/llm_judge/case5_test_passed.jsonl": "dc4ac5d6fe0db0bf11cc9eb802e409e3bb45fc38a269d0064b62b4cffbb37b6a",
+    "outputs/llm_judge/case5_review_queue.jsonl": "4fcfd6ef8bb610e8cb0e0b9fdf13101c2ceb742a4438557ddac2122000a40c21"
+  },
+  "artifacts": {
+    "all.jsonl": {
+      "rows": 7646,
+      "sha256": "7c7c79bcb19d2f552e0e24b236c783fb99e818cbe13bf96593f29cd88431d419"
+    },
+    "added4577.jsonl": {
+      "rows": 4577,
+      "sha256": "a0440392468fe3c38b24df22bcfe300895c22134e650bac6bd59e5843d2935ce"
+    },
+    "provenance.jsonl": {
+      "rows": 7646,
+      "sha256": "75e9abcaf7b51a3d870eae552cd9472c7f4e373d1f6fa6633fec35015ba0ea8f"
+    }
+  },
+  "baseline_preserved": {
+    "all_sha256": "dc4ac5d6fe0db0bf11cc9eb802e409e3bb45fc38a269d0064b62b4cffbb37b6a",
+    "train_sha256": "bfc64c11a85d48242fb9fc04e4025dc2974b1101637dea33e4a58fc151fbe625",
+    "validation_sha256": "53de20b89adc38b5743f81b7bbebbcaff11c22b5d9eb61a3e7ff051beb3a8171"
+  },
+  "static_comparison": {
+    "original3069": {
+      "rows": 3069,
+      "ast_valid": 3069,
+      "has_function": 2289,
+      "has_class": 90,
+      "reads_stdin": 11,
+      "prints": 1318
+    },
+    "restored4577": {
+      "rows": 4577,
+      "ast_valid": 4577,
+      "has_function": 2573,
+      "has_class": 362,
+      "reads_stdin": 100,
+      "prints": 2136
+    }
+  },
+  "ready_for_training": false,
+  "training_started": false,
+  "notes": [
+    "Exact7646 historical retained cohort, not an invented7910 count. Raw answers and original ordering preserved.",
+    "Unverifiable/interface failures are not treated as proven wrong. Historical FAIL records remain flagged as disputed, not upgraded to PASS.",
+    "Known163 strict-review exclusions outside retained7646 are not restored by this choice.",
+    "Before new SFT: decontaminate against heldout benchmarks, group duplicates, freeze a new split and training protocol. Current observed MBPP test scores cannot serve as unseen final tuning validation."
+  ]
+}
