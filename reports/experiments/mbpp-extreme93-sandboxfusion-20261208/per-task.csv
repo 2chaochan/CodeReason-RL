@@ -1,0 +1,94 @@
+﻿task_id,old_full_passes,new_full_passes,old_dense_positive,new_dense_positive,old_dense_mean,new_dense_mean,new_binary_nonzero_variance,problem
+mbpp_train_603,0,0,7,7,0.0875,0.0875,False,Write a function to get a lucid number smaller than or equal to n.
+mbpp_train_609,0,0,8,8,0.12916666666666665,0.12916666666666665,False,Write a python function to find minimum possible value for the given periodic function.
+mbpp_train_612,0,0,8,8,0.15833333333333333,0.15833333333333333,False,Write a python function to merge the first and last elements separately in a list of lists.
+mbpp_train_613,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the maximum value in record list as tuple attribute in the given tuple list.
+mbpp_train_614,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the cumulative sum of all the values that are present in the given tuple list.
+mbpp_train_615,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find average value of the numbers in a given tuple of tuples.
+mbpp_train_617,0,0,6,6,0.22083333333333333,0.22083333333333333,False,"Write a function to check for the number of jumps required of given length to reach a point of form (d, 0) from origin in a 2d plane."
+mbpp_train_620,0,0,8,8,0.15833333333333333,0.15833333333333333,False,Write a function to find the largest subset where each pair is divisible.
+mbpp_train_621,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to increment the numeric values in the given strings by k.
+mbpp_train_626,0,0,8,8,0.4208333333333334,0.4208333333333334,False,Write a python function to find the largest triangle that can be inscribed in the semicircle.
+mbpp_train_630,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to extract all the adjacent coordinates of the given coordinate tuple.
+mbpp_train_636,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to check if roots of a quadratic equation are reciprocal of each other or not.
+mbpp_train_638,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to calculate wind chill index.
+mbpp_train_640,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to remove the parenthesis area in a string.
+mbpp_train_642,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to remove similar rows from the given tuple matrix.
+mbpp_train_643,0,0,8,8,0.09999999999999999,0.09999999999999999,False,"Write a function that matches a word containing 'z', not at the start or end of the word."
+mbpp_train_650,0,0,8,8,0.5666666666666665,0.5666666666666665,False,Write a python function to check whether the given two arrays are equal or not.
+mbpp_train_651,0,0,8,8,0.3333333333333333,0.3333333333333333,False,Write a function to check if one tuple is a subset of another tuple.
+mbpp_train_652,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to flatten the given tuple matrix into the tuple list with each tuple representing each column.
+mbpp_train_660,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to choose points from two ranges such that no point lies in both the ranges.
+mbpp_train_661,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the maximum sum that can be formed which has no three consecutive elements present.
+mbpp_train_669,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to check whether the given ip address is valid or not using regex.
+mbpp_train_671,0,0,7,7,0.4375,0.4375,False,Write a python function to set the right most unset bit.
+mbpp_train_677,0,0,8,8,0.3333333333333333,0.3333333333333333,False,Write a function to check if the triangle is valid or not.
+mbpp_train_684,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to count occurences of a character in a repeated string.
+mbpp_train_686,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the frequency of each element in the given list.
+mbpp_train_690,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to multiply consecutive numbers of a given list.
+mbpp_train_694,0,0,8,8,0.1875,0.1875,False,Write a function to extract unique values from the given dictionary values.
+mbpp_train_708,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to convert a string to a list.
+mbpp_train_709,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to count unique keys for each value present in the tuple.
+mbpp_train_712,0,0,8,8,0.3916666666666666,0.3916666666666666,False,Write a function to remove duplicates from a list of lists.
+mbpp_train_714,0,0,8,8,0.42083333333333334,0.42083333333333334,False,Write a python function to count the number of distinct power of prime factor of given number.
+mbpp_train_717,0,0,7,7,0.0875,0.0875,False,Write a function to calculate the standard deviation.
+mbpp_train_719,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function that matches a string that has an a followed by zero or more b's.
+mbpp_train_722,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to filter the height and width of students which are stored in a dictionary.
+mbpp_train_737,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to check whether the given string is starting with a vowel or not using regex.
+mbpp_train_738,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to calculate the geometric sum of n-1.
+mbpp_train_746,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find area of a sector.
+mbpp_train_749,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to sort a given list of strings of numbers numerically.
+mbpp_train_754,0,0,8,8,0.24583333333333332,0.24583333333333332,False,Write a function to find common index elements from three lists.
+mbpp_train_756,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function that matches a string that has an a followed by zero or one 'b'.
+mbpp_train_757,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to count the pairs of reverse strings in the given string list.
+mbpp_train_758,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to count number of unique lists within a list.
+mbpp_train_759,0,0,8,8,0.47916666666666663,0.47916666666666663,False,Write a function to check a decimal with a precision of 2.
+mbpp_train_760,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to check whether an array contains only one distinct element or not.
+mbpp_train_761,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to caluclate arc length of an angle.
+mbpp_train_765,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find nth polite number.
+mbpp_train_766,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to iterate over all pairs of consecutive items in a given list.
+mbpp_train_769,0,0,8,8,0.4208333333333332,0.4208333333333332,False,Write a python function to get the difference between two lists.
+mbpp_train_773,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the occurrence and position of the substrings within a string.
+mbpp_train_774,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to check if the string is a valid email address or not using regex.
+mbpp_train_776,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to count those characters which have vowels as their neighbors in the given string.
+mbpp_train_781,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to check whether the count of divisors is even or odd.
+mbpp_train_787,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function that matches a string that has an a followed by three 'b'.
+mbpp_train_794,0,0,8,8,0.09999999999999999,0.09999999999999999,False,"Write a function that matches a string that has an 'a' followed by anything, ending in 'b'."
+mbpp_train_795,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the n - cheap price items from a given dataset using heap queue algorithm.
+mbpp_train_810,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to iterate over elements repeating each as many times as its count.
+mbpp_train_812,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to abbreviate 'road' as 'rd.' in a given string.
+mbpp_train_819,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to count the frequency of consecutive duplicate elements in a given list of numbers.
+mbpp_train_823,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to check if the given string starts with a substring using regex.
+mbpp_train_826,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to find the type of triangle from the given sides.
+mbpp_train_836,0,0,8,8,0.3333333333333333,0.3333333333333333,False,Write a function to find length of the subarray having maximum sum.
+mbpp_train_840,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to check whether the roots of a quadratic equation are numerically equal but opposite in sign or not.
+mbpp_train_851,0,0,8,8,0.12916666666666665,0.12916666666666665,False,Write a python function to find sum of inverse of divisors.
+mbpp_train_857,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to list out the list of given strings individually using map function.
+mbpp_train_859,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to generate all sublists of a given list.
+mbpp_train_860,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to check whether the given string is ending with only alphanumeric characters or not using regex.
+mbpp_train_865,0,0,8,8,0.11749999999999998,0.11749999999999998,False,Write a function to print n-times a list using map function.
+mbpp_train_867,0,0,8,8,0.30416666666666664,0.30416666666666664,False,Write a python function to add a minimum number such that the sum of array becomes even.
+mbpp_train_869,0,0,8,8,0.09999999999999999,0.09999999999999999,False,"Write a function to remove sublists from a given list of lists, which are outside a given range."
+mbpp_train_878,0,0,8,8,0.3333333333333333,0.3333333333333333,False,Write a function to check if the given tuple contains only k elements.
+mbpp_train_880,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to find number of solutions in quadratic equation.
+mbpp_train_881,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the sum of first even and odd number of a given list.
+mbpp_train_882,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to caluclate perimeter of a parallelogram.
+mbpp_train_898,0,0,8,8,0.09999999999999999,0.09999999999999999,False,"Write a function to extract specified number of elements from a given list, which follow each other continuously."
+mbpp_train_900,0,0,8,8,0.44999999999999996,0.44999999999999996,False,Write a function where a string will start with a specific number.
+mbpp_train_906,0,0,8,8,0.09999999999999999,0.09999999999999999,False,"Write a function to extract year, month and date from a url by using regex."
+mbpp_train_907,0,0,5,5,0.0625,0.0625,False,Write a function to print the first n lucky numbers.
+mbpp_train_910,0,0,8,8,0.5375,0.5375,False,Write a function to validate a gregorian date.
+mbpp_train_912,0,0,8,8,0.09999999999999999,0.09999999999999999,False,"Write a function to find ln, m lobb number."
+mbpp_train_916,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find if there is a triplet in the array whose sum is equal to a given value.
+mbpp_train_917,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the sequences of one upper case letter followed by lower case letters.
+mbpp_train_920,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to remove all tuples with all none values in the given tuple list.
+mbpp_train_926,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find n-th rencontres number.
+mbpp_train_939,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to sort a list of dictionaries using lambda function.
+mbpp_train_944,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to separate and print the numbers and their position of a given string.
+mbpp_train_949,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to sort the given tuple list basis the total digits in tuple.
+mbpp_train_951,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to find the maximum of similar indices in two lists of tuples.
+mbpp_train_954,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function that gives profit amount if the given amount has profit else return none.
+mbpp_train_963,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a function to calculate the discriminant value.
+mbpp_train_967,0,0,8,8,0.09999999999999999,0.09999999999999999,False,Write a python function to accept the strings which contains all vowels.
+mbpp_train_968,0,0,8,8,0.3333333333333333,0.3333333333333333,False,Write a python function to find maximum possible value for the given periodic function.
+mbpp_train_971,0,0,8,8,0.24583333333333332,0.24583333333333332,False,"Write a function to find the maximum number of segments of lengths a, b and c that can be formed from n."

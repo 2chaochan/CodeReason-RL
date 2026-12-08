@@ -1,0 +1,521 @@
+{
+  "protocol": "paired-old-candidates-extreme93-v1",
+  "runtime": {
+    "engine": "sandboxfusion",
+    "endpoint": "http://127.0.0.1:18080",
+    "remote": {
+      "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+      "uid": 1000,
+      "server_files": {
+        "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+        "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+        "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+      }
+    },
+    "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+    "protocol_version": "execution-judge-v1",
+    "limits": {
+      "test_seconds": 2.0,
+      "container_seconds": 15.0,
+      "output_bytes": 131072
+    }
+  },
+  "judge_identity": {
+    "kind": "sandboxfusion",
+    "runtime": {
+      "engine": "sandboxfusion",
+      "endpoint": "http://127.0.0.1:18080",
+      "remote": {
+        "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+        "uid": 1000,
+        "server_files": {
+          "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+          "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+          "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+        }
+      },
+      "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+  },
+  "profile_sha256": "b5d7f31aa4609d5ba8b39bcc82c832a1fd1fefbd27b8381431a63ca3a80e8e67",
+  "validator_sha256": "a7e7fd8783f41bc2b86991ab8d95aa2903385abfcb248449cb8f51d7f9ac69c1",
+  "task_ids": [
+    "mbpp_train_603",
+    "mbpp_train_609",
+    "mbpp_train_612",
+    "mbpp_train_613",
+    "mbpp_train_614",
+    "mbpp_train_615",
+    "mbpp_train_617",
+    "mbpp_train_620",
+    "mbpp_train_621",
+    "mbpp_train_626",
+    "mbpp_train_630",
+    "mbpp_train_636",
+    "mbpp_train_638",
+    "mbpp_train_640",
+    "mbpp_train_642",
+    "mbpp_train_643",
+    "mbpp_train_650",
+    "mbpp_train_651",
+    "mbpp_train_652",
+    "mbpp_train_660",
+    "mbpp_train_661",
+    "mbpp_train_669",
+    "mbpp_train_671",
+    "mbpp_train_677",
+    "mbpp_train_684",
+    "mbpp_train_686",
+    "mbpp_train_690",
+    "mbpp_train_694",
+    "mbpp_train_708",
+    "mbpp_train_709",
+    "mbpp_train_712",
+    "mbpp_train_714",
+    "mbpp_train_717",
+    "mbpp_train_719",
+    "mbpp_train_722",
+    "mbpp_train_737",
+    "mbpp_train_738",
+    "mbpp_train_746",
+    "mbpp_train_749",
+    "mbpp_train_754",
+    "mbpp_train_756",
+    "mbpp_train_757",
+    "mbpp_train_758",
+    "mbpp_train_759",
+    "mbpp_train_760",
+    "mbpp_train_761",
+    "mbpp_train_765",
+    "mbpp_train_766",
+    "mbpp_train_769",
+    "mbpp_train_773",
+    "mbpp_train_774",
+    "mbpp_train_776",
+    "mbpp_train_781",
+    "mbpp_train_787",
+    "mbpp_train_794",
+    "mbpp_train_795",
+    "mbpp_train_810",
+    "mbpp_train_812",
+    "mbpp_train_819",
+    "mbpp_train_823",
+    "mbpp_train_826",
+    "mbpp_train_836",
+    "mbpp_train_840",
+    "mbpp_train_851",
+    "mbpp_train_857",
+    "mbpp_train_859",
+    "mbpp_train_860",
+    "mbpp_train_865",
+    "mbpp_train_867",
+    "mbpp_train_869",
+    "mbpp_train_878",
+    "mbpp_train_880",
+    "mbpp_train_881",
+    "mbpp_train_882",
+    "mbpp_train_898",
+    "mbpp_train_900",
+    "mbpp_train_906",
+    "mbpp_train_907",
+    "mbpp_train_910",
+    "mbpp_train_912",
+    "mbpp_train_916",
+    "mbpp_train_917",
+    "mbpp_train_920",
+    "mbpp_train_926",
+    "mbpp_train_939",
+    "mbpp_train_944",
+    "mbpp_train_949",
+    "mbpp_train_951",
+    "mbpp_train_954",
+    "mbpp_train_963",
+    "mbpp_train_967",
+    "mbpp_train_968",
+    "mbpp_train_971"
+  ],
+  "records_sha256": "bba0d2a90ea708f53d44c5fb7f94a01f80d81460801d2673681e19c950ae4e18",
+  "archives": {
+    "mbpp_train_603": {
+      "generation": "b429b1d14e3920f75cc457e40a103c24ba6005e57cef80e02ef13292b0a74b8b",
+      "judgement": "18f7546642536eec3f77ee6471c505e1422b88ff2d0fcd7dd202635165fb3509"
+    },
+    "mbpp_train_609": {
+      "generation": "004971079e3b0c87b5369e512cc8f430af980b3ee2a3768e5d0e7b4c8a7b3093",
+      "judgement": "366c5a908851b09a2d0419ed843bb01d93c5bfd65137722beb84f2dead7d0374"
+    },
+    "mbpp_train_612": {
+      "generation": "fd887724948682790059ba7483d560d286b1c3d93d194077c98255faf5269e6a",
+      "judgement": "e1facc741e8a78f37577bf7a76ff66a12cb5c7f31c2449e0bad214de13db4d3c"
+    },
+    "mbpp_train_613": {
+      "generation": "c0b90bf6912e62f4297cef0177fd73f65907be97c3855ff162e27cf68f4862e6",
+      "judgement": "7c26cd4a3ca249cc39e7fa9509b67b1835625a39f388b069e8b6e50abae104d7"
+    },
+    "mbpp_train_614": {
+      "generation": "e8f7495f9f06f9e944d089cad80ea085e91de88f74bd13c3ad0e09e7db512b88",
+      "judgement": "664f436e9d6b363f5c8b42292d4c2f0d3752c51dd04c0f2d7628b425063425c6"
+    },
+    "mbpp_train_615": {
+      "generation": "bb205dc36f706442ef331cd5971e2e038f8ad051806029f3a27f85604c4944b2",
+      "judgement": "a7712ed1adfb3a643def4fc30225ea926d7695726e2e5abd70111f9ef2364f8e"
+    },
+    "mbpp_train_617": {
+      "generation": "81800272f944c9b3da5570a82fee89c5c57b0d8315c192176ca143e119e26b04",
+      "judgement": "312fe19f60d619f2a5cbcb544f6d7ce9c14894686852b11b96453c157eedd5e0"
+    },
+    "mbpp_train_620": {
+      "generation": "8105daff3b1ecc7d56cef6ecc3e68a906ba35a8e9be914cfb97a6add679ddc5e",
+      "judgement": "b2265785786a65f58da0bf84683ec934439c07f4718217e646bc6fd2e38292f1"
+    },
+    "mbpp_train_621": {
+      "generation": "458fc2fa3fdb291bda61c70245529dffbdc016163ca491317b4b3e69616798d5",
+      "judgement": "ce32a579ad13b06d08649ac89f6206556fbf0de88ee3cd49e06fdba3e1745073"
+    },
+    "mbpp_train_626": {
+      "generation": "a44918d76cc11a51d137991f5b8bbebc364d904e39bb3f8736b030b8c0c873b2",
+      "judgement": "318d153cf5e6c7b902d01fe53d0375868fa3d1a15a8cd0e6d57456ba186a7b05"
+    },
+    "mbpp_train_630": {
+      "generation": "d31ba14c0b5f413d063f621aec59249a50a604503dd1ec6f0a7267afe623e78b",
+      "judgement": "a78565fe02718ea5cc5f0c9b52b56163732956cec6bd3c81495707ee9dc2cce2"
+    },
+    "mbpp_train_636": {
+      "generation": "46eb63b5a6aac134a353186adeb5824e397289b511ddd050ed2e6e64c107390c",
+      "judgement": "f02ac44109ffd16b6af8aff5977a297f4aa4560c5e9844f15e239ae1a60b9d75"
+    },
+    "mbpp_train_638": {
+      "generation": "b72cf25dafce03e654c42fac1f6a0557c827cc269eb2aecabe5c0492427a6cb8",
+      "judgement": "a1d75eff53280d51cc798cbd5d8fb89f0f72fd8343648be9f82ba038b1351842"
+    },
+    "mbpp_train_640": {
+      "generation": "2c3b138ba039548519a709136f38db440a7280b55b40b44986fbef2c73099f17",
+      "judgement": "11102eb7e4c79ceb0d5611bc747450f0d2243062f5a5b128e09a874577be2b46"
+    },
+    "mbpp_train_642": {
+      "generation": "4d3d49a49b34ef281d5303a0a96923db8fd96a485263a446725fb3a06c3cf787",
+      "judgement": "35a433a66af23f2e439477424d326e22c6ba2183914aef1badfaceca6f7d1a3f"
+    },
+    "mbpp_train_643": {
+      "generation": "96d656fa8ad84f464dcd38e1a89ff407935c6776010208bf62dcfd84760785b3",
+      "judgement": "50ad002742dcbd7c4c20c5c54d6720b9eaa4cf472c2109161a975cae39e2f24e"
+    },
+    "mbpp_train_650": {
+      "generation": "0b2f3aedd98f043e2d67b8a86938fa567520b0135eb7ad9795c6fc124a802ae2",
+      "judgement": "bff352a8c6fbe0328eb6f999c5c0d22c8932a1f8b7909953f9bc1e885bb9dcf0"
+    },
+    "mbpp_train_651": {
+      "generation": "6e744dec7d3c5dce27349588274cb7ba67316e52845cc91a5f36b376cddf0235",
+      "judgement": "23981300d4edb2f0d6f08469926d8a5f03f67b0b75a15509dfd1d31b1e9d7717"
+    },
+    "mbpp_train_652": {
+      "generation": "714b465f73352a7aa913fd0cec2c4a4a3238711755ad396dd62ab4e6067f15d9",
+      "judgement": "4d6457e1aafe519da5d4edb1e6ba21750241e83d2d82201c308a010202c92ddf"
+    },
+    "mbpp_train_660": {
+      "generation": "7a3cf66ba0bdbd0bb598e97ad2eb64683bff2b6b8cfeb150a060c6433b08937c",
+      "judgement": "5587bd56d23ba6bbdb06ce7776fe63d32f820759f39564fb43ee76d640e1e3c2"
+    },
+    "mbpp_train_661": {
+      "generation": "57be1873b545f9e87e62ad585daa7f73bfe58d18cc0228ad3e3f4cb2780b81b4",
+      "judgement": "8e1fead6bfd3d781e6a091167189d0ec1bf57bcd2e5cb8dbb5eed733ba3cd62f"
+    },
+    "mbpp_train_669": {
+      "generation": "4444704fdcca17cf7e18ff3c53c9eb64855e4b975fa71590b7a5080d39722b09",
+      "judgement": "0dbc5d5e64b62bf63c179ca88d414a41e413e4a5a524854c268ac907fc5181f0"
+    },
+    "mbpp_train_671": {
+      "generation": "88a2de7ad9227f00e549629c7660d439a440aa87b6d6aa51b5c7b3a45317f4ee",
+      "judgement": "ff868553cc3309c78d40fb0a330ba33cb62e4f3e0e6156dad9cf0f035f932033"
+    },
+    "mbpp_train_677": {
+      "generation": "c1a3fe67572abc5d80ff4f06f9da1660d5f980c3a4ecd51a15e57cd26a9417c3",
+      "judgement": "d6ff3be92d832ca55696ce6f6d17a7045f12beabc024e46ec271dff9b1854e3f"
+    },
+    "mbpp_train_684": {
+      "generation": "890a7db88f76974538d921ec77889aa786950c8d86ff7c1f08a2a1bc892f160d",
+      "judgement": "3ea794e0aaab52cccff896a81c3ab911782db9bd9997237cb16c2a130847f817"
+    },
+    "mbpp_train_686": {
+      "generation": "65c61f45be3c1a5f0e66254fb6104124de3c82cdb6cfa16be06a472c361c111b",
+      "judgement": "238833226f0005ddf5a2b298ee8cc8dd0a5b12ee29c0bb00d581cf81d6932ef5"
+    },
+    "mbpp_train_690": {
+      "generation": "eaca508f59d6e9cc9cd574852b9ef13cb23de966eadaf978f426de4f7d7e8cf8",
+      "judgement": "9ad77bb22ff6dd41e00de979fe2ac0225a973f0e30989222124a9a49e9f480ac"
+    },
+    "mbpp_train_694": {
+      "generation": "6a17ddcf919130d3b9516267017b56c4d1c69ca16f9b57f69b70b479d0f010fb",
+      "judgement": "71876cedf8083386d23f056783982ff6f16fda17a4b983fd753e694e72f96379"
+    },
+    "mbpp_train_708": {
+      "generation": "9fea5b50ddf19b2eb079814cfce689f9a793be2b2c6c728265391452cbff2a86",
+      "judgement": "1cadc404e056d12898732c2248411b6c7d477b0cb3a07cbc4d7a05333ad81d07"
+    },
+    "mbpp_train_709": {
+      "generation": "f07be5ba9962943f371d4da3f6205dbac4c5430cbb0d16c1ad1c3fd581b5cf64",
+      "judgement": "62a084d395d09f06487c9e6eb99822fcdb6417550dfe6d350e0291122903a248"
+    },
+    "mbpp_train_712": {
+      "generation": "4ba05da7b9f48243a0c83c25229006ca1d08ddc8bc093480cad8a14cb770699c",
+      "judgement": "c26d0cd3ae19be08e4c9c72645794d91a64a57fc689d89136768f97870fe45f7"
+    },
+    "mbpp_train_714": {
+      "generation": "eb0da8cfa78df1582d61ce6b468e28dd327beec80361a16b66ef91c9577df822",
+      "judgement": "63c1e722ed8fc129007584821709b23ac1a43ccf6d7058c2b1564a060b6c6027"
+    },
+    "mbpp_train_717": {
+      "generation": "9f715fe22e99af3ed74bc192482e05ba7b443b946a58b17f10eacabdf023f6f1",
+      "judgement": "e2e27c93db1200aeb941c8bf9654d680d085ce30fa2fbca77b7bdc66d06dfc99"
+    },
+    "mbpp_train_719": {
+      "generation": "9f18bbaaa4febf00b51f1545e1a46f658ce2199098404d60c274271b12493c89",
+      "judgement": "9e13c9b11091f7fdccef0e5491f920680c21173721d54fc0fc71a971903ff465"
+    },
+    "mbpp_train_722": {
+      "generation": "6a64d2aad1f9e27c21f4cc58e0df46207d3fed386b252c8663b9d9cca657d23d",
+      "judgement": "287207536db7d94df176feb071ae8c97c7843739019e24ec7e0d1ff4783617ab"
+    },
+    "mbpp_train_737": {
+      "generation": "507c7bfc65e88e3812e71651a4125df9e0fe6ab13c077983d2918dde8604b9c0",
+      "judgement": "9c128b43523c5216e5bcadd9335b935e7fa5967cddd88141300a0d3f7eb2961b"
+    },
+    "mbpp_train_738": {
+      "generation": "c3f52e8a1a39aa4b60d57f40a5fecb1ba210fb0f93f81f5e5432d572a74805c6",
+      "judgement": "60c0882b2b4d797f8534def565ffb3fb0a7a2fee4b2e398a4e4bbd5e42f95244"
+    },
+    "mbpp_train_746": {
+      "generation": "b539bf72458b780f0fa72815701c5f51f53e66c36b234a7eeec70a629425ed98",
+      "judgement": "0b6ce004c304a60b0c3c0fe1e8e558d0eed5bcf2e774a2a29c53cae52352dfb5"
+    },
+    "mbpp_train_749": {
+      "generation": "3bb67a837ec2f039f0085ab239836c1f31e75e734cee4d0dc15904c09fa37ef1",
+      "judgement": "2cd0c2803823b990ee0402826063788ac098ee2dac1736867836e5c0230638d7"
+    },
+    "mbpp_train_754": {
+      "generation": "bb1f57355b333949f8de71498e962471c92ba7b6000f0f91e87a361e1eb8a202",
+      "judgement": "55fc1d053516b372b82d6de60d742c95a4ac1930f0141eb6bce9a35fc4edc603"
+    },
+    "mbpp_train_756": {
+      "generation": "f7016e8070a6af2f5e177d373880193a2a46068fdfb28e4038ca9b7e30a0dcc6",
+      "judgement": "92d5d282575a690759896b1815dd19a9d76054333e53d26664cfc4c8c4f07296"
+    },
+    "mbpp_train_757": {
+      "generation": "cdab2bd9dd1fe3df0f77d9b434f19bcc4151aafe8cd4fe67ea09d41b9753daec",
+      "judgement": "96ccffb8a427477afe361e5a42837cdbb150ef982aa4f1325be7479599a0ff11"
+    },
+    "mbpp_train_758": {
+      "generation": "0e62ead0cace7d7eaae82f6712d8e0fa1e91848cc250bd379928fa5bf96c814b",
+      "judgement": "4414953f1d37ad3715532b9eca79e932ec9c3fc29501aba7b0e288de02013270"
+    },
+    "mbpp_train_759": {
+      "generation": "057dcd72f1e5ad8ee3b7ff22334f32aa72b990cf2687fc9a0b605579cd7478d7",
+      "judgement": "a9d8f5f4c77c742e48f0d7d402bbdaccda57e10115ef5aafdb0ecd19f1709cc8"
+    },
+    "mbpp_train_760": {
+      "generation": "2a3f837cdfb635198e5b792b17880470cc48b7b2e64585c20f045ca27a7f4f5d",
+      "judgement": "bb0b65ce74ec925408336897b87fba887f54a4e34a0ab3e4fd7eca033e12ae7f"
+    },
+    "mbpp_train_761": {
+      "generation": "6a915bdaeeb3e2a450080b01906497f83ea8d3e6411e0487b63cc4f429a3a6a1",
+      "judgement": "d9728c57a18f7c5a2dc5b2298701956f3e1fb08128ad0481d5a8f0503f7be50a"
+    },
+    "mbpp_train_765": {
+      "generation": "4cddc5dfc2a6725d2663ae49ed716d7a3933e8e70210807dc61df510bb571322",
+      "judgement": "41978c113af14130aa60d74f6075aeb9fff66b2efd7c6f5fba2746acd08e3c39"
+    },
+    "mbpp_train_766": {
+      "generation": "374eab447ff70da090793164dc8db51d11e47fac22a2f4c05285ccfb826446c8",
+      "judgement": "2e556667c91dea202e9b4dd9410646482ac0adf4bac1363ac84c81e332b058b0"
+    },
+    "mbpp_train_769": {
+      "generation": "64ba951de5487d706390a60903e441af7ec87244fa1ad99199365377dab145da",
+      "judgement": "a9f6b7a3151c01e5204250b5394eade0ba895f03dbb166e459aee3d5bc3d5f51"
+    },
+    "mbpp_train_773": {
+      "generation": "8ab220d296b0ad711f7d6a009d57b0473d06466d7d28b29a7717d6c7ceb8cba9",
+      "judgement": "a0700f2dc716e6a18c0559a5f0126cc379e54a8f2b5efc22e72d311f18e56aac"
+    },
+    "mbpp_train_774": {
+      "generation": "387c8691d1fcc73ad1b742d95c5502db222558db4115e7dbed724e89377aa97d",
+      "judgement": "0504da33bed984e011e5fa4ac84cad1986be5cf28652fac072f9229ed701f0d7"
+    },
+    "mbpp_train_776": {
+      "generation": "9b5fd8f8989a409ef79c859871d01bc111207227530eff5639bdc47040de6976",
+      "judgement": "51714c0812eca37fa3e4c3ca2fec7d14cb48ae2f594230f824672745cb61a23b"
+    },
+    "mbpp_train_781": {
+      "generation": "59c1a286861e66c664e993841f01ee07ff8e4721721ec724070a197d16158fe9",
+      "judgement": "6f0e8f76b6500f840f92d8d56a6322c18c039923a59903c1c8688f91c5f4dcb8"
+    },
+    "mbpp_train_787": {
+      "generation": "efbd9cfcf803d657762b1d43c2d9ed6ca27becd25d10634ebb90beaf95eda589",
+      "judgement": "c11b6f728aecd80095b2e30e8f859d480644c78fcd3d7df4dd77887356384b1b"
+    },
+    "mbpp_train_794": {
+      "generation": "5812a4b7356642a3d8a1c2d98b28ab2ef662a48ed0b2ab361b65968f675e17e8",
+      "judgement": "1fa65695f89387c46fc054ed2aea2cd1004ef910467a5e015837d5d091b787a6"
+    },
+    "mbpp_train_795": {
+      "generation": "d82d908f8e41bde117adb51617abc61ccb59acb73ced538744e4e99ab949ce49",
+      "judgement": "f6b7c0c138cba4e3985913b3c9e62d489b8f86b6acf5c83a87b0456bb5c30b83"
+    },
+    "mbpp_train_810": {
+      "generation": "538e28944a743693a5ccf0e32871833665d07ad3cd5109adc4861cb2fbb73903",
+      "judgement": "096b19e851a5feb1f5af60fced6ac237299e6d549322ddb460e98ef8148e20d5"
+    },
+    "mbpp_train_812": {
+      "generation": "1807e9bbf1d527da841658d8afc7759c4e1db582755346244e1584c865516124",
+      "judgement": "6da8a5cea2c9c1aa0de14f9265d46803f5e5ac822f032f5782b126eb571350b6"
+    },
+    "mbpp_train_819": {
+      "generation": "2152f180f38002c5c6fed7d801c9dc004c7749c9354a0ac0811bd739720701e4",
+      "judgement": "9650464ace0d363f0c82bbf07a643d38c43439df84da9fbcc2675a866beb861f"
+    },
+    "mbpp_train_823": {
+      "generation": "be8885ba854b8ec22349c18243d2ab174dd23c28e7cbfea663e9c1380be685d2",
+      "judgement": "c5a6d0d2e0540863db22de96ae9e1bed7b8feb8b4e7dd75f3ef0f7a87449b8f3"
+    },
+    "mbpp_train_826": {
+      "generation": "f1493836b3bf43860042e0ebc12e3bef814ac4c0227eb7ac0da29990a57ca3ed",
+      "judgement": "cf37b9eb9921cf498cd292e6f3ef8ceedd70b29fb2320ed780148ccf94a47fdd"
+    },
+    "mbpp_train_836": {
+      "generation": "75ba5f7493454e428a3ec994373803006f19bdf3b7c83b7d95f20a3f77182cea",
+      "judgement": "c2db94b3851f7d7a898a631329f71daea20c743e4009ae1b5762dd4d584d0a0c"
+    },
+    "mbpp_train_840": {
+      "generation": "b9a6aaaad9edc21dba19bd654d51f0c5275201c084a582c940313781da020bd3",
+      "judgement": "3a234f9738d36cc380fa01bbda1765f4656b7daf6270caf02e9ac53fb46063bd"
+    },
+    "mbpp_train_851": {
+      "generation": "fb0dceaafbd8e83b23267e0c567a629ba458fbee8f5fe0c9102c2a46d81ec9e5",
+      "judgement": "94c676cf4c6653db8489b73cc5499d325eee91cff5358c6c38e952494e02e92e"
+    },
+    "mbpp_train_857": {
+      "generation": "3e83899b1391c4c69d23baf72f06ba73e16960cf33200cadb946809af057100e",
+      "judgement": "e140ccb52f8aaa5fc08051ba1a4bab86ffb4e362cb5c46e55e709da6068af327"
+    },
+    "mbpp_train_859": {
+      "generation": "2a15d643a651afeede925d63920b5b1975208fa81b88916fc7d529516f2f1dd0",
+      "judgement": "b7938100adb5ba86e3ae74bbcc3ed0874a4470ab4c32e6ea42eef4320f3b5aed"
+    },
+    "mbpp_train_860": {
+      "generation": "014ddbeae6d030dc08e7e9893781e4a5b3cb0b3bc191f69058b1a656af470045",
+      "judgement": "18cfd53c20bb82058fb533ee44054206f2058e71d87d6d4a16e5bd6a4e580822"
+    },
+    "mbpp_train_865": {
+      "generation": "33188896cd17414367226e57bcac119a886f181872c020e2ae3af01f0ed20dde",
+      "judgement": "c4407a5c68b8bc5ee10978789a8c4f48224a4ae099381c36feb3744dafec7c2e"
+    },
+    "mbpp_train_867": {
+      "generation": "6a70b5c1bf85e4d50670910fb8f7178f191ad7587d8c581fbcfb2fe8c25a5706",
+      "judgement": "6a0ab001a0f9a20319a69f6b062ecfa154cf11890aa4833923c8ebeeb03e5aa5"
+    },
+    "mbpp_train_869": {
+      "generation": "925183f1f383dc4f89a4650fe4fa79423be661747fd3334bc1ea83a09a9ec1b0",
+      "judgement": "bb380b0b54233dbb0df5204cf62b4367b3460e34456c256c357c248672370ab3"
+    },
+    "mbpp_train_878": {
+      "generation": "f35c4b4228e5ca5bfe425ef842d95e56433dc02a54ccf6d197e6b6913b182dd5",
+      "judgement": "832a666425fac542de74a795404bb1fd1dded3ccfeb692e66458f0d08bdbaa19"
+    },
+    "mbpp_train_880": {
+      "generation": "3c349abd1007f6ac99260b068309a60f3ef9817dd10ce71375f719f2db365070",
+      "judgement": "fc934cfc1377650eb29a966bc34080f60dd02287b7ae76ee9771b6e85a102207"
+    },
+    "mbpp_train_881": {
+      "generation": "90b33bad451a0e88569fc4c2cbb3673435386114ad04e3a98e00563b255c0fcd",
+      "judgement": "1738278d63b7e0108822c55da3b1220d3c4244d2e2667294522cace9ba0fbc47"
+    },
+    "mbpp_train_882": {
+      "generation": "8e03efd4766a3e60bd046928099b35e76204c993ca834f8069574d1b9eda1a9a",
+      "judgement": "0ba4eeedfeef26e1de3eb5b8b3adafd44d75ed0e33a39383b50570522354242b"
+    },
+    "mbpp_train_898": {
+      "generation": "7a3ab119e7660c1c57947765252a269efbf1b5395ed28d97ccc871ddb1d23a00",
+      "judgement": "9fad8e73371aecf7cb6dcc16a85c4b48cbfc6faa8c7c5c3b6ef327640ae71a69"
+    },
+    "mbpp_train_900": {
+      "generation": "439e4eb6b4bfc3114f40813a7d3f9265a87e80c4c6bed9a93822e2eb5c2a9e42",
+      "judgement": "97cc5319d46ac56b02372fa493b7c6d51dcc45f172c8d728a8b2040e50002676"
+    },
+    "mbpp_train_906": {
+      "generation": "89ebc93c6ba379e95154df0c55a39f8b0d2cdccda436ed7986dc76812bbb8eec",
+      "judgement": "115104848ebc5e1fb825e984b1b2ee3745224ca83ade440c18c9e7884e5ee7bd"
+    },
+    "mbpp_train_907": {
+      "generation": "366c06a4d69ce7fd9c969b1c961c4b902e853f3397a6c5775bf582e3d30ec716",
+      "judgement": "afea1e6b9ba2a4bc83d376166a2ceedf757e9e3170ce13e98aa3374b8b1e25c1"
+    },
+    "mbpp_train_910": {
+      "generation": "17c9188f1c2682bbd625b226136ccb42f14451919fee06ad5f629ffac35827cd",
+      "judgement": "0c8e16f6d05739df0ca6c32fef495c1222b2788e8c3a3c0df2e06bf131f82845"
+    },
+    "mbpp_train_912": {
+      "generation": "55f30801a787f80efcc02ef347cc74efc4e068e3158c60358fd70dd830975962",
+      "judgement": "a2a93fb39c79f0689b37b20115937698865d24ad968be7a04b2e6a39646331e6"
+    },
+    "mbpp_train_916": {
+      "generation": "f9d9128b3004c7c496fa1c656f6bbca87e9cb24ae868142a20f7e39f2fe290d0",
+      "judgement": "10179b462a37c588800ba5f0dcdc31a2ded634d4cf7b69cf22b7941de687370c"
+    },
+    "mbpp_train_917": {
+      "generation": "c2f2d2ae4cbfc39dcb7ee8a7e5e54a844b7b89388db82114a99ab96e6bc67412",
+      "judgement": "4972fd0fa2cadd0a118138df75fadef334b66d20130e1fb8fc5671c90038e6a8"
+    },
+    "mbpp_train_920": {
+      "generation": "3d02bbf1f41f75d816cbca0db5b6b52ed652bb877b642a262c83cff890a32130",
+      "judgement": "eeb4acd79dfc06769d842bb1f4f0cb6c6efd1f04016cdc17d562822f6205958a"
+    },
+    "mbpp_train_926": {
+      "generation": "51a1c2b6a56f7da0a90e902f04c0b4d9df1c1ea4cdb85d495cfd2189bcc8fa9b",
+      "judgement": "5d97b898557f091a15313f6e92172f2993dd88522b13fccc56d4a6d7c9a81ed8"
+    },
+    "mbpp_train_939": {
+      "generation": "9ad6ca07d38e44626d1c0adaf2290f2042e5eb4b16947bcb00660edbd3a9c1f1",
+      "judgement": "3afc57b0333228ce837ab9c4ada4e2b79ea92f666fe4a136c564bf17eaa0bd09"
+    },
+    "mbpp_train_944": {
+      "generation": "549ab9a626d2b932d2221046ca7fb65b5669becabbcf39e2082ca6a9480b59a3",
+      "judgement": "c098e25803771da1dbfb4e78efb38738bc453fce2c6e54ce7da51d799e4e16c6"
+    },
+    "mbpp_train_949": {
+      "generation": "4d235d8a71844f548a3996f5eec40178ba346f532362d73c506c07a758536c81",
+      "judgement": "808b2f01039535804eeeceb65547adc2c0b0c5cf6adea9a179dfd367b143c30a"
+    },
+    "mbpp_train_951": {
+      "generation": "552e3954cb4ab0e878294da04145db2f4e94eef83ffd94ff7ab314f0d1378a28",
+      "judgement": "28468bb21fd4e0e24060ca4b3f3997d8632cc3e6f6cc9bfc568424cf705bf1a4"
+    },
+    "mbpp_train_954": {
+      "generation": "c4afc0cac673a36a4754896ba4edac654bfdce669ce828fdd6dd3ccb64735ad2",
+      "judgement": "050bb94e819bfc5c4f52c398905bd0303e5e605c8ae82464b67481969f795b8a"
+    },
+    "mbpp_train_963": {
+      "generation": "bc080a8d96728a8cabdf75c5609dd630e415c7acce7fd1f1e6612fba358996e3",
+      "judgement": "14272a6fd67b058abfad4830d459be53e81aa59a253abb40f6e002697ca8ebe2"
+    },
+    "mbpp_train_967": {
+      "generation": "312bd8654572c2cadf42d24726c66b16fcaee66907da185a7422f1684b8b2196",
+      "judgement": "99adba2bb7337f04a3044e83e417d7fdd46f4310314df644be4fce9280d67cb5"
+    },
+    "mbpp_train_968": {
+      "generation": "4bb8ebb2c10aac741ede17ba3984e03c4c84763003849503e0a9e82a6bb65a03",
+      "judgement": "479ac8c64d3ae6c80df6be5b22adbb02337f4bc7ced4cdc2543dcf74e55187b2"
+    },
+    "mbpp_train_971": {
+      "generation": "e344e58e6e9c94e8bc919057597efb64eb06ce0052a4eae54f23b8762d413781",
+      "judgement": "566a0790f6b52cf08ee7b7c6cb7c4572a09c82d13963c2b37808418eae254572"
+    }
+  },
+  "generation": "No resampling; original 744 completions unchanged",
+  "tests": "Identical frozen tests and reference rows as original profile; quarantined 743 excluded"
+}

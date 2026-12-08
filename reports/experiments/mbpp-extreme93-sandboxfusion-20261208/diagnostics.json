@@ -1,0 +1,17 @@
+{
+  "changed_test_pass_counts": 0,
+  "changed_per_test_statuses": 0,
+  "partial_test_positive_candidates": 131,
+  "tasks_with_partial_test_success": 24,
+  "runtime_error_types": {
+    "TypeError": 147,
+    "NameError": 12,
+    "ValueError": 53,
+    "AttributeError": 5,
+    "KeyError": 36,
+    "IndexError": 6,
+    "IllegalMonthError": 1,
+    "RecursionError": 2,
+    "ZeroDivisionError": 1
+  }
+}

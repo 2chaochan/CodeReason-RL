@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "tasks": 93,
+  "candidates": 744,
+  "resampled": false,
+  "old_binary_positive_tasks": 0,
+  "new_binary_positive_tasks": 0,
+  "new_binary_positive_candidates": 0,
+  "still_zero_of_8": 93,
+  "new_binary_mixed_groups": 0,
+  "old_dense_positive_tasks": 93,
+  "new_dense_positive_tasks": 93,
+  "old_dense_positive_candidates": 736,
+  "new_dense_positive_candidates": 736,
+  "old_statuses": {
+    "syntax_error": 1,
+    "wrong_answer": 645,
+    "runtime_error": 91,
+    "timeout": 6,
+    "security_violation": 1
+  },
+  "new_statuses": {
+    "syntax_error": 1,
+    "wrong_answer": 645,
+    "runtime_error": 91,
+    "timeout": 6,
+    "security_violation": 1
+  },
+  "status_transitions": {
+    "syntax_error -> syntax_error": 1,
+    "wrong_answer -> wrong_answer": 645,
+    "runtime_error -> runtime_error": 91,
+    "timeout -> timeout": 6,
+    "security_violation -> security_violation": 1
+  },
+  "changed_binary_candidates": 0,
+  "changed_dense_candidates": 0,
+  "recovered_tasks": [],
+  "positive_meaning": "Binary positive = all frozen tests pass. Dense positive may reward valid syntax or partially passing tests; not equivalent to a correct solution.",
+  "seconds": 173.9
+}
