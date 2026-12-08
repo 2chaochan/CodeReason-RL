@@ -1,0 +1,112 @@
+{
+  "models": {
+    "base": {
+      "path": "/private/CodeReason-migration/models/Qwen3-4B-Base",
+      "weights": {
+        "model-00001-of-00003.safetensors": "4c807e2503d68ae373d508689d00a41f4b33f33c2536da97ab81a20caddc1241",
+        "model-00003-of-00003.safetensors": "c7b1aa8fb672de2e00423c99876926022e50b18d4f0d140670788510a27f9965",
+        "model-00002-of-00003.safetensors": "f4707585548b2fc75a6b1d732e8465c62040a8699903c32850781beeb9b27826"
+      },
+      "selection": "Original Base pinned revision 906bfd4b4dc7f14ee4320094d8b41684abff8539; no adapter"
+    },
+    "old_sft": {
+      "path": "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+      "weights": {
+        "model-00001-of-00005.safetensors": "8b8203eb901a9b9040f0faadc43f2cb138e73a404661ea6a45274a5fd876676e",
+        "model-00002-of-00005.safetensors": "fc9a317b51a59cdb90c28b2cf12086cb9c9f0c8681197d352a2ec58dad549a27",
+        "model-00003-of-00005.safetensors": "46fc4f038266e273ea0a11713b4e488c701336a7583d744a93a51edb2dfec9c6",
+        "model-00004-of-00005.safetensors": "86093fa0026507b771271f57163269b5797f0fe978d67afbaee5106d297b3e11",
+        "model-00005-of-00005.safetensors": "6dff695a15e03e75076f6bf437d8c9869924d6227e65a864245f3376cadc0452"
+      },
+      "selection": "Original fixed SFT merge"
+    },
+    "wide_sft": {
+      "path": "/private/CodeReason-migration/models/Qwen3-4B-Base",
+      "weights": {
+        "model-00001-of-00003.safetensors": "4c807e2503d68ae373d508689d00a41f4b33f33c2536da97ab81a20caddc1241",
+        "model-00003-of-00003.safetensors": "c7b1aa8fb672de2e00423c99876926022e50b18d4f0d140670788510a27f9965",
+        "model-00002-of-00003.safetensors": "f4707585548b2fc75a6b1d732e8465c62040a8699903c32850781beeb9b27826"
+      },
+      "adapter": "/private/outputs/sft-wide7646-20261208/train/adapter",
+      "adapter_files": {
+        "adapter_model.safetensors": "905a113b8dec721437bd2899b6d5fc7a1ceea505a27c4c2acf53014b84139b74",
+        "adapter_config.json": "824bf063be86290f7147d9f23682588f49fee39e61e375fa2c015c9668d05139"
+      },
+      "selection": "Checkpoint450; chosen by internal SFT validation loss"
+    },
+    "old_sft_grpo": {
+      "path": "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+      "weights": {
+        "model-00001-of-00005.safetensors": "8b8203eb901a9b9040f0faadc43f2cb138e73a404661ea6a45274a5fd876676e",
+        "model-00002-of-00005.safetensors": "fc9a317b51a59cdb90c28b2cf12086cb9c9f0c8681197d352a2ec58dad549a27",
+        "model-00003-of-00005.safetensors": "46fc4f038266e273ea0a11713b4e488c701336a7583d744a93a51edb2dfec9c6",
+        "model-00004-of-00005.safetensors": "86093fa0026507b771271f57163269b5797f0fe978d67afbaee5106d297b3e11",
+        "model-00005-of-00005.safetensors": "6dff695a15e03e75076f6bf437d8c9869924d6227e65a864245f3376cadc0452"
+      },
+      "adapter": "/private/outputs/grpo-fit64-20261208/fit/adapter",
+      "adapter_files": {
+        "adapter_model.safetensors": "93c71a83e8bd848ce9af86c4923b460129d335514ab9e07176633641a8e2578b",
+        "adapter_config.json": "f05a5eee0bcca1b215b5fe1534fd9c22dcf896337386dc5125defafd9a10622f"
+      },
+      "selection": "Preselected fit64 final step512; 64 tasks x8 epochs; not picked by this evaluation"
+    }
+  },
+  "data": {
+    "manifest_sha256": "764ba31239e8048e7463e856dfdbcaed4ab8f246324fedef18b2f08b30ced8f5",
+    "reference_fingerprint": "6c34231797dcaf46ba9dfe45df2abf03112a0bdd4cb891a057b83cc533fad70f",
+    "split_hashes": {
+      "train": "39f0efa82fe0b242a39e51f98dc31183a5da3a743249613b3acceaf7b3cded70",
+      "validation": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349"
+    }
+  },
+  "tasks_sha256": "a5f766c51771baf5769213dcd86a1215f1662a55109519cbf2db08a519a5d349",
+  "prompts_sha256": "23a96df5bf58ef1e1bc52268ecb1f7ead7a1d5184789615548044a59d05eb37d",
+  "generator_sha256": "033862cc2e31b780a7b57f58dd93ef7f9f9c6fbd5c81f4eb515bef9dde49e2a5",
+  "decoding": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 512,
+    "sampled_per_task": 32,
+    "greedy_per_task": 1,
+    "sample_batch_size": 8,
+    "dtype": "bf16",
+    "task_seed": "sha256 JSON(seed,task_id,block), block -1 greedy / 0..3 sampled"
+  },
+  "judge_identity": {
+    "kind": "sandboxfusion",
+    "runtime": {
+      "engine": "sandboxfusion",
+      "endpoint": "http://127.0.0.1:18080",
+      "remote": {
+        "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+        "uid": 1000,
+        "server_files": {
+          "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+          "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+          "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+        }
+      },
+      "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+  },
+  "metrics": "Greedy independent of sampling; sample pass@k=mean[1-C(32-c,k)/C(32,k)] for k1,8,32; first8 observed coverage reported separately",
+  "notes": [
+    "No training; fixed87 previously used in recipe development, not a fresh final test.",
+    "Use original validation tasks/tests/prompt interfaces, not MBPP train or test.",
+    "New wide SFT prepared with all90 MBPP validation references reserved; no extra SFT training on these tasks.",
+    "One set of32 independent sampled continuations per task; estimates have sampling uncertainty.",
+    "Same current SandboxFusion for all4; infrastructure failures abort rather than receive zero reward.",
+    "SFT precision/hardware differs across training recipes; cannot isolate data breadth causally.",
+    "Unknown Base pretraining contamination is not certified absent."
+  ]
+}
