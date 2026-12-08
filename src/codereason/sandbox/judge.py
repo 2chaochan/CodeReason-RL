@@ -64,6 +64,11 @@ def literal(node, sizeof=None):
         return -value if isinstance(node.op, ast.USub) else value
     if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Add):
         return literal(node.left, sizeof) + literal(node.right, sizeof)
+    if isinstance(node,ast.BinOp) and isinstance(node.op,ast.Div):
+        left,right=literal(node.left,sizeof),literal(node.right,sizeof)
+        if type(left) not in (int,float) or type(right) not in (int,float) or right==0:
+            raise UnsupportedTest('unsupported literal division')
+        return left/right
     if isinstance(node, ast.Name) and node.id in {"str", "float", "int", "bool"}:
         return {"str": str, "float": float, "int": int, "bool": bool}[node.id]
     if (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)

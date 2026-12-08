@@ -5,6 +5,7 @@ import json
 import resource
 import signal
 import sys
+import math
 
 
 class OutputLimit(Exception):
@@ -20,7 +21,8 @@ class BoundedOutput(io.StringIO):
 
 def run(payload):
     resource.setrlimit(resource.RLIMIT_AS, (256 * 1024**2, 256 * 1024**2))
-    resource.setrlimit(resource.RLIMIT_CPU, (3, 4))
+    cpu=max(3,math.ceil(payload.get('seconds',2))+1)
+    resource.setrlimit(resource.RLIMIT_CPU, (cpu, cpu+1))
     resource.setrlimit(resource.RLIMIT_FSIZE, (0, 0))
     resource.setrlimit(resource.RLIMIT_NOFILE, (64, 64))
     if payload.get("mode") == "sizeof":

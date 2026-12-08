@@ -1,0 +1,1487 @@
+[
+  {
+    "task_id": "mbpp_test_15",
+    "text": "Write a function to split a string at lowercase letters.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_647",
+        "ratio": 0.9454545454545454
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_17",
+    "text": "Write a function to find the perimeter of a square.",
+    "hits": [
+      {
+        "reason": "reference_ast_overlap",
+        "other": "mbpp_train_716"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_716"
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_716",
+        "ratio": 0.9
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_25",
+    "text": "Write a python function to find the product of non-repeated elements in a given array.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_777",
+        "ratio": 0.9518072289156626
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_29",
+    "text": "Write a python function to find the element occurring odd number of times.",
+    "hits": [
+      {
+        "reason": "reference_ast_overlap",
+        "other": "mbpp_train_842"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_842"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_32",
+    "text": "Write a python function to find the largest prime factor of a given number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "sft_train_547",
+        "ratio": 0.9530201342281879
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_38",
+    "text": "Write a function to find the division of first even and odd number of a given list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_784",
+        "ratio": 0.9202453987730062
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_881",
+        "ratio": 0.9433962264150944
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_594",
+        "ratio": 0.927710843373494
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_42",
+    "text": "Write a python function to find the sum of repeated elements in a given array.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_777",
+        "ratio": 0.9746835443037974
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_43",
+    "text": "Write a function to find sequences of lowercase letters joined with an underscore using regex.",
+    "hits": [
+      {
+        "reason": "within_test_duplicate",
+        "other": "earlier official test row"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_45",
+    "text": "Write a function to find the gcd of the given array elements.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_520",
+        "ratio": 0.9666666666666667
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_52",
+    "text": "Write a function to caluclate area of a parallelogram.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_543"
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_882",
+        "ratio": 0.918918918918919
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_54",
+    "text": "Write a function to sort the given array by using counting sort.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_940",
+        "ratio": 0.9016393442622951
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_59",
+    "text": "Write a function to find the nth octagonal number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_641",
+        "ratio": 0.9591836734693877
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_62",
+    "text": "Write a python function to find smallest number in a list.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_202"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_64",
+    "text": "Write a function to sort a list of tuples using lambda.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_177"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_67",
+    "text": "Write a function to find the number of ways to partition a set of bell numbers.",
+    "hits": [
+      {
+        "reason": "reference_ast_overlap",
+        "other": "mbpp_train_608"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_608"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_71",
+    "text": "Write a function to sort a list of elements using comb sort.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_516",
+        "ratio": 0.9243697478991597
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_72",
+    "text": "Write a python function to check whether the given number can be represented as difference of two squares or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_683",
+        "ratio": 0.9216589861751152
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_79",
+    "text": "Write a python function to check whether the length of the word is odd or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_964",
+        "ratio": 0.9548387096774194
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_85",
+    "text": "Write a function to find the surface area of a sphere.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_574",
+        "ratio": 0.9074074074074074
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_87",
+    "text": "Write a function to merge three dictionaries into a single expression.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_821",
+        "ratio": 0.9558823529411765
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_90",
+    "text": "Write a python function to find the length of the longest word.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_947",
+        "ratio": 0.944
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_92",
+    "text": "Write a function to check whether the given number is undulating or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_598",
+        "ratio": 0.9219858156028369
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_95",
+    "text": "Write a python function to find the minimum length of sublist.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_562",
+        "ratio": 0.9672131147540983
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_98",
+    "text": "Write a function to multiply all the numbers in a list and divide with the length of the list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_886",
+        "ratio": 0.9239130434782609
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_99",
+    "text": "Write a function to convert the given decimal number to its binary equivalent.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_256"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_118",
+    "text": "[link text](https:// [link text](https:// [link text](https://)))write a function to convert a string to a list.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_708"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_124",
+    "text": "Write a function to get the angle of a complex number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_688",
+        "ratio": 0.9345794392523364
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_130",
+    "text": "Write a function to find the item with maximum frequency in a given list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_658",
+        "ratio": 0.9178082191780822
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_133",
+    "text": "Write a function to calculate the sum of the negative numbers of a given list of numbers using lambda function.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_870",
+        "ratio": 0.9636363636363636
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_135",
+    "text": "Write a function to find the nth hexagonal number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_641",
+        "ratio": 0.9387755102040817
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_141",
+    "text": "Write a function to sort a list of elements using pancake sort.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_516",
+        "ratio": 0.9180327868852459
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_145",
+    "text": "Write a python function to find the maximum difference between any two elements in a given array.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_763",
+        "ratio": 0.9791666666666666
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_147",
+    "text": "Write a function to find the maximum total path sum in the given triangle.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_974",
+        "ratio": 0.9726027397260274
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_151",
+    "text": "Write a python function to check whether the given number is co-prime or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_803",
+        "ratio": 0.9
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_152",
+    "text": "Write a function to sort the given array by using merge sort.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_940",
+        "ratio": 0.9411764705882353
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_154",
+    "text": "Write a function to extract every specified element from a given two dimensional list.",
+    "hits": [
+      {
+        "reason": "within_test_duplicate",
+        "other": "earlier official test row"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_163",
+    "text": "Write a function to calculate the area of a regular polygon.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_789",
+        "ratio": 0.926829268292683
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_166",
+    "text": "Write a python function to count the pairs with xor as an even number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_556",
+        "ratio": 0.948905109489051
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_168",
+    "text": "Write a python function to find the frequency of a number in a given array.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_4"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_15"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_382"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_2899"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_2904"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_170",
+    "text": "Write a function to find sum of the numbers in a list between the indices of a specified range.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_649"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_171",
+    "text": "Write a function to find the perimeter of a pentagon.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_654",
+        "ratio": 0.9142857142857143
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_173",
+    "text": "Write a function to remove everything except alphanumeric characters from a string.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_676"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_176",
+    "text": "Write a function to find the perimeter of a triangle.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_654",
+        "ratio": 0.9523809523809523
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_188",
+    "text": "Write a python function to check whether the given number can be represented by product of two squares or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_683",
+        "ratio": 0.9626168224299065
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_191",
+    "text": "Write a function to check whether the given month name contains 30 days or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_762",
+        "ratio": 0.9746835443037974
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_820",
+        "ratio": 0.9493670886075949
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_866",
+        "ratio": 0.9871794871794872
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_195",
+    "text": "Write a python function to find the first position of an element in a sorted array.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_793",
+        "ratio": 0.9693251533742331
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_203",
+    "text": "Write a python function to find the hamming distance between given two integers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_558",
+        "ratio": 0.9066666666666666
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_204",
+    "text": "Write a python function to count the occurrence of a given character in a string.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_666"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_205",
+    "text": "Write a function to find the inversions of tuple elements in the given tuple list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_514",
+        "ratio": 0.9316770186335404
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_212",
+    "text": "Write a python function to find the sum of fourth power of n natural numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_634",
+        "ratio": 0.9325153374233128
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_655",
+        "ratio": 0.9668874172185431
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_770",
+        "ratio": 0.9382716049382716
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_549",
+        "ratio": 0.906832298136646
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_216",
+    "text": "Write a function to check if a nested list is a subset of another nested list.",
+    "hits": [
+      {
+        "reason": "normalized_text_overlap",
+        "other": "mbpp_train_872"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_217",
+    "text": "Write a python function to find the first repeated character in a given string.",
+    "hits": [
+      {
+        "reason": "normalized_text_overlap",
+        "other": "mbpp_train_602"
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_537",
+        "ratio": 0.9271523178807947
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_220",
+    "text": "Write a function to replace maximum n occurrences of spaces, commas, or dots with a colon.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_732",
+        "ratio": 0.9404761904761905
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_221",
+    "text": "Write a python function to find the first even number in a given list of numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_807",
+        "ratio": 0.9559748427672956
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_225",
+    "text": "Write a python function to find the minimum element in a sorted and rotated array.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_550",
+        "ratio": 0.9753086419753086
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_227",
+    "text": "Write a function to find minimum of three numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_672",
+        "ratio": 0.9591836734693877
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_970",
+        "ratio": 0.9375
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_228",
+    "text": "Write a python function to check whether all the bits are unset in the given range or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_884",
+        "ratio": 0.9310344827586207
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_232",
+    "text": "Write a function to get the n largest items from a dataset.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_prompt_10",
+        "ratio": 0.9401709401709402
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_233",
+    "text": "Write a function to find the lateral surface area of a cylinder.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_731",
+        "ratio": 0.9508196721311475
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_574",
+        "ratio": 0.9322033898305084
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_248",
+    "text": "Write a function to calculate the harmonic sum of n-1.",
+    "hits": [
+      {
+        "reason": "normalized_text_overlap",
+        "other": "mbpp_train_704"
+      },
+      {
+        "reason": "reference_ast_overlap",
+        "other": "mbpp_train_704"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_704"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_257",
+    "text": "Write a function to swap two numbers.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_967"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_258",
+    "text": "Write a function to find number of odd elements in the given list using lambda function.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_697",
+        "ratio": 0.96
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_266",
+    "text": "Write a function to find the lateral surface area of a cube.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_731",
+        "ratio": 0.9661016949152542
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_267",
+    "text": "Write a python function to find the sum of squares of first n odd natural numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_770",
+        "ratio": 0.9221556886227545
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_549",
+        "ratio": 0.9036144578313253
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_271",
+    "text": "Write a python function to find the sum of fifth power of first n even natural numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_634",
+        "ratio": 0.9710982658959537
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_655",
+        "ratio": 0.9316770186335404
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_770",
+        "ratio": 0.9302325581395349
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_549",
+        "ratio": 0.9590643274853801
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_279",
+    "text": "Write a function to find the nth decagonal number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_641",
+        "ratio": 0.9387755102040817
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_934",
+        "ratio": 0.9072164948453608
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_282",
+    "text": "Write a function to substaract two lists using map and lambda function.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_729",
+        "ratio": 0.9172932330827067
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_285",
+    "text": "Write a function that matches a string that has an a followed by two to three 'b'.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_787",
+        "ratio": 0.9536423841059603
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_287",
+    "text": "Write a python function to find the sum of squares of first n even natural numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_634",
+        "ratio": 0.9230769230769231
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_290",
+    "text": "Write a function to find the list of lists with maximum length.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_528",
+        "ratio": 0.967741935483871
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_296",
+    "text": "Write a python function to count inversions in an array.",
+    "hits": [
+      {
+        "reason": "reference_ast_overlap",
+        "other": "mbpp_train_841"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_841"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_310",
+    "text": "Write a function to convert a given string to a tuple.",
+    "hits": [
+      {
+        "reason": "reference_ast_overlap",
+        "other": "mbpp_validation_538"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_validation_538"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_311",
+    "text": "Write a python function to set the left most unset bit.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_671",
+        "ratio": 0.9357798165137615
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_316",
+    "text": "Write a function to find the index of the last occurrence of a given number in a sorted array.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_733",
+        "ratio": 0.9732620320855615
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_327",
+    "text": "Write a function to print check if the triangle is isosceles or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_521",
+        "ratio": 0.9393939393939394
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_328",
+    "text": "Write a function to rotate a given list by specified number of items to the left direction.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_743",
+        "ratio": 0.9613259668508287
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_333",
+    "text": "Write a python function to sort a list according to the second element in sublist.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_177"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_336",
+    "text": "Write a function to check whether the given month name contains 28 days or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_762",
+        "ratio": 0.9493670886075949
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_820",
+        "ratio": 0.9746835443037974
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_866",
+        "ratio": 0.9743589743589743
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_338",
+    "text": "Write a python function to count the number of substrings with same first and last characters.",
+    "hits": [
+      {
+        "reason": "within_test_duplicate",
+        "other": "earlier official test row"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_347",
+    "text": "Write a python function to count the number of squares in a rectangle.",
+    "hits": [
+      {
+        "reason": "within_test_duplicate",
+        "other": "earlier official test row"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_353",
+    "text": "Write a function to remove a specified column from a given nested list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_551",
+        "ratio": 0.9219858156028369
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_362",
+    "text": "Write a python function to find the item with maximum occurrences in a given list.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_658"
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_658",
+        "ratio": 0.9548387096774194
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_365",
+    "text": "Write a python function to count the number of digits of a given number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_845",
+        "ratio": 0.9161290322580645
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_369",
+    "text": "Write a function to find the lateral surface area of cuboid",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_731",
+        "ratio": 0.9322033898305084
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_373",
+    "text": "Write a function to find the volume of a cuboid.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_564"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_379",
+    "text": "Write a function to find the surface area of a cuboid.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_574",
+        "ratio": 0.9259259259259259
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_388",
+    "text": "Write a python function to find the highest power of 2 that is less than or equal to n.",
+    "hits": [
+      {
+        "reason": "within_test_duplicate",
+        "other": "earlier official test row"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_395",
+    "text": "Write a python function to find the first non-repeated character in a given string.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_602",
+        "ratio": 0.975
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_537",
+        "ratio": 0.9032258064516129
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_402",
+    "text": "Write a function to compute the value of ncr%p.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_952",
+        "ratio": 0.9583333333333334
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_405",
+    "text": "Write a function to check whether an element exists within a tuple.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_703"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_1921"
+      },
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_2594"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_412",
+    "text": "Write a python function to remove odd numbers from a given list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_824",
+        "ratio": 0.9448818897637795
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_415",
+    "text": "Write a python function to find a pair with highest product from a given array of integers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_922",
+        "ratio": 0.9378531073446328
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_420",
+    "text": "Write a python function to find the cube sum of first n even natural numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_837",
+        "ratio": 0.9536423841059603
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_427",
+    "text": "Write a function to convert a date of yyyy-mm-dd format to dd-mm-yyyy format by using regex.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_928",
+        "ratio": 0.9101796407185628
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_428",
+    "text": "Write a function to sort the given array by using shell sort.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_940",
+        "ratio": 0.957983193277311
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_432",
+    "text": "Write a function to find the median of a trapezium.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_848",
+        "ratio": 0.9387755102040817
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_434",
+    "text": "Write a function that matches a string that has an a followed by one or more b's.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_719",
+        "ratio": 0.968944099378882
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_435",
+    "text": "Write a python function to find the last digit of a given number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_577",
+        "ratio": 0.9078014184397163
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_439",
+    "text": "Write a function to convert a list of multiple integers into a single integer.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_673",
+        "ratio": 0.9565217391304348
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_440",
+    "text": "Write a function to find all adverbs and their positions in a given sentence.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_584",
+        "ratio": 0.9101796407185628
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_441",
+    "text": "Write a function to find the surface area of a cube.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_574",
+        "ratio": 0.9245283018867925
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_442",
+    "text": "Write a function to find the ration of positive numbers in an array of integers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_530",
+        "ratio": 0.9493670886075949
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_443",
+    "text": "Write a python function to find the largest negative number from the given list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_517",
+        "ratio": 0.9554140127388535
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_447",
+    "text": "Write a function to find cubes of individual elements in a list using lambda function.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_623",
+        "ratio": 0.9050279329608939
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_prompt_8",
+        "ratio": 0.9651162790697675
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_451",
+    "text": "Write a function to remove all whitespaces from the given string using regex.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "mbpp_train_800"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_452",
+    "text": "Write a function that gives loss amount if the given amount has loss else return none.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_954",
+        "ratio": 0.9080459770114943
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_453",
+    "text": "Write a python function to find the sum of even factors of a number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_853",
+        "ratio": 0.9147286821705426
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_455",
+    "text": "Write a function to check whether the given month number contains 31 days or not.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_762",
+        "ratio": 0.9875
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_820",
+        "ratio": 0.975
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_866",
+        "ratio": 0.9746835443037974
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_458",
+    "text": "Write a function to find the area of a rectangle.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_543"
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_654",
+        "ratio": 0.9108910891089109
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_460",
+    "text": "Write a python function to get the first element of each sublist.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_2393"
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_893",
+        "ratio": 0.9606299212598425
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_470",
+    "text": "Write a function to find the pairwise addition of the elements of the given tuples.",
+    "hits": [
+      {
+        "reason": "within_test_duplicate",
+        "other": "earlier official test row"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_474",
+    "text": "Write a function to replace characters in a string.",
+    "hits": [
+      {
+        "reason": "alpha_reference_ast_overlap",
+        "other": "sft_train_998"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_477",
+    "text": "Write a python function to convert the given string to lower case.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_624",
+        "ratio": 0.9538461538461539
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_479",
+    "text": "Write a python function to find the first digit of a given number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_657",
+        "ratio": 0.9090909090909091
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_495",
+    "text": "Write a function to remove lowercase substrings from a given string by using regex.",
+    "hits": [
+      {
+        "reason": "within_test_duplicate",
+        "other": "earlier official test row"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_496",
+    "text": "Write a function to find the smallest integers from a given list of numbers using heap queue algorithm.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_prompt_4",
+        "ratio": 0.9655172413793104
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_497",
+    "text": "Write a function to find the surface area of a cone.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_731",
+        "ratio": 0.9272727272727272
+      },
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_validation_574",
+        "ratio": 0.9433962264150944
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_498",
+    "text": "Write a python function to find gcd of two positive integers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_876",
+        "ratio": 0.9666666666666667
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_503",
+    "text": "Write a function to add consecutive numbers of a given list.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_690",
+        "ratio": 0.9105691056910569
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_504",
+    "text": "Write a python function to find the cube sum of first n natural numbers.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_837",
+        "ratio": 0.9726027397260274
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_test_509",
+    "text": "Write a python function to find the average of odd numbers till a given odd number.",
+    "hits": [
+      {
+        "reason": "conservative_near_text",
+        "other": "mbpp_train_664",
+        "ratio": 0.9156626506024096
+      }
+    ]
+  }
+]

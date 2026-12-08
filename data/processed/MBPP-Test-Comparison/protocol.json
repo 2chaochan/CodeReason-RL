@@ -1,0 +1,215 @@
+{
+  "frozen_before_model_test_scoring": true,
+  "models": {
+    "sft": {
+      "merged_sft": {
+        "manifest_sha256": "9d6ead6023b68bdbf04f4740dcb71c6e00da5e8e00c5a7d0ce9c7a99ccb6621d",
+        "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+        "sft_adapter_sha256": "f10cece7ead4dfc2bf645f08806b5a586388fcd283f85bc15adaf5368c325bae",
+        "merge_logits_verified": true,
+        "verification_dtype": "fp32",
+        "saved_dtype": "bf16",
+        "anchor_source": "first three verified validation prompts; no test execution/checkpoint selection",
+        "max_logit_errors": [
+          3.3855438232421875e-05,
+          2.86102294921875e-05,
+          2.86102294921875e-05
+        ],
+        "files": {
+          "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "chat_template.jinja": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+          "config.json": "0a7cb83af085ee2147ad20ad7e302df9f843263b32c13d47462033f5b6ddc79e",
+          "generation_config.json": "ce8f331663b06a8432e8531185822a55f95cc92cde3ff9518e05e0c73d6918d3",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "model-00001-of-00005.safetensors": "8b8203eb901a9b9040f0faadc43f2cb138e73a404661ea6a45274a5fd876676e",
+          "model-00002-of-00005.safetensors": "fc9a317b51a59cdb90c28b2cf12086cb9c9f0c8681197d352a2ec58dad549a27",
+          "model-00003-of-00005.safetensors": "46fc4f038266e273ea0a11713b4e488c701336a7583d744a93a51edb2dfec9c6",
+          "model-00004-of-00005.safetensors": "86093fa0026507b771271f57163269b5797f0fe978d67afbaee5106d297b3e11",
+          "model-00005-of-00005.safetensors": "6dff695a15e03e75076f6bf437d8c9869924d6227e65a864245f3376cadc0452",
+          "model.safetensors.index.json": "da064cb18ad508c6386bc3004e80b7b432fd8a3faadcc94610a42f83bf3d205a",
+          "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "67e5a0a11cd35f9c00ee52e0af4cdc0baa75fea0cb5fce7d1beb251b4621d15c",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": {
+          "python": "3.12.3",
+          "packages": {
+            "transformers": "4.57.1",
+            "trl": "0.28.0",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1",
+            "torch": "2.6.0+cu124",
+            "datasets": "4.5.0",
+            "safetensors": "0.8.0",
+            "tokenizers": "0.22.2"
+          },
+          "git_commit": "fc82b44194c513984c4c0e6dd047ab59031ca889",
+          "cuda_runtime": "12.4",
+          "gpu": "NVIDIA GeForce RTX 4090"
+        },
+        "wall_seconds": 20.273153432644904,
+        "note": "Merged unquantized base + SFT adapter; differs from the earlier NF4 SFT diagnostic loading."
+      }
+    },
+    "grpo": {
+      "merged_sft": {
+        "manifest_sha256": "9d6ead6023b68bdbf04f4740dcb71c6e00da5e8e00c5a7d0ce9c7a99ccb6621d",
+        "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+        "sft_adapter_sha256": "f10cece7ead4dfc2bf645f08806b5a586388fcd283f85bc15adaf5368c325bae",
+        "merge_logits_verified": true,
+        "verification_dtype": "fp32",
+        "saved_dtype": "bf16",
+        "anchor_source": "first three verified validation prompts; no test execution/checkpoint selection",
+        "max_logit_errors": [
+          3.3855438232421875e-05,
+          2.86102294921875e-05,
+          2.86102294921875e-05
+        ],
+        "files": {
+          "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "chat_template.jinja": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+          "config.json": "0a7cb83af085ee2147ad20ad7e302df9f843263b32c13d47462033f5b6ddc79e",
+          "generation_config.json": "ce8f331663b06a8432e8531185822a55f95cc92cde3ff9518e05e0c73d6918d3",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "model-00001-of-00005.safetensors": "8b8203eb901a9b9040f0faadc43f2cb138e73a404661ea6a45274a5fd876676e",
+          "model-00002-of-00005.safetensors": "fc9a317b51a59cdb90c28b2cf12086cb9c9f0c8681197d352a2ec58dad549a27",
+          "model-00003-of-00005.safetensors": "46fc4f038266e273ea0a11713b4e488c701336a7583d744a93a51edb2dfec9c6",
+          "model-00004-of-00005.safetensors": "86093fa0026507b771271f57163269b5797f0fe978d67afbaee5106d297b3e11",
+          "model-00005-of-00005.safetensors": "6dff695a15e03e75076f6bf437d8c9869924d6227e65a864245f3376cadc0452",
+          "model.safetensors.index.json": "da064cb18ad508c6386bc3004e80b7b432fd8a3faadcc94610a42f83bf3d205a",
+          "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "67e5a0a11cd35f9c00ee52e0af4cdc0baa75fea0cb5fce7d1beb251b4621d15c",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": {
+          "python": "3.12.3",
+          "packages": {
+            "transformers": "4.57.1",
+            "trl": "0.28.0",
+            "peft": "0.17.1",
+            "accelerate": "1.10.1",
+            "torch": "2.6.0+cu124",
+            "datasets": "4.5.0",
+            "safetensors": "0.8.0",
+            "tokenizers": "0.22.2"
+          },
+          "git_commit": "fc82b44194c513984c4c0e6dd047ab59031ca889",
+          "cuda_runtime": "12.4",
+          "gpu": "NVIDIA GeForce RTX 4090"
+        },
+        "wall_seconds": 20.273153432644904,
+        "note": "Merged unquantized base + SFT adapter; differs from the earlier NF4 SFT diagnostic loading."
+      },
+      "experiment": "grpo-fit64-20261208",
+      "step": 512,
+      "adapter_sha256": "93c71a83e8bd848ce9af86c4923b460129d335514ab9e07176633641a8e2578b"
+    }
+  },
+  "official_tasks": 500,
+  "strict_clean_tasks": 379,
+  "excluded_tasks": 121,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 512,
+    "dtype": "bf16",
+    "seed": 42
+  },
+  "judging": {
+    "engine": "sandboxfusion",
+    "test_seconds": 10,
+    "container_seconds": 20,
+    "memory_MiB": 256,
+    "comparison": "source Python equality; exact floats; typed function inputs"
+  },
+  "sources": {
+    "mbpp": {
+      "repo": "google-research-datasets/mbpp",
+      "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "files": [
+        {
+          "path": "data/raw/mbpp/README.md",
+          "bytes": 9058,
+          "sha256": "6377d5c76ba46b9e650daa6d5eb592e671c9b15586e39f23f50ed9bf2ac54cf6"
+        },
+        {
+          "path": "data/raw/mbpp/full/prompt-00000-of-00001.parquet",
+          "bytes": 7878,
+          "sha256": "a053e4bb85ceb77430ae80592addb4ca4dc6ba087592f9e04537800ee88b7431"
+        },
+        {
+          "path": "data/raw/mbpp/full/test-00000-of-00001.parquet",
+          "bytes": 115824,
+          "sha256": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77"
+        },
+        {
+          "path": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+          "bytes": 87223,
+          "sha256": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae"
+        },
+        {
+          "path": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+          "bytes": 25144,
+          "sha256": "3f0ec060987432d99fe8fb409d31e6c67445b208a01741c5583517c80a10fe80"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/prompt-00000-of-00001.parquet",
+          "bytes": 6717,
+          "sha256": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/test-00000-of-00001.parquet",
+          "bytes": 60864,
+          "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/train-00000-of-00001.parquet",
+          "bytes": 33854,
+          "sha256": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e"
+        },
+        {
+          "path": "data/raw/mbpp/sanitized/validation-00000-of-00001.parquet",
+          "bytes": 13987,
+          "sha256": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204"
+        }
+      ]
+    },
+    "humaneval": {
+      "repo": "openai/openai_humaneval",
+      "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+      "files": [
+        {
+          "path": "data/raw/openai_humaneval/README.md",
+          "bytes": 6523,
+          "sha256": "f81cb59f7dae73d1ee1069d7de3ba1c0f9d2bd80f4df6d6990d12bf488e5b5ef"
+        },
+        {
+          "path": "data/raw/openai_humaneval/openai_humaneval/test-00000-of-00001.parquet",
+          "bytes": 83920,
+          "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6"
+        }
+      ]
+    },
+    "sft": [
+      {
+        "path": "data/processed/CodeAlpaca-3K/train.jsonl",
+        "rows": 2916,
+        "sha256": "bfc64c11a85d48242fb9fc04e4025dc2974b1101637dea33e4a58fc151fbe625",
+        "actual_role": "train"
+      },
+      {
+        "path": "data/processed/CodeAlpaca-3K/test.jsonl",
+        "rows": 153,
+        "sha256": "53de20b89adc38b5743f81b7bbebbcaff11c22b5d9eb61a3e7ff051beb3a8171",
+        "actual_role": "checkpoint_selection_validation"
+      }
+    ]
+  },
+  "reserved_scope": "all MBPP train374/validation90/prompt10 plus actual CodeAlpaca SFT train and checkpoint-selection validation; actual GRPO fit64 train and validation are contained in these sets",
+  "dedup": "normalized text / function-normalized AST / identifier-normalized AST / Jaccard>=.7 and text ratio>=.9; conservative exclusions are not all confirmed semantic duplicates",
+  "limits": "Auditable train/development overlaps excluded. Unknown foundation-model pretraining contamination cannot be certified absent. Official500 results are secondary; strict-clean paired comparison is primary. No test-score checkpoint selection.",
+  "tasks_sha256": "23adf3464168e8ab5c664c28997b0bfd3446e7d6ea2a158f4695b24f24546bba",
+  "exclusions_sha256": "d48108bf495fa2f4b73e294858348b63b74d6a78d0ecd09aef3905f66344936a"
+}
