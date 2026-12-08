@@ -1,0 +1,1924 @@
+{
+  "scope": "MBPP official training374; diagnostic, not held-out generalization",
+  "model": {
+    "adapter_sha256": "905a113b8dec721437bd2899b6d5fc7a1ceea505a27c4c2acf53014b84139b74",
+    "adapter_config_sha256": "824bf063be86290f7147d9f23682588f49fee39e61e375fa2c015c9668d05139",
+    "base_weights": {
+      "model-00001-of-00003.safetensors": "4c807e2503d68ae373d508689d00a41f4b33f33c2536da97ab81a20caddc1241",
+      "model-00003-of-00003.safetensors": "c7b1aa8fb672de2e00423c99876926022e50b18d4f0d140670788510a27f9965",
+      "model-00002-of-00003.safetensors": "f4707585548b2fc75a6b1d732e8465c62040a8699903c32850781beeb9b27826"
+    },
+    "selection": "SFT internal validation loss; checkpoint450; fixed before MBPP scoring"
+  },
+  "catalog_sha256": "b2684d0462c23412c537334b25a9c4d55acbcc98fe88cd717843dba9aae82b2c",
+  "prompts_sha256": "881567605efeebc71f06cd93089e24d2993cda379d8ff436075617eecfbfa05d",
+  "old_generations": [
+    {
+      "task_id": "mbpp_train_601",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_601.json",
+      "sha256": "425f204bed4f5215bf0d076eb4facd092008c0c3f201ecad7f0346b9478e8005"
+    },
+    {
+      "task_id": "mbpp_train_602",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_602.json",
+      "sha256": "473523d7f59ad9fcd3226cd3478ea2d5579863ad7b96c4c1be677b74dfbf7a4c"
+    },
+    {
+      "task_id": "mbpp_train_603",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_603.json",
+      "sha256": "b429b1d14e3920f75cc457e40a103c24ba6005e57cef80e02ef13292b0a74b8b"
+    },
+    {
+      "task_id": "mbpp_train_604",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_604.json",
+      "sha256": "13100cdc3cb23659a09ae095b99f18532335760f0ce8cf025e622b3828a5c49b"
+    },
+    {
+      "task_id": "mbpp_train_605",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_605.json",
+      "sha256": "bdb7893df5d8fa74138d629f364fe6bad85c205b08537d57a7e3a06d92ce3ee2"
+    },
+    {
+      "task_id": "mbpp_train_606",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_606.json",
+      "sha256": "b148aae3ae8d99cc0e54723f52c59d0d55af6032bfe3528c276591e0af962171"
+    },
+    {
+      "task_id": "mbpp_train_607",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_607.json",
+      "sha256": "4700523430db086b149cc21ba9ab26f68b76a73b5d46fbcf442383746f72ab16"
+    },
+    {
+      "task_id": "mbpp_train_608",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_608.json",
+      "sha256": "2ab21868689b779af84cc9438527133bbbc2c3fa1a0689cf8a821a8daf3915e6"
+    },
+    {
+      "task_id": "mbpp_train_609",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_609.json",
+      "sha256": "004971079e3b0c87b5369e512cc8f430af980b3ee2a3768e5d0e7b4c8a7b3093"
+    },
+    {
+      "task_id": "mbpp_train_610",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_610.json",
+      "sha256": "0c08bf355556d5582c2140bf45f4ab0bb44c2a676f95b79792878fa60bd3ce4d"
+    },
+    {
+      "task_id": "mbpp_train_611",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_611.json",
+      "sha256": "43de987bd938290d6c1e8f0fe7e67e31b95e1b5dbd7304f9434a3aaf04259f5b"
+    },
+    {
+      "task_id": "mbpp_train_612",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_612.json",
+      "sha256": "fd887724948682790059ba7483d560d286b1c3d93d194077c98255faf5269e6a"
+    },
+    {
+      "task_id": "mbpp_train_613",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_613.json",
+      "sha256": "c0b90bf6912e62f4297cef0177fd73f65907be97c3855ff162e27cf68f4862e6"
+    },
+    {
+      "task_id": "mbpp_train_614",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_614.json",
+      "sha256": "e8f7495f9f06f9e944d089cad80ea085e91de88f74bd13c3ad0e09e7db512b88"
+    },
+    {
+      "task_id": "mbpp_train_615",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_615.json",
+      "sha256": "bb205dc36f706442ef331cd5971e2e038f8ad051806029f3a27f85604c4944b2"
+    },
+    {
+      "task_id": "mbpp_train_616",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_616.json",
+      "sha256": "bda11dc9dfdcabb896c374df166a748701e57d7d054cb8f685f592f27081029d"
+    },
+    {
+      "task_id": "mbpp_train_617",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_617.json",
+      "sha256": "81800272f944c9b3da5570a82fee89c5c57b0d8315c192176ca143e119e26b04"
+    },
+    {
+      "task_id": "mbpp_train_618",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_618.json",
+      "sha256": "cdb97f876323fefc68a2cb6ad81e5fd549592ddd860c3ed89f04bd72cc6585fb"
+    },
+    {
+      "task_id": "mbpp_train_619",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_619.json",
+      "sha256": "3c1b63119f429e1859607eca8f5825986170eb5ffb1b35ceebf6f1925afdbba5"
+    },
+    {
+      "task_id": "mbpp_train_620",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_620.json",
+      "sha256": "8105daff3b1ecc7d56cef6ecc3e68a906ba35a8e9be914cfb97a6add679ddc5e"
+    },
+    {
+      "task_id": "mbpp_train_621",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_621.json",
+      "sha256": "458fc2fa3fdb291bda61c70245529dffbdc016163ca491317b4b3e69616798d5"
+    },
+    {
+      "task_id": "mbpp_train_622",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_622.json",
+      "sha256": "df7688765ac195d8a36502812bbe7390a2792659294bccdeaa49d9b581111d84"
+    },
+    {
+      "task_id": "mbpp_train_623",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_623.json",
+      "sha256": "7c765220eb03e650c74dc16068178e9b4521468b999b86cd05e1850cee84caf2"
+    },
+    {
+      "task_id": "mbpp_train_624",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_624.json",
+      "sha256": "5b60137496f8e3bbd9fed69f6d3e866125ce577cb86b05e1595501f18d7d2f7e"
+    },
+    {
+      "task_id": "mbpp_train_625",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_625.json",
+      "sha256": "ddb5fd9b4439a89e676f5aa9e79cf759915c2f116afd878e263157c76367b539"
+    },
+    {
+      "task_id": "mbpp_train_626",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_626.json",
+      "sha256": "a44918d76cc11a51d137991f5b8bbebc364d904e39bb3f8736b030b8c0c873b2"
+    },
+    {
+      "task_id": "mbpp_train_627",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_627.json",
+      "sha256": "28bb46916766aacc099f4f17f2d3fe74f0545b7eb9d87e97bb4e4fe3e3422825"
+    },
+    {
+      "task_id": "mbpp_train_628",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_628.json",
+      "sha256": "3eeec3b7ec328769a6a8ff2cae6434f55af722469d71b7014b4d83216ec1d585"
+    },
+    {
+      "task_id": "mbpp_train_629",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_629.json",
+      "sha256": "e55faaa2c936cc1aaf9f9ae3616d863097a2ee90518aa4c4947b9511247c2901"
+    },
+    {
+      "task_id": "mbpp_train_630",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_630.json",
+      "sha256": "d31ba14c0b5f413d063f621aec59249a50a604503dd1ec6f0a7267afe623e78b"
+    },
+    {
+      "task_id": "mbpp_train_631",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_631.json",
+      "sha256": "e1f595e314491ed07952ed975a664ea22d3988ecdc383b9a3f1db8e991d05aa8"
+    },
+    {
+      "task_id": "mbpp_train_632",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_632.json",
+      "sha256": "10b05503079015d221ade75a331a377f8a945b07a16cf3fb6dbe959639b878a0"
+    },
+    {
+      "task_id": "mbpp_train_633",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_633.json",
+      "sha256": "8805728480b26e37323bc29248214efe4ddda73a2a098fc8fd9b5ac82dda813f"
+    },
+    {
+      "task_id": "mbpp_train_634",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_634.json",
+      "sha256": "26879f2516bdaabd4c23445603043275579a7a8bad62cb851908a03e67cecce7"
+    },
+    {
+      "task_id": "mbpp_train_635",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_635.json",
+      "sha256": "0bf8f8db33f85571739df372832cbc2f2201665a8cc87d0d65e7499fce34501e"
+    },
+    {
+      "task_id": "mbpp_train_636",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_636.json",
+      "sha256": "46eb63b5a6aac134a353186adeb5824e397289b511ddd050ed2e6e64c107390c"
+    },
+    {
+      "task_id": "mbpp_train_637",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_637.json",
+      "sha256": "06f5e34fe0fe01841e3dbc275c90ea5a4895bbc490802e085e9eeec87ebed812"
+    },
+    {
+      "task_id": "mbpp_train_638",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_638.json",
+      "sha256": "b72cf25dafce03e654c42fac1f6a0557c827cc269eb2aecabe5c0492427a6cb8"
+    },
+    {
+      "task_id": "mbpp_train_639",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_639.json",
+      "sha256": "3febebc4027423948fe7c885c477e8a2e3404ba575facf4c803740e2ccd5ef8a"
+    },
+    {
+      "task_id": "mbpp_train_640",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_640.json",
+      "sha256": "2c3b138ba039548519a709136f38db440a7280b55b40b44986fbef2c73099f17"
+    },
+    {
+      "task_id": "mbpp_train_641",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_641.json",
+      "sha256": "77fc3682cfab45d641407ffc0b1abceaddc92b7d5d6a72058edbc9ab17bec589"
+    },
+    {
+      "task_id": "mbpp_train_642",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_642.json",
+      "sha256": "4d3d49a49b34ef281d5303a0a96923db8fd96a485263a446725fb3a06c3cf787"
+    },
+    {
+      "task_id": "mbpp_train_643",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_643.json",
+      "sha256": "96d656fa8ad84f464dcd38e1a89ff407935c6776010208bf62dcfd84760785b3"
+    },
+    {
+      "task_id": "mbpp_train_644",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_644.json",
+      "sha256": "1d83876763027ebd4635da5bf1bb7dcd088dbfad8616ea170384c676b4be27c6"
+    },
+    {
+      "task_id": "mbpp_train_645",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_645.json",
+      "sha256": "e849a59acf73bd1f7985fe8044eef55d56860a637074c1e272d34ec733551b6f"
+    },
+    {
+      "task_id": "mbpp_train_646",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_646.json",
+      "sha256": "be8f21d222ac022a7b9949d528ca1a254e7eed749382fe933e8f4893a2085f5b"
+    },
+    {
+      "task_id": "mbpp_train_647",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_647.json",
+      "sha256": "6d067c9a118355b36600215fc7cd77297a5885e279ac0d5189d11802036a5a32"
+    },
+    {
+      "task_id": "mbpp_train_648",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_648.json",
+      "sha256": "212d3bb8b8fb29aaa0ca5f2ab065da465f4ef64173e48e0caae02ce2fcd3ad18"
+    },
+    {
+      "task_id": "mbpp_train_649",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_649.json",
+      "sha256": "15239faf37863b6b1ad403aca4a7de914d319bb5cf3e304242ce099770e22ceb"
+    },
+    {
+      "task_id": "mbpp_train_650",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_650.json",
+      "sha256": "0b2f3aedd98f043e2d67b8a86938fa567520b0135eb7ad9795c6fc124a802ae2"
+    },
+    {
+      "task_id": "mbpp_train_651",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_651.json",
+      "sha256": "6e744dec7d3c5dce27349588274cb7ba67316e52845cc91a5f36b376cddf0235"
+    },
+    {
+      "task_id": "mbpp_train_652",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_652.json",
+      "sha256": "714b465f73352a7aa913fd0cec2c4a4a3238711755ad396dd62ab4e6067f15d9"
+    },
+    {
+      "task_id": "mbpp_train_653",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_653.json",
+      "sha256": "256b0a163e59207e94e70ae84e150e6dccd6fd6fe210f0fdf6f84fd1ca1d04e2"
+    },
+    {
+      "task_id": "mbpp_train_654",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_654.json",
+      "sha256": "c0aa89119557a322486763ffeb8507a112014803c855b00eac84e854a01b7c58"
+    },
+    {
+      "task_id": "mbpp_train_655",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_655.json",
+      "sha256": "0f16f866730f32a23d0f8bcc3567b560ea2c121eff6268019f53708ae1c40a24"
+    },
+    {
+      "task_id": "mbpp_train_656",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_656.json",
+      "sha256": "f8ccb774b32d85602ddee70e23cff9a65ac7c441e9eb6af5b85717e67f424abf"
+    },
+    {
+      "task_id": "mbpp_train_657",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_657.json",
+      "sha256": "89be0016f9652cef919999e906c6a4b658a7c72b217a961c19bcba6bfacd0407"
+    },
+    {
+      "task_id": "mbpp_train_658",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_658.json",
+      "sha256": "4fa95931748b2298c693954dc5a491356ba28d2d550e581a310f220d0acbefc5"
+    },
+    {
+      "task_id": "mbpp_train_659",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_659.json",
+      "sha256": "c0f9ff140d76242c4c5919bf48859042da38c6ae9c19bfabfb3bfcbf823e0625"
+    },
+    {
+      "task_id": "mbpp_train_660",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_660.json",
+      "sha256": "7a3cf66ba0bdbd0bb598e97ad2eb64683bff2b6b8cfeb150a060c6433b08937c"
+    },
+    {
+      "task_id": "mbpp_train_661",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_661.json",
+      "sha256": "57be1873b545f9e87e62ad585daa7f73bfe58d18cc0228ad3e3f4cb2780b81b4"
+    },
+    {
+      "task_id": "mbpp_train_662",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_662.json",
+      "sha256": "89ddc37f565e4678a19237b5b0959c0dc87d404fcbe00cc42ca899b4055c997d"
+    },
+    {
+      "task_id": "mbpp_train_663",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_663.json",
+      "sha256": "70d45e2382e2bb705e879dbcac830e81453f70fb32a778e9dc841bb9cdf40146"
+    },
+    {
+      "task_id": "mbpp_train_664",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_664.json",
+      "sha256": "b7fb84478cd2a7245de28c4e67e5338f08cd2e28205c0458577c7f190fdb11f9"
+    },
+    {
+      "task_id": "mbpp_train_665",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_665.json",
+      "sha256": "4853053aefed2cbca89395b7527545c55278fea36f2f790f89df6f71042b727d"
+    },
+    {
+      "task_id": "mbpp_train_666",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_666.json",
+      "sha256": "d7503739765cb43319e8d0175202d7e0dd84937e4ddbdecee9e01db88793e3c8"
+    },
+    {
+      "task_id": "mbpp_train_667",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_667.json",
+      "sha256": "f60dcea164b15db120aa33105c5c4538ad6bb650388ede5b6ff7eba9a5ced455"
+    },
+    {
+      "task_id": "mbpp_train_668",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_668.json",
+      "sha256": "3a0ef4560b38fcb638292b53d84009a6e0667fdc861cda904e8293bbed25a0fb"
+    },
+    {
+      "task_id": "mbpp_train_669",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_669.json",
+      "sha256": "4444704fdcca17cf7e18ff3c53c9eb64855e4b975fa71590b7a5080d39722b09"
+    },
+    {
+      "task_id": "mbpp_train_670",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_670.json",
+      "sha256": "7f60249be57f079d4de0e62d252559383ba8ab50ed73da5617af150fa15c5826"
+    },
+    {
+      "task_id": "mbpp_train_671",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_671.json",
+      "sha256": "88a2de7ad9227f00e549629c7660d439a440aa87b6d6aa51b5c7b3a45317f4ee"
+    },
+    {
+      "task_id": "mbpp_train_672",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_672.json",
+      "sha256": "5b09f34c562e0272163344bbc0d3498cb9fa467bc72a5035ceb74f9296b202a9"
+    },
+    {
+      "task_id": "mbpp_train_673",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_673.json",
+      "sha256": "8e591071943de5cf61877c74f3de8d8ccab6050fff42e1ddc18d7bd5e5827786"
+    },
+    {
+      "task_id": "mbpp_train_674",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_674.json",
+      "sha256": "06d873bb2630b940f471d84a63a9d0777a8d2c54d88a9f44607be7cc6d35835b"
+    },
+    {
+      "task_id": "mbpp_train_675",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_675.json",
+      "sha256": "18e571223b8382bff4cedc4c827c457d62fab2f36064b95a93c11145782d8b37"
+    },
+    {
+      "task_id": "mbpp_train_676",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_676.json",
+      "sha256": "13cd4a072187088cb030439119c5e33fcd037f937ce46791e53f5d40550aabb9"
+    },
+    {
+      "task_id": "mbpp_train_677",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_677.json",
+      "sha256": "c1a3fe67572abc5d80ff4f06f9da1660d5f980c3a4ecd51a15e57cd26a9417c3"
+    },
+    {
+      "task_id": "mbpp_train_678",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_678.json",
+      "sha256": "7a1a501b595ef85de20f2a66b5ac3389c6fbe35ed5274b9e162e6e8e0cb35310"
+    },
+    {
+      "task_id": "mbpp_train_679",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_679.json",
+      "sha256": "ad3537515634499f2d02d297ac599ba0d9bcdcb4e78c0b01bf65cb44303f77d0"
+    },
+    {
+      "task_id": "mbpp_train_680",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_680.json",
+      "sha256": "7cf3dd2f7102568bd58fc0ad30745c31adc4dfb0c914d92c3e40b3a4736dc8a1"
+    },
+    {
+      "task_id": "mbpp_train_681",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_681.json",
+      "sha256": "e97126d83a7aa23258cd45c437f5c272bc764211968297d8433cc32c245c783b"
+    },
+    {
+      "task_id": "mbpp_train_682",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_682.json",
+      "sha256": "ba444ddd1bb842669caa3ebe25afeedb7984c4ff54caf5b07348c50a6be87783"
+    },
+    {
+      "task_id": "mbpp_train_683",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_683.json",
+      "sha256": "eb9b168e76ee721bb29d7df58404b2ecdbf48366b47a8e9d2d1253f9ddbd5b1a"
+    },
+    {
+      "task_id": "mbpp_train_684",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_684.json",
+      "sha256": "890a7db88f76974538d921ec77889aa786950c8d86ff7c1f08a2a1bc892f160d"
+    },
+    {
+      "task_id": "mbpp_train_685",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_685.json",
+      "sha256": "d9fcfc4edd49f0c934d7bc08597375e3fa97017f79cd6a84a50650fd2d413c89"
+    },
+    {
+      "task_id": "mbpp_train_686",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_686.json",
+      "sha256": "65c61f45be3c1a5f0e66254fb6104124de3c82cdb6cfa16be06a472c361c111b"
+    },
+    {
+      "task_id": "mbpp_train_687",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_687.json",
+      "sha256": "4f568fdac71c1afe8a8d1e0c3f9eee98cece20df392ebeba57d7a076a04a78aa"
+    },
+    {
+      "task_id": "mbpp_train_688",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_688.json",
+      "sha256": "6c7c431ef241395f087a656fb681726f5f7b5b853759a897c5ec25908fc3fd79"
+    },
+    {
+      "task_id": "mbpp_train_689",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_689.json",
+      "sha256": "c43f59c2d84588815d7819f4f7d5c725adfaffc85c30ec2db3193d810f733acd"
+    },
+    {
+      "task_id": "mbpp_train_690",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_690.json",
+      "sha256": "eaca508f59d6e9cc9cd574852b9ef13cb23de966eadaf978f426de4f7d7e8cf8"
+    },
+    {
+      "task_id": "mbpp_train_691",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_691.json",
+      "sha256": "86652b9d75f203d6c01ea7ce9373649d8c37ba2b0c47a0194c02a7d3f12e9530"
+    },
+    {
+      "task_id": "mbpp_train_692",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_692.json",
+      "sha256": "5214e30b81c1c23628b6fd14fdd770039cf085abf611b0585bebe0d98e2b50a2"
+    },
+    {
+      "task_id": "mbpp_train_693",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_693.json",
+      "sha256": "3e6e5c1f404e42112574655287027bed7030dd46360ead719cf7adcba235a7f0"
+    },
+    {
+      "task_id": "mbpp_train_694",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_694.json",
+      "sha256": "6a17ddcf919130d3b9516267017b56c4d1c69ca16f9b57f69b70b479d0f010fb"
+    },
+    {
+      "task_id": "mbpp_train_695",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_695.json",
+      "sha256": "9a9242200e39a1e7df7833e96cb2d99137f885225311bf6b7b9bad490ecd140f"
+    },
+    {
+      "task_id": "mbpp_train_696",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_696.json",
+      "sha256": "d19aab83c894ef8dc32d9f467dcca21416a025272fbf0733ef2e47ea02b30c6d"
+    },
+    {
+      "task_id": "mbpp_train_697",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_697.json",
+      "sha256": "1295117e50127c225e8a65a4940a71018ca7dfc0bf365dac86a65a3ebc37fd9e"
+    },
+    {
+      "task_id": "mbpp_train_698",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_698.json",
+      "sha256": "6d2c2e1cbc590344e15bd30b3491930dacedb3cba5874706eb1bf82424cbd29d"
+    },
+    {
+      "task_id": "mbpp_train_699",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_699.json",
+      "sha256": "58f6b92138d82a42db564a404b8a0e366f7979e7088c42ebdb370c9725b13155"
+    },
+    {
+      "task_id": "mbpp_train_700",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_700.json",
+      "sha256": "6fac892e0127e2e8b56c06616a8f1fe0043b0c8415f32dc7bb39932c342305d9"
+    },
+    {
+      "task_id": "mbpp_train_701",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_701.json",
+      "sha256": "2bf6fdeb3a05eb4a1d80f7e353ef22a1daabdda34b2c9130eb0369820524df97"
+    },
+    {
+      "task_id": "mbpp_train_702",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_702.json",
+      "sha256": "8802a8321f5e063add1be1c993f462755a3a07495cfd9b282c058b4ff7b48955"
+    },
+    {
+      "task_id": "mbpp_train_703",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_703.json",
+      "sha256": "4a7e606602f9d9cdbee15bf9ed772e0641a4821eeedc5abc6bb76b919538f250"
+    },
+    {
+      "task_id": "mbpp_train_704",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_704.json",
+      "sha256": "188b58b6603d1f3b95a66e6f73517ffd34a690ab23fb9eb8116aeaa203ce2bce"
+    },
+    {
+      "task_id": "mbpp_train_705",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_705.json",
+      "sha256": "4f9e79b8cd0d6e55d96caf1a69c2fb6354ac05922007181ecd684c8c4bf96a3f"
+    },
+    {
+      "task_id": "mbpp_train_706",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_706.json",
+      "sha256": "38d8144c864f851c80849101b660a793d58a6652fd59ad4c64ee9eb24b533ef6"
+    },
+    {
+      "task_id": "mbpp_train_707",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_707.json",
+      "sha256": "bc350a1c27d7a7fa5617f8a7bb75c2404fc6fff65f108a31ccc071f8da4dee31"
+    },
+    {
+      "task_id": "mbpp_train_708",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_708.json",
+      "sha256": "9fea5b50ddf19b2eb079814cfce689f9a793be2b2c6c728265391452cbff2a86"
+    },
+    {
+      "task_id": "mbpp_train_709",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_709.json",
+      "sha256": "f07be5ba9962943f371d4da3f6205dbac4c5430cbb0d16c1ad1c3fd581b5cf64"
+    },
+    {
+      "task_id": "mbpp_train_710",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_710.json",
+      "sha256": "c22aa6e769573870cad317d068b3be926680a1a4c82f4d4d1a4a6609c9ec3469"
+    },
+    {
+      "task_id": "mbpp_train_711",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_711.json",
+      "sha256": "171b4c00a6c846f7f670c6250714316ed6ffc015c3934ad282736e70b0e74c37"
+    },
+    {
+      "task_id": "mbpp_train_712",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_712.json",
+      "sha256": "4ba05da7b9f48243a0c83c25229006ca1d08ddc8bc093480cad8a14cb770699c"
+    },
+    {
+      "task_id": "mbpp_train_713",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_713.json",
+      "sha256": "9d2db81cc86bf136d00c8f063597a64f879c10a9267bb9579f80f6b9d44fc1b6"
+    },
+    {
+      "task_id": "mbpp_train_714",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_714.json",
+      "sha256": "eb0da8cfa78df1582d61ce6b468e28dd327beec80361a16b66ef91c9577df822"
+    },
+    {
+      "task_id": "mbpp_train_715",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_715.json",
+      "sha256": "4e6b83dddddd82ed589ba93add4d6b421171e135835824ff85666ab8c0ede79d"
+    },
+    {
+      "task_id": "mbpp_train_716",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_716.json",
+      "sha256": "d42c3d2eda93865a027ea199d25f3db0bdbe014503e99bf35f7485e32f6013c6"
+    },
+    {
+      "task_id": "mbpp_train_717",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_717.json",
+      "sha256": "9f715fe22e99af3ed74bc192482e05ba7b443b946a58b17f10eacabdf023f6f1"
+    },
+    {
+      "task_id": "mbpp_train_718",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_718.json",
+      "sha256": "af0751c20d0cce4e14529196b78b97a0304750da4fcc1792d2a170aae2e4ffaa"
+    },
+    {
+      "task_id": "mbpp_train_719",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_719.json",
+      "sha256": "9f18bbaaa4febf00b51f1545e1a46f658ce2199098404d60c274271b12493c89"
+    },
+    {
+      "task_id": "mbpp_train_720",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_720.json",
+      "sha256": "be2170b455aff6d77e49f218124913cf865f27a6d073d2fb1943f3343f5b8afd"
+    },
+    {
+      "task_id": "mbpp_train_721",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_721.json",
+      "sha256": "4ca9669086541ad653d2610dbf11fcb966f16207a38f7abcea908e398f35a921"
+    },
+    {
+      "task_id": "mbpp_train_722",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_722.json",
+      "sha256": "6a64d2aad1f9e27c21f4cc58e0df46207d3fed386b252c8663b9d9cca657d23d"
+    },
+    {
+      "task_id": "mbpp_train_723",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_723.json",
+      "sha256": "4de3398e4e66d8db63e55500a33fc2592d7d7c99bfd7b3b7ef13e21dbe83e960"
+    },
+    {
+      "task_id": "mbpp_train_724",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_724.json",
+      "sha256": "732d2ea0244ddd0ed145f73a567b962d77e004f69a65fd1391ca41584155c7cc"
+    },
+    {
+      "task_id": "mbpp_train_725",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_725.json",
+      "sha256": "5a5aecd05a2e174d6ea80efc5431da52ccaf0ab8d5a0dd5bb76c8c822df2c2f3"
+    },
+    {
+      "task_id": "mbpp_train_726",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_726.json",
+      "sha256": "5e4c9887d2bc3f0fe63b9b4f3b28d76a062cf16df544d4eb5d5d66ec732a1692"
+    },
+    {
+      "task_id": "mbpp_train_727",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_727.json",
+      "sha256": "12a3e96ab620c476b62df4e35fcd410fafd5fb47a30e05573efd20b20fda02ec"
+    },
+    {
+      "task_id": "mbpp_train_728",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_728.json",
+      "sha256": "8e32090e4c0eb857d817756a22aca00eac47035e24dd2e8e09213a67010e81bd"
+    },
+    {
+      "task_id": "mbpp_train_729",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_729.json",
+      "sha256": "3227ec15ce20116c4b1c0af255557de58c1a61d7fe364be4b4b8e3806313d8c5"
+    },
+    {
+      "task_id": "mbpp_train_730",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_730.json",
+      "sha256": "c91b6aab5731800b807f2ac8def912bb9c568d532839eb25b084cbc1b54a94ba"
+    },
+    {
+      "task_id": "mbpp_train_731",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_731.json",
+      "sha256": "09ee5f60b5c71dcad297be26871ebd410e843cb9b3cabdcc680a77fc63413926"
+    },
+    {
+      "task_id": "mbpp_train_732",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_732.json",
+      "sha256": "ab2b75ad13a404caba947f2f74d1bfbdbb53822313e00f9543d6717a90805a20"
+    },
+    {
+      "task_id": "mbpp_train_733",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_733.json",
+      "sha256": "31d4e5cdb029fb7d6b39ebeca46280d6ac70558a7b4f459e2d7d2c61e1a3b276"
+    },
+    {
+      "task_id": "mbpp_train_734",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_734.json",
+      "sha256": "513fa68cdaff0f9a1e75cf838393cbafa0a23f2a9e4c94f351679dbe924641db"
+    },
+    {
+      "task_id": "mbpp_train_735",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_735.json",
+      "sha256": "251b68b8127a8b052eb60e958b62aab22b9559c1038d4a6317ed3d0af1a4b24c"
+    },
+    {
+      "task_id": "mbpp_train_736",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_736.json",
+      "sha256": "b3d6b2da7620d075b8eb00088852e2ad8a46abab355807fad5c9157f2c53e4d5"
+    },
+    {
+      "task_id": "mbpp_train_737",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_737.json",
+      "sha256": "507c7bfc65e88e3812e71651a4125df9e0fe6ab13c077983d2918dde8604b9c0"
+    },
+    {
+      "task_id": "mbpp_train_738",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_738.json",
+      "sha256": "c3f52e8a1a39aa4b60d57f40a5fecb1ba210fb0f93f81f5e5432d572a74805c6"
+    },
+    {
+      "task_id": "mbpp_train_739",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_739.json",
+      "sha256": "cd42603598d3ac58f68d2fa203681cd42858af92e5d66392f50dac96619d34f4"
+    },
+    {
+      "task_id": "mbpp_train_740",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_740.json",
+      "sha256": "c5090c81633a8532a490850cbca46b734612f04e01ab29ac9d5423126b54bf66"
+    },
+    {
+      "task_id": "mbpp_train_741",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_741.json",
+      "sha256": "9c37a89675f09b6457f4cf5043bfbc36936a922b47eb83904a099301e9e40252"
+    },
+    {
+      "task_id": "mbpp_train_742",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_742.json",
+      "sha256": "dca850fbc336ad49dc9060f828d4a9e0c5d4ed8a01abb599edd7de69c4d1f3af"
+    },
+    {
+      "task_id": "mbpp_train_743",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_743.json",
+      "sha256": "1e3ad088e00492f2a2c2975eb5a69475341d14dbb427f8eb85000bd419d5da6f"
+    },
+    {
+      "task_id": "mbpp_train_744",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_744.json",
+      "sha256": "ebc489af6e04d7d1bbb89d0227ca604883b245cc08e5fb25d9e778012daf9ad9"
+    },
+    {
+      "task_id": "mbpp_train_745",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_745.json",
+      "sha256": "e9ce8522397f4264a8526a02f9ff5430b6395da85ab1b783873d7082dc5e7516"
+    },
+    {
+      "task_id": "mbpp_train_746",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_746.json",
+      "sha256": "b539bf72458b780f0fa72815701c5f51f53e66c36b234a7eeec70a629425ed98"
+    },
+    {
+      "task_id": "mbpp_train_747",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_747.json",
+      "sha256": "98ed2ece8270b162c6ca961945f9151388383c2849738278570af94a64c222eb"
+    },
+    {
+      "task_id": "mbpp_train_748",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_748.json",
+      "sha256": "3e6fc753a4fadc27b63c2b7df7214af4a6c866255a8578af76fa9099dd6e1db9"
+    },
+    {
+      "task_id": "mbpp_train_749",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_749.json",
+      "sha256": "3bb67a837ec2f039f0085ab239836c1f31e75e734cee4d0dc15904c09fa37ef1"
+    },
+    {
+      "task_id": "mbpp_train_750",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_750.json",
+      "sha256": "1161c4fc88a41302ea342b3444cb54c1913cab28edff35165ff42ba0058c3d9f"
+    },
+    {
+      "task_id": "mbpp_train_751",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_751.json",
+      "sha256": "b0d1191e3f847b20a6dbcf34ba76ec94a463918c39c714740a34e810bf1e744c"
+    },
+    {
+      "task_id": "mbpp_train_752",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_752.json",
+      "sha256": "54d1b7bf794cb4875d37ae25180b09b5a70313d87b56e0b41cae594f2ab16282"
+    },
+    {
+      "task_id": "mbpp_train_753",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_753.json",
+      "sha256": "9cb2d319dd2107204ca367572efeda51309ae94dc188f7658f9003f0e339de03"
+    },
+    {
+      "task_id": "mbpp_train_754",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_754.json",
+      "sha256": "bb1f57355b333949f8de71498e962471c92ba7b6000f0f91e87a361e1eb8a202"
+    },
+    {
+      "task_id": "mbpp_train_755",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_755.json",
+      "sha256": "745f77b62e204484d771774d5ee54c08d9c1a40dd70ebf612c66e3eaa3e7db28"
+    },
+    {
+      "task_id": "mbpp_train_756",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_756.json",
+      "sha256": "f7016e8070a6af2f5e177d373880193a2a46068fdfb28e4038ca9b7e30a0dcc6"
+    },
+    {
+      "task_id": "mbpp_train_757",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_757.json",
+      "sha256": "cdab2bd9dd1fe3df0f77d9b434f19bcc4151aafe8cd4fe67ea09d41b9753daec"
+    },
+    {
+      "task_id": "mbpp_train_758",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_758.json",
+      "sha256": "0e62ead0cace7d7eaae82f6712d8e0fa1e91848cc250bd379928fa5bf96c814b"
+    },
+    {
+      "task_id": "mbpp_train_759",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_759.json",
+      "sha256": "057dcd72f1e5ad8ee3b7ff22334f32aa72b990cf2687fc9a0b605579cd7478d7"
+    },
+    {
+      "task_id": "mbpp_train_760",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_760.json",
+      "sha256": "2a3f837cdfb635198e5b792b17880470cc48b7b2e64585c20f045ca27a7f4f5d"
+    },
+    {
+      "task_id": "mbpp_train_761",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_761.json",
+      "sha256": "6a915bdaeeb3e2a450080b01906497f83ea8d3e6411e0487b63cc4f429a3a6a1"
+    },
+    {
+      "task_id": "mbpp_train_762",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_762.json",
+      "sha256": "b64dc4448efe14902a1857338ae0f3f4c325e8f75258d23fb1bef4370bb72a31"
+    },
+    {
+      "task_id": "mbpp_train_763",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_763.json",
+      "sha256": "8b71040d6c17f5f00399c37bb1fa15aa00f9ba53ad792a5483f2116262894c5e"
+    },
+    {
+      "task_id": "mbpp_train_764",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_764.json",
+      "sha256": "715c7197a672f228ce4967a669422e489f28c196bff9d3591cfce929886497d9"
+    },
+    {
+      "task_id": "mbpp_train_765",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_765.json",
+      "sha256": "4cddc5dfc2a6725d2663ae49ed716d7a3933e8e70210807dc61df510bb571322"
+    },
+    {
+      "task_id": "mbpp_train_766",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_766.json",
+      "sha256": "374eab447ff70da090793164dc8db51d11e47fac22a2f4c05285ccfb826446c8"
+    },
+    {
+      "task_id": "mbpp_train_767",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_767.json",
+      "sha256": "92bbc8482dbd3b188ba2030bad811a99b8b2e0b9c820b91e328530354400847b"
+    },
+    {
+      "task_id": "mbpp_train_768",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_768.json",
+      "sha256": "35d84069b3d674fd108ac4ed1b6f53d481de738aa7c3e65e239037ed6f95b526"
+    },
+    {
+      "task_id": "mbpp_train_769",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_769.json",
+      "sha256": "64ba951de5487d706390a60903e441af7ec87244fa1ad99199365377dab145da"
+    },
+    {
+      "task_id": "mbpp_train_770",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_770.json",
+      "sha256": "e22c18217a905ab53bafab13c9e9b20f14964765936cc53d43189a44ab4f843b"
+    },
+    {
+      "task_id": "mbpp_train_771",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_771.json",
+      "sha256": "6efb7db8d0c1e8f6b8eec1f985a027e412038863c946e7aa94a8f37f4786d950"
+    },
+    {
+      "task_id": "mbpp_train_772",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_772.json",
+      "sha256": "427e2d0c963e12de7181d673dc8f93a78dcb51296909c03aa2df1387793e9166"
+    },
+    {
+      "task_id": "mbpp_train_773",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_773.json",
+      "sha256": "8ab220d296b0ad711f7d6a009d57b0473d06466d7d28b29a7717d6c7ceb8cba9"
+    },
+    {
+      "task_id": "mbpp_train_774",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_774.json",
+      "sha256": "387c8691d1fcc73ad1b742d95c5502db222558db4115e7dbed724e89377aa97d"
+    },
+    {
+      "task_id": "mbpp_train_775",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_775.json",
+      "sha256": "a644501dec79dadba10c8bfcc905afab1b1cd37c0938402a24bc8dc2448d99bd"
+    },
+    {
+      "task_id": "mbpp_train_776",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_776.json",
+      "sha256": "9b5fd8f8989a409ef79c859871d01bc111207227530eff5639bdc47040de6976"
+    },
+    {
+      "task_id": "mbpp_train_777",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_777.json",
+      "sha256": "b3f03e12cce508f5f294337e661055086da93bcbdfff211b49dac5f985b637cd"
+    },
+    {
+      "task_id": "mbpp_train_778",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_778.json",
+      "sha256": "fbafaf12190036867274b7a7aa58fe94749618f46708fa81be7d1eb2b9d58df1"
+    },
+    {
+      "task_id": "mbpp_train_779",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_779.json",
+      "sha256": "cba914a4ca21c5ca231e45cf60e5c8ef50961dae3275a4f6fd9e1fdbf22bfb6f"
+    },
+    {
+      "task_id": "mbpp_train_780",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_780.json",
+      "sha256": "b37b9bd5d94fd66d4fddb7e33c39e9564a038f09502ebc3f362166776310cad4"
+    },
+    {
+      "task_id": "mbpp_train_781",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_781.json",
+      "sha256": "59c1a286861e66c664e993841f01ee07ff8e4721721ec724070a197d16158fe9"
+    },
+    {
+      "task_id": "mbpp_train_782",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_782.json",
+      "sha256": "3a28302d2728cc52da8a51cb45730202c3ba99e1b9cc431208c7d1eabe4141ae"
+    },
+    {
+      "task_id": "mbpp_train_783",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_783.json",
+      "sha256": "1f596d22ba63e424cdc1e3453be8fd41486ae94c995789e9c27bbd294aa561a1"
+    },
+    {
+      "task_id": "mbpp_train_784",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_784.json",
+      "sha256": "dcf7b32fccfb814a570f38c5191dde5902fd0cd2a80f5ad42b47d3e7e1c5f70c"
+    },
+    {
+      "task_id": "mbpp_train_785",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_785.json",
+      "sha256": "dada51ea8e4dd78b8bb2392dbf17098abd393d8fe2f03e7a0e047698adbb2805"
+    },
+    {
+      "task_id": "mbpp_train_786",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_786.json",
+      "sha256": "26482e1980e197a05186c7a5333b79fdc15568348b25638f0e17c6095c9cbf24"
+    },
+    {
+      "task_id": "mbpp_train_787",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_787.json",
+      "sha256": "efbd9cfcf803d657762b1d43c2d9ed6ca27becd25d10634ebb90beaf95eda589"
+    },
+    {
+      "task_id": "mbpp_train_788",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_788.json",
+      "sha256": "1dc24ce9a9360359d856ab37f947bb7420403a922175d60aaf2af6116a8adb59"
+    },
+    {
+      "task_id": "mbpp_train_789",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_789.json",
+      "sha256": "c8a0c179656089ec51a478dd63947196d260fd08bacea0d1635489b9521928c9"
+    },
+    {
+      "task_id": "mbpp_train_790",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_790.json",
+      "sha256": "2656c7b4e55936c01fefa442bd8eac07d4b83c94ed63b14fe0fba6aff9e9f98d"
+    },
+    {
+      "task_id": "mbpp_train_791",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_791.json",
+      "sha256": "37b1c264ee123b056bd675b3642b3a86e4312c3af9e0830f9aa1c0b6fd2cdcec"
+    },
+    {
+      "task_id": "mbpp_train_792",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_792.json",
+      "sha256": "49c1221f6ed6e4312dbadb7aaa799ef5ad56a728df503ec61669d6e7bb4a7b14"
+    },
+    {
+      "task_id": "mbpp_train_793",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_793.json",
+      "sha256": "dfd2373a1c86eb100f8d56574d5210efc0e208588f5f47cec6ad2697986b81da"
+    },
+    {
+      "task_id": "mbpp_train_794",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_794.json",
+      "sha256": "5812a4b7356642a3d8a1c2d98b28ab2ef662a48ed0b2ab361b65968f675e17e8"
+    },
+    {
+      "task_id": "mbpp_train_795",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_795.json",
+      "sha256": "d82d908f8e41bde117adb51617abc61ccb59acb73ced538744e4e99ab949ce49"
+    },
+    {
+      "task_id": "mbpp_train_796",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_796.json",
+      "sha256": "1d34f51330c1ad36bff2e8d1ade54af422ce8f1d5bd4c2f70c4166151da98aeb"
+    },
+    {
+      "task_id": "mbpp_train_797",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_797.json",
+      "sha256": "c2af0c5999e3a16bf29750f264a82f8a73a6e38b9b3f5f911ca0b27d29169bb3"
+    },
+    {
+      "task_id": "mbpp_train_798",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_798.json",
+      "sha256": "037c2b38f95481ed106ce01b14d1e8f2642b18ca54c132f0b2d817b55e97708e"
+    },
+    {
+      "task_id": "mbpp_train_799",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_799.json",
+      "sha256": "1bbb72205c41067a1211d71de1a9676cba2287cf7d6b9ed324ea529d602e2585"
+    },
+    {
+      "task_id": "mbpp_train_800",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_800.json",
+      "sha256": "0308478b5d438c3574c8e1d06e3722b98cf7b6aa49a3d6e7f39938e3f81f99bc"
+    },
+    {
+      "task_id": "mbpp_train_801",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_801.json",
+      "sha256": "ff82c57619edca25e03522dc174171686f2a8290f569879daa6124c433812bc4"
+    },
+    {
+      "task_id": "mbpp_train_802",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_802.json",
+      "sha256": "ca0db93aa63603c65d2f5da996b86bd7dc271d90911bacb23ae1682a11886157"
+    },
+    {
+      "task_id": "mbpp_train_803",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_803.json",
+      "sha256": "09055bd43708e8abfd023e782cbdd55d6ce49de5e1cd6c7bdc9c3a7d837dc994"
+    },
+    {
+      "task_id": "mbpp_train_804",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_804.json",
+      "sha256": "0a322d249d53e813967085bc397c6f1e4f36d2ea9e9931095287248f3dc750ef"
+    },
+    {
+      "task_id": "mbpp_train_805",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_805.json",
+      "sha256": "e8f5223ed109c6428faae74706fa6db6b27118199d5a8b5e639cbbf02f52a84e"
+    },
+    {
+      "task_id": "mbpp_train_806",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_806.json",
+      "sha256": "d15c1d50426d97732f4f001f67e737457aac570e493358e2f2a673b4ac2e0f2b"
+    },
+    {
+      "task_id": "mbpp_train_807",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_807.json",
+      "sha256": "80bd093025d94c45aa10a072611aa7d6e6947fa152a6e6ee4f900c1c4c4f20ed"
+    },
+    {
+      "task_id": "mbpp_train_808",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_808.json",
+      "sha256": "67de6ce10371268fccf64506a374f1e305c6b53045a156fdaa6349eb442ad900"
+    },
+    {
+      "task_id": "mbpp_train_809",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_809.json",
+      "sha256": "dd509e09032294e94ff5168ba7bbb6565512edccc3825add1bd0bffcd351e135"
+    },
+    {
+      "task_id": "mbpp_train_810",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_810.json",
+      "sha256": "538e28944a743693a5ccf0e32871833665d07ad3cd5109adc4861cb2fbb73903"
+    },
+    {
+      "task_id": "mbpp_train_811",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_811.json",
+      "sha256": "cc83540caef082bbce360048014630fa886b1ec087702e2b552875343b30edf8"
+    },
+    {
+      "task_id": "mbpp_train_812",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_812.json",
+      "sha256": "1807e9bbf1d527da841658d8afc7759c4e1db582755346244e1584c865516124"
+    },
+    {
+      "task_id": "mbpp_train_813",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_813.json",
+      "sha256": "1e132a6fe63f3d03697a80ce3fc5f4b878a0529fcc799487f6a22f8b527edeac"
+    },
+    {
+      "task_id": "mbpp_train_814",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_814.json",
+      "sha256": "fe1eb8f9bc9a4fb8ed8c446983b2ee0afead362786f782d934b90b5bcc9cc298"
+    },
+    {
+      "task_id": "mbpp_train_815",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_815.json",
+      "sha256": "620e74105ab7d5d98c25f3a1300a8a8ed65062f7e73259d9f0938b3f4b23551a"
+    },
+    {
+      "task_id": "mbpp_train_816",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_816.json",
+      "sha256": "735eba357695168d264a775ad7e91900c7df5d3d37bfe8ad75866e6901ddce43"
+    },
+    {
+      "task_id": "mbpp_train_817",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_817.json",
+      "sha256": "1182ab136a8614cd5a9e27c669d582509bee0fc34208a4b09c7ebe4eff0bd92b"
+    },
+    {
+      "task_id": "mbpp_train_818",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_818.json",
+      "sha256": "21db6bfb15dcd50c1787d5c5da8616771ec6b9dabc0f2b47f2ade8d80a85b613"
+    },
+    {
+      "task_id": "mbpp_train_819",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_819.json",
+      "sha256": "2152f180f38002c5c6fed7d801c9dc004c7749c9354a0ac0811bd739720701e4"
+    },
+    {
+      "task_id": "mbpp_train_820",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_820.json",
+      "sha256": "b48ffc657bd1723184d326c3f1e1b44183a917133ae499e50e9f5d698daddf92"
+    },
+    {
+      "task_id": "mbpp_train_821",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_821.json",
+      "sha256": "19617387907a6996981ec4812ddcb17d06b1d1cad646b916b9e3639b74c5f5ae"
+    },
+    {
+      "task_id": "mbpp_train_822",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_822.json",
+      "sha256": "215ae1feef6d7c95242e41ec5269213b427a7819066473f8a89e57916a985727"
+    },
+    {
+      "task_id": "mbpp_train_823",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_823.json",
+      "sha256": "be8885ba854b8ec22349c18243d2ab174dd23c28e7cbfea663e9c1380be685d2"
+    },
+    {
+      "task_id": "mbpp_train_824",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_824.json",
+      "sha256": "971d9e86bd0c5dc6e314f46a890d9ec0a67d72f440940b4176c609250fffcc83"
+    },
+    {
+      "task_id": "mbpp_train_825",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_825.json",
+      "sha256": "2525a0c4daba7b0d6e4887cf54763f81e29a3fb45d7c2c9b41162daaa2ba602b"
+    },
+    {
+      "task_id": "mbpp_train_826",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_826.json",
+      "sha256": "f1493836b3bf43860042e0ebc12e3bef814ac4c0227eb7ac0da29990a57ca3ed"
+    },
+    {
+      "task_id": "mbpp_train_827",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_827.json",
+      "sha256": "092fbb633af1b38fd676df94620e9aaa9e742623dbb8f8905475be2264b42e9b"
+    },
+    {
+      "task_id": "mbpp_train_828",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_828.json",
+      "sha256": "0eb062beb03267e752655cad3faddacfb869cebc7a225c37e6755bd13592b37a"
+    },
+    {
+      "task_id": "mbpp_train_829",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_829.json",
+      "sha256": "6e77ff4e12a9901c96fc175461a0da37437354ce890ef64b02f15ca54c278a95"
+    },
+    {
+      "task_id": "mbpp_train_830",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_830.json",
+      "sha256": "da207057e157929782837a9e4880a66ef001b5afab8f954535fc999ffa0b7ee8"
+    },
+    {
+      "task_id": "mbpp_train_831",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_831.json",
+      "sha256": "640ccff255822c3678623e74fd913a8f56d8600992419b242fd66c98b274378b"
+    },
+    {
+      "task_id": "mbpp_train_832",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_832.json",
+      "sha256": "a6c5d964dfd476089b488c8c1d7e703af627afc157783179016fe4905d77ae55"
+    },
+    {
+      "task_id": "mbpp_train_833",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_833.json",
+      "sha256": "63e73eb0927a511d8fa0d638e103c50f9c9304586bd8e04922e3dc023fb7dd23"
+    },
+    {
+      "task_id": "mbpp_train_834",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_834.json",
+      "sha256": "561e41c7a619d2525eeff3c47ef0c1c839540097e7f839dedef3d82370cecef9"
+    },
+    {
+      "task_id": "mbpp_train_835",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_835.json",
+      "sha256": "ba3b6852b4c6bb9c6c5af051a8f023d1683d610e90942397ed84d81a17dfb759"
+    },
+    {
+      "task_id": "mbpp_train_836",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_836.json",
+      "sha256": "75ba5f7493454e428a3ec994373803006f19bdf3b7c83b7d95f20a3f77182cea"
+    },
+    {
+      "task_id": "mbpp_train_837",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_837.json",
+      "sha256": "3b9e9e5c167f6fe5613fa72aaba303ef4e0cbadf9f44a1a84455d6d6e78d0045"
+    },
+    {
+      "task_id": "mbpp_train_838",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_838.json",
+      "sha256": "d67262a107888a5d45d60e7fffefc18b7a9602638fafc02286dd58855b937773"
+    },
+    {
+      "task_id": "mbpp_train_839",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_839.json",
+      "sha256": "4e6603ff5dab9f99052e9a1d1f02f56e356f37c392d755fd5d2f6293d80421d0"
+    },
+    {
+      "task_id": "mbpp_train_840",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_840.json",
+      "sha256": "b9a6aaaad9edc21dba19bd654d51f0c5275201c084a582c940313781da020bd3"
+    },
+    {
+      "task_id": "mbpp_train_841",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_841.json",
+      "sha256": "ef18d4d2f490d389c5d2aa266c800a6181ad447bc40369a65a1c11124536657e"
+    },
+    {
+      "task_id": "mbpp_train_842",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_842.json",
+      "sha256": "5eea9487cb501825a0c205ce5d8cc6e7d54aa49a2f897a38738119ddda277ade"
+    },
+    {
+      "task_id": "mbpp_train_843",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_843.json",
+      "sha256": "91a085de07a4972e4c2ebfe75296d849e247bff9c2204f7dabe4c608c79f799a"
+    },
+    {
+      "task_id": "mbpp_train_844",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_844.json",
+      "sha256": "a8d63acdd2316bedc84839e1432fce9622f2b89bde250da8a8e44aac18c59579"
+    },
+    {
+      "task_id": "mbpp_train_845",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_845.json",
+      "sha256": "84e1decf931d11de65238dac64366298b8e466039e766a71f35c479865860c2a"
+    },
+    {
+      "task_id": "mbpp_train_846",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_846.json",
+      "sha256": "eb7411e9db3d61a07d8f43fc2d5070e455c1852374b6673d22432b312db640e3"
+    },
+    {
+      "task_id": "mbpp_train_847",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_847.json",
+      "sha256": "d2186d503e5ad35a0361ee95dda0cdacd67ae2da467632b91b8dbaed212e3e5e"
+    },
+    {
+      "task_id": "mbpp_train_848",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_848.json",
+      "sha256": "308824eca574d9d5a82a32122c4f3ad8aa294c8cac146c68766bc91e4f2198cd"
+    },
+    {
+      "task_id": "mbpp_train_849",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_849.json",
+      "sha256": "722f1565f0bd2c376d0f48d9858ca78e8d32260143b6d5fbfa21fa99bbeac72f"
+    },
+    {
+      "task_id": "mbpp_train_850",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_850.json",
+      "sha256": "ea6bd24df605e82093dba9571e6a5e32734a241bee293b0049a72fd5a0c9c5bd"
+    },
+    {
+      "task_id": "mbpp_train_851",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_851.json",
+      "sha256": "fb0dceaafbd8e83b23267e0c567a629ba458fbee8f5fe0c9102c2a46d81ec9e5"
+    },
+    {
+      "task_id": "mbpp_train_852",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_852.json",
+      "sha256": "49fae2db315594e6861f734d4b0a6cc47319aa2cfdb75612af609e3987dfd75e"
+    },
+    {
+      "task_id": "mbpp_train_853",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_853.json",
+      "sha256": "9b7bc01f8fcf2a36d4a7115b486cb4589516b54998ba5986f1ab06e22ac9076c"
+    },
+    {
+      "task_id": "mbpp_train_854",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_854.json",
+      "sha256": "bb014a3e26466416258b753f453916d7da5c36f44d67defc27eea6f5a6837a5b"
+    },
+    {
+      "task_id": "mbpp_train_855",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_855.json",
+      "sha256": "30276b1999cdfb3a67d0eb84c10fa739f77c3f3f04fef4e1063aeb8bb4c968e1"
+    },
+    {
+      "task_id": "mbpp_train_856",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_856.json",
+      "sha256": "b7e77ef97781d8db080aa3b3d9231d213f2afd5da813a3b58968dd9381873a01"
+    },
+    {
+      "task_id": "mbpp_train_857",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_857.json",
+      "sha256": "3e83899b1391c4c69d23baf72f06ba73e16960cf33200cadb946809af057100e"
+    },
+    {
+      "task_id": "mbpp_train_858",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_858.json",
+      "sha256": "6eb3aee0e6ea2c735291394d08bccd8c34c3a1bc3f314fa898aedf3cb2cd7a46"
+    },
+    {
+      "task_id": "mbpp_train_859",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_859.json",
+      "sha256": "2a15d643a651afeede925d63920b5b1975208fa81b88916fc7d529516f2f1dd0"
+    },
+    {
+      "task_id": "mbpp_train_860",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_860.json",
+      "sha256": "014ddbeae6d030dc08e7e9893781e4a5b3cb0b3bc191f69058b1a656af470045"
+    },
+    {
+      "task_id": "mbpp_train_861",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_861.json",
+      "sha256": "03c09c20288bf43ff58c74217604b36e4e43e59312621e51932ae24251e0b169"
+    },
+    {
+      "task_id": "mbpp_train_862",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_862.json",
+      "sha256": "011eeb5e511d1dec943e93238da58450156bc3b28bed86e8d0e11cb0689b059f"
+    },
+    {
+      "task_id": "mbpp_train_863",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_863.json",
+      "sha256": "2f5a3b1845924e2cc7f3986ed6ee41398cc1d79a3eb59b15bd60b34662a219c8"
+    },
+    {
+      "task_id": "mbpp_train_864",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_864.json",
+      "sha256": "162ecbf178182a70492814ad0a3e6c8f66c2f4b54330b0fe180c827838a0e1f6"
+    },
+    {
+      "task_id": "mbpp_train_865",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_865.json",
+      "sha256": "33188896cd17414367226e57bcac119a886f181872c020e2ae3af01f0ed20dde"
+    },
+    {
+      "task_id": "mbpp_train_866",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_866.json",
+      "sha256": "d5ccedf621446dd9b1bee46db5973e1c82ea5b52bef520a1356f3fd3d1a21169"
+    },
+    {
+      "task_id": "mbpp_train_867",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_867.json",
+      "sha256": "6a70b5c1bf85e4d50670910fb8f7178f191ad7587d8c581fbcfb2fe8c25a5706"
+    },
+    {
+      "task_id": "mbpp_train_868",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_868.json",
+      "sha256": "d8e208eea65e0aaf7b3c0a524091ea3332f3098fc162eaae54415802c6f1306b"
+    },
+    {
+      "task_id": "mbpp_train_869",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_869.json",
+      "sha256": "925183f1f383dc4f89a4650fe4fa79423be661747fd3334bc1ea83a09a9ec1b0"
+    },
+    {
+      "task_id": "mbpp_train_870",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_870.json",
+      "sha256": "e95dc4d7ee5139298ac3383280c16b87372ccf0ff44a6b8c2027e13138e97733"
+    },
+    {
+      "task_id": "mbpp_train_871",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_871.json",
+      "sha256": "89625e0dc4a4b142a83d75aa71996d2b0cb094f082e69f9cbf6c61465e231925"
+    },
+    {
+      "task_id": "mbpp_train_872",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_872.json",
+      "sha256": "088533268df982c53300a66aef711200ab53d2d98aa2aff13dffd13c27a3563e"
+    },
+    {
+      "task_id": "mbpp_train_873",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_873.json",
+      "sha256": "2431ffcf238d7295f9cdc02bc0301e0bdca886e9d71f0c005b19ec7b450e8d5f"
+    },
+    {
+      "task_id": "mbpp_train_874",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_874.json",
+      "sha256": "45838ff2d9342dcd7526740b2a485c537ce736fdcb2b11330458049f8683d6cb"
+    },
+    {
+      "task_id": "mbpp_train_875",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_875.json",
+      "sha256": "664b42c7686764301c40069da81364794f1c25d63e3bcc63805dba22fc03a249"
+    },
+    {
+      "task_id": "mbpp_train_876",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_876.json",
+      "sha256": "7c5f6e5527d93d83802ca57408f2f541ef89e52657ec5d2dd6dc87b69f428295"
+    },
+    {
+      "task_id": "mbpp_train_877",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_877.json",
+      "sha256": "1f80a054ade8b42a20e6889817427e6e5014060951fcba4f24073d8db1ad7468"
+    },
+    {
+      "task_id": "mbpp_train_878",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_878.json",
+      "sha256": "f35c4b4228e5ca5bfe425ef842d95e56433dc02a54ccf6d197e6b6913b182dd5"
+    },
+    {
+      "task_id": "mbpp_train_879",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_879.json",
+      "sha256": "04b72d6e6fb90d7f4972636b770d3365038fe63735c1b0bec8a238deb07a245d"
+    },
+    {
+      "task_id": "mbpp_train_880",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_880.json",
+      "sha256": "3c349abd1007f6ac99260b068309a60f3ef9817dd10ce71375f719f2db365070"
+    },
+    {
+      "task_id": "mbpp_train_881",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_881.json",
+      "sha256": "90b33bad451a0e88569fc4c2cbb3673435386114ad04e3a98e00563b255c0fcd"
+    },
+    {
+      "task_id": "mbpp_train_882",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_882.json",
+      "sha256": "8e03efd4766a3e60bd046928099b35e76204c993ca834f8069574d1b9eda1a9a"
+    },
+    {
+      "task_id": "mbpp_train_883",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_883.json",
+      "sha256": "b7ba3be679359cdf8d0d30ce37cb510e0750052a48e50336e961cde28180626c"
+    },
+    {
+      "task_id": "mbpp_train_884",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_884.json",
+      "sha256": "f5384ba2cf37673f6eb33c8fb96e35fe04289ef5d21c80a2672888e7b02bde79"
+    },
+    {
+      "task_id": "mbpp_train_885",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_885.json",
+      "sha256": "48be2172df2a159cf03cce2081fbb7d273838a8a3e25fbeb46b9b0e954e7fe2b"
+    },
+    {
+      "task_id": "mbpp_train_886",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_886.json",
+      "sha256": "d65752d9a76495491e64ba49393a80b4d7e3d6ca71d8217fa6d115790ca2909d"
+    },
+    {
+      "task_id": "mbpp_train_887",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_887.json",
+      "sha256": "0f070f1ff8c7b6cb223a8ccea19b07f2db826502f29dbe37aa979aa26209b1ba"
+    },
+    {
+      "task_id": "mbpp_train_888",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_888.json",
+      "sha256": "7dd4648187fd5f1c9b50934c0ee9298390537b1ebee688706d40bf79ec4d1a04"
+    },
+    {
+      "task_id": "mbpp_train_889",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_889.json",
+      "sha256": "5461ffff2ff51a9fbee34e6b9281076956bd54c05104fdcb041d7c56e1f7b9b8"
+    },
+    {
+      "task_id": "mbpp_train_890",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_890.json",
+      "sha256": "635111a39b861780a3ac642d608a46e149adacbdb12c2765406717c4d7c446fa"
+    },
+    {
+      "task_id": "mbpp_train_891",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_891.json",
+      "sha256": "8c37144d4f17b60645670e2bc904c783de25e855a04a5bd788ed07f51e002a57"
+    },
+    {
+      "task_id": "mbpp_train_892",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_892.json",
+      "sha256": "2fc203b33207d4b1a391dd22ac8a99e5f14e5ca800f488d8fe58cfcb6fe36c44"
+    },
+    {
+      "task_id": "mbpp_train_893",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_893.json",
+      "sha256": "d5acdd9e93bb7f3d6625e3cad9f746b6ab558698e7fe374670447f70f6be5c86"
+    },
+    {
+      "task_id": "mbpp_train_894",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_894.json",
+      "sha256": "385d510775df2b38f4fd6207a4510340f85292d0fc79bc1873dccd3229ab6eab"
+    },
+    {
+      "task_id": "mbpp_train_895",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_895.json",
+      "sha256": "20349f78fd74d2f2c0945b877967dea8f8acc0cfdf6fa0931b55401ee151d71a"
+    },
+    {
+      "task_id": "mbpp_train_896",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_896.json",
+      "sha256": "6cfdfa216f6f30eab1ca9fa0e3fff8390f60a289c0c6128576e3c60233ef42c1"
+    },
+    {
+      "task_id": "mbpp_train_897",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_897.json",
+      "sha256": "137e683d20503870cbf7c6f6773369419ab60a362e0dcbc5b8324e14f50f91ab"
+    },
+    {
+      "task_id": "mbpp_train_898",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_898.json",
+      "sha256": "7a3ab119e7660c1c57947765252a269efbf1b5395ed28d97ccc871ddb1d23a00"
+    },
+    {
+      "task_id": "mbpp_train_899",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_899.json",
+      "sha256": "ba96bcd673a36f8524bf93aa5abe39affff875ded2c40549964d9c21f2f8548e"
+    },
+    {
+      "task_id": "mbpp_train_900",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_900.json",
+      "sha256": "439e4eb6b4bfc3114f40813a7d3f9265a87e80c4c6bed9a93822e2eb5c2a9e42"
+    },
+    {
+      "task_id": "mbpp_train_901",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_901.json",
+      "sha256": "cfd84a8cd954a817d1ca6ff6e9e568dbd249f45e1fe46deb3cede55bfd42f4fc"
+    },
+    {
+      "task_id": "mbpp_train_902",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_902.json",
+      "sha256": "bf6ece4edcaa33519c944e9ef1e094c4331bf398cf456122385fadb482dde13d"
+    },
+    {
+      "task_id": "mbpp_train_903",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_903.json",
+      "sha256": "a965285506d9dedb4f779c65952fb6c869d2c4ddf4dcd15a62f612a0781105a3"
+    },
+    {
+      "task_id": "mbpp_train_904",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_904.json",
+      "sha256": "01abe1096178853fce007cfdf36cf6709dcb1b212f2c560cd0e87ac15c4471af"
+    },
+    {
+      "task_id": "mbpp_train_905",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_905.json",
+      "sha256": "bbd0fd7204bc8d665974f6c1ab4720aa1b391175d4c18ab8848daeb6529a3a7b"
+    },
+    {
+      "task_id": "mbpp_train_906",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_906.json",
+      "sha256": "89ebc93c6ba379e95154df0c55a39f8b0d2cdccda436ed7986dc76812bbb8eec"
+    },
+    {
+      "task_id": "mbpp_train_907",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_907.json",
+      "sha256": "366c06a4d69ce7fd9c969b1c961c4b902e853f3397a6c5775bf582e3d30ec716"
+    },
+    {
+      "task_id": "mbpp_train_908",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_908.json",
+      "sha256": "ab78adf5e65c3420b0031a47105434875c3cd2ced5888920af03a99eddec4924"
+    },
+    {
+      "task_id": "mbpp_train_909",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_909.json",
+      "sha256": "4fbeb2036c3214b8b9e09801530c2d03ef98017499d9a0a35c26efc981fb2c6e"
+    },
+    {
+      "task_id": "mbpp_train_910",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_910.json",
+      "sha256": "17c9188f1c2682bbd625b226136ccb42f14451919fee06ad5f629ffac35827cd"
+    },
+    {
+      "task_id": "mbpp_train_911",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_911.json",
+      "sha256": "91235db4dd3a0c1766eb71308739e50efa8b51b7274005916d9f44d67832b400"
+    },
+    {
+      "task_id": "mbpp_train_912",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_912.json",
+      "sha256": "55f30801a787f80efcc02ef347cc74efc4e068e3158c60358fd70dd830975962"
+    },
+    {
+      "task_id": "mbpp_train_913",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_913.json",
+      "sha256": "5826b35ac5ad366a7006a545fcfe1e666b2bd0c12b36c1023a057bc8ecb802c2"
+    },
+    {
+      "task_id": "mbpp_train_914",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_914.json",
+      "sha256": "e45c09450bbd57118e4e5bd9d87d11134bdbe3a6d49053039e1df2f4875c2c5f"
+    },
+    {
+      "task_id": "mbpp_train_915",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_915.json",
+      "sha256": "d86692766a7814b0847acbc8b391dce7bb74e37718756269b8926d63df1658d9"
+    },
+    {
+      "task_id": "mbpp_train_916",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_916.json",
+      "sha256": "f9d9128b3004c7c496fa1c656f6bbca87e9cb24ae868142a20f7e39f2fe290d0"
+    },
+    {
+      "task_id": "mbpp_train_917",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_917.json",
+      "sha256": "c2f2d2ae4cbfc39dcb7ee8a7e5e54a844b7b89388db82114a99ab96e6bc67412"
+    },
+    {
+      "task_id": "mbpp_train_918",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_918.json",
+      "sha256": "c1f49f8219214adca17c9f85c1c923d64f55b793843d386f52adbc3edfebc1fd"
+    },
+    {
+      "task_id": "mbpp_train_919",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_919.json",
+      "sha256": "44c126bb9da87b53b8ebffa5bfd6bda305bd6924c7942fd9c2f411bb37629276"
+    },
+    {
+      "task_id": "mbpp_train_920",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_920.json",
+      "sha256": "3d02bbf1f41f75d816cbca0db5b6b52ed652bb877b642a262c83cff890a32130"
+    },
+    {
+      "task_id": "mbpp_train_921",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_921.json",
+      "sha256": "249190cfcd9c1d2b16adfce532fe4bd4a5166cd0669ad31a1c66697643a12b09"
+    },
+    {
+      "task_id": "mbpp_train_922",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_922.json",
+      "sha256": "25e7ba1837739fa3176220aa77828240759fd34cea5659eae9d7add9b288059c"
+    },
+    {
+      "task_id": "mbpp_train_923",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_923.json",
+      "sha256": "6e17a4022cd83cb64823240468f053509dbb6c5a0aeb0f5b42885f8ed9c7e2a1"
+    },
+    {
+      "task_id": "mbpp_train_924",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_924.json",
+      "sha256": "315e7aa852a9f36da8e135f70361049077ab07d61790bf6d8a71686f63378f52"
+    },
+    {
+      "task_id": "mbpp_train_925",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_925.json",
+      "sha256": "d29c5f25e24bd50949c8e8c6866b7ee0bafe51ce75f4ea80d7e585bf5292f5ac"
+    },
+    {
+      "task_id": "mbpp_train_926",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_926.json",
+      "sha256": "51a1c2b6a56f7da0a90e902f04c0b4d9df1c1ea4cdb85d495cfd2189bcc8fa9b"
+    },
+    {
+      "task_id": "mbpp_train_927",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_927.json",
+      "sha256": "08078f79eed34a82ab4deb313008b38d0281036ff0a87e5f46190bbe468d109b"
+    },
+    {
+      "task_id": "mbpp_train_928",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_928.json",
+      "sha256": "53adf7e8f150f401a7c1fa260ba2f4ab11a24b27334be38b50f5d38e27da5c6f"
+    },
+    {
+      "task_id": "mbpp_train_929",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_929.json",
+      "sha256": "e62ff30b8b141ed7a019f2879ca30b8502960868375640af2113f12fcaa86c18"
+    },
+    {
+      "task_id": "mbpp_train_930",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_930.json",
+      "sha256": "981940ff7f0eaf2f201b80d428a73f44e9019263cc6f71dcdae0fb1cfd8a1b33"
+    },
+    {
+      "task_id": "mbpp_train_931",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_931.json",
+      "sha256": "63f4f3992206a53727e3547e73fe21eeaed797d1437cea9ecbb7ee1534be43dd"
+    },
+    {
+      "task_id": "mbpp_train_932",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_932.json",
+      "sha256": "83364c37168b971c914c1933b68337fa96152b00180f700c382af8cb553751ea"
+    },
+    {
+      "task_id": "mbpp_train_933",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_933.json",
+      "sha256": "5709245cec77ab95627e930519cc6d394b1938e4685cb30670e6ee1e045cf9b3"
+    },
+    {
+      "task_id": "mbpp_train_934",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_934.json",
+      "sha256": "8f49748028110f65d391aa233fe3e7f156848f2db74bb6496378f92ae047d131"
+    },
+    {
+      "task_id": "mbpp_train_935",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_935.json",
+      "sha256": "fc2f96f4e002c3966679eca0d6da79451aa54b22b17e1acd9b59bedaed1e6f1e"
+    },
+    {
+      "task_id": "mbpp_train_936",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_936.json",
+      "sha256": "cb3d1533f07a13af823a96b044802c90c99d440c1c7816a27ea191e27cdd9612"
+    },
+    {
+      "task_id": "mbpp_train_937",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_937.json",
+      "sha256": "57774bcbdaef0fdf68a683f3d76815e41071e1c9470415fac7f04a6cb73f8218"
+    },
+    {
+      "task_id": "mbpp_train_938",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_938.json",
+      "sha256": "136333d6b4eecd901c27a79f6311aae34f9f7e897116b45bf31b1f5f5646bb27"
+    },
+    {
+      "task_id": "mbpp_train_939",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_939.json",
+      "sha256": "9ad6ca07d38e44626d1c0adaf2290f2042e5eb4b16947bcb00660edbd3a9c1f1"
+    },
+    {
+      "task_id": "mbpp_train_940",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_940.json",
+      "sha256": "043cee1ad3a4c56f2a3fd7e680999c45d9a16e4047544d3d129d3ad216b52ed0"
+    },
+    {
+      "task_id": "mbpp_train_941",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_941.json",
+      "sha256": "99a29f6e6fc34bfedda098fea499633c8dadabb292f9442b88337303fa93df67"
+    },
+    {
+      "task_id": "mbpp_train_942",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_942.json",
+      "sha256": "952b31ceb15bbcec48cc407ab7a638e242415550fe60fd64b3611454a95438ce"
+    },
+    {
+      "task_id": "mbpp_train_943",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_943.json",
+      "sha256": "847e2a8db812ea6da296037faaa477da5e7f13fc3052587ae014de7b5fad5af3"
+    },
+    {
+      "task_id": "mbpp_train_944",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_944.json",
+      "sha256": "549ab9a626d2b932d2221046ca7fb65b5669becabbcf39e2082ca6a9480b59a3"
+    },
+    {
+      "task_id": "mbpp_train_945",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_945.json",
+      "sha256": "f31f3f7b5de741299d022bafea7052967e89b3a88ef9a9d35538d15a82a90293"
+    },
+    {
+      "task_id": "mbpp_train_946",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_946.json",
+      "sha256": "ecf4c0a853a9acd310b266138377c64631bedb46a3d1f3ff7c61e62b254ea2a4"
+    },
+    {
+      "task_id": "mbpp_train_947",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_947.json",
+      "sha256": "6f0bc1f00c6818d81a59b1266b6091df004a232d04a260654a61cac4dace6030"
+    },
+    {
+      "task_id": "mbpp_train_948",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_948.json",
+      "sha256": "f88f2b7143d21096751ff562313b781e71828e5777fc0c8a35cb3ec7ea108629"
+    },
+    {
+      "task_id": "mbpp_train_949",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_949.json",
+      "sha256": "4d235d8a71844f548a3996f5eec40178ba346f532362d73c506c07a758536c81"
+    },
+    {
+      "task_id": "mbpp_train_950",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_950.json",
+      "sha256": "3656717f6d92685211a1456d25d149082d241861b42c496bef001f3082b428eb"
+    },
+    {
+      "task_id": "mbpp_train_951",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_951.json",
+      "sha256": "552e3954cb4ab0e878294da04145db2f4e94eef83ffd94ff7ab314f0d1378a28"
+    },
+    {
+      "task_id": "mbpp_train_952",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_952.json",
+      "sha256": "b51f9a7b87b9236429f19e3462da3bae1cd5991247e6a4de4baf2b8ab7648c4e"
+    },
+    {
+      "task_id": "mbpp_train_953",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_953.json",
+      "sha256": "34415ad94fad541cd4297f7375ae06fae3a67eab7adf4b0deb5fa3bc6d7576f6"
+    },
+    {
+      "task_id": "mbpp_train_954",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_954.json",
+      "sha256": "c4afc0cac673a36a4754896ba4edac654bfdce669ce828fdd6dd3ccb64735ad2"
+    },
+    {
+      "task_id": "mbpp_train_955",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_955.json",
+      "sha256": "d20e933fea2aa75727a4ddd6b68620b2d4b365e35e7ef59f8cdeabd0bb3a605f"
+    },
+    {
+      "task_id": "mbpp_train_956",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_956.json",
+      "sha256": "1834bbed94cb4899ff8370ac5dfe0a6076dff633e57b62bbb73eb72a7913f618"
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_957.json",
+      "sha256": "f3bc4bfe84b681e5f59344ea3e3ece248311a534728c800c83ba67e486d23ef5"
+    },
+    {
+      "task_id": "mbpp_train_958",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_958.json",
+      "sha256": "0333305aaa77bc929dd5cbed7b2e2ff9e363bfdd6832ef907f9b0eb4c09d0bff"
+    },
+    {
+      "task_id": "mbpp_train_959",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_959.json",
+      "sha256": "baf80ff654c9810f6cba9ded32979f5d17be282c5a5fa4adbe2e1d69b74b263b"
+    },
+    {
+      "task_id": "mbpp_train_960",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_960.json",
+      "sha256": "aca5232a122f6b7c6cdd982ea3b931c446ccd45331f63522d87e4d732692ff02"
+    },
+    {
+      "task_id": "mbpp_train_961",
+      "path": "reports/experiments/mbpp374-20261208/generations/mbpp_train_961.json",
+      "sha256": "d2aa475ed1d667985b7312dbad13d8996e28c5de31f577c30c749c30c057ad31"
+    },
+    {
+      "task_id": "mbpp_train_962",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_962.json",
+      "sha256": "a46b7056e7cd21d62833f8687cd2d6e37ff86b7d444b82e72f06ad4e99703072"
+    },
+    {
+      "task_id": "mbpp_train_963",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_963.json",
+      "sha256": "bc080a8d96728a8cabdf75c5609dd630e415c7acce7fd1f1e6612fba358996e3"
+    },
+    {
+      "task_id": "mbpp_train_964",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_964.json",
+      "sha256": "06ba26901579786b2b6ce836ddae6907d92dc763f04be7da9644f3fa3f430cb0"
+    },
+    {
+      "task_id": "mbpp_train_965",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_965.json",
+      "sha256": "204802b61f9189471999ba51fbc37f8581e0003e11594410cf146e81849b73ed"
+    },
+    {
+      "task_id": "mbpp_train_966",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_966.json",
+      "sha256": "67d800742229abcb8c37a8f3f4fadcfd9f002b0cf57495737757dbeaaa81c248"
+    },
+    {
+      "task_id": "mbpp_train_967",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_967.json",
+      "sha256": "312bd8654572c2cadf42d24726c66b16fcaee66907da185a7422f1684b8b2196"
+    },
+    {
+      "task_id": "mbpp_train_968",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_968.json",
+      "sha256": "4bb8ebb2c10aac741ede17ba3984e03c4c84763003849503e0a9e82a6bb65a03"
+    },
+    {
+      "task_id": "mbpp_train_969",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_969.json",
+      "sha256": "b6c2c225d8f2195f41dc6d5db2972e4db983d60c49c1be27d7bb04b57a0964a4"
+    },
+    {
+      "task_id": "mbpp_train_970",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_970.json",
+      "sha256": "9f9780a3a4b2dd25be0c3f8932e47e4082a9250ec8ac7701dbc115af6d674dfc"
+    },
+    {
+      "task_id": "mbpp_train_971",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_971.json",
+      "sha256": "e344e58e6e9c94e8bc919057597efb64eb06ce0052a4eae54f23b8762d413781"
+    },
+    {
+      "task_id": "mbpp_train_972",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_972.json",
+      "sha256": "deaec662b0e1d06abf82e62e44483ba31ca07f578091ed3190ed6f41112f3fd0"
+    },
+    {
+      "task_id": "mbpp_train_973",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-0/generations/mbpp_train_973.json",
+      "sha256": "232024facbc4b57cddb4a9cf6459c0129ae4f7ea073dcc5baa3c61f7a8fbd962"
+    },
+    {
+      "task_id": "mbpp_train_974",
+      "path": "reports/experiments/grpo-train-profile-20261204/shard-1/generations/mbpp_train_974.json",
+      "sha256": "fd2b6e76d23e510a4746d3ff3430534fb05266650b653e69134d86b0ed17dfeb"
+    }
+  ],
+  "decoding": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "samples": 8,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 512,
+    "dtype": "bf16"
+  },
+  "judge_identity": {
+    "kind": "sandboxfusion",
+    "runtime": {
+      "engine": "sandboxfusion",
+      "endpoint": "http://127.0.0.1:18080",
+      "remote": {
+        "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+        "uid": 1000,
+        "server_files": {
+          "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+          "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+          "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+        }
+      },
+      "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+  },
+  "reward_version": "binary-dense-execution-v1",
+  "sampling_note": "same task seed and batching as old SFT; single seed; old archived answers rescored with same current runtime",
+  "sft_training_overlap": "MBPP train was not excluded from broad SFT decontamination; report exact/structural overlaps separately before claiming transfer"
+}

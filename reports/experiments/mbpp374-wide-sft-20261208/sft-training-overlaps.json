@@ -1,0 +1,383 @@
+{
+  "policy": "Exact normalized text/reference AST/identifier normalized AST; conservative structural flags, not all proven semantic matches; does not rule out near/unknown contamination",
+  "flagged_tasks": 11,
+  "tasks": [
+    {
+      "task_id": "mbpp_train_624",
+      "hits": [
+        {
+          "kind": "reference_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 1895
+            },
+            {
+              "split": "train",
+              "line": 2642
+            },
+            {
+              "split": "train",
+              "line": 6110
+            }
+          ]
+        },
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 1895
+            },
+            {
+              "split": "train",
+              "line": 2642
+            },
+            {
+              "split": "train",
+              "line": 6110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_792",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 240
+            },
+            {
+              "split": "train",
+              "line": 2764
+            },
+            {
+              "split": "train",
+              "line": 2849
+            },
+            {
+              "split": "train",
+              "line": 3404
+            },
+            {
+              "split": "train",
+              "line": 5623
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_813",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 407
+            },
+            {
+              "split": "train",
+              "line": 916
+            },
+            {
+              "split": "train",
+              "line": 1012
+            },
+            {
+              "split": "train",
+              "line": 1261
+            },
+            {
+              "split": "train",
+              "line": 4753
+            },
+            {
+              "split": "train",
+              "line": 4931
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_886",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 1316
+            },
+            {
+              "split": "train",
+              "line": 1576
+            },
+            {
+              "split": "train",
+              "line": 6213
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_904",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 7
+            },
+            {
+              "split": "train",
+              "line": 35
+            },
+            {
+              "split": "train",
+              "line": 3125
+            },
+            {
+              "split": "train",
+              "line": 3548
+            },
+            {
+              "split": "train",
+              "line": 4069
+            },
+            {
+              "split": "train",
+              "line": 4481
+            },
+            {
+              "split": "train",
+              "line": 4580
+            },
+            {
+              "split": "train",
+              "line": 5564
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_919",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 417
+            },
+            {
+              "split": "train",
+              "line": 3025
+            },
+            {
+              "split": "train",
+              "line": 4251
+            },
+            {
+              "split": "train",
+              "line": 6229
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_921",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 5420
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_932",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 78
+            },
+            {
+              "split": "train",
+              "line": 228
+            },
+            {
+              "split": "train",
+              "line": 560
+            },
+            {
+              "split": "train",
+              "line": 1040
+            },
+            {
+              "split": "train",
+              "line": 1271
+            },
+            {
+              "split": "train",
+              "line": 1367
+            },
+            {
+              "split": "train",
+              "line": 1762
+            },
+            {
+              "split": "train",
+              "line": 2193
+            },
+            {
+              "split": "train",
+              "line": 2246
+            },
+            {
+              "split": "train",
+              "line": 2867
+            },
+            {
+              "split": "train",
+              "line": 3055
+            },
+            {
+              "split": "train",
+              "line": 3171
+            },
+            {
+              "split": "train",
+              "line": 3327
+            },
+            {
+              "split": "train",
+              "line": 3842
+            },
+            {
+              "split": "train",
+              "line": 4749
+            },
+            {
+              "split": "train",
+              "line": 4751
+            },
+            {
+              "split": "train",
+              "line": 4817
+            },
+            {
+              "split": "train",
+              "line": 5349
+            },
+            {
+              "split": "train",
+              "line": 6683
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_959",
+      "hits": [
+        {
+          "kind": "reference_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 6463
+            }
+          ]
+        },
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 31
+            },
+            {
+              "split": "train",
+              "line": 1608
+            },
+            {
+              "split": "train",
+              "line": 3071
+            },
+            {
+              "split": "train",
+              "line": 6463
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_961",
+      "hits": [
+        {
+          "kind": "normalized_text",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 3388
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "mbpp_train_972",
+      "hits": [
+        {
+          "kind": "alpha_ast",
+          "sft_rows": [
+            {
+              "split": "train",
+              "line": 467
+            },
+            {
+              "split": "train",
+              "line": 1381
+            },
+            {
+              "split": "train",
+              "line": 3789
+            },
+            {
+              "split": "train",
+              "line": 5340
+            },
+            {
+              "split": "train",
+              "line": 5757
+            },
+            {
+              "split": "train",
+              "line": 7112
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Training-pool and possible seen-item diagnostic; not a held-out generalization score"
+}
