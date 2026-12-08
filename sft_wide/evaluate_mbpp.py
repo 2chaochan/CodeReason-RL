@@ -1,15 +1,20 @@
-"""Generate blinded MBPP training candidates from the frozen wide SFT adapter, without updates."""
+"""Generate blinded MBPP training candidates from a frozen Base or SFT model."""
 import argparse,json
 from pathlib import Path
 from sft_wide.train import digest,read,write,fingerprint,REVISION
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    for key in ('model','adapter','protocol','prompts','output'):p.add_argument('--'+key,required=True,type=Path)
+    for key in ('model','protocol','prompts','output'):p.add_argument('--'+key,required=True,type=Path)
+    p.add_argument('--adapter',type=Path)
     a=p.parse_args();protocol=read(a.protocol);selected=protocol['model']
     if read(a.model/'download_manifest.json')!={'repo':'Qwen/Qwen3-4B-Base','revision':REVISION}:raise ValueError('Wrong Base snapshot')
-    if digest(a.adapter/'adapter_model.safetensors')!=selected['adapter_sha256']:raise ValueError('Wrong preselected adapter')
-    if digest(a.adapter/'adapter_config.json')!=selected['adapter_config_sha256']:raise ValueError('Adapter config changed')
+    if selected.get('kind')=='base':
+        if a.adapter is not None or 'adapter_sha256' in selected:raise ValueError('Base evaluation must not load an adapter')
+    else:
+        if a.adapter is None:raise ValueError('SFT evaluation requires its frozen adapter')
+        if digest(a.adapter/'adapter_model.safetensors')!=selected['adapter_sha256']:raise ValueError('Wrong preselected adapter')
+        if digest(a.adapter/'adapter_config.json')!=selected['adapter_config_sha256']:raise ValueError('Adapter config changed')
     for name,expected in selected['base_weights'].items():
         if digest(a.model/name)!=expected:raise ValueError('Base weights changed')
     rows=[json.loads(x) for x in a.prompts.read_text(encoding='utf8').splitlines()]
@@ -24,7 +29,8 @@ def main():
     if not torch.cuda.is_available() or torch.cuda.device_count()!=1:raise RuntimeError('Select one GPU')
     tokenizer=AutoTokenizer.from_pretrained(a.model,local_files_only=True);tokenizer.pad_token=tokenizer.eos_token;tokenizer.padding_side='left'
     model=AutoModelForCausalLM.from_pretrained(a.model,local_files_only=True,torch_dtype=torch.bfloat16,attn_implementation='sdpa').to('cuda:0')
-    model=PeftModel.from_pretrained(model,a.adapter,local_files_only=True,is_trainable=False);model.eval()
+    if a.adapter is not None:model=PeftModel.from_pretrained(model,a.adapter,local_files_only=True,is_trainable=False)
+    model.eval()
     for row in rows:
         path=a.output/(row['task_id']+'.json')
         if path.exists():

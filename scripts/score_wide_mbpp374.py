@@ -79,7 +79,8 @@ def main():
     with (out/'paired-results.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f);w.writerow(['task_id','old_passed_of_8','new_passed_of_8','old_difficulty','new_difficulty','old_dense_mean','new_dense_mean','known_eval_overlap','quarantined'])
         for r in results:w.writerow([r['task_id'],r['old']['fully_passed'],r['new']['fully_passed'],r['old']['difficulty'],r['new']['difficulty'],r['old']['mean_dense_reward'],r['new']['mean_dense_reward'],r['known_eval_overlap'],r['quarantined']])
-    lines=['# 新旧 SFT：MBPP 训练集 374 × 8 对照','','同一提示词、逐题种子、temperature=.8/top_p=.95/top_k=0/max_new_tokens=512；旧候选复判与新候选使用同一 SandboxFusion。','','| 难度 | 旧 SFT | 新 SFT |','|---|---:|---:|']
+    candidate_label=protocol.get('candidate_label','新 SFT')
+    lines=[f'# 旧 SFT 与 {candidate_label}：MBPP 训练集 374 × 8 对照','','同一提示词、逐题种子、temperature=.8/top_p=.95/top_k=0/max_new_tokens=512；旧候选复判与新候选使用同一 SandboxFusion。','',f'| 难度 | 旧 SFT | {candidate_label} |','|---|---:|---:|']
     for d in ('Extreme Hard','Hard','Medium','Easy','Mastered'):lines.append(f"|{d}|{summary['metrics']['old']['difficulty_counts'].get(d,0)}|{summary['metrics']['new']['difficulty_counts'].get(d,0)}|")
     lines+=['','详细见 summary.json、paired-results.csv、逐条候选和 judgements。此为训练题池诊断，不能作为未见题泛化结论；宽版 SFT 数据与 MBPP train 的静态重叠见 sft-training-overlaps.json。']
     (out/'README.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
