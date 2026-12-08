@@ -1,0 +1,30 @@
+{
+  "runtime": {
+    "engine": "sandboxfusion",
+    "endpoint": "http://127.0.0.1:18080",
+    "remote": {
+      "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+      "uid": 1000,
+      "server_files": {
+        "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+        "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+        "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+      }
+    },
+    "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+    "protocol_version": "execution-judge-v1",
+    "limits": {
+      "test_seconds": 2.0,
+      "container_seconds": 15.0,
+      "output_bytes": 131072
+    }
+  },
+  "sources": {
+    "data/raw/mbpp/full/prompt-00000-of-00001.parquet": "a053e4bb85ceb77430ae80592addb4ca4dc6ba087592f9e04537800ee88b7431",
+    "data/raw/mbpp/full/test-00000-of-00001.parquet": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77",
+    "data/raw/mbpp/full/train-00000-of-00001.parquet": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae",
+    "data/raw/mbpp/full/validation-00000-of-00001.parquet": "3f0ec060987432d99fe8fb409d31e6c67445b208a01741c5583517c80a10fe80"
+  },
+  "validator": "e159920b4e2b868ffe01fd256d492ec4136377f413345732c698ea9069292760",
+  "scope": "Official references only, full train/validation/test/prompt; no model generation, training or dataset edits; primary/challenge separate"
+}

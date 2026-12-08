@@ -1,0 +1,65 @@
+{
+  "task_id": 123,
+  "split": "test",
+  "timeout_seconds": 30,
+  "all_passed": true,
+  "tests": [
+    {
+      "test_index": 0,
+      "passed": true,
+      "wall_seconds": 0.06300000002374873,
+      "response": {
+        "status": "Success",
+        "message": "",
+        "compile_result": null,
+        "run_result": {
+          "status": "Finished",
+          "execution_time": 0.03937053680419922,
+          "return_code": 0,
+          "stdout": "RELAXED_REFERENCE_DONE_0\n",
+          "stderr": ""
+        },
+        "executor_pod_name": null,
+        "files": {}
+      }
+    },
+    {
+      "test_index": 1,
+      "passed": true,
+      "wall_seconds": 2.6869999999762513,
+      "response": {
+        "status": "Success",
+        "message": "",
+        "compile_result": null,
+        "run_result": {
+          "status": "Finished",
+          "execution_time": 2.6692183017730713,
+          "return_code": 0,
+          "stdout": "RELAXED_REFERENCE_DONE_1\n",
+          "stderr": ""
+        },
+        "executor_pod_name": null,
+        "files": {}
+      }
+    },
+    {
+      "test_index": 2,
+      "passed": true,
+      "wall_seconds": 0.03200000000651926,
+      "response": {
+        "status": "Success",
+        "message": "",
+        "compile_result": null,
+        "run_result": {
+          "status": "Finished",
+          "execution_time": 0.026404142379760742,
+          "return_code": 0,
+          "stdout": "RELAXED_REFERENCE_DONE_2\n",
+          "stderr": ""
+        },
+        "executor_pod_name": null,
+        "files": {}
+      }
+    }
+  ]
+}

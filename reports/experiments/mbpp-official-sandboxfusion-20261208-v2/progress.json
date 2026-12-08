@@ -1,0 +1,11 @@
+{
+  "completed": 974,
+  "total": 974,
+  "raw_primary_passed": 973,
+  "production_statuses": {
+    "pass": 968,
+    "timeout": 1,
+    "unsupported_test": 5
+  },
+  "seconds": 277.0
+}

@@ -1,0 +1,55 @@
+{
+  "complete": true,
+  "total_tasks": 974,
+  "primary_passed": 973,
+  "primary_test_cases": 2922,
+  "primary_tests_passed": 2921,
+  "challenge_test_cases": 16,
+  "challenge_tests_passed": 16,
+  "production_statuses": {
+    "pass": 968,
+    "timeout": 1,
+    "unsupported_test": 5
+  },
+  "raw_pass_but_production_fail": [],
+  "raw_failures": [
+    {
+      "split": "test",
+      "task_id": 123
+    }
+  ],
+  "by_split": {
+    "train": {
+      "tasks": 374,
+      "raw_primary_passed": 374,
+      "production_statuses": {
+        "unsupported_test": 2,
+        "pass": 372
+      }
+    },
+    "validation": {
+      "tasks": 90,
+      "raw_primary_passed": 90,
+      "production_statuses": {
+        "pass": 90
+      }
+    },
+    "test": {
+      "tasks": 500,
+      "raw_primary_passed": 499,
+      "production_statuses": {
+        "pass": 496,
+        "timeout": 1,
+        "unsupported_test": 3
+      }
+    },
+    "prompt": {
+      "tasks": 10,
+      "raw_primary_passed": 10,
+      "production_statuses": {
+        "pass": 10
+      }
+    }
+  },
+  "current_invocation_seconds": 277.05
+}
