@@ -17,6 +17,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from prepare_mbpp_grpo import object_hash, sha256, write_json, write_jsonl
 from check_rlvr_judge import implementation_hashes
 from codereason.sandbox.client import DockerSandbox, InfrastructureError, Limits, IMAGE
+from codereason.sandbox.factory import function_sandbox,engine
 from codereason.sandbox.judge import evaluate, validate_task, UnsupportedTest
 from codereason.rewards.execution import rewards, REWARD_VERSION
 
@@ -24,10 +25,11 @@ from codereason.rewards.execution import rewards, REWARD_VERSION
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run-dir", type=Path, required=True)
-    parser.add_argument("--acceptance", type=Path, default=ROOT / "reports/experiments/rlvr-judge-20261202/acceptance.json")
+    parser.add_argument("--acceptance", type=Path)
     parser.add_argument("--limit", type=int, help="Smoke only; never publishes the full verified dataset")
     parser.add_argument("--resume", action="store_true")
     args = parser.parse_args()
+    if args.acceptance is None:args.acceptance=ROOT/('outputs/sandboxfusion/judge-acceptance/acceptance.json' if engine()=='sandboxfusion' else 'outputs/grpo-judge-acceptance/acceptance.json')
     args.run_dir = args.run_dir.resolve()
     if args.limit is not None and args.limit <= 0:
         parser.error("limit must be positive")
@@ -36,9 +38,9 @@ def main():
         raise ValueError("Run current scripts/check_rlvr_judge.py acceptance first")
     config_path = ROOT / "configs/rlvr_judge.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
-    if config["image"] != IMAGE or config["reward_version"] != REWARD_VERSION:
+    if (engine()=='docker' and config["image"] != IMAGE) or config["reward_version"] != REWARD_VERSION:
         raise ValueError("Judge config does not match implementation")
-    backend = DockerSandbox(Limits(**config["limits"]))
+    backend = function_sandbox(Limits(**config["limits"]))
     runtime = backend.preflight()
     if runtime != acceptance["runtime"]:
         raise ValueError("Acceptance runtime differs; rerun acceptance")

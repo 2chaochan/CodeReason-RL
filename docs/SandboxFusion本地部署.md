@@ -1,7 +1,10 @@
 # SandboxFusion 本地服务
 
 本项目使用本地 Docker Desktop 部署官方 SandboxFusion 服务，供代码执行与后续判题适配使用。
-这一步部署服务；现有 GRPO 奖励后端不会因此自动切换。
+工程判题默认使用此服务：GRPO 的 `--judge` 默认值为 `sandboxfusion`，
+`LocalJudge`、本地 HTTP 判题服务和 Jupyter queue worker 也默认连接此服务。
+MBPP 函数调用与 CodeContests 标准输入输出都使用 SandboxFusion 执行，
+测试答案比较仍在可信客户端完成。服务故障抛出基础设施异常，不会回退其他后端。
 
 官方资料：
 - https://bytedance.github.io/SandboxFusion/docs/docs/get-started/
@@ -14,6 +17,7 @@
 ```powershell
 .\scripts\start_sandboxfusion.ps1
 python scripts/check_sandboxfusion.py
+python scripts/check_rlvr_judge.py
 ```
 
 当前默认构建 Python 版，官方源码固定到
@@ -77,6 +81,27 @@ print(result)
 HTTP 错误、服务不可用和 `SandboxError` 是基础设施错误，不能直接转为模型的零奖励。
 私有测试答案不能传给候选程序。验收脚本覆盖 stdin、函数断言、main 入口、运行异常、
 超时与超时后的服务恢复，记录在 `outputs/sandboxfusion/acceptance.json`。
+
+工程完整判题验收另存于 `outputs/sandboxfusion/judge-acceptance/acceptance.json`。
+`LocalJudge` 核对代码哈希、运行环境和验收记录；修改代码或服务版本后应重跑该验收。
+
+## 工程调用和后续评测
+
+通过 `SANDBOXFUSION_URL` 设置服务地址，默认 `http://127.0.0.1:18080`；
+GRPO 命令也支持 `--sandboxfusion-url`。
+旧的一次性 Docker 后端只在明确指定 `--judge docker` 或
+`CODEREASON_SANDBOX_BACKEND=docker` 时用于历史复现，不作为自动回退。
+切换后使用新的实验目录和基线，不能混用旧判题缓存或续接旧运行身份。
+
+对保存的 CodeContests 答案使用新的后端判题：
+
+```powershell
+python scripts/judge_codecontests_profile.py --tasks data/processed/CodeContests-Profile100/profile100.jsonl --generations reports/experiments/codecontests-profile100/generations --output outputs/codecontests-profile100-sandboxfusion-rejudge
+```
+
+该命令固定任务、候选文件和运行身份，支持同身份断点继续。
+`validate_codecontests_profile.py` 默认将新验证输出到带 SandboxFusion 后缀的新目录，
+避免读取历史 Docker 缓存。`grpo.codecontests_profile` 只做推理，其结果交给上述判题命令处理。
 
 ## 云端接入
 

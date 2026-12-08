@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "runtime": {
+    "engine": "sandboxfusion",
+    "endpoint": "http://127.0.0.1:18080",
+    "remote": {
+      "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+      "uid": 1000,
+      "server_files": {
+        "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+        "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+        "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+      }
+    },
+    "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+    "protocol_version": "execution-judge-v1",
+    "limits": {
+      "test_seconds": 2.0,
+      "container_seconds": 15.0,
+      "output_bytes": 131072
+    }
+  },
+  "checks": [
+    {
+      "dataset": "MBPP",
+      "task_id": "mbpp_train_603",
+      "tests": 3,
+      "correct": "pass",
+      "wrong": "wrong_answer"
+    },
+    {
+      "dataset": "MBPP",
+      "task_id": "mbpp_train_604",
+      "tests": 15,
+      "correct": "pass",
+      "wrong": "wrong_answer"
+    },
+    {
+      "dataset": "MBPP",
+      "task_id": "mbpp_train_605",
+      "tests": 3,
+      "correct": "pass",
+      "wrong": "wrong_answer"
+    },
+    {
+      "dataset": "CodeContests",
+      "rating": 800,
+      "task_id": "cc_f1e2098e576ad3d2",
+      "tests": 143,
+      "correct": "pass",
+      "wrong": "wrong_answer",
+      "seconds": 11.71899999998277
+    },
+    {
+      "dataset": "CodeContests",
+      "rating": 900,
+      "task_id": "cc_ca2131fce49f7b7f",
+      "tests": 105,
+      "correct": "pass",
+      "wrong": "wrong_answer",
+      "seconds": 7.171999999962281
+    },
+    {
+      "dataset": "CodeContests",
+      "rating": 1000,
+      "task_id": "cc_7825e28bc480eefc",
+      "tests": 131,
+      "correct": "pass",
+      "wrong": "wrong_answer",
+      "seconds": 8.061999999976251
+    }
+  ]
+}

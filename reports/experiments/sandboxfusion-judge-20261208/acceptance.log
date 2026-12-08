@@ -1,0 +1,14 @@
+test_actual_container_restrictions (test_sandboxfusion.FusionChecks.test_actual_container_restrictions) ... ok
+test_correct_partial_wrong_and_runtime (test_sandboxfusion.FusionChecks.test_correct_partial_wrong_and_runtime) ... ok
+test_disconnected_service_is_not_zero_reward (test_sandboxfusion.FusionChecks.test_disconnected_service_is_not_zero_reward) ... ok
+test_printed_pass_and_forged_counts_do_not_pass (test_sandboxfusion.FusionChecks.test_printed_pass_and_forged_counts_do_not_pass) ... ok
+test_sandbox_error_and_bad_schema_are_infrastructure (test_sandboxfusion.FusionChecks.test_sandbox_error_and_bad_schema_are_infrastructure) ... ok
+test_sizeof_oracle_runs_in_same_image_without_candidate (test_sandboxfusion.FusionChecks.test_sizeof_oracle_runs_in_same_image_without_candidate) ... ok
+test_state_is_fresh_and_parallel_calls_are_separate (test_sandboxfusion.FusionChecks.test_state_is_fresh_and_parallel_calls_are_separate) ... ok
+test_stdio_positive_negative_timeout (test_sandboxfusion.FusionChecks.test_stdio_positive_negative_timeout) ... ok
+test_syntax_policy_timeout_memory_output (test_sandboxfusion.FusionChecks.test_syntax_policy_timeout_memory_output) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 15.178s
+
+OK

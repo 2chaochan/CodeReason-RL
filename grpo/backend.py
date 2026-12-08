@@ -13,13 +13,15 @@ from urllib.error import URLError
 
 from grpo.common import ROOT, fingerprint, load_data, read_json, source_hashes
 from codereason.sandbox.client import DockerSandbox, InfrastructureError, Limits
+from codereason.sandbox.factory import function_sandbox,engine
 from codereason.sandbox.judge import evaluate
 
 
 def options(parser):
     parser.add_argument("--data-version", choices=("v1", "v2", "v3", "v4"), default="v1",
                         help="Explicit frozen curriculum; v1 is retained for prior experiments")
-    parser.add_argument("--judge", choices=("docker", "ssh", "http", "relay"), default="docker")
+    parser.add_argument("--judge", choices=("sandboxfusion", "docker", "ssh", "http", "relay"), default="sandboxfusion")
+    parser.add_argument("--sandboxfusion-url", default=None, help="Loopback SandboxFusion URL; defaults to SANDBOXFUSION_URL or port 18080")
     parser.add_argument("--relay-dir", type=Path, help="Private Jupyter request/response queue directory")
     parser.add_argument("--ssh-target", help="SSH config alias; existing host key and key-based login required")
     parser.add_argument("--ssh-repo", help="Absolute Linux repo path on CPU host")
@@ -29,19 +31,22 @@ def options(parser):
 
 
 class LocalJudge:
-    def __init__(self, require_acceptance=True):
+    def __init__(self, require_acceptance=True, execution_backend=None, url=None):
         config = read_json(ROOT / "configs/rlvr_judge.json")
         self.config = config
-        self.sandbox = DockerSandbox(Limits(**config["limits"]))
+        selected=engine(execution_backend)
+        self.sandbox = function_sandbox(Limits(**config["limits"]),selected,url)
         self.runtime = self.sandbox.preflight()
         if require_acceptance:
             sys.path.insert(0, str(ROOT / "scripts"))
             from check_rlvr_judge import implementation_hashes
-            acceptance = read_json(ROOT / "outputs/grpo-judge-acceptance/acceptance.json")
+            path=ROOT / ("outputs/grpo-judge-acceptance/acceptance.json" if selected=='docker' else "outputs/sandboxfusion/judge-acceptance/acceptance.json")
+            if not path.exists():raise InfrastructureError('Run python scripts/check_rlvr_judge.py --output-dir '+str(path.parent))
+            acceptance = read_json(path)
             if (not acceptance["passed"] or acceptance["implementation_hashes"] != implementation_hashes()
                     or acceptance["runtime"] != self.runtime):
-                raise InfrastructureError("Run scripts/check_rlvr_judge.py --output-dir outputs/grpo-judge-acceptance on this judge host")
-        self.identity = {"kind": "docker", "runtime": self.runtime,
+                raise InfrastructureError("Judge acceptance differs; rerun scripts/check_rlvr_judge.py for this backend")
+        self.identity = {"kind": selected, "runtime": self.runtime,
                          "policy": fingerprint(config)}
 
     def batch(self, requests):
@@ -100,8 +105,10 @@ class SSHJudge:
 
 
 def create_backend(args):
+    if args.judge == "sandboxfusion":
+        return LocalJudge(url=getattr(args,'sandboxfusion_url',None),execution_backend='sandboxfusion')
     if args.judge == "docker":
-        return LocalJudge()
+        return LocalJudge(execution_backend='docker')
     if args.judge == "ssh":
         return SSHJudge(args.ssh_target, args.ssh_repo, args.ssh_python, args.data_version)
     if args.judge == "relay":

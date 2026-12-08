@@ -5,7 +5,7 @@ from .client import DockerSandbox,Limits,InfrastructureError,IMAGE
 from .protocol import decode
 from .judge import extract_code,ALLOWED_IMPORTS
 
-class StdioSandbox(DockerSandbox):
+class DockerStdioSandbox(DockerSandbox):
     def __init__(self):
         super().__init__(Limits(test_seconds=3,container_seconds=25,output_bytes=1048576))
         directory=Path(__file__).parent
@@ -42,3 +42,8 @@ class StdioSandbox(DockerSandbox):
                     failures.append({'test':start+i,'status':failure});status=failure
             if stop_on_failure and failures:break
         return {'status':'pass' if passed==len(tests) else status,'passed':passed,'total':len(tests),'failures':failures,'wall_seconds':time.monotonic()-started}
+
+def StdioSandbox():
+    """Compatibility entry point; all new stdio judging follows the default factory."""
+    from .factory import stdio_sandbox
+    return stdio_sandbox()

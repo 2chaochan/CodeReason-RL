@@ -151,7 +151,7 @@ def probe():
             response = self.backend.call(code, "probe", (), {})
         finally:
             del os.environ["CODEREASON_TEST_SECRET"]
-        self.assertEqual(decode(response["value"]), [65534, True, True, False, False, None])
+        self.assertEqual(decode(response["value"]), [getattr(self,'expected_uid',65534), True, True, False, False, None])
 
     def test_sizeof_oracle_runs_in_same_image_without_candidate(self):
         result = self.judge("import sys\ndef size(x): return sys.getsizeof(x)",

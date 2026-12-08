@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "tests_run": 9,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_seconds": 15.187,
+  "runtime": {
+    "engine": "sandboxfusion",
+    "endpoint": "http://127.0.0.1:18080",
+    "remote": {
+      "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+      "uid": 1000,
+      "server_files": {
+        "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+        "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+        "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+      }
+    },
+    "runner_sha256": "57d495c41c5e4c49764c8f8e896a0ee6c8e123ce2ffdad77aa7108789c9dbf7c",
+    "protocol_version": "execution-judge-v1",
+    "limits": {
+      "test_seconds": 2.0,
+      "container_seconds": 15.0,
+      "output_bytes": 131072
+    }
+  },
+  "implementation_hashes": {
+    "src/codereason/sandbox/client.py": "e5eb06e5409aedef3451d99116e63accafe485b6c693e73edc161c4ca27bfca6",
+    "src/codereason/sandbox/factory.py": "32173c25088487a48a5d363c562dd4e6a6f8b6cb75ed5bf92ad039ab56019d8d",
+    "src/codereason/sandbox/fusion.py": "e65c3b7301dcd6cd85863ab31b6d8619ca5d0fd0bfe971b77f60b5aa7bc3beb5",
+    "src/codereason/sandbox/judge.py": "ba43f79cb89ea0436d034912b5214bf816ef8ad926747862f21695e2464cb6a7",
+    "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+    "src/codereason/sandbox/stdio.py": "2d8d3ddfe1ca86fac712ca5a860b096b88f0da3af8572f6cc36434d12d996c00",
+    "src/codereason/sandbox/stdio_worker.py": "c56413c426f739c0b29f4929d96a9918fc12f9ca26ccdf694ebc46d80459cbfb",
+    "src/codereason/sandbox/worker.py": "82d9fc9d875704522c2a0bc466aeb58a52d29c53e1c7d7df9d46da59af840942",
+    "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e",
+    "tests/test_rlvr_judge.py": "4ce3ecef5ffc21bed03b4b959810ffd5107ba69ead566c06fcd87288d9faed52",
+    "tests/test_sandboxfusion.py": "dc86eba3f853409707e19417b80f4be9574382010682c801091c03a9593e96d5",
+    "configs/rlvr_judge.json": "17212820ae086b9480661b1f82a5eaa2408b29d380decfc4fc04bf0b2e4cdb4f"
+  }
+}
