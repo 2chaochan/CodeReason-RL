@@ -3,10 +3,10 @@ import hashlib,json,sys,time
 from pathlib import Path
 from urllib.parse import quote
 from urllib.request import Request
-sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'outputs/corex-control'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'outputs/corex-control'))
 import jupyter_files as j
 ROOT='outputs/sft-wide7646-20261208'
-LOCAL=Path(__file__).resolve().parents[2]/'reports/experiments/sft-wide7646-20261208'
+LOCAL=Path(__file__).resolve().parents[1]/'reports/experiments/sft-wide7646-20261208'
 LOCAL.mkdir(parents=True,exist_ok=True)
 def binary(remote,local):
  local=Path(local);local.parent.mkdir(parents=True,exist_ok=True)
