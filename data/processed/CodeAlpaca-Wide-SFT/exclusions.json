@@ -1,0 +1,234 @@
+[
+  {
+    "source_row": 219,
+    "cohort": "restored4577",
+    "hits": [
+      {
+        "reason": "benchmark_text",
+        "other": "mbpp_test_226"
+      }
+    ]
+  },
+  {
+    "source_row": 476,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_474"
+      }
+    ]
+  },
+  {
+    "source_row": 908,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_64"
+      },
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_333"
+      }
+    ]
+  },
+  {
+    "source_row": 1064,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_168"
+      }
+    ]
+  },
+  {
+    "source_row": 1618,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_168"
+      }
+    ]
+  },
+  {
+    "source_row": 1627,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "conservative_benchmark_near_text",
+        "other": "mbpp_test_32"
+      }
+    ]
+  },
+  {
+    "source_row": 2979,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_405"
+      }
+    ]
+  },
+  {
+    "source_row": 3274,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_99"
+      }
+    ]
+  },
+  {
+    "source_row": 3279,
+    "cohort": "restored4577",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_161"
+      },
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_484"
+      }
+    ]
+  },
+  {
+    "source_row": 3501,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_52"
+      },
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_458"
+      }
+    ]
+  },
+  {
+    "source_row": 3926,
+    "cohort": "restored4577",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_168"
+      }
+    ]
+  },
+  {
+    "source_row": 4046,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_257"
+      }
+    ]
+  },
+  {
+    "source_row": 4349,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_168"
+      }
+    ]
+  },
+  {
+    "source_row": 4468,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_405"
+      }
+    ]
+  },
+  {
+    "source_row": 4720,
+    "cohort": "restored4577",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_62"
+      }
+    ]
+  },
+  {
+    "source_row": 4756,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_validation_517"
+      }
+    ]
+  },
+  {
+    "source_row": 4787,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_168"
+      }
+    ]
+  },
+  {
+    "source_row": 5383,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_62"
+      }
+    ]
+  },
+  {
+    "source_row": 5391,
+    "cohort": "restored4577",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_187"
+      }
+    ]
+  },
+  {
+    "source_row": 5917,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_460"
+      }
+    ]
+  },
+  {
+    "source_row": 6778,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_168"
+      }
+    ]
+  },
+  {
+    "source_row": 6891,
+    "cohort": "original3069",
+    "hits": [
+      {
+        "reason": "benchmark_alpha_ast",
+        "other": "mbpp_test_373"
+      }
+    ]
+  }
+]
