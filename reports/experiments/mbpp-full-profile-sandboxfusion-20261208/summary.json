@@ -1,0 +1,93 @@
+{
+  "complete": true,
+  "scope": "all",
+  "tasks": 342,
+  "candidates": 2736,
+  "resampled": false,
+  "old_binary_positive_tasks": 248,
+  "new_binary_positive_tasks": 248,
+  "old_binary_positive_candidates": 1451,
+  "new_binary_positive_candidates": 1451,
+  "still_zero_of_8": 94,
+  "new_binary_mixed_groups": 128,
+  "old_dense_positive_tasks": 342,
+  "new_dense_positive_tasks": 342,
+  "old_dense_positive_candidates": 2723,
+  "new_dense_positive_candidates": 2723,
+  "old_statuses": {
+    "syntax_error": 1,
+    "wrong_answer": 1090,
+    "pass": 1451,
+    "runtime_error": 182,
+    "timeout": 7,
+    "security_violation": 4,
+    "memory_limit": 1
+  },
+  "new_statuses": {
+    "syntax_error": 1,
+    "wrong_answer": 1090,
+    "pass": 1451,
+    "runtime_error": 182,
+    "timeout": 7,
+    "security_violation": 4,
+    "memory_limit": 1
+  },
+  "status_transitions": {
+    "syntax_error -> syntax_error": 1,
+    "wrong_answer -> wrong_answer": 1090,
+    "pass -> pass": 1451,
+    "runtime_error -> runtime_error": 182,
+    "timeout -> timeout": 7,
+    "security_violation -> security_violation": 4,
+    "memory_limit -> memory_limit": 1
+  },
+  "changed_binary_candidates": 0,
+  "changed_dense_candidates": 0,
+  "changed_status_candidates": 0,
+  "changed_passed_test_candidates": 0,
+  "changed_per_test_candidates": 0,
+  "changed_task_ids": [],
+  "recovered_tasks": [],
+  "positive_meaning": "Binary positive = all frozen tests pass. Dense positive may reward valid syntax or partially passing tests; not equivalent to a correct solution.",
+  "seconds": 684.5,
+  "difficulty_counts": {
+    "old": {
+      "all": {
+        "Extreme Hard": 94,
+        "Easy": 45,
+        "Mastered": 120,
+        "Medium": 36,
+        "Hard": 47
+      },
+      "eligible": {
+        "Extreme Hard": 93,
+        "Easy": 45,
+        "Mastered": 120,
+        "Medium": 36,
+        "Hard": 47
+      }
+    },
+    "new": {
+      "all": {
+        "Extreme Hard": 94,
+        "Easy": 45,
+        "Mastered": 120,
+        "Medium": 36,
+        "Hard": 47
+      },
+      "eligible": {
+        "Extreme Hard": 93,
+        "Easy": 45,
+        "Mastered": 120,
+        "Medium": 36,
+        "Hard": 47
+      }
+    }
+  },
+  "eligible": {
+    "tasks": 341,
+    "candidates": 2728,
+    "old_correct": 1451,
+    "new_correct": 1451
+  }
+}
