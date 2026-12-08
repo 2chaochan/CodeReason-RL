@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_927",
+  "prompt_sha256": "202b134db91738215a729d58426bec9e1b66bceffa89b5b25c6d84c64dfaae34",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_height(node):\n    if node is None:\n        return 0\n    left_height = max_height(node.left)\n    right_height = max_height(node.right)\n    return max(left_height, right_height) + 1",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_height(node):\n    if node is None:\n        return 0\n    else:\n        left_height = max_height(node.left)\n        right_height = max_height(node.right)\n        return max(left_height, right_height) + 1",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_height(node):\n    if node is None:\n        return 0\n    else:\n        lheight = max_height(node.left)\n        rheight = max_height(node.right)\n        if lheight > rheight:\n            return lheight+1\n        else:\n            return rheight+1",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_height(node):\n    if node is None:\n        return 0\n    return max(max_height(node.left), max_height(node.right)) + 1",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_height(node):\n    if node is None:\n        return 0\n    left_height = max_height(node.left)\n    right_height = max_height(node.right)\n    return max(left_height, right_height) + 1",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_height(node):\n    if not node:\n        return 0\n    return max(max_height(node.left), max_height(node.right)) + 1",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_height(node):\n    if not node:\n        return 0\n    else:\n        left_height = max_height(node.left)\n        right_height = max_height(node.right)\n        return max(left_height, right_height) + 1",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_height(node):\n    if node is None:\n        return 0\n    left_height = max_height(node.left)\n    right_height = max_height(node.right)\n    return max(left_height, right_height) + 1",
+      "generated_tokens": 47,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "e1cc21dd7a039018457599bdd0f510f12f65f9c0a8a9142b3156bfd8791cc106"
+}

@@ -33,9 +33,28 @@ def run(payload):
     try:
         with contextlib.redirect_stdout(output), contextlib.redirect_stderr(BoundedOutput()):
             env = {"__name__": "__candidate__"}
+            if payload.get('fixture_types'):
+                class Pair:
+                    def __init__(self,a,b):self.a,self.b=a,b
+                class Node:
+                    def __init__(self,data):self.data,self.left,self.right=data,None,None
+                types={'Pair':Pair,'Node':Node}
+                for name in payload['fixture_types']:env[name]=types[name]
             exec(compile(payload["code"], "<candidate>", "exec"), env)
             args = decode(payload["args"])
             kwargs = decode(payload["kwargs"])
+            if payload.get('fixture_types'):
+                def restore(value):
+                    if isinstance(value,dict) and set(value)=={'__codereason_fixture__','args','attrs'}:
+                        name=value['__codereason_fixture__']
+                        if name not in payload['fixture_types']:raise ValueError('Unknown input fixture')
+                        obj=env[name](*[restore(x) for x in value['args']])
+                        for k,v in value['attrs'].items():setattr(obj,k,restore(v))
+                        return obj
+                    if isinstance(value,dict):return {k:restore(v) for k,v in value.items()}
+                    if isinstance(value,(list,tuple)):return type(value)(restore(v) for v in value)
+                    return value
+                args,kwargs=restore(args),restore(kwargs)
             result = env[payload["entry_point"]](*args, **kwargs)
             encoded = encode(result)
         return {"status": "ok", "value": encoded}

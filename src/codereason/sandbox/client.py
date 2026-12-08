@@ -169,3 +169,7 @@ class DockerSandbox:
         if result["status"] != "ok":
             raise InfrastructureError("Trusted sizeof oracle unavailable")
         return decode(result["value"])
+
+    def call_fixture(self,code,entry_point,args,kwargs,fixture_types):
+        return self.invoke({'code':code,'entry_point':entry_point,'args':encode(args),'kwargs':encode(kwargs),
+                            'seconds':self.limits.test_seconds,'fixture_types':fixture_types})

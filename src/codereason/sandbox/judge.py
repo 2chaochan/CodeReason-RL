@@ -103,6 +103,10 @@ def adapt_test(text, entry_point, sizeof=None):
 def validate_task(task):
     if not task.get("tests"):
         raise UnsupportedTest("empty test list")
+    if task.get('fixture_types'):
+        from .fixtures import transformed_tests
+        for test in transformed_tests(task):adapt_test(test,task['entry_point'])
+        return
     if task.get("test_setup_code", "").strip():
         raise UnsupportedTest("setup needs a trusted fixture adapter")
     for test in task["tests"]:
@@ -118,6 +122,10 @@ def equal(actual, expected):
 def evaluate(completion, task, backend):
     started = time.monotonic()
     validate_task(task)
+    tests=task['tests']
+    if task.get('fixture_types'):
+        from .fixtures import transformed_tests
+        tests=transformed_tests(task)
     result = {"protocol_version": VERSION, "task_id": task["task_id"],
               "syntax_valid": False, "total_tests": len(task["tests"]), "passed_tests": 0,
               "status": "syntax_error", "per_test_status": [],
@@ -133,9 +141,10 @@ def evaluate(completion, task, backend):
             result["status"] = "security_violation"
         else:
             result["status"] = "pass"
-            for index, text in enumerate(task["tests"]):
+            for index, text in enumerate(tests):
                 plan = adapt_test(text, task["entry_point"], backend.sizeof)
-                response = backend.call(code, task["entry_point"], plan["args"], plan["kwargs"])
+                response = (backend.call_fixture(code,task['entry_point'],plan['args'],plan['kwargs'],task['fixture_types'])
+                            if task.get('fixture_types') else backend.call(code, task["entry_point"], plan["args"], plan["kwargs"]))
                 status = response["status"]
                 if status == "ok":
                     actual = decode(response["value"])

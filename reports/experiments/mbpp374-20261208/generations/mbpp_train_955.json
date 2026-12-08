@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_955",
+  "prompt_sha256": "31d5926e565bec457cc0065a3579171a87e7ae5f1944d167d31efa7413a51a66",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def is_abundant(n):\n    divisors = [1]\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            divisors.append(i)\n            if i != n // i:\n                divisors.append(n // i)\n    return sum(divisors) > n",
+      "generated_tokens": 74,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def is_abundant(n):\n    if n <= 0:\n        return False\n    divisors = [1]\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            divisors.append(i)\n            divisors.append(n // i)\n    return sum(divisors) > n",
+      "generated_tokens": 77,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def is_abundant(n):\n    sum_of_divisors = 0\n    for i in range(1, n//2 + 1):\n        if n % i == 0:\n            sum_of_divisors += i\n    return sum_of_divisors > n",
+      "generated_tokens": 57,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def is_abundant(n):\n    factors = [1]\n    for i in range(2, n//2 + 1):\n        if n % i == 0:\n            factors.append(i)\n    return sum(factors) > n",
+      "generated_tokens": 51,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def is_abundant(n):\n    if n < 12:\n        return False\n    sum = 1\n    for i in range(2, int(n/2) + 1):\n        if n % i == 0:\n            sum += i\n    return sum > n",
+      "generated_tokens": 62,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def is_abundant(n):\n    sum_of_divisors = sum([i for i in range(1, n) if n % i == 0])\n    return sum_of_divisors > n",
+      "generated_tokens": 42,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def is_abundant(n):\n    sum_divisors = 1\n    for i in range(2, n):\n        if n % i == 0:\n            sum_divisors += i\n    return sum_divisors > n",
+      "generated_tokens": 49,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def is_abundant(n):\n    sum = 0\n    for i in range(1, n):\n        if n % i == 0:\n            sum += i\n    return sum > n",
+      "generated_tokens": 43,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c6f073c965d19d578eb97d0640e88d835167442babc8d7b29441949db8a553a9"
+}

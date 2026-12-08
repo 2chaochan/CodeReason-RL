@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_658",
+  "prompt_sha256": "b27b90eaefcfdefd25972a0be08b87dd35fa6de6fb2e4e7fbec078f8658b50ec",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_occurrences(list1):\n    dict = {}\n    max_key = None\n    max_value = 0\n    for item in list1:\n        if item in dict:\n            dict[item] += 1\n        else:\n            dict[item] = 1\n        if dict[item] > max_value:\n            max_value = dict[item]\n            max_key = item\n    return max_key",
+      "generated_tokens": 83,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_occurrences(list1): \n    count = {} \n    max_count = 0 \n    max_item = None \n\n    for item in list1: \n        if item in count: \n            count[item] += 1 \n        else: \n            count[item] = 1 \n        if count[item] > max_count: \n            max_count = count[item] \n            max_item = item \n\n    return max_item",
+      "generated_tokens": 90,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_occurrences(list1):\n    # Get the length of the list\n    length = len(list1)\n    \n    # Create an empty dictionary\n    my_dict = dict()\n    \n    # Iterate over each item in the list\n    for item in list1:\n        # Get the count of the item in the dictionary\n        count = my_dict.get(item, 0)\n        # Increment the count\n        my_dict[item] = count + 1\n    \n    # Initialize the maximum value and its key\n    max_value = 0\n    max_key = None\n    \n    # Iterate over each key-value pair in the dictionary\n    for key, value in my_dict.items():\n        # If the current value is greater than the maximum value, update the maximum value and its key\n        if value > max_value:\n            max_value = value\n            max_key = key\n    \n    # Return the item with maximum occurrences\n    return max_key",
+      "generated_tokens": 194,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_occurrences(list1):\n    max_count = 0\n    max_item = None\n    for item in set(list1):\n        count = list1.count(item)\n        if count > max_count:\n            max_count = count\n            max_item = item\n    return max_item",
+      "generated_tokens": 60,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_occurrences(list1):\n    freq_dict = dict()\n    max_freq = 0\n    max_item = None\n    for item in list1:\n        if item in freq_dict:\n            freq_dict[item] += 1\n        else:\n            freq_dict[item] = 1\n        if freq_dict[item] > max_freq:\n            max_freq = freq_dict[item]\n            max_item = item\n    return max_item",
+      "generated_tokens": 90,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "from collections import Counter\n\ndef max_occurrences(list1):\n    counter = Counter(list1)\n    max_value = 0\n    max_key = None\n    for key, value in counter.items():\n        if value > max_value:\n            max_value = value\n            max_key = key\n    return max_key",
+      "generated_tokens": 65,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_occurrences(list1): \n    count_dict = {} \n    for item in list1: \n        if item in count_dict: \n            count_dict[item] += 1\n        else: \n            count_dict[item] = 1\n    max_item = max(count_dict, key=count_dict.get) \n    return max_item",
+      "generated_tokens": 71,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_occurrences(list1):\n    if len(list1) == 0:\n        return None\n    max_count = 0\n    max_item = list1[0]\n    for item in list1:\n        count = list1.count(item)\n        if count > max_count:\n            max_count = count\n            max_item = item\n    return max_item",
+      "generated_tokens": 76,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "5715c8cdd4aea6520f29b59f2aecc5e7d21f4e06b306076c332ed0f13fa31ffb"
+}

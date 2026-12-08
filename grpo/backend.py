@@ -18,7 +18,7 @@ from codereason.sandbox.judge import evaluate
 
 
 def options(parser):
-    parser.add_argument("--data-version", choices=("v1", "v2", "v3", "v4"), default="v1",
+    parser.add_argument("--data-version", choices=("v1", "v2", "v3", "v4", "v5"), default="v1",
                         help="Explicit frozen curriculum; v1 is retained for prior experiments")
     parser.add_argument("--judge", choices=("sandboxfusion", "docker", "ssh", "http", "relay"), default="sandboxfusion")
     parser.add_argument("--sandboxfusion-url", default=None, help="Loopback SandboxFusion URL; defaults to SANDBOXFUSION_URL or port 18080")
@@ -162,6 +162,8 @@ class HTTPJudge:
             raise InfrastructureError("Desktop judge/tunnel unavailable or invalid response; no reward assigned") from None
 
     def batch(self, requests):
+        if len(requests)>128:
+            return [r for start in range(0,len(requests),128) for r in self.batch(requests[start:start+128])]
         items = [{"task_id": task["task_id"], "completion": code} for code, task in requests]
         reply = self.rpc("/evaluate", {"items": items, "data_version": self.data_version}, 60 + len(items) * 100)
         try:

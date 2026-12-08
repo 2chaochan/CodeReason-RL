@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_699",
+  "prompt_sha256": "373a1b070cb2c6f0262ab91b5b6ab4c70367e5f3d1f63dc8dc32bf81a11e2e49",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def min_Swaps(str1, str2): \n    count = 0\n    for i in range(len(str1)): \n        if str1[i] != str2[i]: \n            count += 1\n  \n    if count % 2 != 0: \n        return -1\n  \n    return count // 2",
+      "generated_tokens": 69,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def min_Swaps(str1, str2):\n    swaps = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            swaps += 1\n    return swaps",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count // 2",
+      "generated_tokens": 50,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def min_Swaps(str1, str2): \n    count = 0\n    for i in range(len(str1)): \n        if str1[i] != str2[i]: \n            count += 1\n    return count // 2",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count",
+      "generated_tokens": 47,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def min_Swaps(str1, str2):\n    count = 0\n    n = len(str1)\n\n    for i in range(n):\n        if str1[i] != str2[i]:\n            count += 1\n\n    return count",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def min_Swaps(str1, str2):\n    if len(str1) != len(str2):\n        return -1\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count // 2",
+      "generated_tokens": 66,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    \n    return count // 2",
+      "generated_tokens": 50,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "ddd135f571902716b85348a9d4703d811734c8cdf741c6f3e365b86f175f70e2"
+}

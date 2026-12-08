@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_872",
+  "prompt_sha256": "1ac0601d46282801f2760712a1a4df296cdeff0877644c42e3c08caeff8704fb",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def check_subset(list1, list2):\n    for item in list1:\n        if type(item) == list:\n            if item not in list2:\n                return False\n        elif item not in list2:\n            return False\n    return True",
+      "generated_tokens": 52,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def check_subset(list1, list2):\n    if not list1:\n        return True\n    if not list2:\n        return False\n\n    if list1[0] in list2:\n        return check_subset(list1[1:], list2)\n    else:\n        return False",
+      "generated_tokens": 59,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def check_subset(list1, list2):\n    def is_subset(subset, superset):\n        if len(subset) == 0:\n            return True\n        for element in subset:\n            if element not in superset:\n                return False\n            superset.remove(element)\n        return True\n    \n    for element in list1:\n        if not isinstance(element, list):\n            return False\n        if not is_subset(element, list2):\n            return False\n    return True",
+      "generated_tokens": 98,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def check_subset(list1, list2):\n    for i in list1:\n        if isinstance(i, list):\n            if not check_subset(i, list2):\n                return False\n        elif i not in list2:\n            return False\n    return True",
+      "generated_tokens": 53,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def check_subset(list1, list2):\n    for sub_list in list1:\n        if sub_list not in list2:\n            return False\n    return True",
+      "generated_tokens": 34,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def check_subset(list1, list2):\n    for sub in list1:\n        if isinstance(sub, list):\n            if sub not in list2:\n                return False\n        else:\n            if sub not in list2:\n                return False\n    return True",
+      "generated_tokens": 54,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def check_subset(list1, list2):\n    for sublist in list1:\n        if sublist not in list2:\n            return False\n    return True",
+      "generated_tokens": 32,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def check_subset(list1, list2):\n    for item in list1:\n        if isinstance(item, list):\n            if item not in list2:\n                return False\n        else:\n            if item not in list2:\n                return False\n    return True",
+      "generated_tokens": 54,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "1855abaa5c590e3307751b16bc3dda00870533ed374ab47e2f418c0c81b4be6a"
+}

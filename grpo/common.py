@@ -85,7 +85,8 @@ def environment(require_cuda=True, strict=True):
 DATA_VERSIONS = {"v1": ("mbpp_grpo.verified.json", "MBPP-GRPO-Verified"),
                  "v2": ("mbpp_grpo.v2.json", "MBPP-GRPO-v2"),
                  "v3": ("mbpp_grpo.v3.json", "MBPP-GRPO-v3"),
-                 "v4": ("mbpp_grpo.v4.json", "MBPP-GRPO-v4")}
+                 "v4": ("mbpp_grpo.v4.json", "MBPP-GRPO-v4"),
+                 "v5": ("mbpp374-middle", "MBPP374-Middle")}
 
 
 def training_schedule(rows):
@@ -100,6 +101,9 @@ def training_schedule(rows):
 
 
 def load_data(data_version="v1"):
+    if data_version=='v5':
+        from grpo.mbpp374_data import load_middle
+        return load_middle()
     if data_version not in DATA_VERSIONS:
         raise ValueError("Unknown data version")
     name, directory = DATA_VERSIONS[data_version]

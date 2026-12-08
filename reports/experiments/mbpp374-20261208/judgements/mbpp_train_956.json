@@ -1,0 +1,292 @@
+{
+  "binding": {
+    "runtime": {
+      "engine": "sandboxfusion",
+      "endpoint": "http://127.0.0.1:18080",
+      "remote": {
+        "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+        "uid": 1000,
+        "server_files": {
+          "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+          "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+          "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+        }
+      },
+      "runner_sha256": "deb58a79671e0bdf8f423e0c1cc1472a861e7f3066467575d77aa3ec629295d4",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "record": "ad72c2d487efa2e7028b48cc1f5b9d8f2bf440454cab89d8ef4739ba913ba850",
+    "generation": "1834bbed94cb4899ff8370ac5dfe0a6076dff633e57b62bbb73eb72a7913f618"
+  },
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'earn', 'o', 'uild', 'nything', 'ith', 'oogle']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'pmlifying', 'he', 'lack+', 'eveloper', 'ommunity']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'pdate', 'n', 'he', 'o', 'co', 'ystem']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 718.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 750.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 750.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['L', 'T', 'B', 'A', 'W', 'G']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['A', 'T', 'B', 'D', 'C']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['U', 'I', 'T', 'G', 'E', 'S']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 828.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'L', 'earn', 'T', 'o', 'B', 'uild', 'A', 'nything', 'W', 'ith', 'G', 'oogle']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'A', 'pmlifying', 'T', 'he', 'B', 'lack+', 'D', 'eveloper', 'C', 'ommunity']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'U', 'pdate', 'I', 'n', 'T', 'he', 'G', 'o', 'E', 'co', 'S', 'ystem']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 641.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'Learn', 'To', 'Build', 'Anything', 'With', 'Google']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'Apmlifying', 'The', 'Black+', 'Developer', 'Community']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'Update', 'In', 'The', 'Go', 'Eco', 'System']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 688.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'L', 'earn', 'T', 'o', 'B', 'uild', 'A', 'nything', 'W', 'ith', 'G', 'oogle']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'A', 'pmlifying', 'T', 'he', 'B', 'lack+', 'D', 'eveloper', 'C', 'ommunity']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'U', 'pdate', 'I', 'n', 'T', 'he', 'G', 'o', 'E', 'co', 'S', 'ystem']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 703.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_956",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 0,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'Learn', 'To', 'Build', 'Anything', 'With', 'Google']",
+          "expected_preview": "['Learn', 'To', 'Build', 'Anything', 'With', 'Google']"
+        },
+        {
+          "test_index": 1,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'Apmlifying', 'The', 'Black+', 'Developer', 'Community']",
+          "expected_preview": "['Apmlifying', 'The', 'Black+', 'Developer', 'Community']"
+        },
+        {
+          "test_index": 2,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "['', 'Update', 'In', 'The', 'Go', 'Eco', 'System']",
+          "expected_preview": "['Update', 'In', 'The', 'Go', 'Eco', 'System']"
+        }
+      ],
+      "tests_sha256": "aa65a2f82f5632b1b35988bb4e6d4ade6e05da1a4698d4558bcd96bf5183df9e",
+      "duration_ms": 657.0
+    }
+  ]
+}

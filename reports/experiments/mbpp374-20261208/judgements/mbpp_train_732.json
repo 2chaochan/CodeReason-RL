@@ -1,0 +1,292 @@
+{
+  "binding": {
+    "runtime": {
+      "engine": "sandboxfusion",
+      "endpoint": "http://127.0.0.1:18080",
+      "remote": {
+        "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+        "uid": 1000,
+        "server_files": {
+          "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+          "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+          "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+        }
+      },
+      "runner_sha256": "deb58a79671e0bdf8f423e0c1cc1472a861e7f3066467575d77aa3ec629295d4",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "record": "2ab8962d0e71db719679c6f9ced2d6c397c076ad045745a4bc656802060a5acc",
+    "generation": "ab2b75ad13a404caba947f2f74d1bfbdbb53822313e00f9543d6717a90805a20"
+  },
+  "results": [
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Python:language::Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 656.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Python:language::Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 765.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 2,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Python:language:Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 734.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Python:language::Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 750.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Python:language::Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 609.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 2,
+      "status": "wrong_answer",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "wrong_answer",
+          "error_type": null,
+          "actual_preview": "'Python:language:Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 688.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Python:language::Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 625.0
+    },
+    {
+      "protocol_version": "execution-judge-v1",
+      "task_id": "mbpp_train_732",
+      "syntax_valid": true,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "status": "pass",
+      "per_test_status": [
+        {
+          "test_index": 0,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'Python:language::Programming:language:'",
+          "expected_preview": "'Python:language::Programming:language:'"
+        },
+        {
+          "test_index": 1,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'a:b:c:d:e:f'",
+          "expected_preview": "'a:b:c:d:e:f'"
+        },
+        {
+          "test_index": 2,
+          "status": "pass",
+          "error_type": null,
+          "actual_preview": "'ram:reshma:ram:rahim'",
+          "expected_preview": "'ram:reshma:ram:rahim'"
+        }
+      ],
+      "tests_sha256": "94d1f1e3147a24ad55102b3b86ce81775fdbe0265c7e4e3907b264fe0578e2e1",
+      "duration_ms": 688.0
+    }
+  ]
+}

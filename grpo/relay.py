@@ -34,6 +34,8 @@ class QueueJudge:
         return reply['result']
 
     def batch(self,requests):
+        if len(requests)>128:
+            return [r for start in range(0,len(requests),128) for r in self.batch(requests[start:start+128])]
         items=[{'task_id':r['task_id'],'completion':c} for c,r in requests]
         reply=self.rpc({'op':'evaluate','items':items,'data_version':self.data_version},60+len(items)*100)
         if (reply.get('request_sha256')!=fingerprint(items) or reply.get('data_version')!=self.data_version

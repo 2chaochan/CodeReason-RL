@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_879",
+  "prompt_sha256": "adcad2c597d6908542923d532ed677ed0bd0bed770c21912553b25632ae4d98c",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "import re\n\ndef text_match(text):\n    pattern = 'a.*b$'\n    if re.search(pattern, text):\n        return True\n    return False",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "import re\ndef text_match(text):\n    pattern = r\"a.*b$\"\n    if re.search(pattern, text):\n        return True\n    else:\n        return False",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "import re\n\ndef text_match(text):\n    pattern = r'a.*b$'\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "import re\n\ndef text_match(text):\n    pattern = r'a.*b$'\n    return bool(re.search(pattern, text))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "import re\ndef text_match(text):\n    pattern = re.compile('a.*b$')\n    return bool(pattern.search(text))",
+      "generated_tokens": 27,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "import re\n\ndef text_match(text):\n    pattern = 'a.*b$'\n    if re.search(pattern, text):\n        return True\n    else:\n        return False",
+      "generated_tokens": 36,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "import re\ndef text_match(text):\n    pattern = r\"a.*b$\"\n    if re.search(pattern, text):\n        return True\n    return False",
+      "generated_tokens": 33,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "import re\n\ndef text_match(text):\n    pattern = 'a.*b$'\n    if re.search(pattern, text):\n        return True\n    return False",
+      "generated_tokens": 33,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "c4d4bf17c418028ebb1adfe4ed6c3dce2208a0bde214baf62f99c70c550142e6"
+}

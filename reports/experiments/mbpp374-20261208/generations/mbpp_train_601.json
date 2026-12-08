@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_601",
+  "prompt_sha256": "fa17b00f5281abd2554ef483367fc598bf919967a24b7a30146a37f29a4c183d",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_chain_length(arr, n): \n    arr.sort(key = lambda x: x.b) \n    end = arr[0].b \n    maxLength = 1\n    prev = 0\n    for i in range(1, n): \n        if arr[i].a > end: \n            maxLength += 1\n            end = arr[i].b \n            prev = i \n        elif arr[i].a <= end: \n            if arr[i].b < arr[prev].b: \n                end = arr[i].b \n                prev = i \n    return maxLength",
+      "generated_tokens": 123,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_chain_length(arr, n):\n    arr.sort(key = lambda x: x[1])\n    max_length = 1\n    end = arr[0][1]\n\n    for i in range(1, n):\n        if arr[i][0] > end:\n            max_length += 1\n            end = arr[i][1]\n\n    return max_length",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_chain_length(arr, n):\n    arr.sort(key = lambda x: x[1])\n    max_length = 1\n    prev = arr[0][1]\n    for i in range(1, n):\n        if arr[i][0] > prev:\n            max_length += 1\n            prev = arr[i][1]\n    return max_length",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_chain_length(arr, n):\n    arr.sort(key=lambda x: x[1]) \n    prev = 0\n    max_chain = 1\n    for i in range(1, n): \n        if arr[prev][1] < arr[i][0]: \n            max_chain += 1\n            prev = i \n    return max_chain",
+      "generated_tokens": 76,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_chain_length(arr, n):\n    arr.sort(key = lambda x: x.a)\n    max_length = 1\n    curr_length = 1\n    for i in range(1, n):\n        if arr[i].a > arr[i-1].b:\n            curr_length += 1\n        max_length = max(max_length, curr_length)\n    return max_length",
+      "generated_tokens": 80,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_chain_length(arr, n):\n    arr.sort(key = lambda x: x[1])\n    prev = arr[0][1]\n    count = 1\n    for i in range(1, n):\n        if arr[i][0] > prev:\n            count += 1\n            prev = arr[i][1]\n    return count",
+      "generated_tokens": 73,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_chain_length(arr, n):\n    arr.sort(key=lambda x: x.b)\n    dp = [1] * n\n    max_length = 1\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i].a > arr[j].b:\n                dp[i] = max(dp[i], dp[j] + 1)\n        max_length = max(max_length, dp[i])\n    return max_length",
+      "generated_tokens": 95,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_chain_length(arr, n):\n    arr.sort(key = lambda item: item.b)\n    dp = [1] * n\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i].a > arr[j].b:\n                dp[i] = max(dp[i], dp[j] + 1)\n    return max(dp)",
+      "generated_tokens": 79,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "a7eac4338c350e7f69e356f6a3541aea09a83eb2300ba666b43fcef7cdbdb2cc"
+}

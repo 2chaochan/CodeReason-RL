@@ -1,0 +1,63 @@
+{
+  "task_id": "mbpp_train_922",
+  "prompt_sha256": "98efff62b6493724c6cbeecfc174868d0d9d49e58063e4e217ec729b68a0dd49",
+  "candidates": [
+    {
+      "kind": "sampled",
+      "sample_index": 0,
+      "completion": "def max_product(arr):\n    if len(arr) < 2:\n        return None\n    min1 = min2 = float('inf')\n    max1 = max2 = float('-inf')\n    for num in arr:\n        if num < min1:\n            min2 = min1\n            min1 = num\n        elif num < min2:\n            min2 = num\n        if num > max1:\n            max2 = max1\n            max1 = num\n        elif num > max2:\n            max2 = num\n    return max(max1*max2, min1*min2)",
+      "generated_tokens": 128,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 1,
+      "completion": "def max_product(arr):\n    max_product = float('-inf')\n    pair = ()\n    for i in range(len(arr)-1):\n        for j in range(i+1, len(arr)):\n            product = arr[i] * arr[j]\n            if product > max_product:\n                max_product = product\n                pair = (arr[i], arr[j])\n    return max_product, pair",
+      "generated_tokens": 79,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 2,
+      "completion": "def max_product(arr):\n    max_product = float('-inf')\n    for i in range(len(arr)-1):\n        for j in range(i+1, len(arr)):\n            product = arr[i] * arr[j]\n            if product > max_product:\n                max_product = product\n    return max_product",
+      "generated_tokens": 63,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 3,
+      "completion": "def max_product(arr):\n    if len(arr) < 2:\n        return None\n    max_product = arr[0] * arr[1]\n    for i in range(len(arr)-1):\n        for j in range(i+1, len(arr)):\n            product = arr[i] * arr[j]\n            if product > max_product:\n                max_product = product\n    return max_product",
+      "generated_tokens": 81,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 4,
+      "completion": "def max_product(arr):\n    max_product = float('-inf')\n    max_pair = ()\n\n    for i in range(len(arr) - 1):\n        for j in range(i + 1, len(arr)):\n            product = arr[i] * arr[j]\n            if product > max_product:\n                max_product = product\n                max_pair = (arr[i], arr[j])\n\n    return max_pair",
+      "generated_tokens": 82,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 5,
+      "completion": "def max_product(arr):\n    max_prod = float('-inf')\n    for i in range(len(arr)):\n        for j in range(i+1, len(arr)):\n            prod = arr[i] * arr[j]\n            if prod > max_prod:\n                max_prod = prod\n    return max_prod",
+      "generated_tokens": 61,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 6,
+      "completion": "def max_product(arr):\n    max_product = float('-inf')\n    max_pair = None\n\n    for i in range(len(arr)):\n        for j in range(i+1, len(arr)):\n            product = arr[i] * arr[j]\n            if product > max_product:\n                max_product = product\n                max_pair = (arr[i], arr[j])\n\n    return max_pair",
+      "generated_tokens": 78,
+      "truncated": false
+    },
+    {
+      "kind": "sampled",
+      "sample_index": 7,
+      "completion": "def max_product(arr):\n    max_product = float('-inf')\n    pair = ()\n    for i in range(len(arr)-1):\n        for j in range(i+1, len(arr)):\n            product = arr[i] * arr[j]\n            if product > max_product:\n                max_product = product\n                pair = (arr[i], arr[j])\n    return max_product, pair",
+      "generated_tokens": 79,
+      "truncated": false
+    }
+  ],
+  "candidates_sha256": "ce9cec4c8fac0fb1c40ec3efce86175aa9d760543ffc067ed95b60627f493298"
+}
