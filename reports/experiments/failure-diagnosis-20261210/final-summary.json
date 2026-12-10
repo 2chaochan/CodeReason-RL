@@ -1,0 +1,143 @@
+{
+  "complete": true,
+  "comparison": [
+    {
+      "scope": "extreme93",
+      "model": "old_sft",
+      "tasks": 93,
+      "candidates": 744,
+      "strict_pass_candidates": 0,
+      "strict_pass_any_tasks": 0,
+      "list_tuple_pass_candidates": 0,
+      "list_tuple_pass_any_tasks": 0,
+      "order_policy_pass_candidates": 13,
+      "order_policy_pass_any_tasks": 4,
+      "unordered_upper_pass_candidates": 14,
+      "unordered_upper_pass_any_tasks": 5,
+      "NameError_candidates": 4,
+      "TypeError_candidates": 52,
+      "missing_entry_candidates": 2,
+      "parameter_mismatch_candidates": 0
+    },
+    {
+      "scope": "validation87",
+      "model": "base",
+      "tasks": 87,
+      "candidates": 2871,
+      "strict_pass_candidates": 1408,
+      "strict_pass_any_tasks": 70,
+      "list_tuple_pass_candidates": 1439,
+      "list_tuple_pass_any_tasks": 71,
+      "order_policy_pass_candidates": 1441,
+      "order_policy_pass_any_tasks": 71,
+      "unordered_upper_pass_candidates": 1448,
+      "unordered_upper_pass_any_tasks": 71,
+      "NameError_candidates": 37,
+      "TypeError_candidates": 114,
+      "missing_entry_candidates": 8,
+      "parameter_mismatch_candidates": 1
+    },
+    {
+      "scope": "validation87",
+      "model": "old_sft",
+      "tasks": 87,
+      "candidates": 2871,
+      "strict_pass_candidates": 1622,
+      "strict_pass_any_tasks": 66,
+      "list_tuple_pass_candidates": 1661,
+      "list_tuple_pass_any_tasks": 67,
+      "order_policy_pass_candidates": 1669,
+      "order_policy_pass_any_tasks": 67,
+      "unordered_upper_pass_candidates": 1669,
+      "unordered_upper_pass_any_tasks": 67,
+      "NameError_candidates": 20,
+      "TypeError_candidates": 128,
+      "missing_entry_candidates": 0,
+      "parameter_mismatch_candidates": 0
+    },
+    {
+      "scope": "validation87",
+      "model": "old_sft_grpo",
+      "tasks": 87,
+      "candidates": 2871,
+      "strict_pass_candidates": 1589,
+      "strict_pass_any_tasks": 63,
+      "list_tuple_pass_candidates": 1629,
+      "list_tuple_pass_any_tasks": 64,
+      "order_policy_pass_candidates": 1630,
+      "order_policy_pass_any_tasks": 64,
+      "unordered_upper_pass_candidates": 1634,
+      "unordered_upper_pass_any_tasks": 64,
+      "NameError_candidates": 8,
+      "TypeError_candidates": 157,
+      "missing_entry_candidates": 0,
+      "parameter_mismatch_candidates": 0
+    },
+    {
+      "scope": "validation87",
+      "model": "wide_sft",
+      "tasks": 87,
+      "candidates": 2871,
+      "strict_pass_candidates": 1483,
+      "strict_pass_any_tasks": 67,
+      "list_tuple_pass_candidates": 1524,
+      "list_tuple_pass_any_tasks": 68,
+      "order_policy_pass_candidates": 1535,
+      "order_policy_pass_any_tasks": 68,
+      "unordered_upper_pass_candidates": 1548,
+      "unordered_upper_pass_any_tasks": 68,
+      "NameError_candidates": 69,
+      "TypeError_candidates": 116,
+      "missing_entry_candidates": 1,
+      "parameter_mismatch_candidates": 0
+    }
+  ],
+  "manual_counts": {
+    "A": 18,
+    "C": 6,
+    "D": 1
+  },
+  "manual_spec_related": 19,
+  "manual_tasks": 25,
+  "manual_spec_fraction": 0.76,
+  "order_policy": {
+    "mbpp_train_694": [
+      true,
+      "unique values未规定排序"
+    ],
+    "mbpp_train_712": [
+      true,
+      "去重未规定按字典序排序"
+    ],
+    "mbpp_train_769": [
+      true,
+      "列表差未规定元素顺序，参考为集合差"
+    ],
+    "mbpp_train_859": [
+      true,
+      "枚举全部子集，题面未给枚举次序"
+    ],
+    "mbpp_train_939": [
+      false,
+      "排序是题目目标，忽略顺序会掩盖错误排序key"
+    ],
+    "mbpp_validation_578": [
+      false,
+      "交错操作的核心就是顺序"
+    ],
+    "mbpp_validation_579": [
+      true,
+      "不同元素集合未给输出次序"
+    ],
+    "mbpp_validation_585": [
+      true,
+      "n个最贵items未明示输出排名；仅诊断认可所选items相同"
+    ],
+    "mbpp_validation_586": [
+      false,
+      "旋转操作的核心就是顺序"
+    ]
+  },
+  "candidate_count": 12228,
+  "reexecuted_calls": 0
+}

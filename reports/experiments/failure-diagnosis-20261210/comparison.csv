@@ -1,0 +1,6 @@
+﻿scope,model,tasks,candidates,strict_pass_candidates,strict_pass_any_tasks,list_tuple_pass_candidates,list_tuple_pass_any_tasks,order_policy_pass_candidates,order_policy_pass_any_tasks,unordered_upper_pass_candidates,unordered_upper_pass_any_tasks,NameError_candidates,TypeError_candidates,missing_entry_candidates,parameter_mismatch_candidates
+extreme93,old_sft,93,744,0,0,0,0,13,4,14,5,4,52,2,0
+validation87,base,87,2871,1408,70,1439,71,1441,71,1448,71,37,114,8,1
+validation87,old_sft,87,2871,1622,66,1661,67,1669,67,1669,67,20,128,0,0
+validation87,old_sft_grpo,87,2871,1589,63,1629,64,1630,64,1634,64,8,157,0,0
+validation87,wide_sft,87,2871,1483,67,1524,68,1535,68,1548,68,69,116,1,0

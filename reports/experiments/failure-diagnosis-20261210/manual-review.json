@@ -1,0 +1,1454 @@
+[
+  {
+    "task_id": "mbpp_validation_523",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "题面未给出错误消息列表、成功消息或最短长度；候选1/3返回布尔条件，候选2为布尔lambda。参考len>=7却提示atleast8，另有D类潜在矛盾。",
+    "task": {
+      "task_id": "mbpp_validation_523",
+      "source_task_id": 523,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 13,
+      "source_record_sha256": "5196be75395f62c5f59ea1e3e8632d53f3aa018629c20341ae049f35942a8918",
+      "text": "Write a function to check whether a given string has a capital letter, a lower case letter, a number and specified length using lambda function.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to check whether a given string has a capital letter, a lower case letter, a number and specified length using lambda function.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef check_string(str1):\n    ...\n### Answer\n",
+      "prompt_tokens": 80,
+      "entry_point": "check_string",
+      "signature": "def check_string(str1):",
+      "reference_imports": [],
+      "tests": [
+        "assert check_string('python')==['String must have 1 upper case character.', 'String must have 1 number.', 'String length should be atleast 8.']",
+        "assert check_string('123python')==['String must have 1 upper case character.']",
+        "assert check_string('123Python')==['Valid string.']"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def check_string(str1):\r\n    messg = [\r\n    lambda str1: any(x.isupper() for x in str1) or 'String must have 1 upper case character.',\r\n    lambda str1: any(x.islower() for x in str1) or 'String must have 1 lower case character.',\r\n    lambda str1: any(x.isdigit() for x in str1) or 'String must have 1 number.',\r\n    lambda str1: len(str1) >= 7                 or 'String length should be atleast 8.',]\r\n    result = [x for x in [i(str1) for i in messg] if x != True]\r\n    if not result:\r\n        result.append('Valid string.')\r\n    return result  ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def check_string(str1):\n    return len(str1) > 0 and any(c.isupper() for c in str1) and any(c.islower() for c in str1) and any(c.isdigit() for c in str1)",
+      "import re\n\ncheck_string = lambda str1: bool(re.search('[A-Z]', str1) and re.search('[a-z]', str1) and re.search('\\d', str1) and len(str1) > 0)",
+      "import re\n\ndef check_string(str1):\n    capital = lambda x: bool(re.search(\"[A-Z]\", x))\n    lower_case = lambda x: bool(re.search(\"[a-z]\", x))\n    number = lambda x: bool(re.search(\"[0-9]\", x))\n    length = lambda x: len(x) == 8\n    return capital(str1) and lower_case(str1) and number(str1) and length(str1)"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def check_string(str1):\n    return len(str1) > 0 and any(c.isupper() for c in str1) and any(c.islower() for c in str1) and any(c.isdigit() for c in str1)"
+      },
+      {
+        "index": 1,
+        "completion": "import re\n\ncheck_string = lambda str1: bool(re.search('[A-Z]', str1) and re.search('[a-z]', str1) and re.search('\\d', str1) and len(str1) > 0)"
+      },
+      {
+        "index": 2,
+        "completion": "import re\n\ndef check_string(str1):\n    capital = lambda x: bool(re.search(\"[A-Z]\", x))\n    lower_case = lambda x: bool(re.search(\"[a-z]\", x))\n    number = lambda x: bool(re.search(\"[0-9]\", x))\n    length = lambda x: len(x) == 8\n    return capital(str1) and lower_case(str1) and number(str1) and length(str1)"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_528",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "题面只说找最短子列表；候选1/3确实返回最短子列表，候选2返回长度；测试要求(长度,子列表)。参考另用字典序min选子列表，存在未覆盖的算法缺陷：[[9],[1,2]]。",
+    "task": {
+      "task_id": "mbpp_validation_528",
+      "source_task_id": 528,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 18,
+      "source_record_sha256": "54370b2e5b8cb78880b113ac526dbf26648ce37788f2d01aaf24b57a35e765fe",
+      "text": "Write a function to find the list of lists with minimum length.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find the list of lists with minimum length.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef min_length(list1):\n    ...\n### Answer\n",
+      "prompt_tokens": 65,
+      "entry_point": "min_length",
+      "signature": "def min_length(list1):",
+      "reference_imports": [],
+      "tests": [
+        "assert min_length([[0], [1, 3], [5, 7], [9, 11], [13, 15, 17]])==(1, [0])",
+        "assert min_length([[1], [5, 7], [10, 12, 14,15]])==(1, [1])",
+        "assert min_length([[5], [15,20,25]])==(1, [5])"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def min_length(list1):\r\n   min_length = min(len(x) for x in  list1 )  \r\n   min_list = min((x) for x in   list1)\r\n   return(min_length, min_list)     ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def min_length(list1):\n    min_length = float('inf')\n    min_list = []\n    for lst in list1:\n        if len(lst) < min_length:\n            min_length = len(lst)\n            min_list = lst\n    return min_list",
+      "def min_length(list1):\n    return min(len(sublist) for sublist in list1)",
+      "def min_length(list1):\n    min_list = list1[0]\n    for l in list1:\n        if len(l) < len(min_list):\n            min_list = l\n    return min_list"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def min_length(list1):\n    min_length = float('inf')\n    min_list = []\n    for lst in list1:\n        if len(lst) < min_length:\n            min_length = len(lst)\n            min_list = lst\n    return min_list"
+      },
+      {
+        "index": 1,
+        "completion": "def min_length(list1):\n    return min(len(sublist) for sublist in list1)"
+      },
+      {
+        "index": 2,
+        "completion": "def min_length(list1):\n    min_list = list1[0]\n    for l in list1:\n        if len(l) < len(min_list):\n            min_list = l\n    return min_list"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_530",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "三个候选都正确计算负数占比，但测试隐含round(...,2)，题面未指定精度；本次不擅自增加浮点容差。",
+    "task": {
+      "task_id": "mbpp_validation_530",
+      "source_task_id": 530,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 20,
+      "source_record_sha256": "bbec3f7b21de2911267f94d1ea69c4bdaeecee8f8181e554b70f5acd926062e4",
+      "text": "Write a function to find the ration of negative numbers in an array of integers.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find the ration of negative numbers in an array of integers.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef negative_count(nums):\n    ...\n### Answer\n",
+      "prompt_tokens": 67,
+      "entry_point": "negative_count",
+      "signature": "def negative_count(nums):",
+      "reference_imports": [
+        "array"
+      ],
+      "tests": [
+        "assert negative_count([0, 1, 2, -1, -5, 6, 0, -3, -2, 3, 4, 6, 8])==0.31",
+        "assert negative_count([2, 1, 2, -1, -5, 6, 4, -3, -2, 3, 4, 6, 8])==0.31",
+        "assert negative_count([2, 4, -6, -9, 11, -12, 14, -5, 17])==0.44"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "from array import array\r\ndef negative_count(nums):\r\n    n = len(nums)\r\n    n1 = 0\r\n    for x in nums:\r\n        if x < 0:\r\n            n1 += 1\r\n        else:\r\n          None\r\n    return round(n1/n,2)",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def negative_count(nums):\n    count = 0\n    for num in nums:\n        if num < 0:\n            count += 1\n    return count / len(nums)",
+      "def negative_count(nums):\n    negative_count = 0\n    for num in nums:\n        if num < 0:\n            negative_count += 1\n    return negative_count / len(nums)",
+      "def negative_count(nums):\n    return len([num for num in nums if num < 0]) / len(nums)"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def negative_count(nums):\n    count = 0\n    for num in nums:\n        if num < 0:\n            count += 1\n    return count / len(nums)"
+      },
+      {
+        "index": 1,
+        "completion": "def negative_count(nums):\n    negative_count = 0\n    for num in nums:\n        if num < 0:\n            negative_count += 1\n    return negative_count / len(nums)"
+      },
+      {
+        "index": 3,
+        "completion": "def negative_count(nums):\n    return len([num for num in nums if num < 0]) / len(nums)"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_533",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "三个候选按isinstance正确过滤后返回tuple，标准答案要求list；属于纯容器类型约定，list/tuple宽松比较可直接检验。",
+    "task": {
+      "task_id": "mbpp_validation_533",
+      "source_task_id": 533,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 23,
+      "source_record_sha256": "c48fc172cbbd953d6c7cbae78c8216e269843da97be520b2db87bcf80b0a5c96",
+      "text": "Write a function to remove particular data type elements from the given tuple.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to remove particular data type elements from the given tuple.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef remove_datatype(test_tuple, data_type):\n    ...\n### Answer\n",
+      "prompt_tokens": 70,
+      "entry_point": "remove_datatype",
+      "signature": "def remove_datatype(test_tuple, data_type):",
+      "reference_imports": [],
+      "tests": [
+        "assert remove_datatype((4, 5, 4, 7.7, 1.2), int) == [7.7, 1.2]",
+        "assert remove_datatype((7, 8, 9, \"SR\"), str) == [7, 8, 9]",
+        "assert remove_datatype((7, 1.1, 2, 2.2), float) == [7, 2]"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def remove_datatype(test_tuple, data_type):\r\n  res = []\r\n  for ele in test_tuple:\r\n    if not isinstance(ele, data_type):\r\n      res.append(ele)\r\n  return (res) ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def remove_datatype(test_tuple, data_type):\n    return tuple(x for x in test_tuple if not isinstance(x, data_type))",
+      "def remove_datatype(test_tuple, data_type):\n    return tuple([x for x in test_tuple if not isinstance(x, data_type)])",
+      "def remove_datatype(test_tuple, data_type):\n    return tuple([item for item in test_tuple if not isinstance(item, data_type)])"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def remove_datatype(test_tuple, data_type):\n    return tuple(x for x in test_tuple if not isinstance(x, data_type))"
+      },
+      {
+        "index": 1,
+        "completion": "def remove_datatype(test_tuple, data_type):\n    return tuple([x for x in test_tuple if not isinstance(x, data_type)])"
+      },
+      {
+        "index": 3,
+        "completion": "def remove_datatype(test_tuple, data_type):\n    return tuple([item for item in test_tuple if not isinstance(item, data_type)])"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_535",
+    "scope": "validation16_all_models_zero32",
+    "primary": "C",
+    "review_reason": "三个抽查候选均算上下两个圆面的总面积2*pi*r²，而题面要求top或bottom一个圆面，存在因子2错误；3.1415精度约定为次要A问题，不能将这些答案仅归为浮点问题。",
+    "task": {
+      "task_id": "mbpp_validation_535",
+      "source_task_id": 535,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 25,
+      "source_record_sha256": "98c8a55992d2156d3541cd3cb53d2f3c90a03ecac58c311563832aabf61b6f43",
+      "text": "Write a function to find the top or bottom surface area of a cylinder.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find the top or bottom surface area of a cylinder.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef topbottom_surfacearea(r):\n    ...\n### Answer\n",
+      "prompt_tokens": 68,
+      "entry_point": "topbottom_surfacearea",
+      "signature": "def topbottom_surfacearea(r):",
+      "reference_imports": [],
+      "tests": [
+        "assert topbottom_surfacearea(10)==314.15000000000003",
+        "assert topbottom_surfacearea(5)==78.53750000000001",
+        "assert topbottom_surfacearea(4)==50.264"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def topbottom_surfacearea(r):\r\n  toporbottomarea=3.1415*r*r\r\n  return toporbottomarea",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "import math\n\ndef topbottom_surfacearea(r):\n    return 2 * math.pi * r**2",
+      "import math\n\ndef topbottom_surfacearea(r):\n    return 2*math.pi*r**2",
+      "def topbottom_surfacearea(r):\n    from math import pi\n    return 2 * pi * r**2"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2 * math.pi * r**2"
+      },
+      {
+        "index": 1,
+        "completion": "import math\n\ndef topbottom_surfacearea(r):\n    return 2*math.pi*r**2"
+      },
+      {
+        "index": 2,
+        "completion": "def topbottom_surfacearea(r):\n    from math import pi\n    return 2 * pi * r**2"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_537",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "候选均用集合正确寻找第一个重复词，无重复时返回Python None；测试要求字符串None，题面未指定。候选2额外大小写归一化属于附加差异。",
+    "task": {
+      "task_id": "mbpp_validation_537",
+      "source_task_id": 537,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 27,
+      "source_record_sha256": "c9fc1e9505cd05c251d930b77a5075ce4d9ad9229aee2d96dbdd8df94f0259e0",
+      "text": "Write a python function to find the first repeated word in a given string.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a python function to find the first repeated word in a given string.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef first_repeated_word(str1):\n    ...\n### Answer\n",
+      "prompt_tokens": 69,
+      "entry_point": "first_repeated_word",
+      "signature": "def first_repeated_word(str1):",
+      "reference_imports": [],
+      "tests": [
+        "assert first_repeated_word(\"ab ca bc ab\") == \"ab\"",
+        "assert first_repeated_word(\"ab ca bc\") == 'None'",
+        "assert first_repeated_word(\"ab ca bc ca ab bc\") == \"ca\""
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def first_repeated_word(str1):\r\n  temp = set()\r\n  for word in str1.split():\r\n    if word in temp:\r\n      return word;\r\n    else:\r\n      temp.add(word)\r\n  return 'None'",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def first_repeated_word(str1):\n    words = str1.split()\n    seen = set()\n    for word in words:\n        if word in seen:\n            return word\n        seen.add(word)\n    return None",
+      "def first_repeated_word(str1):\n    str1 = str1.lower()\n    words = str1.split()\n    seen = set()\n    for word in words:\n        if word in seen:\n            return word\n        else:\n            seen.add(word)\n    return None",
+      "def first_repeated_word(str1):\n    words = str1.split()\n    seen_words = set()\n    for word in words:\n        if word in seen_words:\n            return word\n        seen_words.add(word)\n    return None"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def first_repeated_word(str1):\n    words = str1.split()\n    seen = set()\n    for word in words:\n        if word in seen:\n            return word\n        seen.add(word)\n    return None"
+      },
+      {
+        "index": 4,
+        "completion": "def first_repeated_word(str1):\n    str1 = str1.lower()\n    words = str1.split()\n    seen = set()\n    for word in words:\n        if word in seen:\n            return word\n        else:\n            seen.add(word)\n    return None"
+      },
+      {
+        "index": 6,
+        "completion": "def first_repeated_word(str1):\n    words = str1.split()\n    seen_words = set()\n    for word in words:\n        if word in seen_words:\n            return word\n        seen_words.add(word)\n    return None"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_546",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "三个候选返回常规0基位置及-1缺省；测试隐含1基位置且未找到返回None，题面未声明。",
+    "task": {
+      "task_id": "mbpp_validation_546",
+      "source_task_id": 546,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 36,
+      "source_record_sha256": "2b233b62a594a26b939316dd999e29580c4bd2ab7bd422854588380bb563bb31",
+      "text": "Write a function to find the last occurrence of a character in a string.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find the last occurrence of a character in a string.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef last_occurence_char(string, char):\n    ...\n### Answer\n",
+      "prompt_tokens": 70,
+      "entry_point": "last_occurence_char",
+      "signature": "def last_occurence_char(string, char):",
+      "reference_imports": [],
+      "tests": [
+        "assert last_occurence_char(\"hello world\",'l')==10",
+        "assert last_occurence_char(\"language\",'g')==7",
+        "assert last_occurence_char(\"little\",'y')==None"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def last_occurence_char(string,char):\r\n flag = -1\r\n for i in range(len(string)):\r\n     if(string[i] == char):\r\n         flag = i\r\n if(flag == -1):\r\n    return None\r\n else:\r\n    return flag + 1",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def last_occurence_char(string, char):\n    return string.rfind(char)",
+      "def last_occurence_char(string, char):\n    last_index = -1\n    for i, c in enumerate(string):\n        if c == char:\n            last_index = i\n    return last_index",
+      "def last_occurence_char(string, char):\n    if char not in string:\n        return -1\n    return len(string) - string[::-1].index(char) - 1"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def last_occurence_char(string, char):\n    return string.rfind(char)"
+      },
+      {
+        "index": 1,
+        "completion": "def last_occurence_char(string, char):\n    last_index = -1\n    for i, c in enumerate(string):\n        if c == char:\n            last_index = i\n    return last_index"
+      },
+      {
+        "index": 2,
+        "completion": "def last_occurence_char(string, char):\n    if char not in string:\n        return -1\n    return len(string) - string[::-1].index(char) - 1"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_552",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "候选1/3正确判等差序列并返回bool，测试要求Linear Sequence/Non Linear Sequence字符串；候选2另有i+2越界，是C类，不能称所有候选仅格式不同。",
+    "task": {
+      "task_id": "mbpp_validation_552",
+      "source_task_id": 552,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 42,
+      "source_record_sha256": "dbec2e6944a1c41278c9f5bf53abae8044b54eed5a41ea2e6134126b5abf249c",
+      "text": "Write a python function to check whether a given sequence is linear or not.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a python function to check whether a given sequence is linear or not.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef Seq_Linear(seq_nums):\n    ...\n### Answer\n",
+      "prompt_tokens": 68,
+      "entry_point": "Seq_Linear",
+      "signature": "def Seq_Linear(seq_nums):",
+      "reference_imports": [],
+      "tests": [
+        "assert Seq_Linear([0,2,4,6,8,10]) == \"Linear Sequence\"",
+        "assert Seq_Linear([1,2,3]) == \"Linear Sequence\"",
+        "assert Seq_Linear([1,5,2]) == \"Non Linear Sequence\""
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def Seq_Linear(seq_nums):\r\n  seq_nums = [seq_nums[x] - seq_nums[x-1] for x in range(1, len(seq_nums))]\r\n  if len(set(seq_nums)) == 1: \r\n    return \"Linear Sequence\"\r\n  else:\r\n    return \"Non Linear Sequence\"",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def Seq_Linear(seq_nums):\n    for i in range(len(seq_nums)-1):\n        if seq_nums[i+1] - seq_nums[i] != seq_nums[1] - seq_nums[0]:\n            return False\n    return True",
+      "def Seq_Linear(seq_nums):\n    # get the length of the sequence\n    length = len(seq_nums)\n    # loop over the sequence\n    for i in range(length - 1):\n        # check if the difference between two consecutive elements is the same\n        if seq_nums[i+1] - seq_nums[i] != seq_nums[i+2] - seq_nums[i+1]:\n            # if not, return False\n            return False\n    # if all differences are the same, return True\n    return True",
+      "def Seq_Linear(seq_nums):\n    if len(seq_nums) < 2:\n        return True\n    diff = seq_nums[1] - seq_nums[0]\n    for i in range(2, len(seq_nums)):\n        if seq_nums[i] - seq_nums[i-1] != diff:\n            return False\n    return True"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def Seq_Linear(seq_nums):\n    for i in range(len(seq_nums)-1):\n        if seq_nums[i+1] - seq_nums[i] != seq_nums[1] - seq_nums[0]:\n            return False\n    return True"
+      },
+      {
+        "index": 1,
+        "completion": "def Seq_Linear(seq_nums):\n    # get the length of the sequence\n    length = len(seq_nums)\n    # loop over the sequence\n    for i in range(length - 1):\n        # check if the difference between two consecutive elements is the same\n        if seq_nums[i+1] - seq_nums[i] != seq_nums[i+2] - seq_nums[i+1]:\n            # if not, return False\n            return False\n    # if all differences are the same, return True\n    return True"
+      },
+      {
+        "index": 2,
+        "completion": "def Seq_Linear(seq_nums):\n    if len(seq_nums) < 2:\n        return True\n    diff = seq_nums[1] - seq_nums[0]\n    for i in range(2, len(seq_nums)):\n        if seq_nums[i] - seq_nums[i-1] != diff:\n            return False\n    return True"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_561",
+    "scope": "validation16_all_models_zero32",
+    "primary": "C",
+    "review_reason": "题面存在歧义，但三个候选都未构造参考要求的邻接映射：1配对相邻tuple，2将tuple变量覆盖内建后调用，3构造自配对；没有仅作类型/顺序转换就正确的证据，保守主类C，次类A。",
+    "task": {
+      "task_id": "mbpp_validation_561",
+      "source_task_id": 561,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 51,
+      "source_record_sha256": "98a8d1d07d3033347c282a7053ffdc8baec554b32e27e15659ea415acb864aa7",
+      "text": "Write a function to assign with each element, its pair elements from other similar pairs in the given tuple.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to assign with each element, its pair elements from other similar pairs in the given tuple.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef assign_elements(test_list):\n    ...\n### Answer\n",
+      "prompt_tokens": 73,
+      "entry_point": "assign_elements",
+      "signature": "def assign_elements(test_list):",
+      "reference_imports": [],
+      "tests": [
+        "assert assign_elements([(5, 3), (7, 5), (2, 7), (3, 8), (8, 4)] ) == {3: [8], 5: [3], 7: [5], 2: [7], 8: [4], 4: []}",
+        "assert assign_elements([(6, 4), (9, 4), (3, 8), (4, 9), (9, 5)] ) == {4: [9], 6: [4], 9: [4, 5], 8: [], 3: [8], 5: []}",
+        "assert assign_elements([(6, 2), (6, 8), (4, 9), (4, 9), (3, 7)] ) == {2: [], 6: [2, 8], 8: [], 9: [], 4: [9, 9], 7: [], 3: [7]}"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def assign_elements(test_list):\r\n  res = dict()\r\n  for key, val in test_list:\r\n    res.setdefault(val, [])\r\n    res.setdefault(key, []).append(val)\r\n  return (res) ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def assign_elements(test_list):\n    return [(x, y) for x, y in zip(test_list, test_list[1:])]",
+      "def assign_elements(test_list):\n    \"\"\"This function takes in a list of tuples and returns a new list of tuples \n    with each element assigned its corresponding element from other similar pairs\"\"\"\n    result = []\n    for tuple in test_list:\n        pair = []\n        for i in range(0, len(tuple), 2):\n            pair.append(tuple[i])\n            pair.append(tuple[i+1])\n        result.append(tuple(pair))\n    return result",
+      "def assign_elements(test_list):\n    output_list = []\n    for i in range(len(test_list)):\n        pair = test_list[i % len(test_list)]\n        output_list.append((test_list[i], pair))\n    return output_list"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def assign_elements(test_list):\n    return [(x, y) for x, y in zip(test_list, test_list[1:])]"
+      },
+      {
+        "index": 1,
+        "completion": "def assign_elements(test_list):\n    \"\"\"This function takes in a list of tuples and returns a new list of tuples \n    with each element assigned its corresponding element from other similar pairs\"\"\"\n    result = []\n    for tuple in test_list:\n        pair = []\n        for i in range(0, len(tuple), 2):\n            pair.append(tuple[i])\n            pair.append(tuple[i+1])\n        result.append(tuple(pair))\n    return result"
+      },
+      {
+        "index": 2,
+        "completion": "def assign_elements(test_list):\n    output_list = []\n    for i in range(len(test_list)):\n        pair = test_list[i % len(test_list)]\n        output_list.append((test_list[i], pair))\n    return output_list"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_570",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "题面remove words from list of strings未说明保留每个句子槽位；候选1/3删除整条命中字符串，2删除字符；标准逐句删词并保留空串，存在操作粒度/输出形状约定。",
+    "task": {
+      "task_id": "mbpp_validation_570",
+      "source_task_id": 570,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 60,
+      "source_record_sha256": "090718a2690dcf2f2d79d250d59e978a677b2000db25a06e051bc1dcf5ea2c8b",
+      "text": "Write a function to remove words from a given list of strings containing a character or string.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to remove words from a given list of strings containing a character or string.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef remove_words(list1, charlist):\n    ...\n### Answer\n",
+      "prompt_tokens": 73,
+      "entry_point": "remove_words",
+      "signature": "def remove_words(list1, charlist):",
+      "reference_imports": [],
+      "tests": [
+        "assert remove_words(['Red color', 'Orange#', 'Green', 'Orange @', \"White\"],['#', 'color', '@'])==['Red', '', 'Green', 'Orange', 'White']",
+        "assert remove_words(['Red &', 'Orange+', 'Green', 'Orange @', 'White'],['&', '+', '@'])==['Red', '', 'Green', 'Orange', 'White']",
+        "assert remove_words(['Red &', 'Orange+', 'Green', 'Orange @', 'White'],['@'])==['Red &', 'Orange+', 'Green', 'Orange', 'White']"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def remove_words(list1, charlist):\r\n    new_list = []\r\n    for line in list1:\r\n        new_words = ' '.join([word for word in line.split() if not any([phrase in word for phrase in charlist])])\r\n        new_list.append(new_words)\r\n    return new_list",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def remove_words(list1, charlist):\n    return [word for word in list1 if not any(char in word for char in charlist)]",
+      "def remove_words(list1, charlist):\n    \"\"\"\n    Remove words from a given list of strings containing a character or string.\n    \n    Parameters:\n        list1 (list): A list of strings.\n        charlist (str or list): A character or a list of characters to remove.\n    \n    Returns:\n        list: A list of strings with the specified characters removed.\n    \"\"\"\n    import re\n    if isinstance(charlist, str):\n        charlist = [charlist]\n    return [re.sub(\"|\".join(charlist), \"\", word) for word in list1]",
+      "def remove_words(list1, charlist):\n    result = []\n    for word in list1:\n        flag = True\n        for char in charlist:\n            if char in word:\n                flag = False\n        if flag:\n            result.append(word)\n    return result"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def remove_words(list1, charlist):\n    return [word for word in list1 if not any(char in word for char in charlist)]"
+      },
+      {
+        "index": 2,
+        "completion": "def remove_words(list1, charlist):\n    \"\"\"\n    Remove words from a given list of strings containing a character or string.\n    \n    Parameters:\n        list1 (list): A list of strings.\n        charlist (str or list): A character or a list of characters to remove.\n    \n    Returns:\n        list: A list of strings with the specified characters removed.\n    \"\"\"\n    import re\n    if isinstance(charlist, str):\n        charlist = [charlist]\n    return [re.sub(\"|\".join(charlist), \"\", word) for word in list1]"
+      },
+      {
+        "index": 5,
+        "completion": "def remove_words(list1, charlist):\n    result = []\n    for word in list1:\n        flag = True\n        for char in charlist:\n            if char in word:\n                flag = False\n        if flag:\n            result.append(word)\n    return result"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_571",
+    "scope": "validation16_all_models_zero32",
+    "primary": "C",
+    "review_reason": "候选1从小端贪心不保证全局最大，2只找一个最佳pair不求多对之和，3复用相邻元素且用<=K；均违反disjoint maximum目标。题面还未写清差值<K条件，记次类A。",
+    "task": {
+      "task_id": "mbpp_validation_571",
+      "source_task_id": 571,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 61,
+      "source_record_sha256": "4ec576065ddcfc113e6bf56b066a3eabac258186c18c8883288bde12dea485bd",
+      "text": "Write a function to find maximum possible sum of disjoint pairs for the given array of integers and a number k.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find maximum possible sum of disjoint pairs for the given array of integers and a number k.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef max_sum_pair_diff_lessthan_K(arr, N, K):\n    ...\n### Answer\n",
+      "prompt_tokens": 84,
+      "entry_point": "max_sum_pair_diff_lessthan_K",
+      "signature": "def max_sum_pair_diff_lessthan_K(arr, N, K):",
+      "reference_imports": [],
+      "tests": [
+        "assert max_sum_pair_diff_lessthan_K([3, 5, 10, 15, 17, 12, 9], 7, 4) == 62",
+        "assert max_sum_pair_diff_lessthan_K([5, 15, 10, 300], 4, 12) == 25",
+        "assert max_sum_pair_diff_lessthan_K([1, 2, 3, 4, 5, 6], 6, 6) == 21"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def max_sum_pair_diff_lessthan_K(arr, N, K): \r\n\tarr.sort() \r\n\tdp = [0] * N \r\n\tdp[0] = 0\r\n\tfor i in range(1, N): \r\n\t\tdp[i] = dp[i-1] \r\n\t\tif (arr[i] - arr[i-1] < K): \r\n\t\t\tif (i >= 2): \r\n\t\t\t\tdp[i] = max(dp[i], dp[i-2] + arr[i] + arr[i-1]); \r\n\t\t\telse: \r\n\t\t\t\tdp[i] = max(dp[i], arr[i] + arr[i-1]); \r\n\treturn dp[N - 1]",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def max_sum_pair_diff_lessthan_K(arr, N, K):\n    arr.sort()\n    max_sum = 0\n    i = 0\n    j = 1\n    while j < N:\n        if arr[j] - arr[i] < K:\n            max_sum += arr[j] + arr[i]\n            i += 2\n            j += 2\n        else:\n            j += 1\n    return max_sum",
+      "def max_sum_pair_diff_lessthan_K(arr, N, K):\n    max_sum = 0\n    arr.sort()\n    for i in range(N-1):\n        for j in range(i+1, N):\n            if abs(arr[i] - arr[j]) < K:\n                max_sum = max(max_sum, arr[i] + arr[j])\n    return max_sum",
+      "def max_sum_pair_diff_lessthan_K(arr, N, K):\n    max_sum = 0\n    arr.sort()\n    i, j = 0, 1\n    while j < N:\n        if arr[j] - arr[i] <= K:\n            max_sum += arr[j] + arr[i]\n            i += 1\n            j += 1\n        else:\n            i += 1\n    return max_sum"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def max_sum_pair_diff_lessthan_K(arr, N, K):\n    arr.sort()\n    max_sum = 0\n    i = 0\n    j = 1\n    while j < N:\n        if arr[j] - arr[i] < K:\n            max_sum += arr[j] + arr[i]\n            i += 2\n            j += 2\n        else:\n            j += 1\n    return max_sum"
+      },
+      {
+        "index": 1,
+        "completion": "def max_sum_pair_diff_lessthan_K(arr, N, K):\n    max_sum = 0\n    arr.sort()\n    for i in range(N-1):\n        for j in range(i+1, N):\n            if abs(arr[i] - arr[j]) < K:\n                max_sum = max(max_sum, arr[i] + arr[j])\n    return max_sum"
+      },
+      {
+        "index": 3,
+        "completion": "def max_sum_pair_diff_lessthan_K(arr, N, K):\n    max_sum = 0\n    arr.sort()\n    i, j = 0, 1\n    while j < N:\n        if arr[j] - arr[i] <= K:\n            max_sum += arr[j] + arr[i]\n            i += 1\n            j += 1\n        else:\n            i += 1\n    return max_sum"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_574",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "三个候选为正确圆柱表面积公式，但用math.pi或3.14159；测试固定3.1415并要求精确浮点相等。算法公式对，精度常量约定未明。",
+    "task": {
+      "task_id": "mbpp_validation_574",
+      "source_task_id": 574,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 64,
+      "source_record_sha256": "4c034ae1f1530fb969eea1c1ffa094d9a29b6a95c5e74dba2eeff7b9c46ffb4b",
+      "text": "Write a function to find the surface area of a cylinder.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find the surface area of a cylinder.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef surfacearea_cylinder(r, h):\n    ...\n### Answer\n",
+      "prompt_tokens": 67,
+      "entry_point": "surfacearea_cylinder",
+      "signature": "def surfacearea_cylinder(r, h):",
+      "reference_imports": [],
+      "tests": [
+        "assert surfacearea_cylinder(10,5)==942.45",
+        "assert surfacearea_cylinder(4,5)==226.18800000000002",
+        "assert surfacearea_cylinder(4,10)==351.848"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def surfacearea_cylinder(r,h):\r\n  surfacearea=((2*3.1415*r*r) +(2*3.1415*r*h))\r\n  return surfacearea",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "import math\n\ndef surfacearea_cylinder(r, h):\n    return 2 * math.pi * r * (r + h)",
+      "def surfacearea_cylinder(r, h):\n    return 2 * 3.14159 * r * (r + h)",
+      "import math\n\ndef surfacearea_cylinder(r, h):\n    base_area = math.pi * r**2\n    lateral_area = 2 * math.pi * r * h\n    total_area = 2 * base_area + lateral_area\n    return total_area"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "import math\n\ndef surfacearea_cylinder(r, h):\n    return 2 * math.pi * r * (r + h)"
+      },
+      {
+        "index": 1,
+        "completion": "def surfacearea_cylinder(r, h):\n    return 2 * 3.14159 * r * (r + h)"
+      },
+      {
+        "index": 2,
+        "completion": "import math\n\ndef surfacearea_cylinder(r, h):\n    base_area = math.pi * r**2\n    lateral_area = 2 * math.pi * r * h\n    total_area = 2 * base_area + lateral_area\n    return total_area"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_580",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "三个候选提取所有偶数并展平，标准要求保留嵌套tuple结构；题面未明确是否保结构。不是单纯list/tuple互换，宽松类型不一定恢复。",
+    "task": {
+      "task_id": "mbpp_validation_580",
+      "source_task_id": 580,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 70,
+      "source_record_sha256": "9bac2209700d1f533083a933676f0c2204082628a5c1b197d03c14576f60d0db",
+      "text": "Write a function to extract the even elements in the nested mixed tuple.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to extract the even elements in the nested mixed tuple.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef extract_even(test_tuple):\n    ...\n### Answer\n",
+      "prompt_tokens": 66,
+      "entry_point": "extract_even",
+      "signature": "def extract_even(test_tuple):",
+      "reference_imports": [],
+      "tests": [
+        "assert extract_even((4, 5, (7, 6, (2, 4)), 6, 8)) == (4, (6, (2, 4)), 6, 8)",
+        "assert extract_even((5, 6, (8, 7, (4, 8)), 7, 9)) == (6, (8, (4, 8)))",
+        "assert extract_even((5, 6, (9, 8, (4, 6)), 8, 10)) == (6, (8, (4, 6)), 8, 10)"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def even_ele(test_tuple, even_fnc): \r\n\tres = tuple() \r\n\tfor ele in test_tuple: \r\n\t\tif isinstance(ele, tuple): \r\n\t\t\tres += (even_ele(ele, even_fnc), ) \r\n\t\telif even_fnc(ele): \r\n\t\t\tres += (ele, ) \r\n\treturn res \r\ndef extract_even(test_tuple):\r\n  res = even_ele(test_tuple, lambda x: x % 2 == 0)\r\n  return (res) ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def extract_even(test_tuple):\n    even_elements = []\n    for element in test_tuple:\n        if isinstance(element, tuple):\n            even_elements.extend(extract_even(element))\n        elif isinstance(element, int) and element % 2 == 0:\n            even_elements.append(element)\n    return even_elements",
+      "def extract_even(test_tuple):\n    even_list = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            even_list.extend(extract_even(item))\n        elif isinstance(item, int) and item % 2 == 0:\n            even_list.append(item)\n    return even_list",
+      "def extract_even(test_tuple):\n    def is_even(x):\n        return x % 2 == 0\n    def flatten(t):\n        if isinstance(t, tuple):\n            return sum(map(flatten, t), [])\n        else:\n            return [t]\n    flattened_list = flatten(test_tuple)\n    return [x for x in flattened_list if is_even(x)]"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def extract_even(test_tuple):\n    even_elements = []\n    for element in test_tuple:\n        if isinstance(element, tuple):\n            even_elements.extend(extract_even(element))\n        elif isinstance(element, int) and element % 2 == 0:\n            even_elements.append(element)\n    return even_elements"
+      },
+      {
+        "index": 1,
+        "completion": "def extract_even(test_tuple):\n    even_list = []\n    for item in test_tuple:\n        if isinstance(item, tuple):\n            even_list.extend(extract_even(item))\n        elif isinstance(item, int) and item % 2 == 0:\n            even_list.append(item)\n    return even_list"
+      },
+      {
+        "index": 3,
+        "completion": "def extract_even(test_tuple):\n    def is_even(x):\n        return x % 2 == 0\n    def flatten(t):\n        if isinstance(t, tuple):\n            return sum(map(flatten, t), [])\n        else:\n            return [t]\n    flattened_list = flatten(test_tuple)\n    return [x for x in flattened_list if is_even(x)]"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_590",
+    "scope": "validation16_all_models_zero32",
+    "primary": "D",
+    "review_reason": "题面要求极坐标转直角坐标，参考却先把(x,y)当直角坐标求polar，并额外返回固定rect(2,pi)。候选2实际做r*cos(theta),r*sin(theta)，符合题面却被测试否决；候选1/3做反向转换。",
+    "task": {
+      "task_id": "mbpp_validation_590",
+      "source_task_id": 590,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 80,
+      "source_record_sha256": "077dd6cf984f6c072e9cf3a13a7e5316a5dd8a10ada727d759ab4821d2cbad22",
+      "text": "Write a function to convert polar coordinates to rectangular coordinates.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to convert polar coordinates to rectangular coordinates.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef polar_rect(x, y):\n    ...\n### Answer\n",
+      "prompt_tokens": 64,
+      "entry_point": "polar_rect",
+      "signature": "def polar_rect(x, y):",
+      "reference_imports": [
+        "cmath"
+      ],
+      "tests": [
+        "assert polar_rect(3,4)==((5.0, 0.9272952180016122), (-2+2.4492935982947064e-16j))",
+        "assert polar_rect(4,7)==((8.06225774829855, 1.0516502125483738), (-2+2.4492935982947064e-16j))",
+        "assert polar_rect(15,17)==((22.67156809750927, 0.8478169733934057), (-2+2.4492935982947064e-16j))"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "import cmath\r\ndef polar_rect(x,y):\r\n cn = complex(x,y)\r\n cn=cmath.polar(cn)\r\n cn1 = cmath.rect(2, cmath.pi)\r\n return (cn,cn1)",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x**2 + y**2)\n    theta = math.atan2(y, x)\n    return (r, theta)",
+      "import math\n\ndef polar_rect(r, theta):\n    x = r * math.cos(theta)\n    y = r * math.sin(theta)\n    return (x, y)",
+      "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x**2 + y**2)\n    theta = math.atan2(y, x)\n    return r, theta"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x**2 + y**2)\n    theta = math.atan2(y, x)\n    return (r, theta)"
+      },
+      {
+        "index": 1,
+        "completion": "import math\n\ndef polar_rect(r, theta):\n    x = r * math.cos(theta)\n    y = r * math.sin(theta)\n    return (x, y)"
+      },
+      {
+        "index": 2,
+        "completion": "import math\n\ndef polar_rect(x, y):\n    r = math.sqrt(x**2 + y**2)\n    theta = math.atan2(y, x)\n    return r, theta"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_595",
+    "scope": "validation16_all_models_zero32",
+    "primary": "C",
+    "review_reason": "候选1只数mismatch//2，缺少不可行条件；候选2/3直接返回mismatch，不是交换数。给定111到110不能靠交换改变字符计数；候选返回整数而非Not Possible是算法可行性错误。参考对偶数mismatch一概可行也有未覆盖缺陷，次类D。",
+    "task": {
+      "task_id": "mbpp_validation_595",
+      "source_task_id": 595,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 85,
+      "source_record_sha256": "8ff4fb667768cf69664b9835e0ad9f48a4f181494b7143d55f9f2a4f12cb46e7",
+      "text": "Write a python function to count minimum number of swaps required to convert one binary string to another.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a python function to count minimum number of swaps required to convert one binary string to another.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef min_Swaps(str1, str2):\n    ...\n### Answer\n",
+      "prompt_tokens": 76,
+      "entry_point": "min_Swaps",
+      "signature": "def min_Swaps(str1, str2):",
+      "reference_imports": [],
+      "tests": [
+        "assert min_Swaps(\"1101\",\"1110\") == 1",
+        "assert min_Swaps(\"111\",\"000\") == \"Not Possible\"",
+        "assert min_Swaps(\"111\",\"110\") == \"Not Possible\""
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def min_Swaps(str1,str2) : \r\n    count = 0\r\n    for i in range(len(str1)) :  \r\n        if str1[i] != str2[i] : \r\n            count += 1\r\n    if count % 2 == 0 : \r\n        return (count // 2) \r\n    else : \r\n        return (\"Not Possible\") ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count // 2",
+      "def min_Swaps(str1, str2):\n    # Find the length of the strings\n    length = len(str1)\n    # Initialize the count of swaps to 0\n    count = 0\n    # Iterate over the strings\n    for i in range(length):\n        # If the characters are different, then we need to swap\n        if str1[i] != str2[i]:\n            count += 1\n    # Return the count of swaps\n    return count",
+      "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count // 2"
+      },
+      {
+        "index": 1,
+        "completion": "def min_Swaps(str1, str2):\n    # Find the length of the strings\n    length = len(str1)\n    # Initialize the count of swaps to 0\n    count = 0\n    # Iterate over the strings\n    for i in range(length):\n        # If the characters are different, then we need to swap\n        if str1[i] != str2[i]:\n            count += 1\n    # Return the count of swaps\n    return count"
+      },
+      {
+        "index": 2,
+        "completion": "def min_Swaps(str1, str2):\n    count = 0\n    for i in range(len(str1)):\n        if str1[i] != str2[i]:\n            count += 1\n    return count"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_validation_596",
+    "scope": "validation16_all_models_zero32",
+    "primary": "A",
+    "review_reason": "size题意未说明内存字节，候选1/2用len理解元素个数，3累加元素长度；测试要求sys.getsizeof对象内存大小，属于度量定义不清。",
+    "task": {
+      "task_id": "mbpp_validation_596",
+      "source_task_id": 596,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "validation",
+      "source_file": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+      "source_row": 86,
+      "source_record_sha256": "5342a5db366a128d589b53d740363411e299953c7ded0534c2640ed8547d1016",
+      "text": "Write a function to find the size of the given tuple.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find the size of the given tuple.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef tuple_size(tuple_list):\n    ...\n### Answer\n",
+      "prompt_tokens": 64,
+      "entry_point": "tuple_size",
+      "signature": "def tuple_size(tuple_list):",
+      "reference_imports": [
+        "sys"
+      ],
+      "tests": [
+        "assert tuple_size((\"A\", 1, \"B\", 2, \"C\", 3) ) == sys.getsizeof((\"A\", 1, \"B\", 2, \"C\", 3))",
+        "assert tuple_size((1, \"Raju\", 2, \"Nikhil\", 3, \"Deepanshu\") ) == sys.getsizeof((1, \"Raju\", 2, \"Nikhil\", 3, \"Deepanshu\"))",
+        "assert tuple_size(((1, \"Lion\"), ( 2, \"Tiger\"), (3, \"Fox\"), (4, \"Wolf\"))  ) == sys.getsizeof(((1, \"Lion\"), ( 2, \"Tiger\"), (3, \"Fox\"), (4, \"Wolf\")))"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "import sys \r\ndef tuple_size(tuple_list):\r\n  return (sys.getsizeof(tuple_list)) ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def tuple_size(tuple_list):\n    return len(tuple_list)",
+      "def tuple_size(tuple_list):\n    return len(tuple_list)\n\n",
+      "def tuple_size(tuple_list):\n    return sum(len(item) for item in tuple_list)"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)"
+      },
+      {
+        "index": 1,
+        "completion": "def tuple_size(tuple_list):\n    return len(tuple_list)\n\n"
+      },
+      {
+        "index": 2,
+        "completion": "def tuple_size(tuple_list):\n    return sum(len(item) for item in tuple_list)"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_812",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "A",
+    "review_reason": "题面写小写road/rd.，三个候选匹配小写；测试仅给Title Case Road并要求Rd.。这3个候选败在未说明的大小写约定。",
+    "task": {
+      "task_id": "mbpp_train_812",
+      "source_task_id": 812,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 212,
+      "source_record_sha256": "6b0f1156093c1d7a0fd82c177d446d814461279a4dc03fe9997d3bdd5656145f",
+      "text": "Write a function to abbreviate 'road' as 'rd.' in a given string.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to abbreviate 'road' as 'rd.' in a given string.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef road_rd(street):\n    ...\n### Answer\n",
+      "prompt_tokens": 70,
+      "entry_point": "road_rd",
+      "signature": "def road_rd(street):",
+      "reference_imports": [
+        "re"
+      ],
+      "tests": [
+        "assert road_rd(\"ravipadu Road\")==('ravipadu Rd.')",
+        "assert road_rd(\"palnadu Road\")==('palnadu Rd.')",
+        "assert road_rd(\"eshwar enclave Road\")==('eshwar enclave Rd.')"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "import re\r\ndef road_rd(street):\r\n  return (re.sub('Road$', 'Rd.', street))",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def road_rd(street):\n    return street.replace(\" road \", \" rd. \")",
+      "def road_rd(street):\n    return street.replace('road', 'rd.')",
+      "import re\n\ndef road_rd(street):\n    return re.sub(r'road$', 'rd.', street)"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def road_rd(street):\n    return street.replace(\" road \", \" rd. \")"
+      },
+      {
+        "index": 1,
+        "completion": "def road_rd(street):\n    return street.replace('road', 'rd.')"
+      },
+      {
+        "index": 2,
+        "completion": "import re\n\ndef road_rd(street):\n    return re.sub(r'road$', 'rd.', street)"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_737",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "A",
+    "review_reason": "候选1/3正确判断元音开头但返回bool，测试要Valid/Invalid字符串；候选2另漏大写元音。主类A，不意味着三个算法都无问题。",
+    "task": {
+      "task_id": "mbpp_train_737",
+      "source_task_id": 737,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 137,
+      "source_record_sha256": "bfcfd0a67923462a2732f32b40e741704826a9eb3eaa1e0874cd2775c2df0b2f",
+      "text": "Write a function to check whether the given string is starting with a vowel or not using regex.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to check whether the given string is starting with a vowel or not using regex.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef check_str(string):\n    ...\n### Answer\n",
+      "prompt_tokens": 70,
+      "entry_point": "check_str",
+      "signature": "def check_str(string):",
+      "reference_imports": [
+        "re"
+      ],
+      "tests": [
+        "assert check_str(\"annie\") == 'Valid'",
+        "assert check_str(\"dawood\") == 'Invalid'",
+        "assert check_str(\"Else\") == 'Valid'"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "import re \r\nregex = '^[aeiouAEIOU][A-Za-z0-9_]*'\r\ndef check_str(string): \r\n\tif(re.search(regex, string)): \r\n\t\treturn (\"Valid\") \r\n\telse: \r\n\t\treturn (\"Invalid\") ",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "import re\n\ndef check_str(string):\n    pattern = '^[aeiouAEIOU]'\n    if re.match(pattern, string):\n        return True\n    else:\n        return False",
+      "import re\n\ndef check_str(string):\n    if re.match('^[aeiou]', string):\n        return True\n    else:\n        return False",
+      "import re\n\ndef check_str(string):\n    regex = re.compile('^[aeiouAEIOU]')\n    match = regex.search(string)\n    if match:\n        return True\n    else:\n        return False"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "import re\n\ndef check_str(string):\n    pattern = '^[aeiouAEIOU]'\n    if re.match(pattern, string):\n        return True\n    else:\n        return False"
+      },
+      {
+        "index": 1,
+        "completion": "import re\n\ndef check_str(string):\n    if re.match('^[aeiou]', string):\n        return True\n    else:\n        return False"
+      },
+      {
+        "index": 2,
+        "completion": "import re\n\ndef check_str(string):\n    regex = re.compile('^[aeiouAEIOU]')\n    match = regex.search(string)\n    if match:\n        return True\n    else:\n        return False"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_951",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "C",
+    "review_reason": "三个候选返回全局最大/相等检查，未逐位置逐坐标取max，候选1甚至访问二元tuple的[2]；不是仅换容器或顺序即可正确。",
+    "task": {
+      "task_id": "mbpp_train_951",
+      "source_task_id": 951,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 351,
+      "source_record_sha256": "c538e8123fc362150325990379f36da1cf8a1f0baa81fd4553eb7b942317baa0",
+      "text": "Write a function to find the maximum of similar indices in two lists of tuples.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to find the maximum of similar indices in two lists of tuples.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef max_similar_indices(test_list1, test_list2):\n    ...\n### Answer\n",
+      "prompt_tokens": 75,
+      "entry_point": "max_similar_indices",
+      "signature": "def max_similar_indices(test_list1, test_list2):",
+      "reference_imports": [],
+      "tests": [
+        "assert max_similar_indices([(2, 4), (6, 7), (5, 1)],[(5, 4), (8, 10), (8, 14)]) == [(5, 4), (8, 10), (8, 14)]",
+        "assert max_similar_indices([(3, 5), (7, 8), (6, 2)],[(6, 5), (9, 11), (9, 15)]) == [(6, 5), (9, 11), (9, 15)]",
+        "assert max_similar_indices([(4, 6), (8, 9), (7, 3)],[(7, 6), (10, 12), (10, 16)]) == [(7, 6), (10, 12), (10, 16)]"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def max_similar_indices(test_list1, test_list2):\r\n  res = [(max(x[0], y[0]), max(x[1], y[1]))\r\n   for x, y in zip(test_list1, test_list2)]\r\n  return (res) ",
+      "reference_validation": "all_training_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+      "sampling_weight": 1,
+      "curriculum_stratum": "all_zero",
+      "dataset_version": "v2"
+    },
+    "reviewed_unique_candidates": [
+      "def max_similar_indices(test_list1, test_list2):\n    max_value = float('-inf')\n    for i in range(len(test_list1)):\n        if test_list1[i][0] == test_list2[i][0] and test_list1[i][1] == test_list2[i][1]:\n            max_value = max(max_value, test_list1[i][2], test_list2[i][2])\n    return max_value",
+      "def max_similar_indices(test_list1, test_list2):\n    max_num = float('-inf')\n    for tup1, tup2 in zip(test_list1, test_list2):\n        max_num = max(max_num, max(tup1), max(tup2))\n    return max_num",
+      "def max_similar_indices(test_list1, test_list2):\n    max_value = 0\n    for i in range(len(test_list1)):\n        if test_list1[i][0] > test_list2[i][0]:\n            max_value = max(max_value, test_list1[i][0])\n        else:\n            max_value = max(max_value, test_list2[i][0])\n    return max_value"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def max_similar_indices(test_list1, test_list2):\n    max_value = float('-inf')\n    for i in range(len(test_list1)):\n        if test_list1[i][0] == test_list2[i][0] and test_list1[i][1] == test_list2[i][1]:\n            max_value = max(max_value, test_list1[i][2], test_list2[i][2])\n    return max_value"
+      },
+      {
+        "index": 1,
+        "completion": "def max_similar_indices(test_list1, test_list2):\n    max_num = float('-inf')\n    for tup1, tup2 in zip(test_list1, test_list2):\n        max_num = max(max_num, max(tup1), max(tup2))\n    return max_num"
+      },
+      {
+        "index": 2,
+        "completion": "def max_similar_indices(test_list1, test_list2):\n    max_value = 0\n    for i in range(len(test_list1)):\n        if test_list1[i][0] > test_list2[i][0]:\n            max_value = max(max_value, test_list1[i][0])\n        else:\n            max_value = max(max_value, test_list2[i][0])\n    return max_value"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_878",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "A",
+    "review_reason": "K在题面contains only k elements中像元素数量，实际参数为允许值集合；归档8个候选都是len(tuple)==K，同一个唯一代码。抽查3条记录虽重复，但不能伪造不同答案。",
+    "task": {
+      "task_id": "mbpp_train_878",
+      "source_task_id": 878,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 278,
+      "source_record_sha256": "7e779a54ed64ccaf1406bbbc22693f4046845d2cd60ecc2c70f3395103eed0fa",
+      "text": "Write a function to check if the given tuple contains only k elements.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to check if the given tuple contains only k elements.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef check_tuples(test_tuple, K):\n    ...\n### Answer\n",
+      "prompt_tokens": 68,
+      "entry_point": "check_tuples",
+      "signature": "def check_tuples(test_tuple, K):",
+      "reference_imports": [],
+      "tests": [
+        "assert check_tuples((3, 5, 6, 5, 3, 6),[3, 6, 5]) == True",
+        "assert check_tuples((4, 5, 6, 4, 6, 5),[4, 5, 6]) == True",
+        "assert check_tuples((9, 8, 7, 6, 8, 9),[9, 8, 1]) == False"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def check_tuples(test_tuple, K):\r\n  res = all(ele in K for ele in test_tuple)\r\n  return (res) ",
+      "reference_validation": "all_training_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+      "sampling_weight": 2,
+      "curriculum_stratum": "same_partial",
+      "dataset_version": "v2"
+    },
+    "reviewed_unique_candidates": [
+      "def check_tuples(test_tuple, K):\n    return len(test_tuple) == K"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 1,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def check_tuples(test_tuple, K):\n    return len(test_tuple) == K"
+      },
+      {
+        "index": 1,
+        "completion": "def check_tuples(test_tuple, K):\n    return len(test_tuple) == K"
+      },
+      {
+        "index": 2,
+        "completion": "def check_tuples(test_tuple, K):\n    return len(test_tuple) == K"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_690",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "A",
+    "review_reason": "三个候选都把相邻pair乘积继续累乘成一个数；测试要每一相邻pair的乘积列表。题面未写return a list，存在聚合/逐项输出约定，仍不是纯类型转换。",
+    "task": {
+      "task_id": "mbpp_train_690",
+      "source_task_id": 690,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 90,
+      "source_record_sha256": "091339669ef48c6fd710fddd482bdbcd53dfa4afed7a800cfdfd61b5ba487cb3",
+      "text": "Write a function to multiply consecutive numbers of a given list.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to multiply consecutive numbers of a given list.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef mul_consecutive_nums(nums):\n    ...\n### Answer\n",
+      "prompt_tokens": 65,
+      "entry_point": "mul_consecutive_nums",
+      "signature": "def mul_consecutive_nums(nums):",
+      "reference_imports": [],
+      "tests": [
+        "assert mul_consecutive_nums([1, 1, 3, 4, 4, 5, 6, 7])==[1, 3, 12, 16, 20, 30, 42]",
+        "assert mul_consecutive_nums([4, 5, 8, 9, 6, 10])==[20, 40, 72, 54, 60]",
+        "assert mul_consecutive_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[2, 6, 12, 20, 30, 42, 56, 72, 90]"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def mul_consecutive_nums(nums):\r\n    result = [b*a for a, b in zip(nums[:-1], nums[1:])]\r\n    return result",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def mul_consecutive_nums(nums):\n    product = 1\n    for i in range(len(nums)-1):\n        product *= nums[i] * nums[i+1]\n    return product",
+      "def mul_consecutive_nums(nums):\n    result = 1\n    for i in range(1, len(nums)):\n        result *= nums[i] * nums[i-1]\n    return result",
+      "def mul_consecutive_nums(nums):\n    \"\"\"Multiply consecutive numbers of a given list.\"\"\"\n    product = 1\n    for i in range(len(nums)-1):\n        product *= nums[i] * nums[i+1]\n    return product"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def mul_consecutive_nums(nums):\n    product = 1\n    for i in range(len(nums)-1):\n        product *= nums[i] * nums[i+1]\n    return product"
+      },
+      {
+        "index": 1,
+        "completion": "def mul_consecutive_nums(nums):\n    result = 1\n    for i in range(1, len(nums)):\n        result *= nums[i] * nums[i-1]\n    return result"
+      },
+      {
+        "index": 2,
+        "completion": "def mul_consecutive_nums(nums):\n    \"\"\"Multiply consecutive numbers of a given list.\"\"\"\n    product = 1\n    for i in range(len(nums)-1):\n        product *= nums[i] * nums[i+1]\n    return product"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_787",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "A",
+    "review_reason": "候选1/2检测abbb返回bool，测试要求Found a match!/Not matched!消息；候选3另允许a与bbb间插入任意字符并仅从头匹配，是C类附加错误。",
+    "task": {
+      "task_id": "mbpp_train_787",
+      "source_task_id": 787,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 187,
+      "source_record_sha256": "57a187b57e06d30846df68732130e7418edd161c591976371ae51b231e446290",
+      "text": "Write a function that matches a string that has an a followed by three 'b'.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function that matches a string that has an a followed by three 'b'.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef text_match_three(text):\n    ...\n### Answer\n",
+      "prompt_tokens": 69,
+      "entry_point": "text_match_three",
+      "signature": "def text_match_three(text):",
+      "reference_imports": [
+        "re"
+      ],
+      "tests": [
+        "assert text_match_three(\"ac\")==('Not matched!')",
+        "assert text_match_three(\"dc\")==('Not matched!')",
+        "assert text_match_three(\"abbbba\")==('Found a match!')"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "import re\r\ndef text_match_three(text):\r\n        patterns = 'ab{3}?'\r\n        if re.search(patterns,  text):\r\n                return 'Found a match!'\r\n        else:\r\n                return('Not matched!')",
+      "reference_validation": "all_training_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+      "sampling_weight": 1,
+      "curriculum_stratum": "all_zero",
+      "dataset_version": "v2"
+    },
+    "reviewed_unique_candidates": [
+      "def text_match_three(text):\n    import re\n    return bool(re.search(\"abbb\", text))",
+      "import re\n\ndef text_match_three(text):\n    pattern = r'ab{3}'\n    if re.search(pattern, text):\n        return True\n    else:\n        return False",
+      "def text_match_three(text):\n    import re\n    pattern = r\"a.*?b{3}\"\n    return bool(re.match(pattern, text))"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def text_match_three(text):\n    import re\n    return bool(re.search(\"abbb\", text))"
+      },
+      {
+        "index": 1,
+        "completion": "import re\n\ndef text_match_three(text):\n    pattern = r'ab{3}'\n    if re.search(pattern, text):\n        return True\n    else:\n        return False"
+      },
+      {
+        "index": 2,
+        "completion": "def text_match_three(text):\n    import re\n    pattern = r\"a.*?b{3}\"\n    return bool(re.match(pattern, text))"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_766",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "A",
+    "review_reason": "三个候选均用yield输出正确连续pair，但测试要求物化list。生成器在当前返回序列化中不支持；它不是list/tuple互换可恢复，需独立标为迭代器协议。",
+    "task": {
+      "task_id": "mbpp_train_766",
+      "source_task_id": 766,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 166,
+      "source_record_sha256": "a1ab0e87820a7c110a474a955a9a5d2538d15dc018668aa24e232787613ee16e",
+      "text": "Write a function to iterate over all pairs of consecutive items in a given list.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to iterate over all pairs of consecutive items in a given list.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef pair_wise(l1):\n    ...\n### Answer\n",
+      "prompt_tokens": 69,
+      "entry_point": "pair_wise",
+      "signature": "def pair_wise(l1):",
+      "reference_imports": [],
+      "tests": [
+        "assert pair_wise([1,1,2,3,3,4,4,5])==[(1, 1), (1, 2), (2, 3), (3, 3), (3, 4), (4, 4), (4, 5)]",
+        "assert pair_wise([1,5,7,9,10])==[(1, 5), (5, 7), (7, 9), (9, 10)]",
+        "assert pair_wise([1,2,3,4,5,6,7,8,9,10])==[(1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def pair_wise(l1):\r\n    temp = []\r\n    for i in range(len(l1) - 1):\r\n        current_element, next_element = l1[i], l1[i + 1]\r\n        x = (current_element, next_element)\r\n        temp.append(x)\r\n    return temp",
+      "reference_validation": "all_training_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+      "sampling_weight": 1,
+      "curriculum_stratum": "all_zero",
+      "dataset_version": "v2"
+    },
+    "reviewed_unique_candidates": [
+      "def pair_wise(l1):\n    for i in range(len(l1)-1):\n        yield l1[i], l1[i+1]",
+      "def pair_wise(l1):\n    for i in range(len(l1)-1):\n        yield (l1[i], l1[i+1])",
+      "def pair_wise(l1):\n    for i in range(len(l1) - 1):\n        yield (l1[i], l1[i + 1])"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def pair_wise(l1):\n    for i in range(len(l1)-1):\n        yield l1[i], l1[i+1]"
+      },
+      {
+        "index": 1,
+        "completion": "def pair_wise(l1):\n    for i in range(len(l1)-1):\n        yield (l1[i], l1[i+1])"
+      },
+      {
+        "index": 6,
+        "completion": "def pair_wise(l1):\n    for i in range(len(l1) - 1):\n        yield (l1[i], l1[i + 1])"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_949",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "C",
+    "review_reason": "候选1用tuple字符串长度含括号逗号空格，2对tuple字符串逐字符int转换会报错，3按sum的位数而非各元素位数和排序；真实key错误。参考强制str(list)为次类A。",
+    "task": {
+      "task_id": "mbpp_train_949",
+      "source_task_id": 949,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 349,
+      "source_record_sha256": "137a6ff3fb7a96f63bc6c0ef6a3571d694b13fc2e9a4f3179d67ed3bc9e08cc4",
+      "text": "Write a function to sort the given tuple list basis the total digits in tuple.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to sort the given tuple list basis the total digits in tuple.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef sort_list(test_list):\n    ...\n### Answer\n",
+      "prompt_tokens": 68,
+      "entry_point": "sort_list",
+      "signature": "def sort_list(test_list):",
+      "reference_imports": [],
+      "tests": [
+        "assert sort_list([(3, 4, 6, 723), (1, 2), (12345,), (134, 234, 34)] ) == '[(1, 2), (12345,), (3, 4, 6, 723), (134, 234, 34)]'",
+        "assert sort_list([(3, 4, 8), (1, 2), (1234335,), (1345, 234, 334)] ) == '[(1, 2), (3, 4, 8), (1234335,), (1345, 234, 334)]'",
+        "assert sort_list([(34, 4, 61, 723), (1, 2), (145,), (134, 23)] ) == '[(1, 2), (145,), (134, 23), (34, 4, 61, 723)]'"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "def count_digs(tup):\r\n  return sum([len(str(ele)) for ele in tup ]) \r\ndef sort_list(test_list):\r\n  test_list.sort(key = count_digs)\r\n  return (str(test_list))",
+      "reference_validation": "all_original_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "9c5f4334762b3ea16522ac14582eaef8b56ab05356d18d4baad093f8ce5e2960"
+    },
+    "reviewed_unique_candidates": [
+      "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: len(str(x)))",
+      "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: sum(map(int, str(x))))",
+      "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: len(str(sum(x))))"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: len(str(x)))"
+      },
+      {
+        "index": 2,
+        "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: sum(map(int, str(x))))"
+      },
+      {
+        "index": 3,
+        "completion": "def sort_list(test_list):\n    return sorted(test_list, key=lambda x: len(str(sum(x))))"
+      }
+    ]
+  },
+  {
+    "task_id": "mbpp_train_859",
+    "scope": "training93_zero8_hashsample9",
+    "primary": "A",
+    "review_reason": "sublists可理解为连续子数组，测试却枚举幂集subsets并规定顺序。候选1/3只列连续片段；候选2枚举全部子集但顺序不同，忽略外层顺序可恢复它；该题允许的顺序应写入规格。",
+    "task": {
+      "task_id": "mbpp_train_859",
+      "source_task_id": 859,
+      "source": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "split": "train",
+      "source_file": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+      "source_row": 259,
+      "source_record_sha256": "7c8800afae5763342d1d6769d2c094e165556b49c51524b2a86c9156f3aa70d1",
+      "text": "Write a function to generate all sublists of a given list.",
+      "prompt_version": "mbpp-plain-interface-v1",
+      "prompt": "### Problem\nWrite a function to generate all sublists of a given list.\n\nWrite a complete Python solution using the required function interface. Include any necessary imports and helper functions. Return only Python code; do not include examples, explanations, or test calls.\n### Interface\ndef sub_lists(my_list):\n    ...\n### Answer\n",
+      "prompt_tokens": 65,
+      "entry_point": "sub_lists",
+      "signature": "def sub_lists(my_list):",
+      "reference_imports": [
+        "itertools"
+      ],
+      "tests": [
+        "assert sub_lists([10, 20, 30, 40])==[[], [10], [20], [30], [40], [10, 20], [10, 30], [10, 40], [20, 30], [20, 40], [30, 40], [10, 20, 30], [10, 20, 40], [10, 30, 40], [20, 30, 40], [10, 20, 30, 40]]",
+        "assert sub_lists(['X', 'Y', 'Z'])==[[], ['X'], ['Y'], ['Z'], ['X', 'Y'], ['X', 'Z'], ['Y', 'Z'], ['X', 'Y', 'Z']]",
+        "assert sub_lists([1,2,3])==[[],[1],[2],[3],[1,2],[1,3],[2,3],[1,2,3]]"
+      ],
+      "test_setup_code": "",
+      "challenge_tests": [],
+      "reference_code": "from itertools import combinations\r\ndef sub_lists(my_list):\r\n\tsubs = []\r\n\tfor i in range(0, len(my_list)+1):\r\n\t  temp = [list(x) for x in combinations(my_list, i)]\r\n\t  if len(temp)>0:\r\n\t    subs.extend(temp)\r\n\treturn subs",
+      "reference_validation": "all_training_tests_passed",
+      "ready_for_training": true,
+      "reference_validation_fingerprint": "52700dd740a6f90674413e4aaec34202b7761a04fec24222603c3fc85185c89e",
+      "sampling_weight": 1,
+      "curriculum_stratum": "unseen",
+      "dataset_version": "v2"
+    },
+    "reviewed_unique_candidates": [
+      "def sub_lists(my_list):\n    subs = [[]]\n    for i in range(len(my_list) + 1):\n        for j in range(i):\n            subs.append(my_list[j:i])\n    return subs",
+      "def sub_lists(my_list):\n    subsets = [[]]\n    for i in range(len(my_list)):\n        for j in range(len(subsets)):\n            subsets.append(subsets[j]+[my_list[i]])\n    return subsets",
+      "def sub_lists(my_list):\n    subs = [[]]\n    for i in range(len(my_list)):\n        for j in range(i+1, len(my_list)+1):\n            subs.append(my_list[i:j])\n    return subs"
+    ],
+    "reviewed_record_count": 3,
+    "unique_code_count": 3,
+    "reviewer": "Codex manual source/test/code review; single reviewer; not independent human double coding",
+    "reviewed_records": [
+      {
+        "index": 0,
+        "completion": "def sub_lists(my_list):\n    subs = [[]]\n    for i in range(len(my_list) + 1):\n        for j in range(i):\n            subs.append(my_list[j:i])\n    return subs"
+      },
+      {
+        "index": 1,
+        "completion": "def sub_lists(my_list):\n    subsets = [[]]\n    for i in range(len(my_list)):\n        for j in range(len(subsets)):\n            subsets.append(subsets[j]+[my_list[i]])\n    return subsets"
+      },
+      {
+        "index": 2,
+        "completion": "def sub_lists(my_list):\n    subs = [[]]\n    for i in range(len(my_list)):\n        for j in range(i+1, len(my_list)+1):\n            subs.append(my_list[i:j])\n    return subs"
+      }
+    ]
+  }
+]

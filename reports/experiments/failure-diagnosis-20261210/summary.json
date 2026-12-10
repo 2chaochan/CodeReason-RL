@@ -1,0 +1,99 @@
+{
+  "complete": true,
+  "metrics": {
+    "extreme93/old_sft": {
+      "candidates": 744,
+      "strict_pass": 0,
+      "list_tuple_pass": 0,
+      "unordered_upper_pass": 14,
+      "error_candidates": {
+        "TypeError": 52,
+        "NameError": 4,
+        "ValueError": 18,
+        "AttributeError": 2,
+        "KeyError": 12,
+        "IndexError": 2,
+        "IllegalMonthError": 1,
+        "RecursionError": 1,
+        "ZeroDivisionError": 1
+      },
+      "reexecuted_calls": 0
+    },
+    "validation87/base": {
+      "candidates": 2871,
+      "strict_pass": 1408,
+      "list_tuple_pass": 1439,
+      "unordered_upper_pass": 1448,
+      "error_candidates": {
+        "TypeError": 114,
+        "RuntimeError": 2,
+        "RecursionError": 2,
+        "NameError": 37,
+        "ImportError": 1,
+        "ValueError": 15,
+        "IndexError": 25,
+        "AttributeError": 6,
+        "KeyError": 24,
+        "SyntaxError": 5
+      },
+      "reexecuted_calls": 0
+    },
+    "validation87/old_sft": {
+      "candidates": 2871,
+      "strict_pass": 1622,
+      "list_tuple_pass": 1661,
+      "unordered_upper_pass": 1669,
+      "error_candidates": {
+        "RecursionError": 8,
+        "TypeError": 128,
+        "KeyError": 12,
+        "NameError": 20,
+        "ValueError": 17,
+        "IndexError": 24,
+        "error": 1,
+        "AttributeError": 3
+      },
+      "reexecuted_calls": 0
+    },
+    "validation87/old_sft_grpo": {
+      "candidates": 2871,
+      "strict_pass": 1589,
+      "list_tuple_pass": 1629,
+      "unordered_upper_pass": 1634,
+      "error_candidates": {
+        "RecursionError": 13,
+        "NameError": 8,
+        "TypeError": 157,
+        "UnboundLocalError": 2,
+        "ValueError": 25,
+        "IndexError": 24,
+        "KeyError": 12
+      },
+      "reexecuted_calls": 0
+    },
+    "validation87/wide_sft": {
+      "candidates": 2871,
+      "strict_pass": 1483,
+      "list_tuple_pass": 1524,
+      "unordered_upper_pass": 1548,
+      "error_candidates": {
+        "ValueError": 36,
+        "RecursionError": 6,
+        "TypeError": 116,
+        "KeyError": 10,
+        "IndexError": 52,
+        "NameError": 69,
+        "AttributeError": 7,
+        "UnboundLocalError": 1,
+        "ZeroDivisionError": 1
+      },
+      "reexecuted_calls": 0
+    }
+  },
+  "notes": [
+    "Strict scores inherited from frozen exact judgements; relaxed comparator never used as reward or official score.",
+    "Reuse complete literal return previews; reexecute only missing/truncated returns in SandboxFusion.",
+    "Unordered comparison is an upper bound: permutes only outer sequence, preserves multiplicity, and is not assumed semantically valid.",
+    "NameError/TypeError are not automatically interface errors; missing entry lookup can be KeyError."
+  ]
+}

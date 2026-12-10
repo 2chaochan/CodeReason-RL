@@ -1,0 +1,38 @@
+{
+  "mbpp_train_694": {
+    "diagnostic_allow": true,
+    "reason": "unique values未规定排序"
+  },
+  "mbpp_train_712": {
+    "diagnostic_allow": true,
+    "reason": "去重未规定按字典序排序"
+  },
+  "mbpp_train_769": {
+    "diagnostic_allow": true,
+    "reason": "列表差未规定元素顺序，参考为集合差"
+  },
+  "mbpp_train_859": {
+    "diagnostic_allow": true,
+    "reason": "枚举全部子集，题面未给枚举次序"
+  },
+  "mbpp_train_939": {
+    "diagnostic_allow": false,
+    "reason": "排序是题目目标，忽略顺序会掩盖错误排序key"
+  },
+  "mbpp_validation_578": {
+    "diagnostic_allow": false,
+    "reason": "交错操作的核心就是顺序"
+  },
+  "mbpp_validation_579": {
+    "diagnostic_allow": true,
+    "reason": "不同元素集合未给输出次序"
+  },
+  "mbpp_validation_585": {
+    "diagnostic_allow": true,
+    "reason": "n个最贵items未明示输出排名；仅诊断认可所选items相同"
+  },
+  "mbpp_validation_586": {
+    "diagnostic_allow": false,
+    "reason": "旋转操作的核心就是顺序"
+  }
+}
