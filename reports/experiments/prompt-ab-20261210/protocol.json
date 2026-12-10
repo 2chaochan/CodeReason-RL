@@ -1,0 +1,73 @@
+{
+  "models": {
+    "base": {
+      "path": "/private/CodeReason-migration/models/Qwen3-4B-Base",
+      "weights": {
+        "model-00001-of-00003.safetensors": "4c807e2503d68ae373d508689d00a41f4b33f33c2536da97ab81a20caddc1241",
+        "model-00003-of-00003.safetensors": "c7b1aa8fb672de2e00423c99876926022e50b18d4f0d140670788510a27f9965",
+        "model-00002-of-00003.safetensors": "f4707585548b2fc75a6b1d732e8465c62040a8699903c32850781beeb9b27826"
+      },
+      "selection": "Original Base pinned revision 906bfd4b4dc7f14ee4320094d8b41684abff8539; no adapter"
+    },
+    "old_sft": {
+      "path": "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+      "weights": {
+        "model-00001-of-00005.safetensors": "8b8203eb901a9b9040f0faadc43f2cb138e73a404661ea6a45274a5fd876676e",
+        "model-00002-of-00005.safetensors": "fc9a317b51a59cdb90c28b2cf12086cb9c9f0c8681197d352a2ec58dad549a27",
+        "model-00003-of-00005.safetensors": "46fc4f038266e273ea0a11713b4e488c701336a7583d744a93a51edb2dfec9c6",
+        "model-00004-of-00005.safetensors": "86093fa0026507b771271f57163269b5797f0fe978d67afbaee5106d297b3e11",
+        "model-00005-of-00005.safetensors": "6dff695a15e03e75076f6bf437d8c9869924d6227e65a864245f3376cadc0452"
+      },
+      "selection": "Original fixed SFT merge"
+    }
+  },
+  "public_sha256": "6f55912132bff50a31bd4e9c61121d8adaaa6029497b7476b2e86486cdb77118",
+  "private_sha256": "450665e9f238b936d5d0a7dca2ce321e2679d35aee5a1f76137b8a8e7c261086",
+  "generator_sha256": "76a4682d4d9bfc4e86c9ad48387ba0948d0d716fad9cd1426e36ac8a9f653f3b",
+  "examples": [
+    {
+      "task_id": 1,
+      "code_sha256": "fad4602ab17c8146bf980abbe521daffb6d12c811b2df57e3657e501d82f52d9"
+    },
+    {
+      "task_id": 2,
+      "code_sha256": "d9dab218dd43b16ee6a640caa4ec820e0d910297ed1f5b7639c043a9044302df"
+    },
+    {
+      "task_id": 3,
+      "code_sha256": "89812225f117fcd65ae2822a6c8513b219488ef51fa2e8fe712fb8bca298a2c2"
+    }
+  ],
+  "decoding": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_prompt_tokens": 2048,
+    "max_new_tokens": 512,
+    "samples": 32,
+    "stop_strings": [
+      "\n### Problem",
+      "\n### Instruction",
+      "\n### Interface",
+      "\n### Input",
+      "\n### Answer"
+    ]
+  },
+  "counts": {
+    "validation": 87,
+    "train": 374,
+    "arms": 4,
+    "candidates_with_greedy": 60852
+  },
+  "prompt_audit": "All current targets already contain function signatures and no target asserts. New arm adds first original assert verbatim; signatures not duplicated. Base receives fixed same3 demonstrations in both arms; SFT receives none.",
+  "endpoints": [
+    "Per split/model: zero-of32 sampled tasks under all frozen tests; reduction>=5 is prespecified notable. Also compute remaining-hidden-tests-only zero-of32 and public-example-only success.",
+    "Base3shot versus old SFT is a paired observed comparison, not causal proof that SFT only teaches format; uncertainty and algorithm-vs-contract caveats retained."
+  ],
+  "guardrails": [
+    "No training. No changing examples, stops, models or tests after scoring.",
+    "Target first assert is deliberately public; original strict benchmark scores remain unchanged.",
+    "Future new prompt switch is decided after full paired results; any adoption must version training/evaluation protocols explicitly.",
+    "Do not use official test500 or HumanEval outcomes for exemplar selection. Exact normalized text/alpha-AST exclusion only; not a semantic contamination guarantee."
+  ]
+}
