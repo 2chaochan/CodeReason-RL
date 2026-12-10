@@ -1,0 +1,28 @@
+{
+  "protocol_sha256": "0498087f8756e68a83f84863dfb982da06df215fa63d2b6d2bb683789ecb001f",
+  "scorer_sha256": "e3b81a45d1d53e09848642331618b81cea3915b8cd3d244ac6fd037886f501ab",
+  "judge": {
+    "kind": "sandboxfusion",
+    "runtime": {
+      "engine": "sandboxfusion",
+      "endpoint": "http://127.0.0.1:18080",
+      "remote": {
+        "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+        "uid": 1000,
+        "server_files": {
+          "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+          "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+          "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+        }
+      },
+      "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+  }
+}

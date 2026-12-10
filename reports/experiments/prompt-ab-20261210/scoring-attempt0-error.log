@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "G:\项目\CodeReason-RL：代码推理模型后训练项目\scripts\score_prompt_ab.py", line 98, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "G:\项目\CodeReason-RL：代码推理模型后训练项目\scripts\score_prompt_ab.py", line 45, in main
+    assert run['protocol_sha256']==identity['protocol_sha256'] and run['generator_sha256']==protocol['generator_sha256'] and run['weights']==protocol['models'][label]
+                                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

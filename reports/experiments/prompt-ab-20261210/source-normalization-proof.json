@@ -1,0 +1,9 @@
+{
+  "original_raw_sha256": "76a4682d4d9bfc4e86c9ad48387ba0948d0d716fad9cd1426e36ac8a9f653f3b",
+  "deployed_lf_sha256": "339b96b2aa52d9932f8418aa7c48cd6eed33313c05e9d1dd6226c024ac09810d",
+  "only_change": "CRLF to LF during Jupyter text upload",
+  "original_crlf_count": 1,
+  "deployed_crlf_count": 0,
+  "exact_normalized_bytes_equal": true,
+  "protocol_unchanged_sha256": "0498087f8756e68a83f84863dfb982da06df215fa63d2b6d2bb683789ecb001f"
+}

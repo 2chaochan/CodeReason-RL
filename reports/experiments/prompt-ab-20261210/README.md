@@ -12,3 +12,5 @@
 
 部署时恢复云端缺少的libmpi.so.40对应libopenmpi3t64；保留厂商Torch不重装。当前两张32GiB BI-V150空闲预检通过。Docker Desktop进程重启后，本地SandboxFusion验收/runtime核对已恢复。机器重启、隧道或Docker关闭会影响后续判题；不将基础设施失败算作0分。
 隐藏指标排除了与示例AST完全相同的重复测试：train713的test2、train862的test1；对应原始测试仍用于全部测试统计。
+
+判题首次在候选评分前被代码哈希检查拦截：Jupyter文本上传把源文件末尾1处CRLF转LF。source-normalization-proof.json记录原始/部署哈希，并验证除换行外逐字节一致；模型、协议均相同。已保存scoring-attempt0-run.json与错误日志，未删除/更换答案，未修改云端生成源码或协议；评分按显式绑定的LF哈希恢复。

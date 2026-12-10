@@ -16,6 +16,15 @@ def main():
   except Exception as e:
    write_json(OUT/'scoring-state.json',{'state':'waiting_for_judge','error':type(e).__name__,'no_reward_assigned':True});print('WAITING_FOR_JUDGE',type(e).__name__,flush=True);time.sleep(20)
  identity={'protocol_sha256':digest(OUT/'protocol.json'),'scorer_sha256':digest(__file__),'judge':backend.identity}
+ proof_path=OUT/'source-normalization-proof.json'
+ deployed_hash=protocol['generator_sha256']
+ if proof_path.exists():
+  proof=read_json(proof_path)
+  assert proof['original_raw_sha256']==protocol['generator_sha256'] and proof['protocol_unchanged_sha256']==identity['protocol_sha256']
+  raw=(ROOT/'sft_wide/prompt_ab.py').read_bytes()
+  import hashlib
+  assert hashlib.sha256(raw).hexdigest()==proof['original_raw_sha256'] and hashlib.sha256(raw.replace(b'\r\n',b'\n')).hexdigest()==proof['deployed_lf_sha256']
+  deployed_hash=proof['deployed_lf_sha256'];identity['source_normalization_proof_sha256']=digest(proof_path)
  if (OUT/'scoring-run.json').exists() and read_json(OUT/'scoring-run.json')!=identity:raise ValueError('Changed scoring runtime')
  write_json(OUT/'scoring-run.json',identity)
  examples=read_json(OUT/'examples.json')
@@ -42,7 +51,7 @@ def main():
  for label in ('base','old_sft'):
   for arm in ('current','assert1'):
    run=wait(label+'/'+arm+'/run.json')
-   assert run['protocol_sha256']==identity['protocol_sha256'] and run['generator_sha256']==protocol['generator_sha256'] and run['weights']==protocol['models'][label]
+   assert run['protocol_sha256']==identity['protocol_sha256'] and run['generator_sha256']==deployed_hash and run['weights']==protocol['models'][label]
    for task in tasks:
     tid=task['task_id'];gp=OUT/label/arm/'generations'/(tid+'.json');jp=OUT/label/arm/'judgements'/(tid+'.json')
     if gp.exists():g=read_json(gp)
