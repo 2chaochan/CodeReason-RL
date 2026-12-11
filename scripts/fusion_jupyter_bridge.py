@@ -12,6 +12,7 @@ import sys
 import time
 from urllib.parse import quote,urlsplit
 from urllib.request import Request,build_opener,ProxyHandler
+from urllib.error import HTTPError
 import uuid
 
 
@@ -112,7 +113,13 @@ def relay(session_path,remote_directory,sandbox_url,status_path,stop_file):
                     try:future.result();completed.add(nonce);count+=1
                     except Exception as e:print('BRIDGE_REQUEST_FAILED',type(e).__name__,flush=True)
                     del active[nonce]
-            for entry in main.list_directory(root+'/requests'):
+            try:entries=main.list_directory(root+'/requests')
+            except HTTPError as error:
+                if error.code!=404:raise
+                # The Contents API can race a janitor unlink while constructing
+                # a directory listing. Retry; never terminate the reward relay.
+                time.sleep(.3);continue
+            for entry in entries:
                 nonce=Path(entry['name']).stem
                 if entry['name'].endswith('.json') and re.fullmatch('[0-9a-f]{32}',nonce) and nonce not in active and nonce not in completed and len(active)<4:
                     active[nonce]=executor.submit(one,nonce)
