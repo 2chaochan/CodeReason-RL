@@ -1,0 +1,20 @@
+/tmp/codereason-kodcode-pilot50/grpo/public_example_protocol.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/codereason-kodcode-pilot50/reports/experiments/public-example-protocol-v1/sft-baseline-per-task.csv' mode='r' encoding='utf-8-sig'>
+  baseline=list(csv.DictReader((folder/'sft-baseline-per-task.csv').open(encoding='utf-8-sig')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+AUDITED_REUSED237_NEW224_NO_TRAINING
+/tmp/codereason-kodcode-pilot50/grpo/public_example_protocol.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/codereason-kodcode-pilot50/reports/experiments/public-example-protocol-v1/sft-baseline-per-task.csv' mode='r' encoding='utf-8-sig'>
+  baseline=list(csv.DictReader((folder/'sft-baseline-per-task.csv').open(encoding='utf-8-sig')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 112.41it/s]
+/tmp/codereason-kodcode-pilot50/grpo/public_example_protocol.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/codereason-kodcode-pilot50/reports/experiments/public-example-protocol-v1/sft-baseline-per-task.csv' mode='r' encoding='utf-8-sig'>
+  baseline=list(csv.DictReader((folder/'sft-baseline-per-task.csv').open(encoding='utf-8-sig')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+`generation_config` default values have been modified to match model-specific defaults: {'bos_token_id': 151643}. If this is not desired, please set these values explicitly.
+<unknown>:3: SyntaxWarning: invalid escape sequence '\D'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\B'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+{"scope": "full461", "metrics": {"combined": {"tasks": 461, "hidden_sampled_pass_at_1": 0.6621475054229935, "pass_at_8": 0.8329718004338394, "zero_of_eight": 77, "sft_hidden_pass_at_1_32": 0.656927874186551, "sft_pass_at_8_est32": 0.8382782116564411, "sft_expected_zero8_est32": 74.55374442638069, "rl_minus_sft_pp": 0.5219631236442517, "paired_bootstrap95_pp": [-0.4745119305856833, 1.5252169197396963]}, "validation": {"tasks": 87, "hidden_sampled_pass_at_1": 0.6364942528735632, "pass_at_8": 0.7816091954022989, "zero_of_eight": 19, "sft_hidden_pass_at_1_32": 0.6397270114942529, "sft_pass_at_8_est32": 0.8067724636678646, "sft_expected_zero8_est32": 16.81079566089577, "rl_minus_sft_pp": -0.3232758620689655, "paired_bootstrap95_pp": [-2.8376436781609193, 2.119252873563218]}, "train": {"tasks": 374, "hidden_sampled_pass_at_1": 0.6681149732620321, "pass_at_8": 0.8449197860962567, "zero_of_eight": 58, "sft_hidden_pass_at_1_32": 0.6609291443850267, "sft_pass_at_8_est32": 0.8456070888623398, "sft_expected_zero8_est32": 57.74294876548492, "rl_minus_sft_pp": 0.7185828877005348, "paired_bootstrap95_pp": [-0.3676470588235294, 1.813168449197861]}}}

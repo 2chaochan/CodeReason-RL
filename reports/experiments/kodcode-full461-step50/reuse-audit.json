@@ -1,0 +1,2429 @@
+{
+  "passed": true,
+  "reused_tasks": 237,
+  "new_tasks": 224,
+  "new_candidates": 1792,
+  "checkpoint_policy_hash": "39d52249c2c384c4e371ae438ca2f61f055c76a4d434121642fb7bb1772155c8",
+  "checkpoint_receipt_sha256": "747ea1b0af1ee9d6dac56b331915d3f76ee0e54c80879c2490e7d8138217ba8b",
+  "original_identity": {
+    "policy_hash": "39d52249c2c384c4e371ae438ca2f61f055c76a4d434121642fb7bb1772155c8",
+    "task_ids": [
+      "mbpp_validation_511",
+      "mbpp_validation_512",
+      "mbpp_validation_513",
+      "mbpp_validation_514",
+      "mbpp_validation_515",
+      "mbpp_validation_517",
+      "mbpp_validation_518",
+      "mbpp_validation_519",
+      "mbpp_validation_520",
+      "mbpp_validation_521",
+      "mbpp_validation_522",
+      "mbpp_validation_523",
+      "mbpp_validation_524",
+      "mbpp_validation_525",
+      "mbpp_validation_526",
+      "mbpp_validation_527",
+      "mbpp_validation_528",
+      "mbpp_validation_529",
+      "mbpp_validation_530",
+      "mbpp_validation_531",
+      "mbpp_validation_532",
+      "mbpp_validation_533",
+      "mbpp_validation_534",
+      "mbpp_validation_535",
+      "mbpp_validation_536",
+      "mbpp_validation_537",
+      "mbpp_validation_539",
+      "mbpp_validation_540",
+      "mbpp_validation_541",
+      "mbpp_validation_542",
+      "mbpp_validation_543",
+      "mbpp_validation_544",
+      "mbpp_validation_545",
+      "mbpp_validation_546",
+      "mbpp_validation_547",
+      "mbpp_validation_548",
+      "mbpp_validation_549",
+      "mbpp_validation_550",
+      "mbpp_validation_551",
+      "mbpp_validation_552",
+      "mbpp_validation_553",
+      "mbpp_validation_554",
+      "mbpp_validation_555",
+      "mbpp_validation_556",
+      "mbpp_validation_557",
+      "mbpp_validation_558",
+      "mbpp_validation_559",
+      "mbpp_validation_560",
+      "mbpp_validation_561",
+      "mbpp_validation_562",
+      "mbpp_validation_563",
+      "mbpp_validation_564",
+      "mbpp_validation_565",
+      "mbpp_validation_566",
+      "mbpp_validation_567",
+      "mbpp_validation_568",
+      "mbpp_validation_569",
+      "mbpp_validation_570",
+      "mbpp_validation_571",
+      "mbpp_validation_572",
+      "mbpp_validation_573",
+      "mbpp_validation_574",
+      "mbpp_validation_575",
+      "mbpp_validation_576",
+      "mbpp_validation_577",
+      "mbpp_validation_578",
+      "mbpp_validation_579",
+      "mbpp_validation_580",
+      "mbpp_validation_581",
+      "mbpp_validation_582",
+      "mbpp_validation_583",
+      "mbpp_validation_585",
+      "mbpp_validation_586",
+      "mbpp_validation_587",
+      "mbpp_validation_588",
+      "mbpp_validation_589",
+      "mbpp_validation_590",
+      "mbpp_validation_591",
+      "mbpp_validation_592",
+      "mbpp_validation_593",
+      "mbpp_validation_594",
+      "mbpp_validation_595",
+      "mbpp_validation_596",
+      "mbpp_validation_597",
+      "mbpp_validation_598",
+      "mbpp_validation_599",
+      "mbpp_validation_600",
+      "mbpp_train_928",
+      "mbpp_train_658",
+      "mbpp_train_613",
+      "mbpp_train_741",
+      "mbpp_train_726",
+      "mbpp_train_715",
+      "mbpp_train_672",
+      "mbpp_train_653",
+      "mbpp_train_947",
+      "mbpp_train_880",
+      "mbpp_train_645",
+      "mbpp_train_903",
+      "mbpp_train_817",
+      "mbpp_train_617",
+      "mbpp_train_616",
+      "mbpp_train_648",
+      "mbpp_train_712",
+      "mbpp_train_720",
+      "mbpp_train_859",
+      "mbpp_train_909",
+      "mbpp_train_614",
+      "mbpp_train_888",
+      "mbpp_train_702",
+      "mbpp_train_933",
+      "mbpp_train_965",
+      "mbpp_train_815",
+      "mbpp_train_713",
+      "mbpp_train_830",
+      "mbpp_train_902",
+      "mbpp_train_743",
+      "mbpp_train_604",
+      "mbpp_train_682",
+      "mbpp_train_962",
+      "mbpp_train_775",
+      "mbpp_train_945",
+      "mbpp_train_680",
+      "mbpp_train_711",
+      "mbpp_train_773",
+      "mbpp_train_967",
+      "mbpp_train_959",
+      "mbpp_train_795",
+      "mbpp_train_650",
+      "mbpp_train_784",
+      "mbpp_train_777",
+      "mbpp_train_910",
+      "mbpp_train_736",
+      "mbpp_train_623",
+      "mbpp_train_836",
+      "mbpp_train_875",
+      "mbpp_train_664",
+      "mbpp_train_794",
+      "mbpp_train_641",
+      "mbpp_train_883",
+      "mbpp_train_751",
+      "mbpp_train_917",
+      "mbpp_train_786",
+      "mbpp_train_896",
+      "mbpp_train_699",
+      "mbpp_train_636",
+      "mbpp_train_624",
+      "mbpp_train_717",
+      "mbpp_train_749",
+      "mbpp_train_923",
+      "mbpp_train_957",
+      "mbpp_train_652",
+      "mbpp_train_934",
+      "mbpp_train_940",
+      "mbpp_train_833",
+      "mbpp_train_787",
+      "mbpp_train_684",
+      "mbpp_train_790",
+      "mbpp_train_782",
+      "mbpp_train_708",
+      "mbpp_train_737",
+      "mbpp_train_637",
+      "mbpp_train_688",
+      "mbpp_train_874",
+      "mbpp_train_970",
+      "mbpp_train_905",
+      "mbpp_train_837",
+      "mbpp_train_955",
+      "mbpp_train_739",
+      "mbpp_train_886",
+      "mbpp_train_948",
+      "mbpp_train_767",
+      "mbpp_train_629",
+      "mbpp_train_718",
+      "mbpp_train_961",
+      "mbpp_train_762",
+      "mbpp_train_806",
+      "mbpp_train_738",
+      "mbpp_train_634",
+      "mbpp_train_709",
+      "mbpp_train_892",
+      "mbpp_train_882",
+      "mbpp_train_856",
+      "mbpp_train_803",
+      "mbpp_train_835",
+      "mbpp_train_674",
+      "mbpp_train_929",
+      "mbpp_train_968",
+      "mbpp_train_727",
+      "mbpp_train_735",
+      "mbpp_train_820",
+      "mbpp_train_805",
+      "mbpp_train_919",
+      "mbpp_train_891",
+      "mbpp_train_671",
+      "mbpp_train_861",
+      "mbpp_train_853",
+      "mbpp_train_647",
+      "mbpp_train_625",
+      "mbpp_train_657",
+      "mbpp_train_679",
+      "mbpp_train_943",
+      "mbpp_train_942",
+      "mbpp_train_633",
+      "mbpp_train_798",
+      "mbpp_train_796",
+      "mbpp_train_753",
+      "mbpp_train_911",
+      "mbpp_train_926",
+      "mbpp_train_665",
+      "mbpp_train_849",
+      "mbpp_train_742",
+      "mbpp_train_821",
+      "mbpp_train_842",
+      "mbpp_train_603",
+      "mbpp_train_941",
+      "mbpp_train_785",
+      "mbpp_train_630",
+      "mbpp_train_846",
+      "mbpp_train_827",
+      "mbpp_train_884",
+      "mbpp_train_793",
+      "mbpp_train_669",
+      "mbpp_train_797",
+      "mbpp_train_765",
+      "mbpp_train_899",
+      "mbpp_train_889",
+      "mbpp_train_676",
+      "mbpp_train_958",
+      "mbpp_train_912",
+      "mbpp_train_914",
+      "mbpp_train_601",
+      "mbpp_train_845",
+      "mbpp_train_825",
+      "mbpp_train_829",
+      "mbpp_train_668",
+      "mbpp_train_729"
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "judge": {
+      "kind": "sandboxfusion",
+      "runtime": {
+        "engine": "sandboxfusion",
+        "endpoint": "http://127.0.0.1:18081",
+        "remote": {
+          "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+          "uid": 1000,
+          "server_files": {
+            "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+            "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+            "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+          }
+        },
+        "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7",
+        "protocol_version": "execution-judge-v1",
+        "limits": {
+          "test_seconds": 2.0,
+          "container_seconds": 15.0,
+          "output_bytes": 131072
+        }
+      },
+      "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+    }
+  },
+  "expanded_identity": {
+    "policy_hash": "39d52249c2c384c4e371ae438ca2f61f055c76a4d434121642fb7bb1772155c8",
+    "task_ids": [
+      "mbpp_validation_511",
+      "mbpp_validation_512",
+      "mbpp_validation_513",
+      "mbpp_validation_514",
+      "mbpp_validation_515",
+      "mbpp_validation_517",
+      "mbpp_validation_518",
+      "mbpp_validation_519",
+      "mbpp_validation_520",
+      "mbpp_validation_521",
+      "mbpp_validation_522",
+      "mbpp_validation_523",
+      "mbpp_validation_524",
+      "mbpp_validation_525",
+      "mbpp_validation_526",
+      "mbpp_validation_527",
+      "mbpp_validation_528",
+      "mbpp_validation_529",
+      "mbpp_validation_530",
+      "mbpp_validation_531",
+      "mbpp_validation_532",
+      "mbpp_validation_533",
+      "mbpp_validation_534",
+      "mbpp_validation_535",
+      "mbpp_validation_536",
+      "mbpp_validation_537",
+      "mbpp_validation_539",
+      "mbpp_validation_540",
+      "mbpp_validation_541",
+      "mbpp_validation_542",
+      "mbpp_validation_543",
+      "mbpp_validation_544",
+      "mbpp_validation_545",
+      "mbpp_validation_546",
+      "mbpp_validation_547",
+      "mbpp_validation_548",
+      "mbpp_validation_549",
+      "mbpp_validation_550",
+      "mbpp_validation_551",
+      "mbpp_validation_552",
+      "mbpp_validation_553",
+      "mbpp_validation_554",
+      "mbpp_validation_555",
+      "mbpp_validation_556",
+      "mbpp_validation_557",
+      "mbpp_validation_558",
+      "mbpp_validation_559",
+      "mbpp_validation_560",
+      "mbpp_validation_561",
+      "mbpp_validation_562",
+      "mbpp_validation_563",
+      "mbpp_validation_564",
+      "mbpp_validation_565",
+      "mbpp_validation_566",
+      "mbpp_validation_567",
+      "mbpp_validation_568",
+      "mbpp_validation_569",
+      "mbpp_validation_570",
+      "mbpp_validation_571",
+      "mbpp_validation_572",
+      "mbpp_validation_573",
+      "mbpp_validation_574",
+      "mbpp_validation_575",
+      "mbpp_validation_576",
+      "mbpp_validation_577",
+      "mbpp_validation_578",
+      "mbpp_validation_579",
+      "mbpp_validation_580",
+      "mbpp_validation_581",
+      "mbpp_validation_582",
+      "mbpp_validation_583",
+      "mbpp_validation_585",
+      "mbpp_validation_586",
+      "mbpp_validation_587",
+      "mbpp_validation_588",
+      "mbpp_validation_589",
+      "mbpp_validation_590",
+      "mbpp_validation_591",
+      "mbpp_validation_592",
+      "mbpp_validation_593",
+      "mbpp_validation_594",
+      "mbpp_validation_595",
+      "mbpp_validation_596",
+      "mbpp_validation_597",
+      "mbpp_validation_598",
+      "mbpp_validation_599",
+      "mbpp_validation_600",
+      "mbpp_train_601",
+      "mbpp_train_602",
+      "mbpp_train_603",
+      "mbpp_train_604",
+      "mbpp_train_605",
+      "mbpp_train_606",
+      "mbpp_train_607",
+      "mbpp_train_608",
+      "mbpp_train_609",
+      "mbpp_train_610",
+      "mbpp_train_611",
+      "mbpp_train_612",
+      "mbpp_train_613",
+      "mbpp_train_614",
+      "mbpp_train_615",
+      "mbpp_train_616",
+      "mbpp_train_617",
+      "mbpp_train_618",
+      "mbpp_train_619",
+      "mbpp_train_620",
+      "mbpp_train_621",
+      "mbpp_train_622",
+      "mbpp_train_623",
+      "mbpp_train_624",
+      "mbpp_train_625",
+      "mbpp_train_626",
+      "mbpp_train_627",
+      "mbpp_train_628",
+      "mbpp_train_629",
+      "mbpp_train_630",
+      "mbpp_train_631",
+      "mbpp_train_632",
+      "mbpp_train_633",
+      "mbpp_train_634",
+      "mbpp_train_635",
+      "mbpp_train_636",
+      "mbpp_train_637",
+      "mbpp_train_638",
+      "mbpp_train_639",
+      "mbpp_train_640",
+      "mbpp_train_641",
+      "mbpp_train_642",
+      "mbpp_train_643",
+      "mbpp_train_644",
+      "mbpp_train_645",
+      "mbpp_train_646",
+      "mbpp_train_647",
+      "mbpp_train_648",
+      "mbpp_train_649",
+      "mbpp_train_650",
+      "mbpp_train_651",
+      "mbpp_train_652",
+      "mbpp_train_653",
+      "mbpp_train_654",
+      "mbpp_train_655",
+      "mbpp_train_656",
+      "mbpp_train_657",
+      "mbpp_train_658",
+      "mbpp_train_659",
+      "mbpp_train_660",
+      "mbpp_train_661",
+      "mbpp_train_662",
+      "mbpp_train_663",
+      "mbpp_train_664",
+      "mbpp_train_665",
+      "mbpp_train_666",
+      "mbpp_train_667",
+      "mbpp_train_668",
+      "mbpp_train_669",
+      "mbpp_train_670",
+      "mbpp_train_671",
+      "mbpp_train_672",
+      "mbpp_train_673",
+      "mbpp_train_674",
+      "mbpp_train_675",
+      "mbpp_train_676",
+      "mbpp_train_677",
+      "mbpp_train_678",
+      "mbpp_train_679",
+      "mbpp_train_680",
+      "mbpp_train_681",
+      "mbpp_train_682",
+      "mbpp_train_683",
+      "mbpp_train_684",
+      "mbpp_train_685",
+      "mbpp_train_686",
+      "mbpp_train_687",
+      "mbpp_train_688",
+      "mbpp_train_689",
+      "mbpp_train_690",
+      "mbpp_train_691",
+      "mbpp_train_692",
+      "mbpp_train_693",
+      "mbpp_train_694",
+      "mbpp_train_695",
+      "mbpp_train_696",
+      "mbpp_train_697",
+      "mbpp_train_698",
+      "mbpp_train_699",
+      "mbpp_train_700",
+      "mbpp_train_701",
+      "mbpp_train_702",
+      "mbpp_train_703",
+      "mbpp_train_704",
+      "mbpp_train_705",
+      "mbpp_train_706",
+      "mbpp_train_707",
+      "mbpp_train_708",
+      "mbpp_train_709",
+      "mbpp_train_710",
+      "mbpp_train_711",
+      "mbpp_train_712",
+      "mbpp_train_713",
+      "mbpp_train_714",
+      "mbpp_train_715",
+      "mbpp_train_716",
+      "mbpp_train_717",
+      "mbpp_train_718",
+      "mbpp_train_719",
+      "mbpp_train_720",
+      "mbpp_train_721",
+      "mbpp_train_722",
+      "mbpp_train_723",
+      "mbpp_train_724",
+      "mbpp_train_725",
+      "mbpp_train_726",
+      "mbpp_train_727",
+      "mbpp_train_728",
+      "mbpp_train_729",
+      "mbpp_train_730",
+      "mbpp_train_731",
+      "mbpp_train_732",
+      "mbpp_train_733",
+      "mbpp_train_734",
+      "mbpp_train_735",
+      "mbpp_train_736",
+      "mbpp_train_737",
+      "mbpp_train_738",
+      "mbpp_train_739",
+      "mbpp_train_740",
+      "mbpp_train_741",
+      "mbpp_train_742",
+      "mbpp_train_743",
+      "mbpp_train_744",
+      "mbpp_train_745",
+      "mbpp_train_746",
+      "mbpp_train_747",
+      "mbpp_train_748",
+      "mbpp_train_749",
+      "mbpp_train_750",
+      "mbpp_train_751",
+      "mbpp_train_752",
+      "mbpp_train_753",
+      "mbpp_train_754",
+      "mbpp_train_755",
+      "mbpp_train_756",
+      "mbpp_train_757",
+      "mbpp_train_758",
+      "mbpp_train_759",
+      "mbpp_train_760",
+      "mbpp_train_761",
+      "mbpp_train_762",
+      "mbpp_train_763",
+      "mbpp_train_764",
+      "mbpp_train_765",
+      "mbpp_train_766",
+      "mbpp_train_767",
+      "mbpp_train_768",
+      "mbpp_train_769",
+      "mbpp_train_770",
+      "mbpp_train_771",
+      "mbpp_train_772",
+      "mbpp_train_773",
+      "mbpp_train_774",
+      "mbpp_train_775",
+      "mbpp_train_776",
+      "mbpp_train_777",
+      "mbpp_train_778",
+      "mbpp_train_779",
+      "mbpp_train_780",
+      "mbpp_train_781",
+      "mbpp_train_782",
+      "mbpp_train_783",
+      "mbpp_train_784",
+      "mbpp_train_785",
+      "mbpp_train_786",
+      "mbpp_train_787",
+      "mbpp_train_788",
+      "mbpp_train_789",
+      "mbpp_train_790",
+      "mbpp_train_791",
+      "mbpp_train_792",
+      "mbpp_train_793",
+      "mbpp_train_794",
+      "mbpp_train_795",
+      "mbpp_train_796",
+      "mbpp_train_797",
+      "mbpp_train_798",
+      "mbpp_train_799",
+      "mbpp_train_800",
+      "mbpp_train_801",
+      "mbpp_train_802",
+      "mbpp_train_803",
+      "mbpp_train_804",
+      "mbpp_train_805",
+      "mbpp_train_806",
+      "mbpp_train_807",
+      "mbpp_train_808",
+      "mbpp_train_809",
+      "mbpp_train_810",
+      "mbpp_train_811",
+      "mbpp_train_812",
+      "mbpp_train_813",
+      "mbpp_train_814",
+      "mbpp_train_815",
+      "mbpp_train_816",
+      "mbpp_train_817",
+      "mbpp_train_818",
+      "mbpp_train_819",
+      "mbpp_train_820",
+      "mbpp_train_821",
+      "mbpp_train_822",
+      "mbpp_train_823",
+      "mbpp_train_824",
+      "mbpp_train_825",
+      "mbpp_train_826",
+      "mbpp_train_827",
+      "mbpp_train_828",
+      "mbpp_train_829",
+      "mbpp_train_830",
+      "mbpp_train_831",
+      "mbpp_train_832",
+      "mbpp_train_833",
+      "mbpp_train_834",
+      "mbpp_train_835",
+      "mbpp_train_836",
+      "mbpp_train_837",
+      "mbpp_train_838",
+      "mbpp_train_839",
+      "mbpp_train_840",
+      "mbpp_train_841",
+      "mbpp_train_842",
+      "mbpp_train_843",
+      "mbpp_train_844",
+      "mbpp_train_845",
+      "mbpp_train_846",
+      "mbpp_train_847",
+      "mbpp_train_848",
+      "mbpp_train_849",
+      "mbpp_train_850",
+      "mbpp_train_851",
+      "mbpp_train_852",
+      "mbpp_train_853",
+      "mbpp_train_854",
+      "mbpp_train_855",
+      "mbpp_train_856",
+      "mbpp_train_857",
+      "mbpp_train_858",
+      "mbpp_train_859",
+      "mbpp_train_860",
+      "mbpp_train_861",
+      "mbpp_train_862",
+      "mbpp_train_863",
+      "mbpp_train_864",
+      "mbpp_train_865",
+      "mbpp_train_866",
+      "mbpp_train_867",
+      "mbpp_train_868",
+      "mbpp_train_869",
+      "mbpp_train_870",
+      "mbpp_train_871",
+      "mbpp_train_872",
+      "mbpp_train_873",
+      "mbpp_train_874",
+      "mbpp_train_875",
+      "mbpp_train_876",
+      "mbpp_train_877",
+      "mbpp_train_878",
+      "mbpp_train_879",
+      "mbpp_train_880",
+      "mbpp_train_881",
+      "mbpp_train_882",
+      "mbpp_train_883",
+      "mbpp_train_884",
+      "mbpp_train_885",
+      "mbpp_train_886",
+      "mbpp_train_887",
+      "mbpp_train_888",
+      "mbpp_train_889",
+      "mbpp_train_890",
+      "mbpp_train_891",
+      "mbpp_train_892",
+      "mbpp_train_893",
+      "mbpp_train_894",
+      "mbpp_train_895",
+      "mbpp_train_896",
+      "mbpp_train_897",
+      "mbpp_train_898",
+      "mbpp_train_899",
+      "mbpp_train_900",
+      "mbpp_train_901",
+      "mbpp_train_902",
+      "mbpp_train_903",
+      "mbpp_train_904",
+      "mbpp_train_905",
+      "mbpp_train_906",
+      "mbpp_train_907",
+      "mbpp_train_908",
+      "mbpp_train_909",
+      "mbpp_train_910",
+      "mbpp_train_911",
+      "mbpp_train_912",
+      "mbpp_train_913",
+      "mbpp_train_914",
+      "mbpp_train_915",
+      "mbpp_train_916",
+      "mbpp_train_917",
+      "mbpp_train_918",
+      "mbpp_train_919",
+      "mbpp_train_920",
+      "mbpp_train_921",
+      "mbpp_train_922",
+      "mbpp_train_923",
+      "mbpp_train_924",
+      "mbpp_train_925",
+      "mbpp_train_926",
+      "mbpp_train_927",
+      "mbpp_train_928",
+      "mbpp_train_929",
+      "mbpp_train_930",
+      "mbpp_train_931",
+      "mbpp_train_932",
+      "mbpp_train_933",
+      "mbpp_train_934",
+      "mbpp_train_935",
+      "mbpp_train_936",
+      "mbpp_train_937",
+      "mbpp_train_938",
+      "mbpp_train_939",
+      "mbpp_train_940",
+      "mbpp_train_941",
+      "mbpp_train_942",
+      "mbpp_train_943",
+      "mbpp_train_944",
+      "mbpp_train_945",
+      "mbpp_train_946",
+      "mbpp_train_947",
+      "mbpp_train_948",
+      "mbpp_train_949",
+      "mbpp_train_950",
+      "mbpp_train_951",
+      "mbpp_train_952",
+      "mbpp_train_953",
+      "mbpp_train_954",
+      "mbpp_train_955",
+      "mbpp_train_956",
+      "mbpp_train_957",
+      "mbpp_train_958",
+      "mbpp_train_959",
+      "mbpp_train_960",
+      "mbpp_train_961",
+      "mbpp_train_962",
+      "mbpp_train_963",
+      "mbpp_train_964",
+      "mbpp_train_965",
+      "mbpp_train_966",
+      "mbpp_train_967",
+      "mbpp_train_968",
+      "mbpp_train_969",
+      "mbpp_train_970",
+      "mbpp_train_971",
+      "mbpp_train_972",
+      "mbpp_train_973",
+      "mbpp_train_974"
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "judge": {
+      "kind": "sandboxfusion",
+      "runtime": {
+        "engine": "sandboxfusion",
+        "endpoint": "http://127.0.0.1:18081",
+        "remote": {
+          "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+          "uid": 1000,
+          "server_files": {
+            "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+            "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+            "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+          }
+        },
+        "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7",
+        "protocol_version": "execution-judge-v1",
+        "limits": {
+          "test_seconds": 2.0,
+          "container_seconds": 15.0,
+          "output_bytes": 131072
+        }
+      },
+      "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+    }
+  },
+  "source_task_proofs": [
+    {
+      "task_id": "mbpp_validation_511",
+      "source_generation_sha256": "69c3f0806416dc7be67c4133ae467aeae36f24986f5dfc2b28d2d16277302085",
+      "source_judgement_sha256": "66729c43a289d07a3eddd96ca6d086cecb794d4f74fbc3cfc9e47d88ea443826",
+      "candidates_sha256": "eceb6578d5716959d8ce2aed17772623c6ebb00c2a5345622896201ad3b20ffd",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_512",
+      "source_generation_sha256": "3234f28e85fc8aebfed2d33be00c5c1a8de4f90fb1e0649a28a626e615bfb76c",
+      "source_judgement_sha256": "6ca76125a6aa50c3a9f43c9912259e48475855a145c2d3d27ef86d39894b0922",
+      "candidates_sha256": "a36bf67719928bf95cff3dcdc157ccf5272386fc77fa83ca35c6e6f097708739",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_513",
+      "source_generation_sha256": "6eca82e50fb861b8e87074871b2c2fb7aa8c5c72486951aaab21f7a6b611abd9",
+      "source_judgement_sha256": "1d1e5ff2489bbf9a2e50ed539e6ff4a731c7a481bce3406084a405871f508aa9",
+      "candidates_sha256": "a27231a905b6e307ac8f912d60fdb233db6c97e7f7944630f375428361811b9f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_514",
+      "source_generation_sha256": "265ebbe4c67dfa3fdbb9e4b4e8be2c817f594cb9a9f0c00a83cdbdb559b444fd",
+      "source_judgement_sha256": "937a30660a2ec8b3c60161fffdf19775a455c58beda9fe11aef1d3f8cb41c748",
+      "candidates_sha256": "af8262215aa36a6178517727c2b7d16ea64e8e547aecf9e3753be4bcc8dde30a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_515",
+      "source_generation_sha256": "3088d272e9e03e366420457764b5665d4d629f9a2330b6d4f1ce4cf3652e132c",
+      "source_judgement_sha256": "23c8070ede2f3db9f3be0b38aed547ade75a106260379377e9d53bbca3b8ce3c",
+      "candidates_sha256": "5998011555d633bedfe12339c227637c46bbefe016d988892a5152aa78580f3f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_517",
+      "source_generation_sha256": "61b0aa07f6b8f90efbe102d0c5053265097fbc208e55bd2961601954fe1e682e",
+      "source_judgement_sha256": "6127c79b770f654b2d26c4b224bdf2ae479bf1365eb6bf330d14057a470cc736",
+      "candidates_sha256": "d3feac580eda674dbcfa8bc31e17582dc256a0f4d4cef1e7f9c2b9f80594f57d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_518",
+      "source_generation_sha256": "5b61e8ca1349802e3ddc9a88fc2e14dea7bd2eeb170f5c57d567143bcba4b233",
+      "source_judgement_sha256": "281d27882838d3a3bf358aed43e8bce183d77cdd8f76f6943a8bfe9360387b2f",
+      "candidates_sha256": "f7439f72767cfb46f2b3db3301d799485e57f422bd0324d3e2efd4e8a30cf233",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_519",
+      "source_generation_sha256": "0927955a7f2e6db6c04750757838fcde9884e76c4813f416df23ab1a5cc671c8",
+      "source_judgement_sha256": "200cb4e78efaa458b6520c48ee98d880896177bba9a24084b5eecba9dc4bb61c",
+      "candidates_sha256": "3f950d3283a18c7070cf166f0918a8dbb8ed9492b269473832019fb70a6ed3c3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_520",
+      "source_generation_sha256": "ef0485bab2401d42c4e12968fc7bfbd745676ffcb8edbb725d8be228199cf2e2",
+      "source_judgement_sha256": "0f5d1ea29ebf9c3181ddc1e641386de9f0de9e80326fbcfc18174faac964bea6",
+      "candidates_sha256": "cbb703d19796f27f022591e23198ef7be7ed11cddda18aafdc4c36fccd4f7962",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_521",
+      "source_generation_sha256": "d91421de7652a4ea6506f5e57191b20796854ab8ad21c09d1bc3f4469e616027",
+      "source_judgement_sha256": "d8a234ccf6fda94e4f218692c1c014598c6b09ab036303057b356f8dba41b6bf",
+      "candidates_sha256": "f2673dcab97685cf6cbe1325573e064dca75ec8fab8a522a3d7ff74fcdc9a5f4",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_522",
+      "source_generation_sha256": "58ac2479b440432ab06ca3efbcfee8d01b8ada58cc062a860eac777c47e4c437",
+      "source_judgement_sha256": "d4f4cd3f3cdf448a5c9ad7f7d9dbb415fb0d5f87f947beeda25ca5a4d5805769",
+      "candidates_sha256": "0b014e7608e2d75118cb50ecdb4a1f31caa8321e8f384849f66ceb8737b86803",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_523",
+      "source_generation_sha256": "16de179eda264f71874bd7a1570183a74c2aea1050c894671d1d4bcbf0d76c49",
+      "source_judgement_sha256": "754be3c00d77328569e42d06ea5c7e0a866318905663e148d676d828f6543922",
+      "candidates_sha256": "de8d669d2b3812c5efcf1e1d4b1f0890fe0ecfc41b6a185abe8f9cefdb4b1d13",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_524",
+      "source_generation_sha256": "a93fa3b2c68a41e19975089545d1e80d295f1ce888e42d8b6b58ea1f5797bb81",
+      "source_judgement_sha256": "7694cd4db769e2dc83894a555cfcbe73bd79a778cd8f6737347ec78881722b06",
+      "candidates_sha256": "4ac6dee64bae453c490278a8e908359b8de729c2045e522a35aa280f3f1d9d9e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_525",
+      "source_generation_sha256": "7e9306d4305258c1f75834bd10df2ed1f65749e43cb9e8795f9c3d925276c28a",
+      "source_judgement_sha256": "c269340f139eb93caaea9ab6b66a9dc9197c4fe15e1028cebab8da511e55fd4d",
+      "candidates_sha256": "e27e21c83038bf192e4d6a6bee040c758599e636695d2c6dd1c4be9c8ed42b23",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_526",
+      "source_generation_sha256": "17498f94946d0504bfb69d11a65500839f9c95199f5dd72b764d68d07ae4834e",
+      "source_judgement_sha256": "e0adf661bea1b70ed97a06a876c13f9eeda181f7f935b6f10c174a19d516b765",
+      "candidates_sha256": "e5702bc55c8ce95668b722ee2393107fe19a216eda62c09d26de962111d248d1",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_527",
+      "source_generation_sha256": "e8d6ef0fae0778f6ff612f98b9b93b8435be4f073872be162076b1382ae03e10",
+      "source_judgement_sha256": "13f80c647ad4489ce47a6871d48655a2af4f59c88ff685f170e0ede8c3171ff6",
+      "candidates_sha256": "e902ac463453f1218f430edb500de5169960f44ed69efcd699623226e3c700cd",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_528",
+      "source_generation_sha256": "582e97faf19bf4955319219736eb75ab842455f5b9e35e8211251b4000c7597e",
+      "source_judgement_sha256": "78f3db43e39bac806289999ec8b0bb4a18d283ea063019333bc933959584e671",
+      "candidates_sha256": "c1fba80818b1d8167eae25aab0ee77b1e7f86e128db85ecc6ca23a2d9918fc90",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_529",
+      "source_generation_sha256": "aba8dcb5fa7ff2799417c06f2f68e97d5257d890a2d1fe18573e034660626011",
+      "source_judgement_sha256": "2c30dd503337429f5fa7922daad18948757d0f5aa5e676d58c9abfb41b6e2b12",
+      "candidates_sha256": "34ae6b6bfe0bb365bd2f4e56d31936cb3e3f5fd066e667ee33ff5a0e0572a895",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_530",
+      "source_generation_sha256": "c7c9ecf398c79377ad8402cae650bfe81fa146976c43665ffe589ad1669c618a",
+      "source_judgement_sha256": "ea09eed707b66135623a58a788c354c128e9e4c181a47fdc34bf1c63563abfea",
+      "candidates_sha256": "d1bd0fb573053a07bd1d0a3ba108099594fb0e176f7465a6febc796472edcdfa",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_531",
+      "source_generation_sha256": "3471475fcd57126bd08d9b2457c894c9c94e2a406a8f4fbef5cc96f72af1db28",
+      "source_judgement_sha256": "defae7a67eba76b398f8d00300fbd7f74e2bae0a94ecfe943cd3eac6c484132e",
+      "candidates_sha256": "04cba619be4b14ac46275e84cb5b4c9a0d0f4ba729c5572fe340029679d3a514",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_532",
+      "source_generation_sha256": "ffec0786f90331f1bb9e5a51362870ce8918fd0b61995f343d96cc359c1597c9",
+      "source_judgement_sha256": "c1b91efd58d51bdaf4622dbe1d513e3edc7561b3fb44c301c576c244d9be2adb",
+      "candidates_sha256": "4123abb8b4832ab5f8f284194ce22cf1de313aa646e75e1c93e3b5a258fd8b98",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_533",
+      "source_generation_sha256": "a308360ccea6b76d0652b15ec04c986f94d4a947bff4c0f191ced10a6ccd91d3",
+      "source_judgement_sha256": "9f174b9da3cc99acd6dfb0d3f3e07fa3336f3818cc866dbcc84d675fe36f4c2a",
+      "candidates_sha256": "d8f8a96ab81aee9b248a24100e9a9d95c2ba50cb027cb04c66bbe0ac5b8f17a6",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_534",
+      "source_generation_sha256": "68cab92da23dfdda5b525b08e5637951a0c605d03556676213cb1c0713a95293",
+      "source_judgement_sha256": "659704e90a5de2fdd3bf7f3f81701afebb5e8def0a1698c359813d2a114d90f1",
+      "candidates_sha256": "816de673cbdac5abd3696b4c2a871acc30227c0c30751cbea5e38e4ddcb8d591",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_535",
+      "source_generation_sha256": "896f6c4c471d972f4d008d412dc3f6e66448d3cd1317737eee3707559f9f0751",
+      "source_judgement_sha256": "340aad6ee9111f38b18af26f1468ab9ce4519b3c5f9584dc4e2ec328ad4159cb",
+      "candidates_sha256": "8d35ca04ffd2cfae412a302f3481786c714aa639db697b09a16ec9b6e8bfc8aa",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_536",
+      "source_generation_sha256": "95f1aaf74a16e80de16ce912345cc41f7c60b020440d9bd6fa66865bdb876b48",
+      "source_judgement_sha256": "5713e1f53c61fefcae7bbeac9c76e5063cbb5f55c5b047c4fb04d855252c06f8",
+      "candidates_sha256": "41c3a603e6eb35b1d7b07dc937ed6a9abd9fde55df27bb57eb82ab6335e3614c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_537",
+      "source_generation_sha256": "013d17c2df75fea99e2ab900defd10af99978806a371c48689f19983ab4f360e",
+      "source_judgement_sha256": "f3e8c4c31583251b08e4ea6b48467f6c6104322187310c2c1fd718a4f659843e",
+      "candidates_sha256": "6f0bdbe5462e12ac548a8a10da370de093400c3083e2dd46e1e1bcfcb8e20dca",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_539",
+      "source_generation_sha256": "03817bbe3d7e8c7b8393eefdadf501100f32c4dd3f5cf153c7faa7dff5d59f32",
+      "source_judgement_sha256": "a6c1d37e5c88c07cafdfdc583924414d0e021b5a1624e603a85e3c2c44e7d884",
+      "candidates_sha256": "d364551276bd6b375983acde385a5bc78946c6079438a7293e35c1cb8dc1bda6",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_540",
+      "source_generation_sha256": "a0cb028a5cd74d563ee750d5e0ac6c990f08633f86d1cc27857a0fe0a0fdea79",
+      "source_judgement_sha256": "326e3a18fd5f5398357044191a20a129ab638f31f942b9af6fbb1c785af017a8",
+      "candidates_sha256": "456021f676cbe3557e302f53580076942070589117c5d2a3859eaf43f25ed538",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_541",
+      "source_generation_sha256": "7b55f038525544c00de6287e55e7054a8ef816cb32f89101b7f0fb8dc68eea3b",
+      "source_judgement_sha256": "dd1bcbb74d59f85a9a8f9865c5ec17a6890e784140f2261162a54244e3e29f99",
+      "candidates_sha256": "da90a54788f81ef089d4d8b9bc35f1329eb03a025c4bab0df0077d4fefa72944",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_542",
+      "source_generation_sha256": "bd00bbeca37ffa699f11d1c0fc52b8bffccaa23795533e083faaa89e603c0cb8",
+      "source_judgement_sha256": "0108ce59cb66fd3599b3668e0054936efcd7198be2a57224f0023544736e7e44",
+      "candidates_sha256": "5f381ef52b8a490ecfb00819440bc5e207e5337fc8c46e04b1ac675841368abc",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_543",
+      "source_generation_sha256": "d793e6904247b43974499fa59ab234df6d91752c46ad7ec9b02a2a7ea87b2f0c",
+      "source_judgement_sha256": "d2f61488a607a51dd57567678e11dd1b5dec5c2ac8c9d8c2cb4dcd5434b837db",
+      "candidates_sha256": "3525192de1557bc21b3e502b19e8f5ea59fdced8c26f1de9542f20cc277bc4c2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_544",
+      "source_generation_sha256": "5d203965515dca73602bdca474327b7f9ad6bd1b8b90b026730158277ea898dd",
+      "source_judgement_sha256": "714e43f624e63896feae700660d2936999a8bd523750724452a7b73594ada656",
+      "candidates_sha256": "11bec719fe319fe1d714818faf2815be5ca0dafeaed7923c12224bf69eacbbaa",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_545",
+      "source_generation_sha256": "a87c01fbbc6f09c3a7602df0c6340fe684879d719e2b7714ec5a0a39a160809d",
+      "source_judgement_sha256": "dfc1e0dd5540acd9fec187980070083973f205d9bcbb8d77c116f6cc3de5932d",
+      "candidates_sha256": "d621393351c34f3f103bdc527e64990c0c68edb512b299933330103146c76ee1",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_546",
+      "source_generation_sha256": "2302239e2b80edbffa17608d0e23637486bcc011b59ddd227ad945508d5b1622",
+      "source_judgement_sha256": "222ee6e0d7127b69faba379e7f369b9ab8c76c8daa4a117616938deac68133d9",
+      "candidates_sha256": "dce3edb34e2b9f12f109e4995ab5e71b4acd53b6722f70c97dae93f3e70eba6c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_547",
+      "source_generation_sha256": "5279fac3501c4e204c24a94bff738fa9f618deb10ddafcd89ac7504831ef116a",
+      "source_judgement_sha256": "d21ff41269a1e75b26ef152d3675fcf1524e903bba7cbf91aa5d94c9b36bf7fc",
+      "candidates_sha256": "913cbb0b90c605b30d56903959b1f6aca1ce2d693e569db2014a661fde81781f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_548",
+      "source_generation_sha256": "83c3f2c3c28f677aca222d1efb70b66f809aef49bfd031d610a289e895bdac89",
+      "source_judgement_sha256": "3b1c8a88fea547dda0e722699eeb9c9fca8450e24c810447dbd39f0cd8900772",
+      "candidates_sha256": "2e9a327b472944de9add78d90bb764273602a88b0815bc89c00836e3bdd73b18",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_549",
+      "source_generation_sha256": "16766b9886c00a414f95f34c33571564362d2f360fb740619af46c445faa67dd",
+      "source_judgement_sha256": "1b79479793a8ad7a250a8998c95efdf7674e0becf7627006ba19a98633ba34e8",
+      "candidates_sha256": "562c9f27c8548c1819aa2a66de346f63c344f7eac65dde0dade1f692752a165a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_550",
+      "source_generation_sha256": "056c9760d79d211ca5b44b2f916736e93942afc6d2c4a96ca8067838fa8700e1",
+      "source_judgement_sha256": "ba9b4f71fe4d28cfffc18ff14d82a4b3654f86f5f7f67c8de45d15caaa9b88cb",
+      "candidates_sha256": "fd9b57cacafcdb1bb132ce42eb38aade8b071bd3abc40bc2a86a89539b9cf46f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_551",
+      "source_generation_sha256": "2f6e780f6db872cdb53d73a8edd7268891e0f275bf6be6f99a1d43efdd8ea526",
+      "source_judgement_sha256": "1eb8d15c17840c2e77690fbaa2032df1ea082ebe0d81321f9bd6bf7d985d3b0c",
+      "candidates_sha256": "a66fe4f001e6f1a59ff3fe475ee0c940695e427075e86577b056a775bd963c5d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_552",
+      "source_generation_sha256": "15ed9aab25bcc03eef8cbe7cd6587f8c0f2e6a5cc3c83e7b7be05bc39d4eae1b",
+      "source_judgement_sha256": "909e6187e414c74df75a073110b4a15aebc146179f22054f1c47d6e3e362e2d8",
+      "candidates_sha256": "28c4830f55b120ba34ca23da9da6672ecf261db9308555076deb20eb1c9aad2e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_553",
+      "source_generation_sha256": "88141d329ae8adbd1cff1c4e3891bf9611fbd412f6e1696a8aa674a32a7180f1",
+      "source_judgement_sha256": "e4b70a7012b6181578c8895357a18c5851e98cfc61b2877fca7da3e2e6ac05de",
+      "candidates_sha256": "47eddf50b1e0c94d8fadebb310367d90f49c30c931e536ee3bcfa8b2b23e0813",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_554",
+      "source_generation_sha256": "64e5a7f33299851ce78593b91b824e176eb193f62d3adc1383ef20032bda68d3",
+      "source_judgement_sha256": "8f8045e870d475cd897799946a2203070c8a6a7d94358040dfb9f57827d6be78",
+      "candidates_sha256": "42987ca8b62ba4ba4559279e7d37303fdfeb93a86275580fe9bd27fbad53cb58",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_555",
+      "source_generation_sha256": "9d467718192bf5660cc0b092aadc66a6a36616b8dcd7c79cf9c89aab413dd9f8",
+      "source_judgement_sha256": "1b37346851fae74812d5074e64c96927c41dda086188f8d94f4f230682c67bfd",
+      "candidates_sha256": "20dfe035a95396f004621d34041e6f755a74898b8af5779d85776cc27fdf860e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_556",
+      "source_generation_sha256": "fb40346b7c4aea4f798b086e2610d6664017bc8dcd443f0b4b6c521d043e63f0",
+      "source_judgement_sha256": "7934f515a3e9f6ec2e2909fca1d1bd28fbbf565f9260bf578034deaa4f2351a6",
+      "candidates_sha256": "5b2bec7d28db159d883be2b2ec44fca8d655d54e0a5fb747a9cd24e0b00b0aa2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_557",
+      "source_generation_sha256": "f6adcf6e97a1b86413fe0fc85941052d1cb73c42e5e5d3714dbf365b3fecf306",
+      "source_judgement_sha256": "866626a2a5c701205b70d84e9bd6a53d6c9d1e690a5482a98e8401a5449ecaa6",
+      "candidates_sha256": "f58615ff39c5232251f91397216c69139dd03252f4293884545c316a89a571ea",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_558",
+      "source_generation_sha256": "f369010c415f2f6d71f07215e6772b8d4254d03ad931e175097c4d6f2903dac4",
+      "source_judgement_sha256": "9aec8ca62f265ecaa31f4c198645d3da9addcb233593df2346ed4862a6637090",
+      "candidates_sha256": "6af6901adde91c516fb08b8ce236c75f96b0c88fe4582de1ca09433c4bc64314",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_559",
+      "source_generation_sha256": "a8b9911e6c24789b3cbcddf9ce4fa285eb1c5ce557ba52ab1584681eef2d3df6",
+      "source_judgement_sha256": "58dc6aac7566f8aad6d16e361b3d01240927cd94822504d904e6c04aee6fc3bd",
+      "candidates_sha256": "90f83404a01c925063aca157ef0c2f73528a8aa3f5981ce94a479c59fc8ca020",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_560",
+      "source_generation_sha256": "2773a208c605a7216e480a2151c4e798f71fa2558379d7df8ec59981598e40fe",
+      "source_judgement_sha256": "e2bb325edf1b113d73e74bb9bedffb1d1e6fa00bcf289862b689745e29434bb9",
+      "candidates_sha256": "40ca8ef3249b12ef6c5e1bda6bcd95b1642f823c005bcaff65477d0e487e8899",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_561",
+      "source_generation_sha256": "5494b5b1c4dcc47dc66a96cb36d5ff4667d8cc0ddb6abf3e5f23e1b74799c02d",
+      "source_judgement_sha256": "2fa34f7f362cdf4b2418f6d6b8339b2bf37fd8f65e5f7a49b01e78639484fd2f",
+      "candidates_sha256": "d43580fb4d88851eae311942a30e766e4df5202fc65f9ee4c4da68626ce30106",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_562",
+      "source_generation_sha256": "8043c360b56bc56618b16e6078e0524403a994edfcfb1838b38d6948f3d7f2f0",
+      "source_judgement_sha256": "5f55fa591180ce730e1d8275f608ac527e8ec7f21098bafeed5dce4ec5a002bc",
+      "candidates_sha256": "6b56c48a1b4d3f01c1cc7c2eac50c5592eb51f285a54900bcb06105919337836",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_563",
+      "source_generation_sha256": "03de5fb0eca9265b0c98b4ab0af6b37c3f27ec1fd3fa49a4cecafa1db484de39",
+      "source_judgement_sha256": "c80c583a087fcd10ccb2f688ad692226d9026d5898fc4977c2b6f053fc798ce7",
+      "candidates_sha256": "f04f2e64d2c99cad9501d76b83c834037d0174d6a7f32962e2cb11a9160825dc",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_564",
+      "source_generation_sha256": "48c77f42582e9cbc09080a5d98e90fb4945864f87fb173f8936b223df2817d04",
+      "source_judgement_sha256": "77c87405941d77b0d71f8422bdcd8e1f9fce7a61c4671a4b669468c49b951b87",
+      "candidates_sha256": "4dc914ebb4b2239018f2eaae74aaaf0d877982d8306f0e2c555b610cc785159d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_565",
+      "source_generation_sha256": "519cd299b5fc8b9089356b590a1d4fdbdb2fdde8f91bc6bff9e9c2809ba53733",
+      "source_judgement_sha256": "97fdbf794d907cb0bfc22c5257e9f36fc92ab67690be104c1e96dd10b08f0cd4",
+      "candidates_sha256": "567aadcf0bae68e4d6d21e2960f879233a6ca79ca713363c275b6e517f47cbc2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_566",
+      "source_generation_sha256": "965508edc75400e2ec701f46e021a9931df9986619532ebee1ff872c993a7a56",
+      "source_judgement_sha256": "b842c82ec2dbe8f5e96d220549d0e25b0716b829a180fc8ffa386ae8ca4071ac",
+      "candidates_sha256": "5fca52ae78f01fa04066c3e2002e687bf7489be4a7e4685f6a7c56b24c0e8bcd",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_567",
+      "source_generation_sha256": "900217387dd24ae51b0a8e8a166d2e9c89a72ea30e8183c75f37d34c77fee748",
+      "source_judgement_sha256": "1831a54b6000760f5d6339f0d882206a73f771e937a72e6d8c86e99ad48219b2",
+      "candidates_sha256": "3934a685f83202a83c63ab7c73e24f6dffd6311342e6e187b6708f19f1caabcc",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_568",
+      "source_generation_sha256": "c84db0cdb4ac57d11e6031b8c66ca16d0d219e25d7b5df0d3c9d7331f0308bf5",
+      "source_judgement_sha256": "fd0839d08fef04f1c2a714086e18690ea9598bcb20b382915131d826277a1368",
+      "candidates_sha256": "7785941a81c12da2da90056da19fb0baec340ed9cfbc8ea32761b8999456e058",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_569",
+      "source_generation_sha256": "4ef7ee4cf8b48672d39e8656a8c4a87236316b20c3140651c9e0ca134b13065a",
+      "source_judgement_sha256": "f9998b8891fe2846641a5c3bf161b2da829f51cb44702a05abc1a29c778030b8",
+      "candidates_sha256": "e5b143660becd2c78215a81a58a6b35c709f6be49202c4032fd022304fd7c23d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_570",
+      "source_generation_sha256": "330964b0d17bac10a3e1d1c63559be0de3b7247a4051f84a0d12e6c6f7479dc6",
+      "source_judgement_sha256": "396c8b32e0d89b8781e6e8617a20dcb0de8fd0fd385215be63f1e11fcdb0eae1",
+      "candidates_sha256": "65ceb0ec3d366cf398da5579d5c08ea7902b129fde0bac6a86130246fd8dd7a9",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_571",
+      "source_generation_sha256": "92d0b1c7306b5cf4d140c54fe21844ac5b73a7cf7b200dfdc8fff6e97bc46597",
+      "source_judgement_sha256": "52e27c95ec64f4b946eedb70a20b12bd1948fa1083a2ae8ef3e4932d2265d672",
+      "candidates_sha256": "afc340de3f0d99787845d5fd403c34ec6d37ede8b08123b4874b062d45553c39",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_572",
+      "source_generation_sha256": "382be942b4d0e336e63fb584deb23231e69ec55d7d3c3950467fc8e35f57c88a",
+      "source_judgement_sha256": "6557dd232feeca12414e776971ddb251163929ea08306da206d5be5c563e5462",
+      "candidates_sha256": "7b36b7a7cffecee90e568be3096c2b83b19aa1d4f3058db93f2ac8d46be48369",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_573",
+      "source_generation_sha256": "76e8011a555d0f1a8cba438c593800c7a29258fce51848c1b1f08b68bd5de49f",
+      "source_judgement_sha256": "b0da24ec17c161a0a752ed80d0871ef1000a26975b6b70eca9eafbcf88e9e2b6",
+      "candidates_sha256": "8f691c7e1b08ef7986a8a311867637f388766ef71a97afe84c14066ef67b7302",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_574",
+      "source_generation_sha256": "9da6842673532528e1c7472466f94a8ebdd0202bf945b70920d23cd037d289ea",
+      "source_judgement_sha256": "69b21b8f7ce46b6ab865c27f7d306bed68bc40f6e8a0948d84c704166f72d27a",
+      "candidates_sha256": "8cafd937c30facaa669dc1eeb6b99615f4de30a34996efd93f095c8170d9338e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_575",
+      "source_generation_sha256": "cc43d57a3a76432761efabcfa7638d6bae1ace45239e2e547e97516018fd83a4",
+      "source_judgement_sha256": "5617b0198bceeaafe680d70ebd95deafe7eb465545a2057c2fbafa49031ee3e5",
+      "candidates_sha256": "33b296f00c542afe321aa4b8df99552c3fb4bdef5e6d7afd1603061d5dc7aef1",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_576",
+      "source_generation_sha256": "03102963180663b26f3abc239b76384359b52dd12871df0b7dbdff525e9b27f9",
+      "source_judgement_sha256": "2c83d2f06ed8b6a72d3a64e56b02551249a049a02b83d8a9e6d7f3adf27ccc0e",
+      "candidates_sha256": "aa806431805f9b5bf394560cd873b96d5f6815ebbe9931d6fdb11c8a54e1e11f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_577",
+      "source_generation_sha256": "797d5018f31c0badc5507970942db993af4fe14821a88a5915b743adb64ab982",
+      "source_judgement_sha256": "94c3eb743de7a528af049ce33e9b94622d2d466009fb9fceefde70b625db0f4b",
+      "candidates_sha256": "52214c2e41b47e74dbbf757b74450c829829ae2e1103960683d9c573c3426b9b",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_578",
+      "source_generation_sha256": "08d4c31c317058bc64bdfca4134ffa993e2001bd0f5f2d85061c28f13b8f0c28",
+      "source_judgement_sha256": "6825bfc8e1f54c8e50d889960e2758f6367359d6e1a96d39931ae4b9cf0e3c96",
+      "candidates_sha256": "326730712a1beb4f314f518dc6a788af4da0cd3326c37dfbbd290bc4159b6849",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_579",
+      "source_generation_sha256": "4785710919644d83db460907dc37e52120e3bf737f58ccb55cf137ef9c29f97c",
+      "source_judgement_sha256": "dfd358fa4326c31c82ce5ad77fa2b9fe059f2a8b1ba46f9e42647ab53dc53038",
+      "candidates_sha256": "640a159ea955b559d312a799cc0aba7bba50d673ef4f5c76645f0ad8129f81b7",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_580",
+      "source_generation_sha256": "a62b8d4004d7baefd926fb3753d0734f94e14a570fd81e3548a416ff5739e722",
+      "source_judgement_sha256": "8b5f547b565f005bcdb91601f3954f6ab6dffb96606ca28339ef5b0448e86ced",
+      "candidates_sha256": "12682ccb96004671cc1feadc46f79788a324b80261a67f293135589e3cc9448f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_581",
+      "source_generation_sha256": "a484c62c479f37404039c39d1a7b912870773d05506358324d62b1b205c4a0f8",
+      "source_judgement_sha256": "ede14eefc04b7eb80cdaa7f0024668e67fb817ab29f026c8dcbee42ef46c8c32",
+      "candidates_sha256": "ee6dd878430755891662e2e041165bddee8eaff1d1da136ad8d7fab283de62f6",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_582",
+      "source_generation_sha256": "a43de35c2068d7e92b011a6ee3426db7e91ae18a5bd5ce692b7dda053acf48ad",
+      "source_judgement_sha256": "0c890fc457becd5fac9f26e5820aab1121498cba6c81bfcaf8f7bbd19fcbf3eb",
+      "candidates_sha256": "a48fc7267e123e61d4e4d98bf9f425d2443b95920cd7ab4341f7a8b233e0cd82",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_583",
+      "source_generation_sha256": "e4c26cc0eed41d85100f24ad84669f107224842c72ee057c1d05a3b93427a909",
+      "source_judgement_sha256": "a17797b52a188c6d5f0ec3ff0e8544ac3742b83687514c36de3baa11c9f734d6",
+      "candidates_sha256": "dfe8831fbc2416cfc295bf80879f7a0064119085e2b4520e239bd7ccde668804",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_585",
+      "source_generation_sha256": "f9edc47142f095ae4805fa15f3b6c874c02edcc0caf466bf6316e0c48a212168",
+      "source_judgement_sha256": "c260e003b5e526121450e52f88324dde0f923143f5379ad6226dda324795e582",
+      "candidates_sha256": "c1bbe579bd212fe041879f7a4629e817369d2f7331bf00544db90ac57b77389c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_586",
+      "source_generation_sha256": "95b01e29625bb9211fab031d3b110b8ba6546df26b48093dca8844de3a355ebf",
+      "source_judgement_sha256": "1a5df2397ef737d9303918524d306714f38e59c3d63ab226382ed0a6959bc565",
+      "candidates_sha256": "de6cbbfc333132444a80591318396559cdbc62e63f481e35dbd88964cce7c7b7",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_587",
+      "source_generation_sha256": "dc17e3763fbe62b0c42eb274aa9b131f6d8816bef0bf3937228b3ac0474d57d3",
+      "source_judgement_sha256": "c778359f513d2a656a1180a60a43a10d33ec779f567fc55d3302fe71ad788ecb",
+      "candidates_sha256": "a7ec104430a189cf7b7b03fa84b7a1bbcee69d25cf2be3168fd52303ca2110d3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_588",
+      "source_generation_sha256": "33a68c8d192124bd52152d20ba35d1ef61ee709db71adb7bc62adb05606aa424",
+      "source_judgement_sha256": "27015a87bb16664fe4facf0c50a707521251aecee433f19a0bbb70888cdfe207",
+      "candidates_sha256": "90dd2966ea9d56bcf06a7e60be9e57b2599d4abf1dd63f21c6833cc4e210228b",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_589",
+      "source_generation_sha256": "dc4002aecefde9203777a1025d95980c959abbb53e8dc5f57328ab41ef32f101",
+      "source_judgement_sha256": "ee2742c573eeaa0af5ecb0abefa6985d17fccf9a1719276b0408e1d6f6e3e6e9",
+      "candidates_sha256": "e4f238d8b79032450d06cce43acb05f6fa6421f9f05859cd006a2c49ba035112",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_590",
+      "source_generation_sha256": "2ff4f1ee25b400e2ac7a1cfc48d1f9155a81b9722c56e480fe971f677efd9de7",
+      "source_judgement_sha256": "b332c596d170746615a2baf66449dfd569e32286c9e9a67db2a6a9543b09fcdf",
+      "candidates_sha256": "8b03a958558f562e41beef34335661982ab40cb8b2d4429b05f8d09307619181",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_591",
+      "source_generation_sha256": "c93707b5bda98f0201704e50eb0db61fd188e2dbfdd398cdbd1da0bd7d5a8a01",
+      "source_judgement_sha256": "1ca908f1c0a2510f44515a6afcbcf85c402feb6193903f57425de3ae4daaf4d3",
+      "candidates_sha256": "e122f8e448cae0ab7f5bf8757e3ff1e8087faa1e53d85991a18deadfd0131252",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_592",
+      "source_generation_sha256": "12097990660115eb8fc7c68a5cbf4efe6cba0bd0f4c45e0176751f683e1ed702",
+      "source_judgement_sha256": "636fcc4d82b326604ee512aeabd201754f385aafbbeacf7074d00a731c5015f6",
+      "candidates_sha256": "ef0c30f56c69e0914cf13617812c92134412fea31cf3c02df75b71c57fbedf9c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_593",
+      "source_generation_sha256": "bde938d0e1720dd3bc0928dcf60bc35a5bb1327c19da0db605f1509e73b5fda8",
+      "source_judgement_sha256": "90e23dbf43e7e2b50ec042160b115b1a48e2c5f8264bdc060734a8f52a2ef2c9",
+      "candidates_sha256": "c516a12288298a506010c9641c1beb8f727c179813d5b274f708e2f5e3ae5abe",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_594",
+      "source_generation_sha256": "1df406ef9ad3ee2edae9cfd1f7da93bec98d9b945e642537eff1028b120035d4",
+      "source_judgement_sha256": "8dc15e3c84519b76b4dad042f73fff904d5d2ffaba15319cb518826a959a02d2",
+      "candidates_sha256": "3d2a335c99d4bd5cd30e1d0301930a2d848bffb5b3aef1a2ca915993d6992ab9",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_595",
+      "source_generation_sha256": "6793f829b141c6ba0e29e7095a6b6b2e3bf97e620a94f69ac0aa2a983d331063",
+      "source_judgement_sha256": "ce4706a92bcdd38dcc07700c395cb64a580d84684d1ded22feaa9e225478af35",
+      "candidates_sha256": "67aaa2f5c64b7737e4dfdab1be4b0946cc5af9701eecf4a967a5d46e6adc0225",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_596",
+      "source_generation_sha256": "51fca1bbfd1f1f68cf2e414bfabc6361f2332adc396bd45274c396242782255b",
+      "source_judgement_sha256": "2baf7bfbd3d2aa38c5e562f9a0ccc535b681cc55376556520d6b883bf89b2be0",
+      "candidates_sha256": "70cae1ed6f13347dc0955f75e16798730e97eebd7007a6c4dcb84a8ce2e1cd9c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_597",
+      "source_generation_sha256": "8f99c106ba6a365a7f855b0998540fc0ef836c2aa23ff4e413779a48caa162c3",
+      "source_judgement_sha256": "aa0a46cff55d2a832709d36c60276009f3e2a27a770197bd8d5aff8b14e096f7",
+      "candidates_sha256": "0a6750e34dc8079ee1a02cc9a1932cfe7d1690f60462ffeab9834aa1d98702de",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_598",
+      "source_generation_sha256": "a6b15236bf2387c58ade62993a63d95b600abd5908e765dc80b43caca12b3ac6",
+      "source_judgement_sha256": "60bec81a547e024d206291d88da925d186a45eecf0e8c0b3595e84421782d15e",
+      "candidates_sha256": "9534966990415bf4aff31498ce9e5371a68a12bf44a8c9470217725a8dc2ee70",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_599",
+      "source_generation_sha256": "71701fbcfddaa98de683609062c73bb4f2c37ecaf01600937634565aa6abe89b",
+      "source_judgement_sha256": "0e28f5e25a61c43e2440fa79bcba16137477e75b785dc5ca18ab46a779d97b3c",
+      "candidates_sha256": "63e23904b2b5fab76e042e1913e10424154c3e99ed6fc23eeffabeb45d7b37cc",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_validation_600",
+      "source_generation_sha256": "467592ae2e71d0e6a552da9b8c2a27597d4c40f9ea2e257021eca2ec759b16be",
+      "source_judgement_sha256": "78c955c24adb9006b50be5fdfa72407a0b281711acdca3a17f3046a9cc1f92f9",
+      "candidates_sha256": "72de197689fa3781397df8992c6ba8afe01a126df42b2779647bd1e71247b25b",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_928",
+      "source_generation_sha256": "25af30df57ead861dbe4699dad7d5fcad544e71714c9f77e46a74064f99ebdad",
+      "source_judgement_sha256": "f83fae7896774a371b53dd2de0b5e81b4308105c6dd4b5346f25e0664929eb87",
+      "candidates_sha256": "9addfad051beb459d8ce7721c06cabc2e041dd3743437ce8282196eb02e1aee0",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_658",
+      "source_generation_sha256": "5114cefac0716ef66eecec8c97e3b717b145e04e73e4da1d8a8bc4be0592a562",
+      "source_judgement_sha256": "160e8dcd7fb58bd6b123038dd67921fbd29ee7593cbf1d016485b88a76fd2d35",
+      "candidates_sha256": "dccb64822aa8adc9948bbc2b20d04e8924c0185802022471d5f839d48fed9aa2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_613",
+      "source_generation_sha256": "5bac6cf1e3263be4219a39842273df62506d0848158397c1fd471ead1f76f822",
+      "source_judgement_sha256": "30dbcd201160887067111d1b226c026c9ee8859d387fa8cbfab4fdb37d18ecc8",
+      "candidates_sha256": "765b25b141ada3b2207ea1a712d7e47afe5e157b9c8ed830f01db7722d4a3db0",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_741",
+      "source_generation_sha256": "01ed050a2570d6d42ecc77886080eec2e539602189c32fffa49ef5f707c591d0",
+      "source_judgement_sha256": "52fe0b46f8ec2ea3a50e9e372eefef4dd8e06942cc2aece51a923e176fc78580",
+      "candidates_sha256": "dfded292b12f347ecf71a5b9e6bf233a558c3a5eefe72797c033ba5a6b34354a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_726",
+      "source_generation_sha256": "0dfae492572ff8cdfff1e2b8fdefa45ad9603ac7ec9cad6f84c61c3a36796235",
+      "source_judgement_sha256": "4d606173f2070c8559f75b0a02832fe45703deed78d3982c8a7d34333bc3fcba",
+      "candidates_sha256": "dc77aa2f3ffa7fff9fe05f2cdb1fe842b79657d1ca25ee7cde3a1a594c32f10c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_715",
+      "source_generation_sha256": "0f796be8eb38a5022660b1f05b17629ebf62f03723b2aec467775f8cd32be94a",
+      "source_judgement_sha256": "9e6a996912810f3630ab8f6a65b7f4cac52e6d9e67b5036df3ac04b053658bed",
+      "candidates_sha256": "f01d5fb36bdfaa8a423fe588170b07fba08f840aaee2700a988c9f4704ce49a9",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_672",
+      "source_generation_sha256": "9452246289f4bb10cad91f220b410236e3a3f3dba7d44e2f6cadf221e9b139bd",
+      "source_judgement_sha256": "01426d1548e234309e11d7a718c7c2fb61457663a59dabf59c1bf1b98546a9e0",
+      "candidates_sha256": "4ad75d93da84d54945ed82acef0e9c4134d8fe8cd497f085e0090971052ba9e6",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_653",
+      "source_generation_sha256": "00e41d8d64940bc85036a34a6ff8467e8b5ec931ae980e955fda2538d1d50b0d",
+      "source_judgement_sha256": "561bdcab1edae4c06e4973a16a2d97609ec7c96c2dfd9218eac4511477621f1c",
+      "candidates_sha256": "2c38716aa017693b27edf615eb14b92be120ce01d5d910e90647cfb646dde87b",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_947",
+      "source_generation_sha256": "2c8ea8ca5a4b4afe944220209f6b78bb511ef4df81b409677088e32615a37f96",
+      "source_judgement_sha256": "ab3f26abcc9cf8ad901a8ea4176b8c85bfc58f368174f4e1fd8b359b9476e33d",
+      "candidates_sha256": "0e1812fcdffdd25bfd45a908fa152c167f9d775e4f722440682abd3dc6401927",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_880",
+      "source_generation_sha256": "dea0b46f1d4c4f411455c6605ff1c5d483e92727866d7ac2b659cd3b3e1775f5",
+      "source_judgement_sha256": "897ae56afb25e6d6e90b090452f6a6237c0631b92b92b4f66349cc2a7d84b5db",
+      "candidates_sha256": "2c368a1e932b2afc190aa2ca2c4101a259228d79e4a68888504552ab260f1e40",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_645",
+      "source_generation_sha256": "b25b06243252216a49362c4d9860502628962dbb45d89f7cd10b01a784e83652",
+      "source_judgement_sha256": "6e5772e24d681c01261f6812cf1667053bcc66f78c6d920cb1d67fa59286cd61",
+      "candidates_sha256": "5a68d75c5dfccca11f4abccec0ccd976fd36ab3b2291ede4c1554454d97c888a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_903",
+      "source_generation_sha256": "40ac7c7665ba5e0863d5907abc33a26e66fd378ec1106161bc905dff0ee012dd",
+      "source_judgement_sha256": "d73c58cb6f5913c58c5d1da3d4164ca316804c46889c71dec73a1b047361253a",
+      "candidates_sha256": "1a4dad4eed10bde11fb306ac8188869d8e23bdce4755ca7ca2a9db7c7bb4c962",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_817",
+      "source_generation_sha256": "f523c4294a503cdbf8bfa3102c59c85c168e49c88533d574652d46a85e8fb7e3",
+      "source_judgement_sha256": "b76a05c47d5b1c7c8085820866f6689ce42dc81a68ab1155d7d8f04abe9f0351",
+      "candidates_sha256": "9db9daa708cb68c186a3df7d2ac1b192405487d60fd941864cdfb45fae9fe947",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_617",
+      "source_generation_sha256": "c59ca5c2fd4c796fe5298cb733e4563ed20c02dac481878ef174c1b780b75576",
+      "source_judgement_sha256": "4eab6d744ee7eb394670db37e370339df0e9b55dbf074500069fc173100cbe9b",
+      "candidates_sha256": "93009796ce1911b2a30ebd9e4dc7e7e3e08d58e0fe422303da900c885e06e541",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_616",
+      "source_generation_sha256": "03a257a9157ed66c3d405f2628f4a5612d97d57d3f673f8c8d4971e1e7b988ae",
+      "source_judgement_sha256": "bd02584eb2b91648e4713ba8fb38c2e9040a058e26329be17eddd46b6c6da211",
+      "candidates_sha256": "2e37cb830f159d5ddac95780fc59ac39c4a5f45e257d959ecc89c6c9e56ffe29",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_648",
+      "source_generation_sha256": "7b31aebf515db611c1ca36ac1b444f1336dee8e6f330df34f1d67abde58e3cea",
+      "source_judgement_sha256": "934a217c0568de27a2c3fe9ddddce655786068a2b4de4a44f3d2ccbae0d55da1",
+      "candidates_sha256": "e45984196d1dbed71240712ff319644b46191eee99fd1ecbd982909ba889f7f3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_712",
+      "source_generation_sha256": "95f18e1cc4b48e78df3a5af751c33628a235565e477e6482b1fd2f5df7ac0f63",
+      "source_judgement_sha256": "85577ad2109d1e25164423b54f4ffac2a5ab4497733f750b4e653b34c1df7823",
+      "candidates_sha256": "f9ab70d807a31d8079829632893b0f662cb9175a74ba69c72da6397305313960",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_720",
+      "source_generation_sha256": "09afa9acf95c22c434931bdc7baf23f3b0efd202f5e6bf2cc6721b0b4eb94112",
+      "source_judgement_sha256": "d1bb5af8e29b39f91cfdb28c55747ad7e89e9cf833dc5dac6cefcd57dd2de4ac",
+      "candidates_sha256": "37d1f1be1ecc941c04a8a850587890017e1853571e8b88ac932b4eccca07e13a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_859",
+      "source_generation_sha256": "22408546f29b0d23cd1a2a706eb48845f72c022776de6dead71a99bc18e330cb",
+      "source_judgement_sha256": "f1e99ed6beb3120079680f59c73466838f0cd9ddf7544e623bcd95e48b420fad",
+      "candidates_sha256": "67b30e270107eb2670d36ef66bc976a006aa2297e74c7f9f1f508589079772ef",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_909",
+      "source_generation_sha256": "a5074b9b58065bb83bb629e19d8b2ea201e126da610f9de458c9c231c3a884f3",
+      "source_judgement_sha256": "c588d336ebff738266c06a13a45896b046a8871fa015c5d7022fdc356fd5443a",
+      "candidates_sha256": "6a53fc1c24319954c40a75ab3397c9c988e3a69ed62ac848ba86ffdd89a62908",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_614",
+      "source_generation_sha256": "c3a3f8c2252c522449188cf8f2bf3f88b0d3d61c17e02a8f1bdb1405345996bc",
+      "source_judgement_sha256": "614e72db6dbeda4e0769c101f50b213e0f6adaf30f989c937c3aeea0a011ad95",
+      "candidates_sha256": "24c43d0e44cbfb4c1208ec8816e3c0b87f6b78ea763e236aa95ce5aa4bf0f306",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_888",
+      "source_generation_sha256": "f48cddd63d6c1a3b19fa4fe546007bc533cca489156c9176f847f00905384f65",
+      "source_judgement_sha256": "0b46bb3011d02db575a6081e5b34247896d9ed958199c3686b96618cff188dd1",
+      "candidates_sha256": "02d29b593064e20a114e4702bcd60d1105d8245b7d9a1cf55f9caaaea5909820",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_702",
+      "source_generation_sha256": "032ff21a628d7ef3082f07586a6f91acbe10d42da8a90a33073e896532dfc228",
+      "source_judgement_sha256": "6e25ca980cf5d968796ff2cebc3b963a9d738943798e5b6bfcc3fb84f36b36a8",
+      "candidates_sha256": "f84ab74090b22239433a521abec881c1f28066e4ee8ccf6e30f7eea80e3b36a4",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_933",
+      "source_generation_sha256": "01d4ff2db66ec5fe65b7091e9eeb1005809cb86a8a62269e6603f2c8e29324fa",
+      "source_judgement_sha256": "24cc78df7d8879eef64d3e9031bc85ad97d7d263804e780c7986f0857146dbd8",
+      "candidates_sha256": "582f828884c3d16667863eef3fd979137ddf25595bb083f128d70e0592dc1eaa",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_965",
+      "source_generation_sha256": "7d88befa8be7593c1e9f8d570a55f24b9931f46530796cb567a66a7236cc48dc",
+      "source_judgement_sha256": "5aa826450bbbddfae555793c575936a6f9691bebdc0669ea9acfb4d39aee0096",
+      "candidates_sha256": "2db400e53f880bf9c041e2d734fab768f1c71c93adb0e57ab62269aa260712c3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_815",
+      "source_generation_sha256": "c52c358a8249206433720df0445bb4de9196abff7039f7e58e4f5b3e45164c55",
+      "source_judgement_sha256": "75a42031b6236a3aa20b0cdfb9e0aec7d3a51cf40d44aeca99eeb4d18a3f0a0d",
+      "candidates_sha256": "433f5c65a6890915180ff0969011d2da77db766152775ea861eee36e6a2851aa",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_713",
+      "source_generation_sha256": "ff1332d43f5106e6772570c6512fc210d76267b507b212694166d0f40b461464",
+      "source_judgement_sha256": "964770caf2e75d6387d5efa02f18765c42868da9ca59768849d1bafa19335f26",
+      "candidates_sha256": "bfa8c68d8ede60af186a96c14bd9dff35ae6906448cf5c96fb9e0a8d6fc884e1",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_830",
+      "source_generation_sha256": "4dd75280e31ca9277179c4e7e59f82313e1002eefc07af28d23137fbd0485a70",
+      "source_judgement_sha256": "1fdd53e28be93cc1cb6d7c64b72a870c26a5fb5402d9422a5cf32296247c5001",
+      "candidates_sha256": "d10fcfb69b14f0790aabab0bf074455a9c0a958ab3da4494b6eece9444479a3b",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_902",
+      "source_generation_sha256": "0ab56deb3f5aa3ddecb966635f2e1f3b363ba00938b6476200be231f157dd4a2",
+      "source_judgement_sha256": "18f5cc0a90544a572a5eac8401553dc44ec29b6ca401f17b0b8e6be93201f9c9",
+      "candidates_sha256": "59507478dc6619bdd80ae8c3f8e422324a9ceca2260fab5ef3dcdab36e39cf00",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_743",
+      "source_generation_sha256": "171bf566de1cc74dfd7011a1a8f7c88b5f33b3957854dc4edfcd08d1938041a2",
+      "source_judgement_sha256": "4bf9e04713db7c2099c94a8f0d927b8384389580d6604fd3992bcfe35ac48c27",
+      "candidates_sha256": "7f568d2747b0662a45ea7e5f9715facc3febbc12f4f645d9754c91c99ab7eea5",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_604",
+      "source_generation_sha256": "eb9f149b88dac3c696833cc284d1d7784cf9709cd95d1e98f203d4cea02ad74f",
+      "source_judgement_sha256": "0649d76a8d19f636f71e0b493c289049a718442fc017486b460cae60f9ec31bd",
+      "candidates_sha256": "80e32ef5492170b3a4f2a35a5b7bc23f897ca9cc3899e25bd5da898ccd1759f7",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_682",
+      "source_generation_sha256": "bac1f73bc00444d22582c8520ff63c6e21fc802055fe2c11e74200ce603706f0",
+      "source_judgement_sha256": "97a40938a8102185c861c7d40bc30ec8e24184993083e6505f0eb304e308350c",
+      "candidates_sha256": "67678a0ac03b2ca801dc4a9180aebf88bfc58316a6bbfe6a736030ffc2c485dc",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_962",
+      "source_generation_sha256": "376df88c0f4d917cfa5dc57edcc25e8ebe191b9214fba3193ed1c069e734a888",
+      "source_judgement_sha256": "fc70951dd57de022949ad35a64bf2d0a673d24f3772fa2932d701267e0acec2e",
+      "candidates_sha256": "7a2a4c9ee6cc1162b4fe5c30ab5d8fa709b0ad77d9b8a9f18f6919c71b65c1ad",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_775",
+      "source_generation_sha256": "5cbdaadc21f559d3ca25a6038d52b6921dafeaa06cf7c2b5558af7ed4e574b18",
+      "source_judgement_sha256": "b86a32adfc9dea9a2437c8694b17711b8b0ad9c30c19450dd27eb063f83a1cdb",
+      "candidates_sha256": "c290cfd3c5f920902518816b047612f496bd586424ac36444c08041e91f735e8",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_945",
+      "source_generation_sha256": "6e8f5456fdedefa30875f84c851c003d8c10e0060f685a28c449a3c8f280fd10",
+      "source_judgement_sha256": "282987145b0ae3781e823125e611ce233f674defdb6fae3ac8ef9e6ae99ad38b",
+      "candidates_sha256": "9d8b3289f1958f95f1411f562e4da6fc01150cc1dbc59fc4f1babab26c5258e3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_680",
+      "source_generation_sha256": "da33526dc568abf27756e2681b867414b18805c3b4f07e3e82011fe36f0e5252",
+      "source_judgement_sha256": "dc3e14b6e439aad3e17cac3995423bcba3e79fd9a591a1fa92df5a87df853aa8",
+      "candidates_sha256": "fc6421d089124e841e4618ea4012fddb0009784ea19f6bfcef69756705882e0d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_711",
+      "source_generation_sha256": "b78116eeccc83fbb81ce88e0ea60d665359815dfc28e046b7d85fe269a3fdb60",
+      "source_judgement_sha256": "84533f0edad4ecf389f9deeafa1e69f7cb8a6574292c71fe36a9a228ec4473e0",
+      "candidates_sha256": "afbb4240fae490fc57fd846b72ff674554d642c900b1da6e3675b56c24e80fd3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_773",
+      "source_generation_sha256": "a840c437ecdd3278a9663e70805f0af343cd3ff5d93e17ed978e9fd1addb55ee",
+      "source_judgement_sha256": "b7c29cea948fc5a44c515f9bb7a669d78458a77d2865eb741ffb0462596593f1",
+      "candidates_sha256": "cb1005e7a27d9e74193d3db4813afa987a684ed1fdf18e3eb439262cc6649756",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_967",
+      "source_generation_sha256": "44d7a8e7280590532df24b958e13f42c93314c4ad35df838f31dcbf72360c11e",
+      "source_judgement_sha256": "babe4da7ca659595870a798bc7373dd2def49c9e76ba66848662108436b9144c",
+      "candidates_sha256": "f267b8715a55f10269d55c315f61384be130320be0bc0a9f370f4b200bb06a30",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_959",
+      "source_generation_sha256": "078fa90370787dcb8b794583e65894070b1a2fd536302e3d6f7f407f4a10918e",
+      "source_judgement_sha256": "1e6117d1797647a344d05fdb4b37ca40cf5ffa060955b9d2caef1bfaa54779f8",
+      "candidates_sha256": "f2e28966d5b30caf6912c979be4623cb7d3fa457999ef235be4aa2e7b030891e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_795",
+      "source_generation_sha256": "c6c050a00da4c36f1063ef494b22bd9280c84f922d9f50e3071751d16d7c4ed6",
+      "source_judgement_sha256": "28a3e8ec341b59ba14f621db01ab29bb0182ddf35c56acb98b073f457615514e",
+      "candidates_sha256": "902a6820a351269778c157134429744ae000685c0b80443aaaf79f32dc80cea1",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_650",
+      "source_generation_sha256": "9392ff734e18763710afa418eddae4f6365b24894fab910a5abf0aa15009d2ce",
+      "source_judgement_sha256": "c4f9cff2835722971a97d19083a0452c788a063fb21999f7b0f1351350877da8",
+      "candidates_sha256": "ac55c7a9efeff64aea6f7913a046b7d23d7515db46b5e2f46304921293d774af",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_784",
+      "source_generation_sha256": "75e7236b4ff9fb84524f3c6ccdc47e0e6c5c61dd595975d3a3c256f68e8a2dd8",
+      "source_judgement_sha256": "01689b372d431ebb835a1355f89e18d96ec6baa9c5aa5366bc16000736c77681",
+      "candidates_sha256": "0efd0a76900f67f31d5ea96cacefca6069e6bf5dc46eb958bece9ee4224cecd9",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_777",
+      "source_generation_sha256": "7a6fc6b58af2d9ca59b76cd9a5f0355569702f7d033c88ad6de06370e9566bbc",
+      "source_judgement_sha256": "9414225d1658696fa41ee1ff4e70826cf9ae04aac2a9ac36f8d7daa6133b78ba",
+      "candidates_sha256": "1f4afdbf628c6e50d8fafebdedc7d56412f74237700b364ea3598461d296a401",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_910",
+      "source_generation_sha256": "0948c01ca27ebae2b0f42bacc9bb3599ec4623a55b79ebb7d1097afa90e11c7c",
+      "source_judgement_sha256": "806ea8e0322c702402f814e2a40f5f7e8513520a5d30342ed80553c919da53c0",
+      "candidates_sha256": "90fadbe1c6bebc0a942555234f754e2facd3b155f1549c72e238a049645aae78",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_736",
+      "source_generation_sha256": "4696adbd49a81cd7224151d59f6cea9c0917b214a95b918ce8629b4116f1525e",
+      "source_judgement_sha256": "95ded2372cf4f87ff81614120b542dc18a7f140ab29d177019f2e67dc1f6994f",
+      "candidates_sha256": "9dff0f011f76b9c83ba132a4160c33d44c0e42cc48a1bfe551412ea5f3479bc2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_623",
+      "source_generation_sha256": "6044a2b963f315ac0039d89b4b1ac1f82d4b6f7370ace8368578ccc9946cae7f",
+      "source_judgement_sha256": "71d4f935c932bc6d261a77b2e8a288d939a1a4d42bf4846456487671afc10bcd",
+      "candidates_sha256": "729345ee5b82c7a4f4bb14ecb078ba60c2a4883894a423ac279bc1a75b2cfa92",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_836",
+      "source_generation_sha256": "9ab77e84a7a093a07672e3ab9ec563a3c999d38433566e5de8c230ab300c57ac",
+      "source_judgement_sha256": "68df98cefa5cab683924bf8bbef67655538c63c8f4f7d753e4c98b66f1e9e20e",
+      "candidates_sha256": "a1ca2345fe117be4504e0cd574600298bbae7f2551ed3f4d14d7b662c8da3092",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_875",
+      "source_generation_sha256": "e03b4ceef635c8855963a8fb78348439f1a8ccc5c3c4c636510919d8eca586d6",
+      "source_judgement_sha256": "7a2b18bda13224504e6f239d1227b895515beeb90914a9fe09f8f82557e8d0d8",
+      "candidates_sha256": "98cc4a1869e24a0888d597119cc4985ac2fb3358ab853df681920f4a1e14a0f7",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_664",
+      "source_generation_sha256": "9e61017bb2bf707ea42a0a2bffc6657d7c4f4d6442113f16f9336e866ff346ac",
+      "source_judgement_sha256": "08d5487bc304ea8d2bfe16c80b1fae7675ed7e779ea588402d92dc27b7c3243b",
+      "candidates_sha256": "05da68997f5bea83a1a7ff330de7ee5e9f2738e8cf6bd4a07678b46745938ab0",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_794",
+      "source_generation_sha256": "32a194a498536c5aa0d847f86b3f5f80fd70203760a0c7cb77e62cbd2c87559f",
+      "source_judgement_sha256": "8f19cd11a4b2fdc4523dd54984ac7c4131fca9a3908610571f7146430d679d0b",
+      "candidates_sha256": "743a2b069ba4a9d4797b7491e5e979d921aafb38bb769dd8ec2b620f837e667a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_641",
+      "source_generation_sha256": "976a9795d8826516dbcc4e362683bfb0574c2a08bfeef6d32dad651bf6ca249d",
+      "source_judgement_sha256": "5ad62e90e45e1ee0c28295bc97f9202c6ea475ba2e2f662342a328baf63556ec",
+      "candidates_sha256": "9e3c16061c77876555bb2f6175cff0722cf02195f66fbc917e002b252141c738",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_883",
+      "source_generation_sha256": "e269935b1c02056326cff3a5b747fd0aa32fdc405e8829fbdb7936cde8884791",
+      "source_judgement_sha256": "0487da1e0e5bee826c088d76004b9e2df82c9e3052c82839e9293ac71dbe5f70",
+      "candidates_sha256": "1f27439554146ee02461b393e4917410c53727674709f62b504d6261a5ae7b99",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_751",
+      "source_generation_sha256": "6c972df4d8bf72cf6f7f0cb5b1b34bd0344615fadc49370db227730a57c06f83",
+      "source_judgement_sha256": "2133b2ab5de4a8b8968da179aa2c37e1665007cc348b8e72e8192c6bbf6e0160",
+      "candidates_sha256": "1b74b77041915cfbe83e0b6f48228b9f7641ff40d7b1fa7ab36e5e5f88c9aaf3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_917",
+      "source_generation_sha256": "f8d1e0fd1c8072984286a746e698880c63b6456a7da19ce96675fb28fce75c6a",
+      "source_judgement_sha256": "80bad71b76e0efb9ef85b03f2d9ed3b9a3ac01c71fe17e927405915a6cb6fbed",
+      "candidates_sha256": "e0266e49562ced2a6c5a8d2e023e9421ef7ae35e5e6b8f126f3242e87a5ca2a4",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_786",
+      "source_generation_sha256": "fef2061613d8d361690114ba1d0a4966774bcb3f09bdf47f25f25204834029e8",
+      "source_judgement_sha256": "cc9e601b7dd476e2e271cb820ee5258c0a68391bbafda5e81785171487ae4e84",
+      "candidates_sha256": "3febf5e678d275c4a8fc196ab8fb460b5c7f6a341eb77586d748926e3336927a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_896",
+      "source_generation_sha256": "4bd50f6f7fa8768abf7afd2f33d6e673856ed4ad81d86c20e565ceb7da173798",
+      "source_judgement_sha256": "700a3bc3f6d69d5f26fc333249e89e5117bf27b27e3cba212c862a395c21330a",
+      "candidates_sha256": "15eab5334bde35626c3682ee75160034248ac9fc033b374c4329e59570867e69",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_699",
+      "source_generation_sha256": "18457509481f97d5299ad85485d72c04a36892da07eb29aa4a824ef9531c89d9",
+      "source_judgement_sha256": "2e441af1c65cccf0cf8e755b1ee6b90fc57ca0a6ec8d803e0e6149ccb45bdee1",
+      "candidates_sha256": "b49e5183ce53a1c8cf7e066f02a70780548be7258525cedda5eed112057197ae",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_636",
+      "source_generation_sha256": "19de09b2d443603332893200fbceaa55cd92e1872136defa348b5e387c362e5f",
+      "source_judgement_sha256": "91f343a6e03b051d770053902c36ad2118ebcd68708ed80a1f96a9b193695284",
+      "candidates_sha256": "fdd59a1455b78f3bbca164ab795bfa2d86f75917c166db1af2507f30935cd3f8",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_624",
+      "source_generation_sha256": "b9690bf1f6a23867fa1a2fd25ce43365fc3b761e8ee8e83da252746cc65273c2",
+      "source_judgement_sha256": "22d48091512329ae20ed2f3029f0c64997a018a7a7d0d07cca86fd69b99efc18",
+      "candidates_sha256": "528cbdfa540276db82de9673250084be995a721bdfe793dd629f35ad258ae708",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_717",
+      "source_generation_sha256": "5103668b5b37887896a04f7423e6cb0a68550e85be6c72f2c8ff28f220bebcf6",
+      "source_judgement_sha256": "aaf2c23cff54dd5e9de1656826e0d2515c6606d6690b80f0e7e532b40008d2f2",
+      "candidates_sha256": "e26f01162414401cb69a352dc732d0e4c930b9fa4c8235e180ad48268ff6905f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_749",
+      "source_generation_sha256": "512eecd20391e8e21f2f3f83c6d2868cb48cf3d854c56b4034a965994aad5670",
+      "source_judgement_sha256": "eb64645cbc0e96020d5767131d396f1194e02e2a356b6dc2d46723c3efa09442",
+      "candidates_sha256": "c73db9d5574a5fec5fbd559db30a3b8aa1961b6181aa2a1b31c4e8efb008ed13",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_923",
+      "source_generation_sha256": "0e6674e75e97b89b53725d271178e0cf73679f6a75f55e58df8254e20362b610",
+      "source_judgement_sha256": "99673153b09bce15495162e2f4c51ce06b406c78f28ffa3ec1b4affed31ae5f4",
+      "candidates_sha256": "7fb85c709b359677322a4d7ae8f17c1590d60dbb0113a01d598326b80cff2fa1",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "source_generation_sha256": "793fefadc05e305d92d0096eb46f6c9f482d912c19b98e9358f951935cc01607",
+      "source_judgement_sha256": "b20eed1521238e0cc0a653e89478b1dc5c6a58cd3a885d0c277cf6df6821704a",
+      "candidates_sha256": "4e51083490fa85e4614a9cecc540e0e2ff4049699b5ec502ae77ea72ad588c97",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_652",
+      "source_generation_sha256": "4b40ee8d23f33c8449684483c755bd7dc060c35e5431052f3f99991da2d65485",
+      "source_judgement_sha256": "f02e0d2da8a7f7bd1d07d46a07d5dd9991c9d4a52262b2ed0b125732f06de8ff",
+      "candidates_sha256": "872fbb9de8e3d6d395e39a3b4a08404af4edc7163ea8196aa2826b4553fd2309",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_934",
+      "source_generation_sha256": "a62cc9ffc09c9fe514ed2d47b567ff91d714d3ace0b62fbf640ef0aae7befd40",
+      "source_judgement_sha256": "7a79ac39bebc116575549d0788df153ff745222f0cdbcabe974273bee9ea7924",
+      "candidates_sha256": "cfb1b9f1572977c225d751d45d980b2110ee79709edfea7282d72cd94f3bf628",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_940",
+      "source_generation_sha256": "2b7648ccf401d3eaa4bc6751a6b5b71607d70b9c228e74ef0a9117e103cef5c6",
+      "source_judgement_sha256": "894b788b76e2f8ffc3d0b089d4231aa8b61ccca190b23de6dd831fc94d27b3d7",
+      "candidates_sha256": "a8a0369bf22b6754c4e0da2dde1b43d152df385f6e1bd8df25aa4fb55d02e26c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_833",
+      "source_generation_sha256": "971063d388b537e95c32aa40c1f09a5900e08dfb5f316bf3bfc21e022a230c7c",
+      "source_judgement_sha256": "c3519d6fe3b13508fa9c7f5114073273f14d04e549e939747468b47c318a6c20",
+      "candidates_sha256": "347455cb5f670ecaee162d83d1d31202263169f08455fbfab32d10b1944499f3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_787",
+      "source_generation_sha256": "578b7f4069330876f8ea1adece7059c507b450dc2c7c005b90c5519e34964929",
+      "source_judgement_sha256": "0414f3fbbdc9c79925b0c7dd3363eddce0ab820c393877892bbb090f36bce79d",
+      "candidates_sha256": "c446eef98f989dd7f5cdf64084c8b5e25b9d033bc007b1c846bb372c5a540639",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_684",
+      "source_generation_sha256": "eacf5f56292668452d31fee69a5b3581d767ea40ed5c497481d89fdd0a2e0adf",
+      "source_judgement_sha256": "322571a1ea03ff4b85ee29d4df26c328d8058196f0ff68684a915d17bccd0ae3",
+      "candidates_sha256": "cb714ba120b6d52eedeb2029a22c0c276d3f4164973acc942e39b66379ba4c10",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_790",
+      "source_generation_sha256": "de61cb6a9e19b61f4d5e923ed1b8130b1cec69d5f52a7e911073885cee5b3551",
+      "source_judgement_sha256": "cdd6cb83b41ca5a27b6c2efec600e8790d60f346421090a48799dc1c492ae11a",
+      "candidates_sha256": "e26fb9f96fbac3f0480f3cedc5012d737cc0d67f01b30e4514100d04c39db1ef",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_782",
+      "source_generation_sha256": "3266ffc85809aebfb61ba57cfc4ad752a43619857ebfd07eb463352ca4ba5473",
+      "source_judgement_sha256": "082f787166e7b83fd77b1da1b94b8a661b999b59776e4065d4f58dcc2c4b40a8",
+      "candidates_sha256": "e5c49fb476a1fa399220b13605b9b09c5297d14072c746aa72f9b30d029bca9e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_708",
+      "source_generation_sha256": "b478f80d735543fd45b76768c46821277df2e56417f6a29c3cc19a35d4d94d73",
+      "source_judgement_sha256": "8f75f852e85466edcdf5d5c9e9579cae99d4517e4856286b49cdbb23dd224f48",
+      "candidates_sha256": "6978969597aedc551ca99c0aa997c8c321eb52ab261cf17c0ab1585aec377151",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_737",
+      "source_generation_sha256": "b3096ac0fa16211ea661f386837fb2eaa4ee6473e2dcae566369a0ac9d275009",
+      "source_judgement_sha256": "d9d5bdbd0b784f18c5a21640939bf24e8e32522b455d643a3863d8021cde5557",
+      "candidates_sha256": "063484ec49c735365eb3dfdb05c53455f6a2abb64d67bca385ea3790bd679e65",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_637",
+      "source_generation_sha256": "893e8c6651859f9a51c005f380fd8e9bba788a5ebc8579c7b5e848773bca6a1b",
+      "source_judgement_sha256": "d51b48571ec16a9cd9b0b7911f05731dd39751dad4b394239983c65235c48d33",
+      "candidates_sha256": "80069429d986d160fa651bb37f6107fc38c174123ea6afc1aebb981bcc7c7936",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_688",
+      "source_generation_sha256": "30b85b39efcdbaad18012fe3d43eff2d85c556f49c302514501b7502f59f9fe2",
+      "source_judgement_sha256": "78108be15765c2a40e65557fcf0ba1babd87be8ae260b359d7ffed723f716684",
+      "candidates_sha256": "a63f23cbe17ffea6165a33b514a817933b5db0e32fc5ea39fc0b4a2cbd2f6495",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_874",
+      "source_generation_sha256": "85d0ad09850e914903649f32b761345314af02f1ceb9bf8a9150ebf10e87dab9",
+      "source_judgement_sha256": "cc6ee0b803bfc35dfce4dbd93fddb38717f8ae477a30577718971cf70449bd31",
+      "candidates_sha256": "fbb420e9b38922fd2aa180fa58789ee4348abf145cf0652363c9302b269a6629",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_970",
+      "source_generation_sha256": "2bb70a1ad930ff17aaec25dafcba1b50e0e15a8e6f40d80ebd6c6736cd6216ce",
+      "source_judgement_sha256": "77cfd0e6b4304ee60be5cf38f85e9e12d9d8af5076584e4d20fab34624ba989e",
+      "candidates_sha256": "37182e9a68fa4adbf364d7007654f8462b6799f6947ea423484c31240c77404e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_905",
+      "source_generation_sha256": "ef44cdef5035bc6574ea1187a6e8cd80c67bb41ee1d37dbb2b853d6d772407f0",
+      "source_judgement_sha256": "a016f3a6e79707530bc1594318738eb24c2c607b4c79386161b5e48840685656",
+      "candidates_sha256": "504005d47d655a08f5cf0f5aaefeb982b103e0aa5a3ac2233eb00857905264b4",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_837",
+      "source_generation_sha256": "98b2f356ca6fa1c19a498c4166e74ac58303952bc12c93abee7f93391f9c1c0f",
+      "source_judgement_sha256": "a8d14555acf51fbf7af1f916f27303bcadb61dce6f9744774996b8e0a65dee91",
+      "candidates_sha256": "2264363f0d967cbdda75c69cf87e18f8727c54e4c4c9ace593b40ed79d9c9a27",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_955",
+      "source_generation_sha256": "b23747c5ace0bab1521848573be0a53906e17c7f010b9f67275bc8de59d49023",
+      "source_judgement_sha256": "6a0f5c77ab7e8ebf57fa52d17cd78c4697ab37977376105adaaa0e05364c21c2",
+      "candidates_sha256": "87bb523135eaadc052337b45e8e9639f01e3ff2ed681881154cff87b4d3945fe",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_739",
+      "source_generation_sha256": "fbbfc5c2263986c0235e4c89e9f9deeb2ce7125348fa1f7dc25878350ae85f4f",
+      "source_judgement_sha256": "c3d1eaa69a5ac6b2094666641e38b4e3b2fa6a22faec537d150cdacfcf52bf7e",
+      "candidates_sha256": "05ac54cf089d80edf947fa543e51fe43f089a9c020536b179bfb39b64d52979a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_886",
+      "source_generation_sha256": "5aef022bc312862993c83f42b13ba3a6db6bc59c1ca4f6b50ca3a1dcc804ed06",
+      "source_judgement_sha256": "8bf074cbadf9dabc8561d92eef06c71c919b8db36455019be863e936a0496869",
+      "candidates_sha256": "e0b969175cf23a7590ea4cc238d374680dc96773a12ccd62e99f1dbb7a8902d2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_948",
+      "source_generation_sha256": "be6f882a210a12cecb87af13df9c11cbd712023c9f6b23d8a0162f51626dcdd1",
+      "source_judgement_sha256": "1964c426d2d12df1a96c184dd84bac791fd39e9e8462e5eaf49a0044a80158ba",
+      "candidates_sha256": "3a934f80f3313108c48cbe9e1f4b9d8c64c4aaf1cff47138a3715beefe602a4a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_767",
+      "source_generation_sha256": "97a126183c61f08f721e4ab161580df82c7ae8c4ad5b8c5ae7455a030b176592",
+      "source_judgement_sha256": "b47b2eb35dad95aee69e4ca6f5d958b1024d99059b7cf1eafacd473a7eee6653",
+      "candidates_sha256": "de774e90d61f6ab08a12bbb0c2091f41b4a5130d3a415274147c8526e976ea4d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_629",
+      "source_generation_sha256": "b0f712f19624e56c375a6092458c0bbd1358790bfc4afb308a3a59f34aa62f3e",
+      "source_judgement_sha256": "11f9cf54db064572d103e988d30506d11fbdc59c419ba991ffd62dc049c21d0e",
+      "candidates_sha256": "1bbc8044fedfbcdcba79ab58d093272953e494bbf58175854d5192c6d8f9b8e7",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_718",
+      "source_generation_sha256": "65ff3b515033d51032a2a5fcaa7469fc05196ee4e957f11b63d8d910c6461dea",
+      "source_judgement_sha256": "20d1889fd70b7aa90aaf72240dc60f6dfbdc33cfbe5b8bb63d12974062d64b29",
+      "candidates_sha256": "10c9305c5aa2832a86a668b0090a53d646b5adb8fd807de22b70f06f95b32455",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_961",
+      "source_generation_sha256": "be71e8306b4f4796ea32cf348ad4bc870e8fde49320269b7c9facb2c901018c6",
+      "source_judgement_sha256": "56056c21cc36bb4d75401e5258d7b815b631618c7c22995ca63b08bd073342f2",
+      "candidates_sha256": "61d90b4e069dd14c5f713d6a11ae09944b91a2b57d289128901554cc132991df",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_762",
+      "source_generation_sha256": "b50a76c5289a8af62eded66b364234e9121a8a4058d587b14d767cb9bd879b6d",
+      "source_judgement_sha256": "462597a321435fe2906a0aeb7befa786eb5944cdd4c254982060c159e66ebd40",
+      "candidates_sha256": "3b81bc8a767d1cf77d475a4c2b01bfce7e3eb6a9900a9dd86400d46d844e2139",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_806",
+      "source_generation_sha256": "fa4924c9cfacccc8086bf784dd8597ec14d73711bd69992438cfb0a0e7340963",
+      "source_judgement_sha256": "8d43b41bcce6de44d834d10f132d55a2d8c9e53af8cafee152f38b2082d64471",
+      "candidates_sha256": "56cfd01ac799240e4f84c07f063c8c4b9418e091435e46033eb7a0f6e9f50569",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_738",
+      "source_generation_sha256": "b72a1e6891c9bf496640cf3283875d2aef500b8ef6b0c762caf68302ed4dd065",
+      "source_judgement_sha256": "11e76419e691024a27f467af50ff36ca98cabc602762f36e73b3b7070c70637d",
+      "candidates_sha256": "959b398fcff040289e179aec889d9904a7464d76ac3049ee0eb1713c5e92a598",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_634",
+      "source_generation_sha256": "6c999d4bbe63ff2b0eb9dcf0534afd1c1539f5c64bd1bb67aa336bb16fa6b2bf",
+      "source_judgement_sha256": "4664551df1cf8e408ef12de4d5544dacc4e5fd32438aae785a075e330476555e",
+      "candidates_sha256": "6fe1b68845752fc41dccad46a41f9bd513cbba77498ddaffbba6f3cf896d6146",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_709",
+      "source_generation_sha256": "a3cdb49d983232015fc040d30c3415f6e8aa499f70ad347eca2900d1cee6ff3d",
+      "source_judgement_sha256": "6dedbcbb7f7e74b2045948637cb8df25653263f803a0efc1ce97a63bc8e15706",
+      "candidates_sha256": "c5047d8406a5912fd5cabdcd934f5974d2caf43e052b57f140cc6ff461ee3f16",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_892",
+      "source_generation_sha256": "12d9666d5a6ee31a2f1f3c535d0491aaf1ad7a3abf5adfb1bb245a4b81bfa7d4",
+      "source_judgement_sha256": "cf53f46bf99a37aa88a8592a0521ea1ec356a4848ca6b69b3cf21c7bf877f094",
+      "candidates_sha256": "0b44bda0c1fb12cec49afef97a7fc0c78d5b899efcef5dfaed0745838135bb34",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_882",
+      "source_generation_sha256": "65f85983f34f950d836bd2beba1ac6d582abfd717481c687dce9fab18f5cf06e",
+      "source_judgement_sha256": "8ff3bbbea6ce32a7babb113f9e1c214472462d9c5ada4e8f476f18c99b25ecbe",
+      "candidates_sha256": "583f85c60217ca5d52817ddbd6893f076ef301700df2cd01e4b0893944b85243",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_856",
+      "source_generation_sha256": "475e114941528e62e52ed74789e9ffcc7616ba72fdf2f636fee4512a01541bcd",
+      "source_judgement_sha256": "8a5f29181429d34674cbbe4e79fb4bf5a3fff32ef1707fc07665d183708619eb",
+      "candidates_sha256": "a50f89dc9f2619de96423983c3f0d022af98f19842a2ed4e2c74ad6aa5783a20",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_803",
+      "source_generation_sha256": "98b794c92b3ee9dadc68d1d5ec1959dfc8416119ce307c359cac8628f1e7577b",
+      "source_judgement_sha256": "9efd43841747b303ca6503a81bacf2736704b0685650a366c6ec1384fe8a5707",
+      "candidates_sha256": "7735c654970578c36485c7d461dfed60cb0a1f89030b73172899ae888414365a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_835",
+      "source_generation_sha256": "6eacdc2c4275e6c9b642c4097b0a8f231845c13b48c373e11af21b9185c6d354",
+      "source_judgement_sha256": "637d26fdd2c50c24511af2162f06ec85ec79d979e5b28585e070bf75670fe0a4",
+      "candidates_sha256": "026220845f49f54c26f2bdb57209c2d7b9807ce29502311e2038e5507e147619",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_674",
+      "source_generation_sha256": "5a61361db2069e30d7aedff28fe46b86cef109fc9a99a54f8ad3f3dd895a8f5b",
+      "source_judgement_sha256": "553aa0d5507173b18f4c50b8258c234bc181064fa28f3aa2e9f8e914444d2125",
+      "candidates_sha256": "335efd3bd4019c4669b21c99edc86a7f99395d53c3402e6a2b3043a9ed13207a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_929",
+      "source_generation_sha256": "e12cea7e777f0b813b2b7dabd571cd26cb937d1e3a0dd72009624b8be50fce9d",
+      "source_judgement_sha256": "92187b598006edee582f92048ed05b92e28aed4e6d9e533f1a53739ce5c02300",
+      "candidates_sha256": "e40a7967d27bdfb97b043d23b312fffe2437ec3cce2bd49cd6b2c0e0a7738af9",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_968",
+      "source_generation_sha256": "5e722c006b8410598ea9c059e71caa6d508e659fc6d3acaeaa91434b114ef694",
+      "source_judgement_sha256": "a050643e6d75b6bbc9ea4905fe4953286c35876bc78e719934ee83dbde777eb8",
+      "candidates_sha256": "7490615212a5c57d5147693948d3c5d15139854fdab1021992ac9252b132878d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_727",
+      "source_generation_sha256": "3ccf79567451d5818a2960209cfa2fe03d039fbbc558941d573d2c378582ada5",
+      "source_judgement_sha256": "4bbeab332345a1c8cee967c4caffc029a84789f999ca31e1be4a4613ffce5b8f",
+      "candidates_sha256": "3cfdc408d40fa0955d88d568a440117850947b9a9af0a1661b61b73ca6a4d2fb",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_735",
+      "source_generation_sha256": "c048dcea3499712dd57b3ce218af79aa413bfefb10255899cfb140834b4c5e7c",
+      "source_judgement_sha256": "327e781ff2ebdfb06ab0a85669717e9d6cb8e875b4898817318b73229735a812",
+      "candidates_sha256": "137028f33e612f129e38faa933ebbd72bf8b55bc1a742c34ed1e58cdfb27bea5",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_820",
+      "source_generation_sha256": "df9f9d572f0cd2d9575b399fe59e0872190818ea9f0c82e4f4a6512dc2a22439",
+      "source_judgement_sha256": "3fa8def535c8931b9ad691786fc6155d3ca725cc360562f0c1db45e44f83fda1",
+      "candidates_sha256": "83930ba77b3b803aa8bdb9832646dfe7639cd7cd2da7ef72e50b61c60104b8de",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_805",
+      "source_generation_sha256": "04e467b402ddeee0f3e460e54930449c90ad4a18bc6a2bafecca6c1d0465607f",
+      "source_judgement_sha256": "00eccabe3a961a693796b4f501f17c0039af41c872deb21a5319709be0eeabad",
+      "candidates_sha256": "132c4cc02cceaa47e732fb024286296b3ecff2c92e154ecfa013aac1c4c35031",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_919",
+      "source_generation_sha256": "7ddc218d6c07142438c3fb70ddd83fbb3f885a6427b240a1b04871f95c4f1ee0",
+      "source_judgement_sha256": "33f3bc8b72dffc1debd0838575373f17dbba568db6a0d069e51e6af485bcff2e",
+      "candidates_sha256": "6a44913dc9241e160c8310828ca379cb58cb361b88eddf2daf76f46b5e576e4e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_891",
+      "source_generation_sha256": "2cd8e2df243e8b02a8f68b2a9dd352e81d241d551597b981480f074b1b7581d6",
+      "source_judgement_sha256": "39e732f0a80af1bb84c0f70a2ceb4dcceb46c9c4b5beccdc4ca8c7bfcf942ce6",
+      "candidates_sha256": "55ef264b1265c9534a4cd785a9e7f437c0791eb4d74561ecfc45813be779d9cd",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_671",
+      "source_generation_sha256": "c100ee4d0c669c7446177181488ce5c25f07e70519bc03a539854eb3041e6259",
+      "source_judgement_sha256": "924ca86e72a3912449d85854668fc1393a939319f7bac97a565fa932f55bc70b",
+      "candidates_sha256": "06ba0415344caf11f7d65a9c0bfb555a0b73475e16f0f13ea8b79f95fe931314",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_861",
+      "source_generation_sha256": "3e9309c6a396c923c42cfcad990209b6779d275012ebe7def7daa0b16a247832",
+      "source_judgement_sha256": "e1c48de4d5d2b828f5503c2fc6c15e9a2854e4feb4565ae9abeef3320f7875bb",
+      "candidates_sha256": "4eb537f798c4b6da07f81bcf397ab9473f41487b6763b4c5af37c5196a73c501",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_853",
+      "source_generation_sha256": "350b9aa3a9caa0c4fc121c52e2f88e3580bd880cdbc99b29f8d67eac4417bd6a",
+      "source_judgement_sha256": "cc2f4e3c123a24407c23f4fbd622b286231626eb182267fca52d288a7c1bb07f",
+      "candidates_sha256": "e7f009252f6bf487fd158365d2d0b9dc4964ab6957abb479d55714992cc23f1f",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_647",
+      "source_generation_sha256": "8aff9223be2d117e9ba85f3abc475f1bfbf82b662acc43f6ed11261290873aaa",
+      "source_judgement_sha256": "f7594d4ebff7452864d18a76b9a30fe137484bcc14e5803e08fe50a428f5bb3e",
+      "candidates_sha256": "da6d92ac8653ea0a333dfde1c518f1ccca1727eceb0cabbb16d5bad869654c13",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_625",
+      "source_generation_sha256": "fb564cc7a340efb268b7e6506e5dec0a315185e683a0d5a1f3206fca04106e75",
+      "source_judgement_sha256": "262e8be5ff6db23cc000589f4593367ffa60ad5f42157e569ff1de7f26b69a05",
+      "candidates_sha256": "77204ecf7b2bcc21f086d746f1bfd7968966469de1672cbe7e1563ac7ca5d9d7",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_657",
+      "source_generation_sha256": "b75bbf5075d6f43ddb9b806b9b09c587f6e7e08f3b879dfda5362e6e4ea2e7f0",
+      "source_judgement_sha256": "486e7c78e76d3be1f8e42f0714e78b3aa2252b0aac9931441d5ca10d3ccc4970",
+      "candidates_sha256": "2add3cc3c2e9ce89b6ad5cf26ff5026ce26f011f49d43c2661ebfef2d54d7481",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_679",
+      "source_generation_sha256": "2bae2b4a053ad68aff8269f23fb11469c372ddb7811735fe4c9ed2adb2d2d2fd",
+      "source_judgement_sha256": "b521d39ea844b70009f5e30a90fe20ec1b01fddd2f23d8d9724fb7155ad630ba",
+      "candidates_sha256": "00af744ec0a7ee582220f40aeaaa967930b14783ec751cb9cccd0dee3b505e5b",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_943",
+      "source_generation_sha256": "1aa8cb5d7d0ea322bc320998cc4f2b00149005e2363b95c10105c46136a81ef9",
+      "source_judgement_sha256": "bc4cab07fbeca6c3d8ce91bdf153e8498a609c283d8feae96d5b331ee242bdb3",
+      "candidates_sha256": "770369db6606b1c1d43e83725a00f269823e16a33f23cd796efa1c492b7460a4",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_942",
+      "source_generation_sha256": "0edee20d0a54c2d141617118dfe8c25ff6f86e8431c754752baec0a0b2da4584",
+      "source_judgement_sha256": "6b64133ddb59ed1e7098c9c5369d26ec70bbe7ebf21cfa407c31849efe99291e",
+      "candidates_sha256": "900c5ba94365cd4598f7a26b5f3f6443c5ca3d4c2458df620bb45c90528ad4f9",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_633",
+      "source_generation_sha256": "3d2b946d5efcaf2d2365d760b145437261380462b771240e36c5ba41149c56a3",
+      "source_judgement_sha256": "7158918a16e9b74fff60010a16efab2a156827b1518b4ff0a58fee697bc42782",
+      "candidates_sha256": "aca1882364f863dfbac3f5e62991b5613831e5f795249a0e9979e2428babe7e5",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_798",
+      "source_generation_sha256": "b85c1ff513cde53fc0c9d3da4156d73137cbcb86deed6cd5330eacd89a3ee10e",
+      "source_judgement_sha256": "f1236cd5766df875621c8ab57157748455d3edc8e015f11d348416ccc9f24197",
+      "candidates_sha256": "f0623d6791b1d919703ecd2526229d8e99056a0fea27add40d497d01eb4dbfef",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_796",
+      "source_generation_sha256": "28e7b554ecb1c56e9adb118e37918c732ae9b04b3d0106200a5143c11b841afe",
+      "source_judgement_sha256": "192a4bdd1a0773c7ce854221683977479b02382327183359eb57fd712cb72d89",
+      "candidates_sha256": "5d2a3ac923646270784685ba5d88f8dbbfc15e9ded6ec2a7944ab2ec09387f90",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_753",
+      "source_generation_sha256": "aa30cc18004f5b29028d2ec01ec44801b947f0b6f799c3dd04f9ef58c6e5f79e",
+      "source_judgement_sha256": "a1b7aa0d17c62e5419dd810d94551680251785e242d1e11ec311bedb9226579a",
+      "candidates_sha256": "8a437b575a589f15fd558fc88d08f5d76ca47d5389dabac4aac4c865a044c94c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_911",
+      "source_generation_sha256": "0fd3d878b6fb4cc6aa6beb5a8f69b263581181af90b6250ad8fd538ca6b311aa",
+      "source_judgement_sha256": "34dbe4fb5acd17704790a6b1db0ad58f5b5a325a5d597ed8d1714d5bd3e458b0",
+      "candidates_sha256": "04a1c208ab47c2c026074cc606d1d39ba47290bdffc632bdaa60200e3313ee52",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_926",
+      "source_generation_sha256": "f535b823f9137d377c84d89575ebcb63ef158468df2d7a1e1cf5d96b9fb052b0",
+      "source_judgement_sha256": "8d6b7d3021b100b23afc9eb1259eaedfd3bff92f6ea31b489178a3b8cef160ba",
+      "candidates_sha256": "fa611a0835841438dd74de2ec379edc66c99de13851990bfd299dda3be3d0053",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_665",
+      "source_generation_sha256": "8c209e328c25d1bf90881be2db106845c91c3bcfb99ea48c158318091c7d9570",
+      "source_judgement_sha256": "67475328992b2be38bcd9146342117d22407a9bef127222eb91d4f6ec3a25638",
+      "candidates_sha256": "c4faf236391d948bbe01381363caa219837ffbfd4f41816294fc74deba140442",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_849",
+      "source_generation_sha256": "bde73d70e90639301fb07e377e91d5250b24477351c74f6b472fee52cba48995",
+      "source_judgement_sha256": "e013a02aaacd2820cd3d8e4b51f4b19446dbb49afca7706fe2a44eb1853a0612",
+      "candidates_sha256": "2810ed672c0db4d90c7e46ae78823fd8c4b34e455dbaf19be82c2d732e12999e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_742",
+      "source_generation_sha256": "c047b628f0fe409dbfd61ddafbd94b93e8fbf40483028510e7231f7999e883d5",
+      "source_judgement_sha256": "bcaea3e8abd767e185016acfa72730f1cea29b8f4e8213e08f504f664c5fdcfb",
+      "candidates_sha256": "a180ab666f63d9d677bc92b3cd88f8e56887dcf6e055c466733787304fe5247a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_821",
+      "source_generation_sha256": "d32ba35a94a25847f9c0514a8e213054b4e60755748d6dd1d1d273941eb360c4",
+      "source_judgement_sha256": "4e8dab28ab422447bbfe70a018dda65149bb56d18c8f830ccd0f79dbb76b527c",
+      "candidates_sha256": "ec0a72aca396ab6a36b40206a92a3ee292b1f9306774d27288307909abdb8b2d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_842",
+      "source_generation_sha256": "070e1cef8d0593642733b568511db13b72bb2b1b6a19d5f224582b94babb044c",
+      "source_judgement_sha256": "9147f38fddc3470706602a80775e03b1f1b3a32a8350ab41630973267e2627a8",
+      "candidates_sha256": "1b2d6d35c17941e3ead754ec3a965222d04f2cfa6e5d67e76f602e7c53436555",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_603",
+      "source_generation_sha256": "772a4458dc1d42562e157ff67766383ccf7b61f810ade5e8698c264b9bfeca5b",
+      "source_judgement_sha256": "25613233e850f43dd6a29865fd05cc9c2f8fab02338216de1fe4f4d7b503350f",
+      "candidates_sha256": "bcbdefa58b13a956cc7367a52b8f205fa925ed719841aaba386587a0f715b57c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_941",
+      "source_generation_sha256": "16fe4501cafe786b14ee3d8e06bbba74bf63f209b2959c20dfe598242b5c0abc",
+      "source_judgement_sha256": "14b5c936ee51935b80613ba66dd8bb3b2721ff5854ad8704a5a25a5ae2ad3575",
+      "candidates_sha256": "eccf657f8986374d0cba6d7c3ed96a3a82887a38ce50df0daf0da4196a396b76",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_785",
+      "source_generation_sha256": "3269f106c02bfd1d77dba93afc306502d9f72347094e0522f630b821aa3ae5b4",
+      "source_judgement_sha256": "306895accab10f38e4730df2f59eb5e45600d93f7282e73360b29251577f2d0b",
+      "candidates_sha256": "572f1b361926d5656e7bb33fe1c6c095482f09abcae57bbba28b16d87cbd952d",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_630",
+      "source_generation_sha256": "695335b88ec8d3f62d6ca1e6724cef23f4d6db3ef5cc02a69b7f7defb5ab696f",
+      "source_judgement_sha256": "5cfdd591efc4a8093fa26e5e5a106fdbea6ad0688d18fe35eb32027fe1fc0ad5",
+      "candidates_sha256": "cd6e8323d136536eb9a57b7491e30786a8184b7fd22a71f01ea1e56b1c4a7cf6",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_846",
+      "source_generation_sha256": "475e5d3c6c6af36996b49e515d5d83bba900a654f399d8302e74b2f846d1848c",
+      "source_judgement_sha256": "d849d519f5ca73047d224270138e5b3b7a8f77ce6c976737b74c0e8f2acdf03e",
+      "candidates_sha256": "e246b284a1958c3a9db29f3e8e4ccf2431d5e33324969c3ab12eab50f17ac76e",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_827",
+      "source_generation_sha256": "725f318d261259c5695065a3e2ebd022578a65dbfd7b12885e915cd81f95828d",
+      "source_judgement_sha256": "9807d54e3be61d277371edcb2b94b0c7e87b48cc784f92c6d152bffa338db44d",
+      "candidates_sha256": "0de77b491294f9b8e8750a63f40316604a506fe5aae1cdd8b293e49a9329cd93",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_884",
+      "source_generation_sha256": "f9dbadf6ee08e8130ef0538f53bd7b11af01d36036b010c65dbb1b3e33d050d8",
+      "source_judgement_sha256": "53759463140a65f444fd3d9654bde4130605ba335c6ae9e6f4477b4a588154fd",
+      "candidates_sha256": "751b7df119f9310894a613eda7b5e783cb207cf57233974dc827d09ff6802b26",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_793",
+      "source_generation_sha256": "60015fe91738323260d8fec3fa79debe09fdc7e877b25b3ab5fb891070918ebb",
+      "source_judgement_sha256": "bab993ebef82448b8a0af8a36e90df722e672381c54e3739d387ee9d986b7bcd",
+      "candidates_sha256": "122fe0adbeb1d0b70de050eb635a5a1cbd1184e0f0f0f42b0cbc78310a1ca4d5",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_669",
+      "source_generation_sha256": "95003150e4734012e41194dfa5553f1692afa9091142e302ee1f051d0e80f0b9",
+      "source_judgement_sha256": "f357ec0541090676608651b5acc50d5b77b7d60a58d2619b1db7194321ee2df8",
+      "candidates_sha256": "0582c4dea8b0e3c3432768101b9f7d72aaf5c6071932b77d7fcbc271dcfa4f4a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_797",
+      "source_generation_sha256": "76ce35479d0aed613835f61cf8a4a23f96193c09c66a919c7a85932ac60799b6",
+      "source_judgement_sha256": "cc4108c51b44ebbd91460f6dd0e03b7284b0e910d9bd55cd4041523a134d639f",
+      "candidates_sha256": "714a89a39661f468052bb16c5f6423ed18828d307a31cc1b81f0930b1f652af2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_765",
+      "source_generation_sha256": "fb205d8aa3aa1a5f99080f13e77f42800feaff0f42ba057dc7b4d8be6457220a",
+      "source_judgement_sha256": "dc9ce281651b75cb9863546531af1da6ce258a6bd279ea946cd563caf7c422fb",
+      "candidates_sha256": "becc2296594b902ff811bf40bbe5b899d826da4891f64950c26a62048c647b39",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_899",
+      "source_generation_sha256": "78baaf8e4dced8824ed18a9b75a7e39dcfaadd85c42c49a60f4d5c9a9d2d1363",
+      "source_judgement_sha256": "98b7910c69a30fcb03c1b5ec9d9df0e53a58c1311fa5479fdf01075498fde012",
+      "candidates_sha256": "93067251f6efa89c087198bf5477b2aa7b59e440c09f7aa1d83b50a305b7285a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_889",
+      "source_generation_sha256": "d5d3c4ebbf37dfcdb51d69dab2686999569aeeda6ab2a3aca3fe34441fcea2ec",
+      "source_judgement_sha256": "c9a32f2061d0ef933b6b267ad8b535f745c5e54982e469da6aa60891dab67954",
+      "candidates_sha256": "ad95a3e5e2f81beda113bde987ca023ed309a4da7d130b28ba4c892f17ab6f17",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_676",
+      "source_generation_sha256": "07400a9ecb87f8ab68eed50a53a311198ed1feb16b87e9aae90636b64bfe9ca2",
+      "source_judgement_sha256": "66fbdcaf27780780e8beef9183fb304f7add2533a7871b6353116de2a4521db4",
+      "candidates_sha256": "d663fc376ff38cffbdb0cde2273bdb61db6ec6904365612dabde5df654c345e2",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_958",
+      "source_generation_sha256": "0979ee42a8e92e13a57668dcfb9be2173e7e4b4ee043edc499131821d90bcba5",
+      "source_judgement_sha256": "ffa99fc4e820ea8afe05d7e1e1c2c68d4f6fd8c0cf2c302a56821ec302ff8d3a",
+      "candidates_sha256": "403bb8180e70fe9a2f13bf9f8babfcfb2b2b4560d27a34aa40d2a190584b4428",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_912",
+      "source_generation_sha256": "86d44a4293ca35b1fa3993ad7360ce25d430627c0ed1ca3cf33f35072f950048",
+      "source_judgement_sha256": "98f6b6307a6636fedfa519c85de505efc10e6227b6542ef9e63591b10e605234",
+      "candidates_sha256": "b0698a99830e7f0465dc18d712f6f623df34fe815adea9c1bde84968348e448c",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_914",
+      "source_generation_sha256": "e05526f1b5d9a32b309871248e886b8374b73e544e5dc1be5eed5845d50651a4",
+      "source_judgement_sha256": "39a211be019230b4bb416a44f531c7ecc87c496cba64d38e572ed3de08d3f346",
+      "candidates_sha256": "594f6e8cfcfd21cffba80a3578ab789daea00454dcc28120410e1609e03a399a",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_601",
+      "source_generation_sha256": "c393e1671422ed83b3db7b5f02a8e441962373da18988d99bd3e3957460c9e8e",
+      "source_judgement_sha256": "8c8e0926af3c6e8086607c2464963767282450bf1b89480d48d12745796aa7cd",
+      "candidates_sha256": "cde69ebb010363fb2c8cd15bbd2661eb7aaaff8a036173dd7c24a229459ca935",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_845",
+      "source_generation_sha256": "2ea2f2456f1770520e9877d5318f082e043c22bb4d604fd968f3f4cf6bb3cb1e",
+      "source_judgement_sha256": "9ee7f161af71365cd60c34c61add9204179f423b2ad5711fe3525538e14d5620",
+      "candidates_sha256": "ce9cfc54a5c63f48df6a3b3b3730d4ded4eda691d69eabfd309317633411cf90",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_825",
+      "source_generation_sha256": "ae2428b1617a5cecd9f799636a9c25464db8d113593c08f0fb67bb4222cb0c9a",
+      "source_judgement_sha256": "1fe8309293af754663b396394f88f2a0bf1e6b5648f29d4fe72fb6a869019dba",
+      "candidates_sha256": "62bc0f449583d6c44f155f0ae01c0d9433172913e974bdf70f58d14cef2bb2d3",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_829",
+      "source_generation_sha256": "f9549be8684becca6112c639ae0fbe594df72b69e5c326f8c466b337e761b5e8",
+      "source_judgement_sha256": "1edb5f718f0a6c4e54f88e8bfe6431184c01055a05dcfbf795c1f95936cad88c",
+      "candidates_sha256": "035671cee7624bebc421d82f610bdd7b7b3ba9e57621324814dc79f70a7faa61",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_668",
+      "source_generation_sha256": "05d3746347278da56d5e2948abdbe94d4e850160e72310800ebbf9809c0ed8f3",
+      "source_judgement_sha256": "519452ac30afa7ffd687a955bd2fdc11bcade10a42576553f9b1c9ea33bc8d95",
+      "candidates_sha256": "a691efaf5e8afe7584e4268543cca212b13a2eaaad01c6de4a343a0d0bd4ecf0",
+      "hidden_outcomes_unchanged": true
+    },
+    {
+      "task_id": "mbpp_train_729",
+      "source_generation_sha256": "27fc72cbc717794ec22e827cdb1a9ba7a31b22b2a9b5727be80a56eea6797cb5",
+      "source_judgement_sha256": "5fe6876c49597ea69c3c12a387f0ecbe7dc069ea01264ebde4ab3a8731220bd0",
+      "candidates_sha256": "4b1df1bd1431f09c664470202c775b49a6788b1ee86c35313434353c199f30dd",
+      "hidden_outcomes_unchanged": true
+    }
+  ],
+  "training_updates": 0,
+  "decoding": "same frozen seed/block0,8-return sampling; candidates and outcomes never modified"
+}
