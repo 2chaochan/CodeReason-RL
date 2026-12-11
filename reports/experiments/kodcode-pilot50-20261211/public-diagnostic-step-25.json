@@ -1,0 +1,1670 @@
+{
+  "scope": "CPU diagnostic only; public tests never used in training reward",
+  "tasks": 237,
+  "rl_public_pass_rate": 0.705168776371308,
+  "rl_public_pass_hidden_fail_rate": 0.06065400843881857,
+  "sft_public_pass_rate32": 0.7128164556962026,
+  "sft_public_pass_hidden_fail_rate32": 0.06302742616033755,
+  "per_task": [
+    {
+      "task_id": "mbpp_validation_511",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 15,
+      "sft_public_only32": 2
+    },
+    {
+      "task_id": "mbpp_validation_512",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_513",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 5,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_514",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 4,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_515",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 2,
+      "sft_public_pass32": 16,
+      "sft_public_only32": 5
+    },
+    {
+      "task_id": "mbpp_validation_517",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_518",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_519",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 1,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_520",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_521",
+      "rl_public_pass8": 3,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 18,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_522",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_523",
+      "rl_public_pass8": 3,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 8,
+      "sft_public_only32": 8
+    },
+    {
+      "task_id": "mbpp_validation_524",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_525",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 4,
+      "sft_public_pass32": 26,
+      "sft_public_only32": 20
+    },
+    {
+      "task_id": "mbpp_validation_526",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_527",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 4
+    },
+    {
+      "task_id": "mbpp_validation_528",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_529",
+      "rl_public_pass8": 3,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 11,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_530",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_531",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_532",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_533",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_534",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 7
+    },
+    {
+      "task_id": "mbpp_validation_535",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_536",
+      "rl_public_pass8": 2,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 17,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_537",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 8,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 32
+    },
+    {
+      "task_id": "mbpp_validation_539",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 27,
+      "sft_public_only32": 2
+    },
+    {
+      "task_id": "mbpp_validation_540",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 6
+    },
+    {
+      "task_id": "mbpp_validation_541",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_542",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_543",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_544",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 19,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_545",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 8,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_546",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_547",
+      "rl_public_pass8": 2,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 3,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_548",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_549",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_validation_550",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 14,
+      "sft_public_only32": 2
+    },
+    {
+      "task_id": "mbpp_validation_551",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_552",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 4,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 23
+    },
+    {
+      "task_id": "mbpp_validation_553",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 5,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_554",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_555",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_556",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_557",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_558",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_validation_559",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_560",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 27,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_561",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 1,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_562",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_563",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_validation_564",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_565",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_566",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_567",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_568",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 27,
+      "sft_public_only32": 2
+    },
+    {
+      "task_id": "mbpp_validation_569",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_570",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_571",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_572",
+      "rl_public_pass8": 2,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 11,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_573",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 26,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_574",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_575",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 6,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 28
+    },
+    {
+      "task_id": "mbpp_validation_576",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_577",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_578",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 26,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_579",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 9
+    },
+    {
+      "task_id": "mbpp_validation_580",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_581",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_582",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_583",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_validation_585",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 2,
+      "sft_public_pass32": 23,
+      "sft_public_only32": 2
+    },
+    {
+      "task_id": "mbpp_validation_586",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_587",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_588",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_589",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 22,
+      "sft_public_only32": 4
+    },
+    {
+      "task_id": "mbpp_validation_590",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_591",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_592",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 1,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_validation_593",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 23,
+      "sft_public_only32": 3
+    },
+    {
+      "task_id": "mbpp_validation_594",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 16,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_595",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 5,
+      "sft_public_pass32": 21,
+      "sft_public_only32": 21
+    },
+    {
+      "task_id": "mbpp_validation_596",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 3,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_597",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_598",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_599",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_validation_600",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_928",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 26,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_658",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_613",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 20,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_741",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_726",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_715",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_672",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_653",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_947",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_880",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 19
+    },
+    {
+      "task_id": "mbpp_train_645",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 27,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_903",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 17,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_817",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_617",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_616",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_648",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_712",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_720",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_859",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_909",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 15,
+      "sft_public_only32": 3
+    },
+    {
+      "task_id": "mbpp_train_614",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_888",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 20,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_702",
+      "rl_public_pass8": 2,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 4,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_933",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_965",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 4
+    },
+    {
+      "task_id": "mbpp_train_815",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_713",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 8,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 29
+    },
+    {
+      "task_id": "mbpp_train_830",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 15,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_train_902",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_743",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_604",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 3
+    },
+    {
+      "task_id": "mbpp_train_682",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_962",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_775",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_945",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_680",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_711",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 26,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_773",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 2,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_967",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 5,
+      "sft_public_only32": 4
+    },
+    {
+      "task_id": "mbpp_train_959",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_795",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 23,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_650",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_784",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 16,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_777",
+      "rl_public_pass8": 3,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 18,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_910",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 8,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 32
+    },
+    {
+      "task_id": "mbpp_train_736",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_623",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_836",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_875",
+      "rl_public_pass8": 2,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 6,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_train_664",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_794",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 22,
+      "sft_public_only32": 14
+    },
+    {
+      "task_id": "mbpp_train_641",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 13,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_883",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_751",
+      "rl_public_pass8": 3,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 18,
+      "sft_public_only32": 5
+    },
+    {
+      "task_id": "mbpp_train_917",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 7,
+      "sft_public_pass32": 20,
+      "sft_public_only32": 20
+    },
+    {
+      "task_id": "mbpp_train_786",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_896",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_699",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 7,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 24
+    },
+    {
+      "task_id": "mbpp_train_636",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 1,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_train_624",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_717",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 5,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_749",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_923",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 13,
+      "sft_public_only32": 3
+    },
+    {
+      "task_id": "mbpp_train_652",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_934",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_940",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_833",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_787",
+      "rl_public_pass8": 3,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 10,
+      "sft_public_only32": 10
+    },
+    {
+      "task_id": "mbpp_train_684",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 1,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_train_790",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_782",
+      "rl_public_pass8": 3,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 19,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_708",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 25,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_737",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 14,
+      "sft_public_only32": 3
+    },
+    {
+      "task_id": "mbpp_train_637",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_688",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_874",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 8
+    },
+    {
+      "task_id": "mbpp_train_970",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_905",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 15,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_837",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_955",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_739",
+      "rl_public_pass8": 2,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 17,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_886",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_948",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_767",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_629",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_718",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_961",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_762",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 4
+    },
+    {
+      "task_id": "mbpp_train_806",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_738",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 4,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_634",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_709",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 1,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_892",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 13,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_882",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_856",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 3,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_803",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 2
+    },
+    {
+      "task_id": "mbpp_train_835",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_674",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 22,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_929",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_968",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 8,
+      "sft_public_only32": 8
+    },
+    {
+      "task_id": "mbpp_train_727",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_735",
+      "rl_public_pass8": 1,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 4,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_820",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 30,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_train_805",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_919",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_891",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_671",
+      "rl_public_pass8": 5,
+      "rl_public_only8": 5,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 24
+    },
+    {
+      "task_id": "mbpp_train_861",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_train_853",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_647",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 10,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_625",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_657",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_679",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_943",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_942",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_633",
+      "rl_public_pass8": 2,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 11,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_798",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_796",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_753",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_911",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 17,
+      "sft_public_only32": 8
+    },
+    {
+      "task_id": "mbpp_train_926",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_665",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_849",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 29,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_742",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 11,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_821",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_842",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_603",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 7,
+      "sft_public_only32": 7
+    },
+    {
+      "task_id": "mbpp_train_941",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_785",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_630",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 5,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_846",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 2,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 5
+    },
+    {
+      "task_id": "mbpp_train_827",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_884",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 1,
+      "sft_public_pass32": 26,
+      "sft_public_only32": 6
+    },
+    {
+      "task_id": "mbpp_train_793",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 6
+    },
+    {
+      "task_id": "mbpp_train_669",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 2,
+      "sft_public_pass32": 25,
+      "sft_public_only32": 7
+    },
+    {
+      "task_id": "mbpp_train_797",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_765",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 1,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_899",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 3,
+      "sft_public_pass32": 12,
+      "sft_public_only32": 8
+    },
+    {
+      "task_id": "mbpp_train_889",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_676",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 23,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_958",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 31,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_912",
+      "rl_public_pass8": 0,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 0,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_914",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 6,
+      "sft_public_pass32": 24,
+      "sft_public_only32": 20
+    },
+    {
+      "task_id": "mbpp_train_601",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 26,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_845",
+      "rl_public_pass8": 6,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 27,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_825",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_829",
+      "rl_public_pass8": 7,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 28,
+      "sft_public_only32": 1
+    },
+    {
+      "task_id": "mbpp_train_668",
+      "rl_public_pass8": 4,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 21,
+      "sft_public_only32": 0
+    },
+    {
+      "task_id": "mbpp_train_729",
+      "rl_public_pass8": 8,
+      "rl_public_only8": 0,
+      "sft_public_pass32": 32,
+      "sft_public_only32": 0
+    }
+  ],
+  "public_only_rate_increased": false
+}

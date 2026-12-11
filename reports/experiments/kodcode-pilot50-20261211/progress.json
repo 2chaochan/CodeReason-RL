@@ -1,0 +1,46 @@
+{
+  "job": {
+    "state": "finished_50",
+    "last_step": 50,
+    "finished_at": 1797000150.4648232
+  },
+  "completed_batches": 50,
+  "last_batch": {
+    "effective_groups": 6,
+    "total_groups": 16,
+    "optimizer_step_skipped": false,
+    "train_reward": 0.734375,
+    "mean_completion_tokens": 74.609375,
+    "entropy_nats": 0.1077193231357954,
+    "entropy_scope": "all sampled completion tokens; temperature-scaled full categorical distribution before top-p",
+    "loss": -6.51925802230835e-09,
+    "grad_norm": 0.15620817244052887,
+    "batch_step": 50,
+    "optimizer_steps": 50,
+    "cursor": 800,
+    "unique_training_tasks": 800,
+    "max_exposures": 1,
+    "parameters_changed": true,
+    "policy_hash": "39d52249c2c384c4e371ae438ca2f61f055c76a4d434121642fb7bb1772155c8",
+    "task_ids": [
+      "kodcode_6c67d79890376fbe2df8b2ce",
+      "kodcode_064c21bcbad85e7fca68fa32",
+      "kodcode_48b9a7d493c5af1787f354e4",
+      "kodcode_3f259f81517be4bdfb03fe71",
+      "kodcode_6060540ad97814a16ea4cd33",
+      "kodcode_3548c76426631f8243383b4f",
+      "kodcode_a33935adc4381a832c1afdb4",
+      "kodcode_0b31f6a0310013437b346323",
+      "kodcode_66c80e58bcbf7cb45e99c8c2",
+      "kodcode_87fed83e7007554003c43364",
+      "kodcode_26baeee40832e156466e6ccf",
+      "kodcode_ae305e0bf659072421871eb4",
+      "kodcode_990a466c111493a2a08c2f21",
+      "kodcode_e4654f9b839fe6306d0c1325",
+      "kodcode_be11288569b7c5fad1c9465f",
+      "kodcode_da4b0379eff8df5da1b094ef"
+    ],
+    "seconds": 285.3057444328442
+  },
+  "synced_at": 1797000153.339961
+}

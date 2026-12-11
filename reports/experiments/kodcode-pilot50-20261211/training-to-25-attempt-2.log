@@ -1,0 +1,18 @@
+/tmp/codereason-kodcode-pilot50/grpo/public_example_protocol.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/codereason-kodcode-pilot50/reports/experiments/public-example-protocol-v1/sft-baseline-per-task.csv' mode='r' encoding='utf-8-sig'>
+  baseline=list(csv.DictReader((folder/'sft-baseline-per-task.csv').open(encoding='utf-8-sig')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/codereason-kodcode-pilot50/grpo/kodcode_train.py", line 245, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/grpo/kodcode_train.py", line 207, in main
+    backend = KodCodeJudge(a.sandboxfusion_url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/grpo/kodcode_judge.py", line 52, in __init__
+    probe = transport.request('import sys,json; sys.path.insert(0,"/tmp/codereason-pytest"); '
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/src/codereason/sandbox/fusion.py", line 33, in request
+    raise InfrastructureError('SandboxFusion unavailable or invalid response; no reward assigned') from None
+codereason.sandbox.client.InfrastructureError: SandboxFusion unavailable or invalid response; no reward assigned

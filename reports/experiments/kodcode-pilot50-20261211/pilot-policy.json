@@ -1,0 +1,14 @@
+{
+  "max_batches": 50,
+  "evaluate_at": [
+    25,
+    50
+  ],
+  "eval_mode": "pilot237",
+  "lr": 1e-05,
+  "beta": 0,
+  "prompts": 16,
+  "candidates": 8,
+  "pause_at25_if_point_estimate_negative": true,
+  "no_auto_full_training": true
+}

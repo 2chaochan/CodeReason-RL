@@ -1,0 +1,3794 @@
+[
+  {
+    "task_id": "mbpp_validation_511",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ff2126d617b930a37d794a24d880b23f5cf750243d308aea33f2163ae1084f62"
+  },
+  {
+    "task_id": "mbpp_validation_512",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b183ccdf49e542cdee1cd6a35ef8839440c4f21cd2bb768a581707cd7ce7aeca"
+  },
+  {
+    "task_id": "mbpp_validation_513",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ce1b0358593d2efd809d40a501d5a2382c1f313caa9b3efd4a091ee3ea368d38"
+  },
+  {
+    "task_id": "mbpp_validation_514",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a6659158a6a8e966b220a2a44fbbc6c30f342d3636f7072e682135999df109f7"
+  },
+  {
+    "task_id": "mbpp_validation_515",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1964da27a0f39ced3239ff74fea0ea6bfbf86b8d9c9818732a163e5540b13da9"
+  },
+  {
+    "task_id": "mbpp_validation_517",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "4dc0ba61cc30ed40e792fdba785ed6044d4b586b07fecbe6773ae756e068f9e2"
+  },
+  {
+    "task_id": "mbpp_validation_518",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b5304f3a06a4ac4c747176aab03771d5ea3b93d7f9c0190d815e69e44d7a9a12"
+  },
+  {
+    "task_id": "mbpp_validation_519",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "08c61dbb4ca421d6a97183f1722cc262772702a907cfb15c6f711a2d020af8fa"
+  },
+  {
+    "task_id": "mbpp_validation_520",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "488cc698febf620b7334bd73b6a10a22d46b6b1759461491da468af278eebde3"
+  },
+  {
+    "task_id": "mbpp_validation_521",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "09891b24430f23607efb54689886ba19bc8c637de1b4bdcdd8318c933b0d74d7"
+  },
+  {
+    "task_id": "mbpp_validation_522",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "34b4414742b65abe33db99d815572be94b6aafc45522f397d43a5202c61727da"
+  },
+  {
+    "task_id": "mbpp_validation_523",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "9db90acdbf507925741745a032fcacb22c53b0a6de3ca2baa02a3dcde1ee41ca"
+  },
+  {
+    "task_id": "mbpp_validation_524",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5b21ed76a67d70bbca0a743fa1359788b3dc49b20c392509cdb9f43dd85b8009"
+  },
+  {
+    "task_id": "mbpp_validation_525",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "116c5a3cc2554de42f1e2a74b41f8c7112a21b8f5fe70c0bb967f7ca1b36ed1f"
+  },
+  {
+    "task_id": "mbpp_validation_526",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "04d55380c1e6a657a491416815215476dd347a1a3fc036a071eaf6641e19ebae"
+  },
+  {
+    "task_id": "mbpp_validation_527",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "14d5def58d540276a4556279d3f466d442c41d6dd46117b178f760ee16a10aa3"
+  },
+  {
+    "task_id": "mbpp_validation_528",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "c18195759e7e76c156652ddfba8fe65384b85f697797633a1865848cae5263b2"
+  },
+  {
+    "task_id": "mbpp_validation_529",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5fda67b7d975430dcfdd7dbcd5d76b11e26e8d7283dd14afd0564cf0c2772930"
+  },
+  {
+    "task_id": "mbpp_validation_530",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a60040bbb736169e5a6f51b453c1bffbd0b379e798e38e28bf3a0a77c3f511e9"
+  },
+  {
+    "task_id": "mbpp_validation_531",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e0200d4174126234a3c66fff058c295ba86c54933cb0bdc2fd615396a3390055"
+  },
+  {
+    "task_id": "mbpp_validation_532",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "369c6af66748d1df7f70bf2d1317d7acf8da89adff2cf839929f2e57b805ba35"
+  },
+  {
+    "task_id": "mbpp_validation_533",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "718375fef8c0d9e1b6bd84580e1f4b802426d0a09cf946b8995cf29f4879e0f9"
+  },
+  {
+    "task_id": "mbpp_validation_534",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5c8434ca4058e31c09de12ef8a2d14eec0a3cee999b24f8a98e20f30d10153a9"
+  },
+  {
+    "task_id": "mbpp_validation_535",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "be3fdc71158938ff1152fe61acf52ff56df7f57bfd6d0f32a2ad7a12938bfd3f"
+  },
+  {
+    "task_id": "mbpp_validation_536",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "bb11694ca554b66129904cb91f502061052453be81c92bb24b81ed713f3718ea"
+  },
+  {
+    "task_id": "mbpp_validation_537",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3f62b937a8d2f117fed4e49f0fe4a9715be96e204a1c96e9372b148d8ca9f495"
+  },
+  {
+    "task_id": "mbpp_validation_539",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "6854e97e99405be530c6e98d2e5cd7e2fd83bd3e3a965400f9ec75719dc0a86e"
+  },
+  {
+    "task_id": "mbpp_validation_540",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "20c9202269e1fa31130154db6ab77697580134c20f5b439a6efedd58179b0722"
+  },
+  {
+    "task_id": "mbpp_validation_541",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "65d458660678dda674d521c41c0e55e7065f06c8e1bed3b07c6ae268398f51c4"
+  },
+  {
+    "task_id": "mbpp_validation_542",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "67133f8485905fb7c3e13880f3d69505f00f17a2648fa8ea5abbc0c112a41381"
+  },
+  {
+    "task_id": "mbpp_validation_543",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b953da91f28a5b42b881f336e076304b46e3b906cf1aca372792f8b64f2406ea"
+  },
+  {
+    "task_id": "mbpp_validation_544",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "225f3b8c69778cc1cacd7e80b2f6a10661a3ee341601ab670603463669c8ce20"
+  },
+  {
+    "task_id": "mbpp_validation_545",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2e25314df7f087efaa5b88badef3ca464ef3acee6473e625a8bdbe34ca4b3558"
+  },
+  {
+    "task_id": "mbpp_validation_546",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "22581d5915cd765492c14f4a8c7fa27f0369a28ca994f5990a153e47fc393080"
+  },
+  {
+    "task_id": "mbpp_validation_547",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3143340d3db28f421b32bc61b8614f345c5d58fa9c4c6b299aadf2b0a6fd5643"
+  },
+  {
+    "task_id": "mbpp_validation_548",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "9b8cfe51b02c04329849574c9263df15c4903cc5ea484d0eb2072f5e1967d9c2"
+  },
+  {
+    "task_id": "mbpp_validation_549",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "17c69662360b7c4a16bf26a110d486f8ce3def58628110f2cb5304a1c80bdf77"
+  },
+  {
+    "task_id": "mbpp_validation_550",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "050e41cbc4971a78e0261b146520c4f771e6f4b4004c42cab75a40a42a6243fd"
+  },
+  {
+    "task_id": "mbpp_validation_551",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "48ae62714396af9d49a67cbee7280ea7a6078a6282115d1b58de516a2961e0d7"
+  },
+  {
+    "task_id": "mbpp_validation_552",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "8df61f40dcf5ca1fc1ac088fda10f5671e1a4240a36518a0833fc9b290bcb123"
+  },
+  {
+    "task_id": "mbpp_validation_553",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a0f5a88c911e6da92da9cba7107e3a1adc9097b4c0283dfd7e251a2045344c95"
+  },
+  {
+    "task_id": "mbpp_validation_554",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "aad36c37513cd5452b5dfcee944a1f501a090c7187cb1ace1543d8b2ab1d6e85"
+  },
+  {
+    "task_id": "mbpp_validation_555",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3432b9b7f3dcd49b980856f69a8d8fac0389227c44606b1f66db0ef1384315d0"
+  },
+  {
+    "task_id": "mbpp_validation_556",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b07faede15877dfb8a0a91270ff77515f770890044cd5f6c778d17c745147f47"
+  },
+  {
+    "task_id": "mbpp_validation_557",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b89c973b0f9698b834b5b49d28cf1e42d381704a1c6e69a6aa01c2049ee42b5b"
+  },
+  {
+    "task_id": "mbpp_validation_558",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "62b362e7e7546855512b929d36137deb4bb09307473c9e7006aa94eb79dc53f1"
+  },
+  {
+    "task_id": "mbpp_validation_559",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "540f49d81311b865433a3cafcaeafda690491d3ae87d9d31861fbe9f534f0610"
+  },
+  {
+    "task_id": "mbpp_validation_560",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b068b90d5e0bc25ab5aeecbe7cb1de749386b52921cb14af4f5eee75f6199226"
+  },
+  {
+    "task_id": "mbpp_validation_561",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "93d68f5bdafd86fb3c9a4cbad9efd22f57c8b189513ae2ed762a07caa25504ec"
+  },
+  {
+    "task_id": "mbpp_validation_562",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f558559d24755b971a5d1f89a1fe649001c963fa0c8fcf6e13aba37a0f1cc6fc"
+  },
+  {
+    "task_id": "mbpp_validation_563",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5a563df681fd99af6e34c8b2093b2a5d4c535c95260f006f04b7a94c410b9d64"
+  },
+  {
+    "task_id": "mbpp_validation_564",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2b25e407a816ceb25b6c82c284d3ae769e7c1522c4349bbb054355466609924d"
+  },
+  {
+    "task_id": "mbpp_validation_565",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "6ab3090efc6222ba84e8e6d61786fe1677578abd5ef551c6d66e68cb74c0f33c"
+  },
+  {
+    "task_id": "mbpp_validation_566",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e9cb8d238173b29ef8dcd5b593389527fc15ba0b50618ed577d6c7896fa26e03"
+  },
+  {
+    "task_id": "mbpp_validation_567",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "791e2b9792db8c758988d752b824ff8f412f7d711cfb7183496180eb8f13b90d"
+  },
+  {
+    "task_id": "mbpp_validation_568",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "94669576e7e154222818846522739f91332375414f002f97fbe7a1e00b4e2331"
+  },
+  {
+    "task_id": "mbpp_validation_569",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "0f1e687b0f426cea3747ea17b8117f8d344f6b853624e7a4cf1c46cd0507fdec"
+  },
+  {
+    "task_id": "mbpp_validation_570",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "54209592f3f46790a8352549b09877d00fc48476f330becd4bd3be2b8ed4dca5"
+  },
+  {
+    "task_id": "mbpp_validation_571",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "adf44d226b4f8314dbf4afa239f6de93edba95b4d0a46c256de24a8777be2200"
+  },
+  {
+    "task_id": "mbpp_validation_572",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "7d444b08360b452f62e415d370196bab241b5e412dc9968818bad23c122222f7"
+  },
+  {
+    "task_id": "mbpp_validation_573",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "12973f6c523ae66fc96b6111f727161b019655b4cf5157534c037c84f72e71b2"
+  },
+  {
+    "task_id": "mbpp_validation_574",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5a1385f0d316c087672c07c0a9abe9b8bc85fce228caee28f45ce44c5e603c53"
+  },
+  {
+    "task_id": "mbpp_validation_575",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a06c30914cd6c38546adb24631275707234258cf9f384ff47d99919398c9de02"
+  },
+  {
+    "task_id": "mbpp_validation_576",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f3dd4519f1fb8234f7982f38b5df1c1aed086778030f4b2c3060b15f555f7c48"
+  },
+  {
+    "task_id": "mbpp_validation_577",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f1e879cf0f2b34228c927cd9a49121dc9bbdc9bb92cee7e14b54fff8c1ae3e67"
+  },
+  {
+    "task_id": "mbpp_validation_578",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "081aedcb1490f6108b055fb642ceb2f38d5e873753fa862bea1d7aad1e2e7344"
+  },
+  {
+    "task_id": "mbpp_validation_579",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2475642764883a035886185f66c9c255ad25f82e39900d48f2457ba75d77479e"
+  },
+  {
+    "task_id": "mbpp_validation_580",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "75c6ed3024b0add791812895a441f128c8fcec8207d1f7430bff8c8b6d32ddb1"
+  },
+  {
+    "task_id": "mbpp_validation_581",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "7d9f230f24c9c5f32b714cd942eebce95622ee7d341e52ea4a24edd2c36163e4"
+  },
+  {
+    "task_id": "mbpp_validation_582",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "d82882e05bd10ffd7fb19e0ba1270b466623b8c9c570559ca2151888701a5009"
+  },
+  {
+    "task_id": "mbpp_validation_583",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "9bc6da5b61d1fb370f201933b94496146c169b17365ea765818d64e24a94955d"
+  },
+  {
+    "task_id": "mbpp_validation_585",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "8751f4ac5b394aaa4bd76525894afc8b162216278c7a8de61adda62c15a30ca8"
+  },
+  {
+    "task_id": "mbpp_validation_586",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ee403a514da0ad999401eed725b2a8a0457bf739d447d31c8e70015b0d08c018"
+  },
+  {
+    "task_id": "mbpp_validation_587",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1eeac3a4edaf0554607181bc5f29239c3ff81be80ebde973dc4d7a383afa2862"
+  },
+  {
+    "task_id": "mbpp_validation_588",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "60c9ad536527b330b671d6e9af2b30997d84f74ecf683d517318711f2b655a38"
+  },
+  {
+    "task_id": "mbpp_validation_589",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2679fee8decd6ff81454bb6e3c87606b26ec46db8181d06c7079bfbfa3e41ae8"
+  },
+  {
+    "task_id": "mbpp_validation_590",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2d7f78d4247f04506f03319f44c813f0ae30964acff4d2a2e26c2f72bbfe76a7"
+  },
+  {
+    "task_id": "mbpp_validation_591",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "90012453be8a9b7381e272c7cc633e59c1825cda2f66ed9cbda5b33f23fd0cff"
+  },
+  {
+    "task_id": "mbpp_validation_592",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5f5e4edd43e831494ce6478984ceb9dbb6a3cadaf3e28d720d508137a20bb8e0"
+  },
+  {
+    "task_id": "mbpp_validation_593",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "9c173ae838e113f532a992c9cdcf27b0c0994831b2e13999dce58e4fcf43504f"
+  },
+  {
+    "task_id": "mbpp_validation_594",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "244d0354b5b2b3ad9d26107b0f0c39cf1130669b481fdadb99a5523e58cff09c"
+  },
+  {
+    "task_id": "mbpp_validation_595",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "38a5247d8645e16e21eba48cd95c6a691dc9bdfaf7f29714fe08998e6a9f58d9"
+  },
+  {
+    "task_id": "mbpp_validation_596",
+    "split": "validation",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "c7927c5779ee93a1524b294e254f55b93ce71306bc14b6ffaeeb222dc9a72aa6"
+  },
+  {
+    "task_id": "mbpp_validation_597",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "546b574eb2c45fa5618a66c1b4117e574cc5132ce5885c8d74239412d33dae2f"
+  },
+  {
+    "task_id": "mbpp_validation_598",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1bcfe9e87e3b4ba6b3b28529ad8b366a76618d74e286a8c3dc59568656dcef48"
+  },
+  {
+    "task_id": "mbpp_validation_599",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3edaee477aabc217aa640bfe85cd35670f7f94652911f735185f9192d935b112"
+  },
+  {
+    "task_id": "mbpp_validation_600",
+    "split": "validation",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "cab52c7fb13d905f4cf61c7aea2ad3713d28eb5c29c615b4f3cdfe21bedf5fc5"
+  },
+  {
+    "task_id": "mbpp_train_928",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "61e9e574d1a9c4f04b054d6110dbf6c5b7fe62b280fac13ee6fab0eb059914be"
+  },
+  {
+    "task_id": "mbpp_train_658",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ca91339d01d7203cd3b200a0473613d9877a3aee9fcabd8a332559dbea864c39"
+  },
+  {
+    "task_id": "mbpp_train_613",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "41615fe466b73f05fda46f9282710ec87586094741675a649a50db18a3985c26"
+  },
+  {
+    "task_id": "mbpp_train_741",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "8c5dc6f0101ef82116d9311dc9d9a9c10fb30d9892e712c60f9edc9208b35f37"
+  },
+  {
+    "task_id": "mbpp_train_726",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "9ab75583db3dcac09f6154fa64eac6a65ff8eea4b8465a9091ef58a9cfc23c2f"
+  },
+  {
+    "task_id": "mbpp_train_715",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1afa759b3d309659feb1bfcaa862d7d8a46594077666c18348d3f57baae1ddc0"
+  },
+  {
+    "task_id": "mbpp_train_672",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f82b766a5c7c2cf5d1ecae56854f7ece3ee881fbc80fd8f07853d1e35a21dd9c"
+  },
+  {
+    "task_id": "mbpp_train_653",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b70b043c025f08a0ac68638aa7c9dd28de1cca3123bd9f189b10882e3629aac2"
+  },
+  {
+    "task_id": "mbpp_train_947",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "aa72e1592fa24a47cb04433dd4fef55f773d630374ca34a3c4ee3f7e026a0189"
+  },
+  {
+    "task_id": "mbpp_train_880",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b27cf686f7128204dfd734c0db84f14003ae6152a56c0b4bbdcfaeb987f557d9"
+  },
+  {
+    "task_id": "mbpp_train_645",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f8f9980fc7439ecd6c2885307440341b7ef8e24f9c8952b140705b8b5e6e14a2"
+  },
+  {
+    "task_id": "mbpp_train_903",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "586b2a9cc0be8027d8418c05dab7987098fd8028aafe8e1c1e65477da37c013a"
+  },
+  {
+    "task_id": "mbpp_train_817",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e8d228de7f07fbe59b178c444d96fb2319b412bd2dffd0f90fd58be4b2bba554"
+  },
+  {
+    "task_id": "mbpp_train_617",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "cd480a763a80210b479c46ce3a1decdb65c6f1aefbae9816b7b911a9a4efdc5f"
+  },
+  {
+    "task_id": "mbpp_train_616",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3d17d4daeefbea1f91e18f81968fd3633f590469047ceebbf711f02cf955f2f5"
+  },
+  {
+    "task_id": "mbpp_train_648",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "6fdd772f5930694951dbd2b591164129aee75826c2698a3766417116b1292400"
+  },
+  {
+    "task_id": "mbpp_train_712",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "03786949842fc095d1e0b440d793968db384308b8ef7d98ab290f81956ddb68e"
+  },
+  {
+    "task_id": "mbpp_train_720",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "9da01a13e27b684888b11d3bebe176b2f4d8856406071f1b0df9fd5122c74643"
+  },
+  {
+    "task_id": "mbpp_train_859",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "82914a1d713bbacf80f95e0c50543a82b91008f6e2f4a6f20004799da4f7c088"
+  },
+  {
+    "task_id": "mbpp_train_909",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "372330b1d275e92ef7b72b8eec437bae0c60bbd559f42dd57271318ab73f1dfd"
+  },
+  {
+    "task_id": "mbpp_train_614",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "dec955adf04a83ed9169777db230419269f688422c85e997afa4348b8af1a2aa"
+  },
+  {
+    "task_id": "mbpp_train_888",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "d0a96c7d414b1325f1e46b6d8489c127ad7a3274924f20b302867b2c7a249cf1"
+  },
+  {
+    "task_id": "mbpp_train_702",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "dfedee28d8b939c8cde43ba86d14a236bc4920852ee1237d84552ac56bd62e62"
+  },
+  {
+    "task_id": "mbpp_train_933",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "167df842af2b1ec053a980f94d532842f8e88e7cfe880e07aec4a6a58d782c8e"
+  },
+  {
+    "task_id": "mbpp_train_965",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e165edf4bd914d7f4e7d22a3623546b8545741826d5a7641780d61bc6a9eaf60"
+  },
+  {
+    "task_id": "mbpp_train_815",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "212441ded376985abcc5dcee203f5d7e317d81f2c80a12b47039fdb10ed2f591"
+  },
+  {
+    "task_id": "mbpp_train_713",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "58e0c16be3e1d1e5d8a7b6ad249ca6808a3fccc4a7118abcc6854c28429514ed"
+  },
+  {
+    "task_id": "mbpp_train_830",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "cc7b2494b5dc736ad4c5379411feba1c6c8d32276a79a29cd8d2481e79b2361a"
+  },
+  {
+    "task_id": "mbpp_train_902",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a5c928b7ceb8a09228009a2cf805a600a4926edb8190fa2bb968b984fbe0ed71"
+  },
+  {
+    "task_id": "mbpp_train_743",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "4ce377d2188b4435d5adecafc0bd7ccc767edf1e913c8ecbb89247666c8cd483"
+  },
+  {
+    "task_id": "mbpp_train_604",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f359df5dee0803355bd8b7f2a5a32916f99c444252f3e904b009aa2b8a75d449"
+  },
+  {
+    "task_id": "mbpp_train_682",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "662f51aeacc12ec1d0b70b08cc3cbcbe88b836b664cb33f75c144e8c26a34255"
+  },
+  {
+    "task_id": "mbpp_train_962",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5e1adabad9500081439c5342d26b0ccb23fa49f151f3404439bb0e4ea72156fe"
+  },
+  {
+    "task_id": "mbpp_train_775",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "229e9994e9429754b99050748d9c9e87b818602669f7eaa475cd751203c782ab"
+  },
+  {
+    "task_id": "mbpp_train_945",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "9861b0c46cfd66906e8e40c5f1a11fb89dd9da76a373b5083d817a2e21ba9c3d"
+  },
+  {
+    "task_id": "mbpp_train_680",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "967aee51695cb0bfd1b51a56a7e1b2a04696d41a0562a62d8e7ec990774c35d8"
+  },
+  {
+    "task_id": "mbpp_train_711",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1df944e1ab70656fa9ce7b709660fc6b22dcb2bf2c701037b0fce07f73dd450f"
+  },
+  {
+    "task_id": "mbpp_train_773",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ea5ea3b2567bf80e8a8c32b82e72a497ac3421ce6e65bc7d4b3316a2d5c65b29"
+  },
+  {
+    "task_id": "mbpp_train_967",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "02cba53560ee6aa171ff2c3d13a49a232456ef238bad1903cc0bfdb9ef84043b"
+  },
+  {
+    "task_id": "mbpp_train_959",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5d1426afa7a1a9ff51b9ab0172c813325ea815041ee663bd170c210d2f1ebdc4"
+  },
+  {
+    "task_id": "mbpp_train_795",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "d7a1534ee2b6c459b07e2b7db5ce6ad095bd735e29784d4ec88f784b85033d6e"
+  },
+  {
+    "task_id": "mbpp_train_650",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "edd1f88acd0f43e8751aa479e66e0fcbfd22e133640173b6bd431fc91b2502ba"
+  },
+  {
+    "task_id": "mbpp_train_784",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "55f5739d5b98706eb76abaa5f7c15dcf80121b8928123f06f7816a844bcd8391"
+  },
+  {
+    "task_id": "mbpp_train_777",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "fcb47255a38990bce17b1951108e81d272112b22fa2956f9338ab691c02c3dad"
+  },
+  {
+    "task_id": "mbpp_train_910",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ab19dee47d78313c668a1e51bedd624b58f980303bd967f2d563e254fffe0377"
+  },
+  {
+    "task_id": "mbpp_train_736",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1453be3ff11c2e7cd75918a4b1318397c2a8520ea9d827da30f1ffe95c5f6436"
+  },
+  {
+    "task_id": "mbpp_train_623",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b52b0a6b915ee12a30b4a201917f2dc8eeeb5b11ef06d0f3bf7f7341eb0aa86f"
+  },
+  {
+    "task_id": "mbpp_train_836",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f0d08ebd220bb930725ceeeef7c0f3d8e7daa192af69bac39a54f841b3b3e0d9"
+  },
+  {
+    "task_id": "mbpp_train_875",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2bba7857b555806af6b5f5c86886c7780fb2ec3e158214d2e97dc9160501a0ac"
+  },
+  {
+    "task_id": "mbpp_train_664",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "0036c156c192e7f14262166b224e451e01bc628cf533169695d60642de80ddc9"
+  },
+  {
+    "task_id": "mbpp_train_794",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "fef191b291ab72f2baa1f889534964ca15f8e89d1547383d1da664fdee17b53b"
+  },
+  {
+    "task_id": "mbpp_train_641",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ad47c544347f4e409faedec81adec13a6d36d041655366010f8ee9f223458316"
+  },
+  {
+    "task_id": "mbpp_train_883",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "caed2233f571bdeb1516c799cefb5147c3f108f4b7d7916aa863fd4b992dd828"
+  },
+  {
+    "task_id": "mbpp_train_751",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1f80a211c8441feeb5090f31d982dbec261a8c6fe7fa90b979bd8eb8f531a6bb"
+  },
+  {
+    "task_id": "mbpp_train_917",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2a6691745d5b6153bc656eac657486e1b4d5c0d9780d1feef25ed111c67f246e"
+  },
+  {
+    "task_id": "mbpp_train_786",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2dd7c6c29f7290cf392a20f1af1e37e856d52c07346d8038bb03e6eec03659dc"
+  },
+  {
+    "task_id": "mbpp_train_896",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b567e53835ab6919461e71ba1f95b1f32f41191166ed2a28c92843d93d5fcc89"
+  },
+  {
+    "task_id": "mbpp_train_699",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "5fefec114b251efd6dff7eb4b56a45c866be00f07871611d8b16899364c4690a"
+  },
+  {
+    "task_id": "mbpp_train_636",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a9ac9a05c473aeb6b6f2a8bddc4076ff1cd85e7123168b45f778d7482b440b53"
+  },
+  {
+    "task_id": "mbpp_train_624",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "c222dd9ed373318f38bb0904868b0ef7a329900081b5fde18e0bcdfc573f2621"
+  },
+  {
+    "task_id": "mbpp_train_717",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2086adfa3241bda92f3b535e488db7c9ef59c46a1e073b98ad138d201503b8de"
+  },
+  {
+    "task_id": "mbpp_train_749",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "92ec3d9db3189ba6d21c3056d1f2b766028f2ef81525ebd0c760818776f121f5"
+  },
+  {
+    "task_id": "mbpp_train_923",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3d5404025f1c4831bbede96c71f1ad7162fe66dc362867a4a739634235e8c844"
+  },
+  {
+    "task_id": "mbpp_train_957",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "31e49dc0ad75e743971305b2a747e5bb4870f22b075469c0acad8d6083c88bac"
+  },
+  {
+    "task_id": "mbpp_train_652",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b2866ab42284bc7c8d8c75111f75d1bdd28760ade56602dbc556f2d6b3a5c197"
+  },
+  {
+    "task_id": "mbpp_train_934",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e0e5caeb32a51bfd54262d4c4d5d50b7e6c4e423411032aa7c73a03a540cb52c"
+  },
+  {
+    "task_id": "mbpp_train_940",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f6ab251a2fa69640d1798936ab9ac3041794f80902135c2c0a076d4a5eb7868a"
+  },
+  {
+    "task_id": "mbpp_train_833",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "51620acc581e792593efae5bbb77b7bad902ad6970cb035d074dc827df77d696"
+  },
+  {
+    "task_id": "mbpp_train_787",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f5085012140f95542a8773756fc15199a797ae97811d12f99258f0048e0a3caf"
+  },
+  {
+    "task_id": "mbpp_train_684",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "76e9b447cdaea8712ede69258ad4cac414ef4f4ba32a208d3677a3e8e0118bf5"
+  },
+  {
+    "task_id": "mbpp_train_790",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "900b407f0261b977abae364529732a39dbe8cb4ed9bcee9deb3b3d6e0691f855"
+  },
+  {
+    "task_id": "mbpp_train_782",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "1581d445283565625d37981f84a2736ca42a6c8b451677012aa5cf1aee3cd893"
+  },
+  {
+    "task_id": "mbpp_train_708",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f849ba4be6988a5a6346786d1c128e6d302aa9d27061817666ca58389fd54914"
+  },
+  {
+    "task_id": "mbpp_train_737",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a89edcc7057810bab477c04161b6c550f28ed7ee3970063fecb3a08b154859d3"
+  },
+  {
+    "task_id": "mbpp_train_637",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "367e87879db8a277077e711a267a92eb2a41c8def9ec626ff54d8973c129477f"
+  },
+  {
+    "task_id": "mbpp_train_688",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "af5d13d4c09a322c9f06e5b5fed0ef0147d7cd436d1ba564cb553666bce4a4d6"
+  },
+  {
+    "task_id": "mbpp_train_874",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "47cd91dd63f9004db5e76fa7a20f0065365514b86fa90351a59712d2b23aee75"
+  },
+  {
+    "task_id": "mbpp_train_970",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "646deb25487e43c1d3f35af500899f297730cd0a1d6ec3f08b4f8f41cfdb041d"
+  },
+  {
+    "task_id": "mbpp_train_905",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "fad354464a21bf37d71277540ffe129de94b216931dc11832738dbd7ac84414c"
+  },
+  {
+    "task_id": "mbpp_train_837",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "17f17908770c3a22b4b0aa6b5961b15050ca79bfb637ce3577efee46fe5eec9c"
+  },
+  {
+    "task_id": "mbpp_train_955",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f56a911900aeac1a15877a05afe77aef79a9edc5a2ea734afc818e7f5b03eee3"
+  },
+  {
+    "task_id": "mbpp_train_739",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "422f4e1a786f71c23a28d549c9045acc544f566ea05c88df678dd85b9e8edc4e"
+  },
+  {
+    "task_id": "mbpp_train_886",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "cd2758399612ef441dca998916d7572f58a9df1aded007347ef9811cdb22a39c"
+  },
+  {
+    "task_id": "mbpp_train_948",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3995c7aa401733683a61f3fe4ec3e47ecef61b2c4e4cd4a22694efc7671d78c9"
+  },
+  {
+    "task_id": "mbpp_train_767",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f0d7276ba2125f2b876d7987fbb38f14beeb87ecfffe216d6c7a1d2379a9f13b"
+  },
+  {
+    "task_id": "mbpp_train_629",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "68a12dc12ac8a9ea346ff77f06cf4eae0cceb6d576410d11b41785d5d0b7cc9d"
+  },
+  {
+    "task_id": "mbpp_train_718",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e66d7f7f9bf491a189ef6024cbbf34ee5838203198d36f3f0485a1767b305282"
+  },
+  {
+    "task_id": "mbpp_train_961",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a2300a897d45df6cafcc2450443d699aa96f4da2743aa57fe21c4e52a2ec2fc8"
+  },
+  {
+    "task_id": "mbpp_train_762",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "caf290d4b1431077191da96f9377bebf59bf4cf626ba42f0f2e2c76b7114a700"
+  },
+  {
+    "task_id": "mbpp_train_806",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ead68af912ad9c86732f16d39b7b33ce414388274417b619a735ee96a2963bf1"
+  },
+  {
+    "task_id": "mbpp_train_738",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2f19e518e2f17047a7fbfd141fb103fc0bc32985baac56d3e12abcff43c01f68"
+  },
+  {
+    "task_id": "mbpp_train_634",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "67a39863d29a5bdab6df3a46828fa3dad977e7bcd6e19074a0282b47d8698d98"
+  },
+  {
+    "task_id": "mbpp_train_709",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "eba50cad816ad36acae227b7ba7dd3f5dc683d9f5f9480338b80f4d514b72ecb"
+  },
+  {
+    "task_id": "mbpp_train_892",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "7dcbf4717284e1aa3ae1f25d74a0dc6b1bb54bc5b2e0297cbe49cc1aa17d25c8"
+  },
+  {
+    "task_id": "mbpp_train_882",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f46e690b7195d2362c8370bbdfdd706c06940738588bc7e2aedc4e9a55b08305"
+  },
+  {
+    "task_id": "mbpp_train_856",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a72760436035129e8510fd0181934afdbc80b5574385c45347dfc0f5a7a3700f"
+  },
+  {
+    "task_id": "mbpp_train_803",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "cdacce7c3b964d4ebf9c9f5fa845edeb8d2878583747e0dd8d3b894f4aa58624"
+  },
+  {
+    "task_id": "mbpp_train_835",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ec536c6ef2c1338bc64423ecf4ef0be8cf8213975cd15f8cccb7cdb0b3afb272"
+  },
+  {
+    "task_id": "mbpp_train_674",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "d7e84d38ad49915ca162561c46707659bfc7a0bb481b7cc2a1e75e2115b59a24"
+  },
+  {
+    "task_id": "mbpp_train_929",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "40ca0278d7c54ae7e9eb704fed248d59e2031fd6693f5999e28bd4adef3c194f"
+  },
+  {
+    "task_id": "mbpp_train_968",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "90f40c02d7f7083b533b90b2ad768ff157b75d0fc8f9a033fc85779ed4bb8343"
+  },
+  {
+    "task_id": "mbpp_train_727",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "126e3ae9aeb901af628e6a31647e559d449fc0ca573264f05cd6f5e7713b2766"
+  },
+  {
+    "task_id": "mbpp_train_735",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2f16d04eca59cec27824ddc9100294c380c48f7d77c4113df07fb382139715ce"
+  },
+  {
+    "task_id": "mbpp_train_820",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "91954bf7c29c4184a7c28fd91755faef072d9e20ec28190a96dff27dc3cd0362"
+  },
+  {
+    "task_id": "mbpp_train_805",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "d0ef41ab11cc12f66b8b3c6af7c48df1387151663e48a599ba2d0cb3cc834524"
+  },
+  {
+    "task_id": "mbpp_train_919",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "20337bef37f25823a0f97e378bd767e32e1dcc8092f62e7b4c21681e9d979197"
+  },
+  {
+    "task_id": "mbpp_train_891",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ce1c30dbf5f6508d27ff1d2a9a01464ce20cfeb73df1fbdf63fde88b8ae55b21"
+  },
+  {
+    "task_id": "mbpp_train_671",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e8010209bd4e6eb8d79c904dc0105f62bd6d8334eb7164f2a820bf526b35214a"
+  },
+  {
+    "task_id": "mbpp_train_861",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "078cc16442106427abbdebd547172ad49adfc47c05b6971c73bc819abf729999"
+  },
+  {
+    "task_id": "mbpp_train_853",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "7f4d6f7ccaba9bbf7c55afdd3265ddfbb0cb6b9b1532ae6632f462c412b93923"
+  },
+  {
+    "task_id": "mbpp_train_647",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "7ad30f23baa42b1273c27ea077cd0ec788045803a69e93f7b5ce251ba0cc118d"
+  },
+  {
+    "task_id": "mbpp_train_625",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "47e6d4c3366067a8399239a1a4788b8e14bc54775db6f7d48cf1b3e4c5833abc"
+  },
+  {
+    "task_id": "mbpp_train_657",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "19ec9e7708b53536c70c892d3fbac2b3fc9830bf56427ef92438decf2f4e8f23"
+  },
+  {
+    "task_id": "mbpp_train_679",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f605daaefeb4e400fa139da394c98fa4d065d4fadd72e1a878f67a0a35d57a15"
+  },
+  {
+    "task_id": "mbpp_train_943",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "20541edc5e6dcad73317280081c0ffa609d68b34231f460b8808650407d30e4b"
+  },
+  {
+    "task_id": "mbpp_train_942",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "21244e604bedc693c55af6a2fefaab98ce052ef97ec2c5225a9cd18a54ddd3f5"
+  },
+  {
+    "task_id": "mbpp_train_633",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "14128270b7f47b53ca3ce9463fb9fc87ee40601499cbd29ea7227a917432f9b0"
+  },
+  {
+    "task_id": "mbpp_train_798",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "d312bb07855e8704b8fafa854d95d10453ad370a9ffa433f9c2e5f427616652f"
+  },
+  {
+    "task_id": "mbpp_train_796",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "172549b7f0dbcebf90574b7dc6c13ce8b2023408c9afb7a05891cb280b087298"
+  },
+  {
+    "task_id": "mbpp_train_753",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f7f1fc95c3e641cb59d1d3a9e62b29478e06eed3cc671e52150f08c735106bb7"
+  },
+  {
+    "task_id": "mbpp_train_911",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e972e43edca23fa95157ba7e40d0353eaaa4bfe29c8f8bc1f865230bc5270e24"
+  },
+  {
+    "task_id": "mbpp_train_926",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f784d9b56a5ef93053830b78b1597a04a9178a19c0cac3819d6d94ab862ecb46"
+  },
+  {
+    "task_id": "mbpp_train_665",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "e695b5a26cf939c63f30c76cb97adb673bc726a99abe3bd34a6f8aff66d51422"
+  },
+  {
+    "task_id": "mbpp_train_849",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "4e2e04ba11d49eb4c357df87bb4934e92f8148ff2af5581eb72d07f876c0ce29"
+  },
+  {
+    "task_id": "mbpp_train_742",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "812a3dfec529b469a093dd75ebbb76aeaa06026fb24d47ca63a54a3f569c4e1f"
+  },
+  {
+    "task_id": "mbpp_train_821",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "0476c5f858b7e588beb7db51ac42a4eec2886d8ec61fa36f5ffef9c311e66a0b"
+  },
+  {
+    "task_id": "mbpp_train_842",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "3316b70ae6e874126e0ca82ae7f1bb607d6fb1becd118b0361f44af0165eee15"
+  },
+  {
+    "task_id": "mbpp_train_603",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b9683585a66431b55c2a0ead3e6fd3521bd0381a3c17db3f54317498efeb314c"
+  },
+  {
+    "task_id": "mbpp_train_941",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "16fd57743857c4061ad7a863c2303a3db19056d91039ed322df8c35c995cac53"
+  },
+  {
+    "task_id": "mbpp_train_785",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "f1cb9f65658045d90e431ebf633e42e0c19b8e53c985e870820cc456c4b06a4f"
+  },
+  {
+    "task_id": "mbpp_train_630",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "fd9cafa96ab5d839be87c6f14c0a9e0d8b0939fc9347f297157276225e10a08c"
+  },
+  {
+    "task_id": "mbpp_train_846",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "784afc8551815a72200d7dc3bc0adc6ce08793143aa630d2507a76d4a6906e34"
+  },
+  {
+    "task_id": "mbpp_train_827",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "67578580c35a38884626e8dabe24046ccfcddd2c85b7ea9b7ea9c48b6f8ebf15"
+  },
+  {
+    "task_id": "mbpp_train_884",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "c6fe8ca0b068e71dfa7c8106cdf99c27fdd0261bc9af31fc24a16082c093f17a"
+  },
+  {
+    "task_id": "mbpp_train_793",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "ab53087d7e5c61d13ef9717ab3099afd7a5ac9f34c997ebd3d0166e59591171f"
+  },
+  {
+    "task_id": "mbpp_train_669",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b9990a2e658f28b9a0c05219751662404a5a3109c5b1f919fc6c0ccec98bfac6"
+  },
+  {
+    "task_id": "mbpp_train_797",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b6b5591ec96650fb08c5822f11ccbcec0b6e4d619820f5092fd353b2ee0d33ff"
+  },
+  {
+    "task_id": "mbpp_train_765",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "66d9069d69a2fd407b63473325d9dfbfa3117178a98f691eb728f51b7a8f305c"
+  },
+  {
+    "task_id": "mbpp_train_899",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "77db47468c33c8ecc31e0ab1ae94e077009667d2adc6ed16a5e0ae56f75ed130"
+  },
+  {
+    "task_id": "mbpp_train_889",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "a1b82a2b2f993c275eb578c7d5a0d4e62510a13229a24dc42de614f31aa7ed0e"
+  },
+  {
+    "task_id": "mbpp_train_676",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "17cb98ad5e2ee2838b77e7ea384b2134bfb912564ff484fe7fb453f888c9aa94"
+  },
+  {
+    "task_id": "mbpp_train_958",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "d5e9c75972c98b445aca9a56394c8db03b6a53c6f1dc5fc68e7123ef96d7e685"
+  },
+  {
+    "task_id": "mbpp_train_912",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2c3600c874a8b83f2cc8dc0a278e21c2c8628b97bf728b4a4afdb95230d8f057"
+  },
+  {
+    "task_id": "mbpp_train_914",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "2483baa7e23f390a22d9784c12356a210a9f494b395fe977022fa17f05c56def"
+  },
+  {
+    "task_id": "mbpp_train_601",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "25bdab58b86710d963f244d0cec7868518e599e0bc4f553bb73bcff96dc26fb6"
+  },
+  {
+    "task_id": "mbpp_train_845",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "abe2fd1e0d5948125e3bb9a239806e831972c3a05b8179f5798cb8c3ea2d2258"
+  },
+  {
+    "task_id": "mbpp_train_825",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b755aabba81f480d001341393f06728670b91be074b8873e3f13b77a51890bd6"
+  },
+  {
+    "task_id": "mbpp_train_829",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "4893b497e74b64dfeab23cb1cde21218318e031d71dbaa6c63d1ca09a69c2566"
+  },
+  {
+    "task_id": "mbpp_train_668",
+    "split": "train",
+    "hidden_pass": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "35b4d8ff57e5797761793931c3fe0809e0fa66175e0001a22366990c17bebe93"
+  },
+  {
+    "task_id": "mbpp_train_729",
+    "split": "train",
+    "hidden_pass": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+    "tests_sha256": "b9edda05e2bc77f8800e59e61c51f0750e07bd4da31b22ccb87f602d58eee202"
+  }
+]

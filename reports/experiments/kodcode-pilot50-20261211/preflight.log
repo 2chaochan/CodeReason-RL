@@ -1,0 +1,96 @@
+PREFLIGHT scripts/check_rlvr_judge.py
+Traceback (most recent call last):
+  File "/tmp/codereason-kodcode-pilot50/scripts/check_rlvr_judge.py", line 49, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/scripts/check_rlvr_judge.py", line 31, in main
+    runtime = function_sandbox().preflight()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/src/codereason/sandbox/fusion.py", line 59, in preflight
+    probe=self.invoke(self.probe_payload())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/src/codereason/sandbox/fusion.py", line 36, in invoke
+    reply=self.request(self.runner,json.dumps(payload,allow_nan=False),self.limits.container_seconds)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/src/codereason/sandbox/fusion.py", line 33, in request
+    raise InfrastructureError('SandboxFusion unavailable or invalid response; no reward assigned') from None
+codereason.sandbox.client.InfrastructureError: SandboxFusion unavailable or invalid response; no reward assigned
+PREFLIGHT_DONE [1]
+PREFLIGHT scripts/check_rlvr_judge.py
+setUpClass (test_sandboxfusion.FusionChecks) ... ERROR
+
+======================================================================
+ERROR: setUpClass (test_sandboxfusion.FusionChecks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/codereason-kodcode-pilot50/tests/test_sandboxfusion.py", line 14, in setUpClass
+    cls.backend=function_sandbox(backend='sandboxfusion');cls.backend.preflight()
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/src/codereason/sandbox/fusion.py", line 53, in preflight
+    r=self.request(code)
+      ^^^^^^^^^^^^^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/src/codereason/sandbox/fusion.py", line 33, in request
+    raise InfrastructureError('SandboxFusion unavailable or invalid response; no reward assigned') from None
+codereason.sandbox.client.InfrastructureError: SandboxFusion unavailable or invalid response; no reward assigned
+
+----------------------------------------------------------------------
+Ran 0 tests in 35.060s
+
+FAILED (errors=1)
+
+{"passed": false, "tests_run": 0, "failures": 0, "errors": 1, "skipped": 0, "wall_seconds": 35.06, "runtime": {"engine": "sandboxfusion", "endpoint": "http://127.0.0.1:18081", "remote": {"python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]", "uid": 1000, "server_files": {"runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1", "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5", "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"}}, "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7", "protocol_version": "execution-judge-v1", "limits": {"test_seconds": 2.0, "container_seconds": 15.0, "output_bytes": 131072}}, "implementation_hashes": {"src/codereason/sandbox/client.py": "70e2b686515148d5f950be42dd457479505f16c2cab4f28f46f1100f30ef496f", "src/codereason/sandbox/factory.py": "32173c25088487a48a5d363c562dd4e6a6f8b6cb75ed5bf92ad039ab56019d8d", "src/codereason/sandbox/fixtures.py": "a6470d7f644b12783e049c335ec550965a85fa9a93ffd9e9fc0d4bd3e1266343", "src/codereason/sandbox/fusion.py": "e65c3b7301dcd6cd85863ab31b6d8619ca5d0fd0bfe971b77f60b5aa7bc3beb5", "src/codereason/sandbox/judge.py": "0287d9ee9240ba974d3354e9ea674773471ba70e448014d7f7cdfafb3d7707ba", "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79", "src/codereason/sandbox/stdio.py": "2d8d3ddfe1ca86fac712ca5a860b096b88f0da3af8572f6cc36434d12d996c00", "src/codereason/sandbox/stdio_worker.py": "c56413c426f739c0b29f4929d96a9918fc12f9ca26ccdf694ebc46d80459cbfb", "src/codereason/sandbox/worker.py": "71322e748126bcf63d4dd2c320b2b2243503342fa8da5af030696e1e662733dc", "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e", "tests/test_rlvr_judge.py": "4ce3ecef5ffc21bed03b4b959810ffd5107ba69ead566c06fcd87288d9faed52", "tests/test_sandboxfusion.py": "74f6c0ffd97c306eec2bad05e2c7594ff7b612ff225e1319b1765a4eef4dc839", "configs/rlvr_judge.json": "17212820ae086b9480661b1f82a5eaa2408b29d380decfc4fc04bf0b2e4cdb4f"}}
+PREFLIGHT_DONE [1]
+PREFLIGHT scripts/check_rlvr_judge.py
+PREFLIGHT scripts/check_rlvr_judge.py
+test_actual_container_restrictions (test_sandboxfusion.FusionChecks.test_actual_container_restrictions) ... ok
+test_correct_partial_wrong_and_runtime (test_sandboxfusion.FusionChecks.test_correct_partial_wrong_and_runtime) ... ok
+test_disconnected_service_is_not_zero_reward (test_sandboxfusion.FusionChecks.test_disconnected_service_is_not_zero_reward) ... ok
+test_printed_pass_and_forged_counts_do_not_pass (test_sandboxfusion.FusionChecks.test_printed_pass_and_forged_counts_do_not_pass) ... ok
+test_public_node_fixture (test_sandboxfusion.FusionChecks.test_public_node_fixture) ... ok
+test_public_pair_fixture (test_sandboxfusion.FusionChecks.test_public_pair_fixture) ... ok
+test_sandbox_error_and_bad_schema_are_infrastructure (test_sandboxfusion.FusionChecks.test_sandbox_error_and_bad_schema_are_infrastructure) ... ok
+test_sizeof_oracle_runs_in_same_image_without_candidate (test_sandboxfusion.FusionChecks.test_sizeof_oracle_runs_in_same_image_without_candidate) ... ok
+test_state_is_fresh_and_parallel_calls_are_separate (test_sandboxfusion.FusionChecks.test_state_is_fresh_and_parallel_calls_are_separate) ... ok
+test_stdio_positive_negative_timeout (test_sandboxfusion.FusionChecks.test_stdio_positive_negative_timeout) ... ok
+test_syntax_policy_timeout_memory_output (test_sandboxfusion.FusionChecks.test_syntax_policy_timeout_memory_output) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 26.502s
+
+OK
+
+{"passed": true, "tests_run": 11, "failures": 0, "errors": 0, "skipped": 0, "wall_seconds": 26.502, "runtime": {"engine": "sandboxfusion", "endpoint": "http://127.0.0.1:18081", "remote": {"python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]", "uid": 1000, "server_files": {"runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1", "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5", "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"}}, "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7", "protocol_version": "execution-judge-v1", "limits": {"test_seconds": 2.0, "container_seconds": 15.0, "output_bytes": 131072}}, "implementation_hashes": {"src/codereason/sandbox/client.py": "70e2b686515148d5f950be42dd457479505f16c2cab4f28f46f1100f30ef496f", "src/codereason/sandbox/factory.py": "32173c25088487a48a5d363c562dd4e6a6f8b6cb75ed5bf92ad039ab56019d8d", "src/codereason/sandbox/fixtures.py": "a6470d7f644b12783e049c335ec550965a85fa9a93ffd9e9fc0d4bd3e1266343", "src/codereason/sandbox/fusion.py": "e65c3b7301dcd6cd85863ab31b6d8619ca5d0fd0bfe971b77f60b5aa7bc3beb5", "src/codereason/sandbox/judge.py": "0287d9ee9240ba974d3354e9ea674773471ba70e448014d7f7cdfafb3d7707ba", "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79", "src/codereason/sandbox/stdio.py": "2d8d3ddfe1ca86fac712ca5a860b096b88f0da3af8572f6cc36434d12d996c00", "src/codereason/sandbox/stdio_worker.py": "c56413c426f739c0b29f4929d96a9918fc12f9ca26ccdf694ebc46d80459cbfb", "src/codereason/sandbox/worker.py": "71322e748126bcf63d4dd2c320b2b2243503342fa8da5af030696e1e662733dc", "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e", "tests/test_rlvr_judge.py": "4ce3ecef5ffc21bed03b4b959810ffd5107ba69ead566c06fcd87288d9faed52", "tests/test_sandboxfusion.py": "74f6c0ffd97c306eec2bad05e2c7594ff7b612ff225e1319b1765a4eef4dc839", "configs/rlvr_judge.json": "17212820ae086b9480661b1f82a5eaa2408b29d380decfc4fc04bf0b2e4cdb4f"}}
+PREFLIGHT scripts/check_kodcode_training_judge.py
+Traceback (most recent call last):
+  File "/tmp/codereason-kodcode-pilot50/scripts/check_kodcode_training_judge.py", line 54, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/codereason-kodcode-pilot50/scripts/check_kodcode_training_judge.py", line 22, in main
+    verify_backend(LocalJudge(execution_backend='sandboxfusion',url=a.sandboxfusion_url),protocol)
+  File "/tmp/codereason-kodcode-pilot50/grpo/kodcode_eval.py", line 18, in verify_backend
+    if digest(ROOT/path)!=expected_hash:raise ValueError('Frozen evaluation implementation changed: '+path)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Frozen evaluation implementation changed: grpo/public_example_protocol.py
+PREFLIGHT_DONE [0, 1]
+PREFLIGHT scripts/check_rlvr_judge.py
+test_actual_container_restrictions (test_sandboxfusion.FusionChecks.test_actual_container_restrictions) ... ok
+test_correct_partial_wrong_and_runtime (test_sandboxfusion.FusionChecks.test_correct_partial_wrong_and_runtime) ... ok
+test_disconnected_service_is_not_zero_reward (test_sandboxfusion.FusionChecks.test_disconnected_service_is_not_zero_reward) ... ok
+test_printed_pass_and_forged_counts_do_not_pass (test_sandboxfusion.FusionChecks.test_printed_pass_and_forged_counts_do_not_pass) ... ok
+test_public_node_fixture (test_sandboxfusion.FusionChecks.test_public_node_fixture) ... ok
+test_public_pair_fixture (test_sandboxfusion.FusionChecks.test_public_pair_fixture) ... ok
+test_sandbox_error_and_bad_schema_are_infrastructure (test_sandboxfusion.FusionChecks.test_sandbox_error_and_bad_schema_are_infrastructure) ... ok
+test_sizeof_oracle_runs_in_same_image_without_candidate (test_sandboxfusion.FusionChecks.test_sizeof_oracle_runs_in_same_image_without_candidate) ... ok
+test_state_is_fresh_and_parallel_calls_are_separate (test_sandboxfusion.FusionChecks.test_state_is_fresh_and_parallel_calls_are_separate) ... ok
+test_stdio_positive_negative_timeout (test_sandboxfusion.FusionChecks.test_stdio_positive_negative_timeout) ... ok
+test_syntax_policy_timeout_memory_output (test_sandboxfusion.FusionChecks.test_syntax_policy_timeout_memory_output) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 25.605s
+
+OK
+
+{"passed": true, "tests_run": 11, "failures": 0, "errors": 0, "skipped": 0, "wall_seconds": 25.605, "runtime": {"engine": "sandboxfusion", "endpoint": "http://127.0.0.1:18081", "remote": {"python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]", "uid": 1000, "server_files": {"runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1", "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5", "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"}}, "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7", "protocol_version": "execution-judge-v1", "limits": {"test_seconds": 2.0, "container_seconds": 15.0, "output_bytes": 131072}}, "implementation_hashes": {"src/codereason/sandbox/client.py": "70e2b686515148d5f950be42dd457479505f16c2cab4f28f46f1100f30ef496f", "src/codereason/sandbox/factory.py": "32173c25088487a48a5d363c562dd4e6a6f8b6cb75ed5bf92ad039ab56019d8d", "src/codereason/sandbox/fixtures.py": "a6470d7f644b12783e049c335ec550965a85fa9a93ffd9e9fc0d4bd3e1266343", "src/codereason/sandbox/fusion.py": "e65c3b7301dcd6cd85863ab31b6d8619ca5d0fd0bfe971b77f60b5aa7bc3beb5", "src/codereason/sandbox/judge.py": "0287d9ee9240ba974d3354e9ea674773471ba70e448014d7f7cdfafb3d7707ba", "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79", "src/codereason/sandbox/stdio.py": "2d8d3ddfe1ca86fac712ca5a860b096b88f0da3af8572f6cc36434d12d996c00", "src/codereason/sandbox/stdio_worker.py": "c56413c426f739c0b29f4929d96a9918fc12f9ca26ccdf694ebc46d80459cbfb", "src/codereason/sandbox/worker.py": "71322e748126bcf63d4dd2c320b2b2243503342fa8da5af030696e1e662733dc", "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e", "tests/test_rlvr_judge.py": "4ce3ecef5ffc21bed03b4b959810ffd5107ba69ead566c06fcd87288d9faed52", "tests/test_sandboxfusion.py": "74f6c0ffd97c306eec2bad05e2c7594ff7b612ff225e1319b1765a4eef4dc839", "configs/rlvr_judge.json": "17212820ae086b9480661b1f82a5eaa2408b29d380decfc4fc04bf0b2e4cdb4f"}}
+PREFLIGHT scripts/check_kodcode_training_judge.py
+{"passed": true, "kind": "CPU real SandboxFusion reward acceptance; no model training", "infrastructure_error_propagates": true, "reference_static_policy_checked": 4000, "reference_policy_rejections": [], "development_judge_matches_frozen_baseline": true}
+PREFLIGHT_DONE [0, 0]

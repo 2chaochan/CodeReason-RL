@@ -1,0 +1,82 @@
+{
+  "step": 25,
+  "branch": "development_down_pause",
+  "development": {
+    "combined": {
+      "tasks": 237,
+      "hidden_sampled_pass_at_1": 0.6582278481012658,
+      "pass_at_8": 0.8312236286919831,
+      "zero_of_eight": 40,
+      "sft_hidden_pass_at_1_32": 0.6661392405063291,
+      "sft_pass_at_8_est32": 0.8432720894598368,
+      "sft_expected_zero8_est32": 37.14451479801869,
+      "rl_minus_sft_pp": -0.7911392405063291,
+      "paired_bootstrap95_pp": [
+        -2.017405063291139,
+        0.42194092827004215
+      ]
+    },
+    "validation": {
+      "tasks": 87,
+      "hidden_sampled_pass_at_1": 0.6293103448275862,
+      "pass_at_8": 0.7816091954022989,
+      "zero_of_eight": 19,
+      "sft_hidden_pass_at_1_32": 0.6397270114942529,
+      "sft_pass_at_8_est32": 0.8067724636678646,
+      "sft_expected_zero8_est32": 16.81079566089577,
+      "rl_minus_sft_pp": -1.0416666666666665,
+      "paired_bootstrap95_pp": [
+        -2.8017241379310347,
+        0.7183908045977011
+      ]
+    },
+    "train": {
+      "tasks": 150,
+      "hidden_sampled_pass_at_1": 0.675,
+      "pass_at_8": 0.86,
+      "zero_of_eight": 21,
+      "sft_hidden_pass_at_1_32": 0.6814583333333334,
+      "sft_pass_at_8_est32": 0.8644418724191805,
+      "sft_expected_zero8_est32": 20.33371913712292,
+      "rl_minus_sft_pp": -0.6458333333333334,
+      "paired_bootstrap95_pp": [
+        -2.2916666666666665,
+        0.9583333333333333
+      ]
+    }
+  },
+  "training": {
+    "batches": 25,
+    "optimizer_updates": 25,
+    "first5_reward": 0.721875,
+    "last5_reward": 0.7234375,
+    "mean_effective_groups": 7.64,
+    "unique_training_tasks": 400,
+    "max_exposures": 1,
+    "groups": {
+      "all_right": 184,
+      "effective": 191,
+      "all_wrong": 25
+    },
+    "candidate_statuses": {
+      "pass": 2384,
+      "fail": 787,
+      "invalid_code_or_policy": 29
+    }
+  },
+  "positive_ci": false,
+  "negative_ci": false,
+  "uncertain_ci": true,
+  "scope": "fixed pilot237 development subset; not full461 confirmatory score",
+  "next_step": "Stop and inspect hidden-only reward and public-pass/hidden-fail diagnostic.",
+  "budget_note": "First50 batches visit800 distinct tasks once. Lowering the epoch cap from2to1 would not change these first50 batches.",
+  "public_diagnostic": {
+    "scope": "CPU diagnostic only; public tests never used in training reward",
+    "tasks": 237,
+    "rl_public_pass_rate": 0.705168776371308,
+    "rl_public_pass_hidden_fail_rate": 0.06065400843881857,
+    "sft_public_pass_rate32": 0.7128164556962026,
+    "sft_public_pass_hidden_fail_rate32": 0.06302742616033755,
+    "public_only_rate_increased": false
+  }
+}

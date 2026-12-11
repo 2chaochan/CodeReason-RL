@@ -1,0 +1,73 @@
+{
+  "step": 50,
+  "branch": "development_point_estimate_up",
+  "development": {
+    "combined": {
+      "tasks": 237,
+      "hidden_sampled_pass_at_1": 0.6724683544303798,
+      "pass_at_8": 0.8227848101265823,
+      "zero_of_eight": 42,
+      "sft_hidden_pass_at_1_32": 0.6661392405063291,
+      "sft_pass_at_8_est32": 0.8432720894598368,
+      "sft_expected_zero8_est32": 37.14451479801869,
+      "rl_minus_sft_pp": 0.6329113924050633,
+      "paired_bootstrap95_pp": [
+        -0.7647679324894515,
+        2.043776371308017
+      ]
+    },
+    "validation": {
+      "tasks": 87,
+      "hidden_sampled_pass_at_1": 0.6364942528735632,
+      "pass_at_8": 0.7816091954022989,
+      "zero_of_eight": 19,
+      "sft_hidden_pass_at_1_32": 0.6397270114942529,
+      "sft_pass_at_8_est32": 0.8067724636678646,
+      "sft_expected_zero8_est32": 16.81079566089577,
+      "rl_minus_sft_pp": -0.3232758620689655,
+      "paired_bootstrap95_pp": [
+        -2.8376436781609193,
+        2.119252873563218
+      ]
+    },
+    "train": {
+      "tasks": 150,
+      "hidden_sampled_pass_at_1": 0.6933333333333334,
+      "pass_at_8": 0.8466666666666667,
+      "zero_of_eight": 23,
+      "sft_hidden_pass_at_1_32": 0.6814583333333334,
+      "sft_pass_at_8_est32": 0.8644418724191805,
+      "sft_expected_zero8_est32": 20.33371913712292,
+      "rl_minus_sft_pp": 1.1875,
+      "paired_bootstrap95_pp": [
+        -0.47916666666666663,
+        2.875
+      ]
+    }
+  },
+  "training": {
+    "batches": 50,
+    "optimizer_updates": 50,
+    "first5_reward": 0.721875,
+    "last5_reward": 0.75,
+    "mean_effective_groups": 7.26,
+    "unique_training_tasks": 800,
+    "max_exposures": 1,
+    "groups": {
+      "all_right": 377,
+      "effective": 363,
+      "all_wrong": 60
+    },
+    "candidate_statuses": {
+      "pass": 4707,
+      "fail": 1646,
+      "invalid_code_or_policy": 47
+    }
+  },
+  "positive_ci": false,
+  "negative_ci": false,
+  "uncertain_ci": true,
+  "scope": "fixed pilot237 development subset; not full461 confirmatory score",
+  "next_step": "Proceed to the user-defined step5; no additional training auto-started.",
+  "budget_note": "First50 batches visit800 distinct tasks once. Lowering the epoch cap from2to1 would not change these first50 batches."
+}
