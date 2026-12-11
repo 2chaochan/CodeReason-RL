@@ -1,0 +1,220 @@
+{
+  "schema": "public_example_hidden_v1",
+  "status": "frozen",
+  "freeze_date": "2026-12-11",
+  "immutable_policy": "Never overwrite. Any necessary change requires a new explicitly identified protocol version; old results retain old version/hash.",
+  "scope": {
+    "development461": 461,
+    "train": 374,
+    "validation": 87,
+    "primary_aggregation": "Equal task weight across461; report train374 and validation87 separately as secondary. Development/train scores are not held-out generalization.",
+    "validation_optimization_allowed": false,
+    "training_task_selection": "Not chosen or launched by this freeze; task split must be respected. Known overlap/quarantine exclusions must not be silently dropped from the evaluation461."
+  },
+  "prompt": {
+    "name": "public_example",
+    "target": "Original problem + required function signature + one fixed first original assert + Answer marker. Preserve existing interface/import/fixture declarations.",
+    "public_example_index": 0,
+    "few_shot": 0,
+    "same_bytes_for_reward_training_and_evaluation": true,
+    "public_artifact": "public-prompts.jsonl",
+    "reference_solutions_in_prompt": false,
+    "hidden_tests_in_prompt": false
+  },
+  "hidden_tests": {
+    "rule": "Exclude every original assertion with identical location-free Python AST to the shown first assertion (including quote/whitespace normalization); retain all other original assertions and order.",
+    "empty_hidden_policy": "Abort, never vacuous success or silent removal",
+    "duplicate_exclusions": [
+      {
+        "task_id": "mbpp_train_713",
+        "public_index": 0,
+        "excluded_duplicate_indices": [
+          2
+        ]
+      },
+      {
+        "task_id": "mbpp_train_862",
+        "public_index": 0,
+        "excluded_duplicate_indices": [
+          1
+        ]
+      }
+    ],
+    "private_artifact": "hidden-tasks.jsonl",
+    "reference_evidence": "Inherited461/461 original-all-tests reference gate from promptA/B; hidden subsets inherit positive evidence; no new execution."
+  },
+  "reward": {
+    "mapping": "binary",
+    "value": "1 iff all hidden tests pass; otherwise0 for valid candidate failure",
+    "public_test_reward_weight": 0,
+    "infrastructure": "Retry then abort/pause; never assign zero for infrastructure/invalid/unsupported task",
+    "comparison": "Frozen strict source Python equality, exact floats, typed return protocol. No diagnostic list/tuple or unordered relaxation.",
+    "implementation": "grpo.public_example_protocol.hidden_reward routes only frozen hidden tests; training rejects validation split"
+  },
+  "judge": {
+    "kind": "sandboxfusion",
+    "runtime": {
+      "engine": "sandboxfusion",
+      "endpoint": "http://127.0.0.1:18080",
+      "remote": {
+        "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+        "uid": 1000,
+        "server_files": {
+          "runners/major.py": "91a4f41993eef0f9cc6c1d2a8c7d74c3781f3accca884765ac3aa4d5a114c1f1",
+          "server/sandbox_api.py": "7cffae4ba7f0f89f22b8542f87371626b2c635b39ee1f94ddc6ecfe87feb28f5",
+          "configs/codereason.yaml": "8613d7b59821a9b4fa6c397e60e4cef54bc5a88d331c9311b80d4bb7f2c36e61"
+        }
+      },
+      "runner_sha256": "f99c4a4d6961493d2f2b8895100ac333a93222a5633b17a906d9eff8c3993fb7",
+      "protocol_version": "execution-judge-v1",
+      "limits": {
+        "test_seconds": 2.0,
+        "container_seconds": 15.0,
+        "output_bytes": 131072
+      }
+    },
+    "policy": "1059e595fac49f14f35daf8aef9171b97817d056e3de47f1e25e3778a0e657db"
+  },
+  "rl_evaluation": {
+    "model": "Future RL adapter applied to the exact frozen old SFT reference; record adapter/source/config hashes before evaluation. Do not choose checkpoint by this final comparison.",
+    "samples_per_task": 8,
+    "greedy_is_not_primary": true,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 2048,
+    "dtype": "bf16",
+    "seed": 42,
+    "task_seed": "int(sha256(json.dumps({'seed':42,'task_id':task_id,'block':0},sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:8],16) % (2**31)",
+    "generation_batch_size": 8,
+    "repetition_penalty": 1.0,
+    "stop_strings": [
+      "\n### Problem",
+      "\n### Instruction",
+      "\n### Interface",
+      "\n### Input",
+      "\n### Answer"
+    ],
+    "no_adaptive_resampling": true,
+    "no_length_truncation": true,
+    "implementation_reuse": "Reuse MBPP374 eight-return sampling/strict SandboxFusion evaluator; expand only the frozen461 routing. Do not use legacy full-test record loaders or the hard-coded374-only generation input unchanged."
+  },
+  "baseline": {
+    "model": {
+      "path": "/private/CodeReason-migration/models/Qwen3-4B-SFT-GRPO",
+      "weights": {
+        "model-00001-of-00005.safetensors": "8b8203eb901a9b9040f0faadc43f2cb138e73a404661ea6a45274a5fd876676e",
+        "model-00002-of-00005.safetensors": "fc9a317b51a59cdb90c28b2cf12086cb9c9f0c8681197d352a2ec58dad549a27",
+        "model-00003-of-00005.safetensors": "46fc4f038266e273ea0a11713b4e488c701336a7583d744a93a51edb2dfec9c6",
+        "model-00004-of-00005.safetensors": "86093fa0026507b771271f57163269b5797f0fe978d67afbaee5106d297b3e11",
+        "model-00005-of-00005.safetensors": "6dff695a15e03e75076f6bf437d8c9869924d6227e65a864245f3376cadc0452"
+      },
+      "selection": "Original fixed SFT merge"
+    },
+    "prompt_arm": "old_sft/assert1",
+    "source_experiment": "reports/experiments/prompt-ab-20261210",
+    "new_model_execution": false,
+    "samples_per_task": 32,
+    "primary": "Mean of per-task hidden_success32/32; pair with each RL hidden_success8/8 using the same task IDs. Unequal draw counts are intentional.",
+    "metrics": {
+      "development461": {
+        "tasks": 461,
+        "samples_per_task": 32,
+        "hidden_correct_candidates": 9691,
+        "sampled_hidden_pass_at_1": 0.656927874186551,
+        "hidden_pass_at_8_est32": 0.8382782116564402,
+        "expected_zero8_est32": 74.55374442638066,
+        "observed_first8_zero8": 74,
+        "observed_zero32": 50
+      },
+      "train": {
+        "tasks": 374,
+        "samples_per_task": 32,
+        "hidden_correct_candidates": 7910,
+        "sampled_hidden_pass_at_1": 0.6609291443850267,
+        "hidden_pass_at_8_est32": 0.8456070888623392,
+        "expected_zero8_est32": 57.7429487654849,
+        "observed_first8_zero8": 57,
+        "observed_zero32": 38
+      },
+      "validation": {
+        "tasks": 87,
+        "samples_per_task": 32,
+        "hidden_correct_candidates": 1781,
+        "sampled_hidden_pass_at_1": 0.6397270114942529,
+        "hidden_pass_at_8_est32": 0.8067724636678646,
+        "expected_zero8_est32": 16.810795660895767,
+        "observed_first8_zero8": 17,
+        "observed_zero32": 12
+      }
+    },
+    "source_note": "User supplied validation63.18%/train64.30% are all-test scores; frozen hidden-only validation63.97270114942529%/train66.09291443850267% replace them for this protocol.",
+    "pass8": "Baseline1-C(32-c,8)/C(32,8), averaged by task; RL actual8 outcomes uses1(c>0).",
+    "zero8": "RL observed count. Baseline expected count=sum C(32-c,8)/C(32,8) may be fractional; fixed first8 observed zero count separately available. Do not compare baseline0/32 directly to RL0/8."
+  },
+  "primary_metric": {
+    "name": "sampled_hidden_pass_at_1",
+    "unit": "task mean of hidden all-pass proportion; equal weight per task",
+    "effect": "RL minus frozen SFT in percentage points",
+    "decision": "Primary461 two-sided paired percentile bootstrap95% CI lower bound>0 supports a positive development-set difference; crossing/touching0 is inconclusive, not proof of equality."
+  },
+  "bootstrap": {
+    "resampling_unit": "task_id; resample paired RL/SFT task rates together with replacement; never resample candidates as independent tasks",
+    "replicates": 200000,
+    "seed": 42,
+    "rng": "numpy default_rng PCG64",
+    "confidence": 0.95,
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "quantile_method": "linear",
+    "primary_family_size": 1,
+    "secondary_split_intervals": "Pointwise exploratory; not separate confirmatory significance claims",
+    "limits": "Conditional on frozen models and observed candidate sets. Does not establish new training/generation-seed stability; cannot undo development/checkpoint-selection bias."
+  },
+  "secondary_metrics": [
+    "RL hidden Pass@8=tasks with any pass/461, separately by split",
+    "RL0/8 observed task count, separately by split",
+    "Baseline Pass@8 estimator from32, expected0/8 and fixed first8 observed0/8 clearly distinguished"
+  ],
+  "sources": {
+    "reports\\experiments\\prompt-ab-20261210\\protocol.json": "0498087f8756e68a83f84863dfb982da06df215fa63d2b6d2bb683789ecb001f",
+    "reports\\experiments\\prompt-ab-20261210\\private-tasks.jsonl": "19f33a2005d0496339060b765813074ffaa4548cc4a56b0f12259ca3b1538154",
+    "reports\\experiments\\prompt-ab-20261210\\public-prompts.jsonl": "066ccfc3381b57336a436552ba892d49edd6ce581033498e6b8985947863be28",
+    "reports\\experiments\\prompt-ab-20261210\\per-task.csv": "f924d38c8f624bb5eb3a29e009cda40c1189f494b395d82ca1ce33a6260ac8a9",
+    "reports\\experiments\\prompt-ab-20261210\\summary.json": "856873bb99d11da8c80ded859a193c6b9a312fe0ec92b16c344c90fa9290a10f",
+    "reports\\experiments\\prompt-ab-20261210\\scoring-run.json": "31342a91851c183bd32980f748824408afc2a271295a6a2b6c878aa18b5d21d5",
+    "reports\\experiments\\prompt-ab-20261210\\reference-gate.json": "662d78c86219eb9942886a02921625c5810c50b40b7e4b85f41f5b9d203366f0"
+  },
+  "implementation_sha256": {
+    "grpo/public_example_protocol.py": "d49fa39767aa382f0c305b568664358b731e283416cc425324ac24debdfb4b6b",
+    "scripts/freeze_public_example_protocol.py": "7f47933a59cc5677b5f8a88085673cc40ff7d39152ff1e8eb0b2905cd9f42370",
+    "grpo/mbpp374_profile.py": "74f2269a065c9a965c0f8358eaf5ecec83c10bfb9ee3857d0ecc7c01ff473eb1",
+    "grpo/fit16.py": "258073cca53732fea28ae1c4c4a9b2b8c8bbceb7b8ddbdb786e20ef4ae4d3bcf",
+    "src/codereason/sandbox/judge.py": "0287d9ee9240ba974d3354e9ea674773471ba70e448014d7f7cdfafb3d7707ba",
+    "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e"
+  },
+  "artifacts": {
+    "hidden-tasks.jsonl": {
+      "sha256": "cd56b559792d2ef82befff105e13a0cdf942b51781df03b8b24feed63dc0e945"
+    },
+    "public-prompts.jsonl": {
+      "sha256": "406c082fead1587029aaca013e80b33b649c2baa4eec571f98b053cf2e538d4d"
+    },
+    "baseline-lineage.jsonl": {
+      "sha256": "7b87276dd54ff044a1057f93cb0c7f5a5b929386b3c63df9f64f528144b8247e"
+    },
+    "sft-baseline-per-task.csv": {
+      "sha256": "efd14899abdc3dfa0f36ef513eef261890ad08507516ea4d28b9f4ec0de40279"
+    },
+    "sft-baseline-metrics.json": {
+      "sha256": "b7e422b79900b67a62a77a0c198d2695fe594e56b60c6878f06b0074778f6c99"
+    },
+    "excluded-public-duplicates.json": {
+      "sha256": "d02c48f1ddae1ee048b5b4b99ff44c036e0edf9845c616ea69908ce0ef2aa81c"
+    }
+  },
+  "execution": "Freeze/reaggregate archived files only: no GPU, no generation, no judging, no training."
+}

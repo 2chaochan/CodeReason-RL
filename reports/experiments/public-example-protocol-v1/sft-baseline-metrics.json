@@ -1,0 +1,32 @@
+{
+  "development461": {
+    "tasks": 461,
+    "samples_per_task": 32,
+    "hidden_correct_candidates": 9691,
+    "sampled_hidden_pass_at_1": 0.656927874186551,
+    "hidden_pass_at_8_est32": 0.8382782116564402,
+    "expected_zero8_est32": 74.55374442638066,
+    "observed_first8_zero8": 74,
+    "observed_zero32": 50
+  },
+  "train": {
+    "tasks": 374,
+    "samples_per_task": 32,
+    "hidden_correct_candidates": 7910,
+    "sampled_hidden_pass_at_1": 0.6609291443850267,
+    "hidden_pass_at_8_est32": 0.8456070888623392,
+    "expected_zero8_est32": 57.7429487654849,
+    "observed_first8_zero8": 57,
+    "observed_zero32": 38
+  },
+  "validation": {
+    "tasks": 87,
+    "samples_per_task": 32,
+    "hidden_correct_candidates": 1781,
+    "sampled_hidden_pass_at_1": 0.6397270114942529,
+    "hidden_pass_at_8_est32": 0.8067724636678646,
+    "expected_zero8_est32": 16.810795660895767,
+    "observed_first8_zero8": 17,
+    "observed_zero32": 12
+  }
+}

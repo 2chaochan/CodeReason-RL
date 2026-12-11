@@ -1,0 +1,16 @@
+[
+  {
+    "task_id": "mbpp_train_713",
+    "public_index": 0,
+    "excluded_duplicate_indices": [
+      2
+    ]
+  },
+  {
+    "task_id": "mbpp_train_862",
+    "public_index": 0,
+    "excluded_duplicate_indices": [
+      1
+    ]
+  }
+]
