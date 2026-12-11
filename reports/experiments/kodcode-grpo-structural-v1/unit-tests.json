@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "tests": 10,
+  "log_sha256": "90855ae966ee4b79a38a115202aa97213cb03031b0276f2fae53bc6d9d244388",
+  "test_file_sha256": "80497e200605671abb47e3984b67b7773709ae42519ee1fc52c70778f0e4d042",
+  "coverage": [
+    "independent group advantages",
+    "invalid groups do not dilute loss",
+    "completion-only token alignment",
+    "stop-string padding excluded from training actions",
+    "fixed evaluation selection/config",
+    "evaluation cache outage and tamper rejection",
+    "25-batch save/evaluation failure recovery",
+    "incomplete sampling fails closed",
+    "training judge outage reuses same cached rollout"
+  ]
+}

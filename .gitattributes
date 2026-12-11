@@ -7,6 +7,7 @@ llm_judge/*.py text eol=lf
 scripts/*.py text eol=lf
 sft/*.py text eol=lf
 grpo/*.py text eol=lf
+grpo/configs/kodcode*.json text eol=lf
 src/codereason/sandbox/*.py text eol=lf
 src/codereason/rewards/*.py text eol=lf
 tests/*.py text eol=lf

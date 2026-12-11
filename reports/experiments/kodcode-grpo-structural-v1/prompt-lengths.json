@@ -1,0 +1,15 @@
+{
+  "tokenizer_files": {
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "67e5a0a11cd35f9c00ee52e0af4cdc0baa75fea0cb5fce7d1beb251b4621d15c"
+  },
+  "scope": "CPU tokenization only; no model loaded",
+  "maximums": {
+    "kodcode4000": 990,
+    "mbpp461": 294
+  },
+  "over2048": {
+    "kodcode4000": 0,
+    "mbpp461": 0
+  }
+}
