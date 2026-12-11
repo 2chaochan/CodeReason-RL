@@ -1,0 +1,19 @@
+{
+  "state": "background_training",
+  "remote_output": "/private/outputs/grpo-kodcode-pilot50-20261211",
+  "source_git_commit": "6ba29268",
+  "controller_pid": 14193,
+  "gpu": 0,
+  "maximum_batches": 50,
+  "evaluate_at": [
+    25,
+    50
+  ],
+  "eval_tasks": 237,
+  "local_bridge_pid": 46244,
+  "local_watcher_pid": 41128,
+  "remote_bridge_pid": 11578,
+  "queue": "node-local /tmp via private symlink fusion-v3",
+  "policy": "Pause and diagnose if step25 development point estimate declines; otherwise continue50. No automatic500-batch run.",
+  "requires": "Keep local Docker Desktop and existing18888 SSH/Jupyter tunnel running."
+}

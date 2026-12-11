@@ -1,0 +1,1902 @@
+{
+  "scope": "archived old SFT only; no generation or new scoring",
+  "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618",
+  "per_task": [
+    {
+      "task_id": "mbpp_validation_511",
+      "public_pass32": 15,
+      "hidden_pass32": 13,
+      "public_only32": 2,
+      "public_pass_first8": 4,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_validation_512",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_513",
+      "public_pass32": 5,
+      "hidden_pass32": 5,
+      "public_only32": 0,
+      "public_pass_first8": 1,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_514",
+      "public_pass32": 4,
+      "hidden_pass32": 4,
+      "public_only32": 0,
+      "public_pass_first8": 1,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_515",
+      "public_pass32": 16,
+      "hidden_pass32": 27,
+      "public_only32": 5,
+      "public_pass_first8": 2,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_validation_517",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_518",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_519",
+      "public_pass32": 1,
+      "hidden_pass32": 1,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_520",
+      "public_pass32": 30,
+      "hidden_pass32": 30,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_521",
+      "public_pass32": 18,
+      "hidden_pass32": 18,
+      "public_only32": 0,
+      "public_pass_first8": 3,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_522",
+      "public_pass32": 29,
+      "hidden_pass32": 30,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_523",
+      "public_pass32": 8,
+      "hidden_pass32": 0,
+      "public_only32": 8,
+      "public_pass_first8": 3,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_validation_524",
+      "public_pass32": 29,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_525",
+      "public_pass32": 26,
+      "hidden_pass32": 6,
+      "public_only32": 20,
+      "public_pass_first8": 4,
+      "public_only_first8": 4
+    },
+    {
+      "task_id": "mbpp_validation_526",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_527",
+      "public_pass32": 31,
+      "hidden_pass32": 27,
+      "public_only32": 4,
+      "public_pass_first8": 7,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_validation_528",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_529",
+      "public_pass32": 11,
+      "hidden_pass32": 11,
+      "public_only32": 0,
+      "public_pass_first8": 3,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_530",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_531",
+      "public_pass32": 29,
+      "hidden_pass32": 30,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_532",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_533",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_534",
+      "public_pass32": 24,
+      "hidden_pass32": 17,
+      "public_only32": 7,
+      "public_pass_first8": 7,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_validation_535",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_536",
+      "public_pass32": 17,
+      "hidden_pass32": 17,
+      "public_only32": 0,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_537",
+      "public_pass32": 32,
+      "hidden_pass32": 0,
+      "public_only32": 32,
+      "public_pass_first8": 8,
+      "public_only_first8": 8
+    },
+    {
+      "task_id": "mbpp_validation_539",
+      "public_pass32": 27,
+      "hidden_pass32": 25,
+      "public_only32": 2,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_540",
+      "public_pass32": 28,
+      "hidden_pass32": 22,
+      "public_only32": 6,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_541",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_542",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_543",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_544",
+      "public_pass32": 19,
+      "hidden_pass32": 19,
+      "public_only32": 0,
+      "public_pass_first8": 4,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_545",
+      "public_pass32": 8,
+      "hidden_pass32": 8,
+      "public_only32": 0,
+      "public_pass_first8": 1,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_546",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_547",
+      "public_pass32": 3,
+      "hidden_pass32": 3,
+      "public_only32": 0,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_548",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_549",
+      "public_pass32": 32,
+      "hidden_pass32": 31,
+      "public_only32": 1,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_550",
+      "public_pass32": 14,
+      "hidden_pass32": 13,
+      "public_only32": 2,
+      "public_pass_first8": 5,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_validation_551",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_552",
+      "public_pass32": 24,
+      "hidden_pass32": 1,
+      "public_only32": 23,
+      "public_pass_first8": 4,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_validation_553",
+      "public_pass32": 5,
+      "hidden_pass32": 5,
+      "public_only32": 0,
+      "public_pass_first8": 1,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_554",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_555",
+      "public_pass32": 30,
+      "hidden_pass32": 30,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_556",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_557",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_558",
+      "public_pass32": 32,
+      "hidden_pass32": 31,
+      "public_only32": 1,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_559",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_560",
+      "public_pass32": 27,
+      "hidden_pass32": 27,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_561",
+      "public_pass32": 1,
+      "hidden_pass32": 1,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_562",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_563",
+      "public_pass32": 24,
+      "hidden_pass32": 23,
+      "public_only32": 1,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_564",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_565",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_566",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_567",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_568",
+      "public_pass32": 27,
+      "hidden_pass32": 25,
+      "public_only32": 2,
+      "public_pass_first8": 7,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_validation_569",
+      "public_pass32": 28,
+      "hidden_pass32": 28,
+      "public_only32": 0,
+      "public_pass_first8": 6,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_570",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_571",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_572",
+      "public_pass32": 11,
+      "hidden_pass32": 11,
+      "public_only32": 0,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_573",
+      "public_pass32": 26,
+      "hidden_pass32": 26,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_574",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_575",
+      "public_pass32": 29,
+      "hidden_pass32": 1,
+      "public_only32": 28,
+      "public_pass_first8": 6,
+      "public_only_first8": 6
+    },
+    {
+      "task_id": "mbpp_validation_576",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_577",
+      "public_pass32": 28,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_578",
+      "public_pass32": 26,
+      "hidden_pass32": 26,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_579",
+      "public_pass32": 24,
+      "hidden_pass32": 15,
+      "public_only32": 9,
+      "public_pass_first8": 6,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_validation_580",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_581",
+      "public_pass32": 28,
+      "hidden_pass32": 28,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_582",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_583",
+      "public_pass32": 30,
+      "hidden_pass32": 29,
+      "public_only32": 1,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_585",
+      "public_pass32": 23,
+      "hidden_pass32": 21,
+      "public_only32": 2,
+      "public_pass_first8": 6,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_validation_586",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_587",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_588",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_589",
+      "public_pass32": 22,
+      "hidden_pass32": 18,
+      "public_only32": 4,
+      "public_pass_first8": 6,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_590",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_591",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_592",
+      "public_pass32": 1,
+      "hidden_pass32": 0,
+      "public_only32": 1,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_593",
+      "public_pass32": 23,
+      "hidden_pass32": 20,
+      "public_only32": 3,
+      "public_pass_first8": 6,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_validation_594",
+      "public_pass32": 16,
+      "hidden_pass32": 16,
+      "public_only32": 0,
+      "public_pass_first8": 4,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_595",
+      "public_pass32": 21,
+      "hidden_pass32": 0,
+      "public_only32": 21,
+      "public_pass_first8": 4,
+      "public_only_first8": 4
+    },
+    {
+      "task_id": "mbpp_validation_596",
+      "public_pass32": 3,
+      "hidden_pass32": 3,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_597",
+      "public_pass32": 30,
+      "hidden_pass32": 30,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_598",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_599",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_validation_600",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_928",
+      "public_pass32": 26,
+      "hidden_pass32": 26,
+      "public_only32": 0,
+      "public_pass_first8": 6,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_658",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_613",
+      "public_pass32": 20,
+      "hidden_pass32": 20,
+      "public_only32": 0,
+      "public_pass_first8": 4,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_741",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_726",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_715",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_672",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_653",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_947",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_880",
+      "public_pass32": 32,
+      "hidden_pass32": 13,
+      "public_only32": 19,
+      "public_pass_first8": 8,
+      "public_only_first8": 4
+    },
+    {
+      "task_id": "mbpp_train_645",
+      "public_pass32": 27,
+      "hidden_pass32": 27,
+      "public_only32": 0,
+      "public_pass_first8": 5,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_903",
+      "public_pass32": 17,
+      "hidden_pass32": 17,
+      "public_only32": 0,
+      "public_pass_first8": 4,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_817",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_617",
+      "public_pass32": 0,
+      "hidden_pass32": 8,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_616",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_648",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_712",
+      "public_pass32": 0,
+      "hidden_pass32": 12,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_720",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_859",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_909",
+      "public_pass32": 15,
+      "hidden_pass32": 12,
+      "public_only32": 3,
+      "public_pass_first8": 5,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_train_614",
+      "public_pass32": 28,
+      "hidden_pass32": 28,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_888",
+      "public_pass32": 20,
+      "hidden_pass32": 20,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_702",
+      "public_pass32": 4,
+      "hidden_pass32": 9,
+      "public_only32": 0,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_933",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_965",
+      "public_pass32": 29,
+      "hidden_pass32": 25,
+      "public_only32": 4,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_815",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_713",
+      "public_pass32": 30,
+      "hidden_pass32": 2,
+      "public_only32": 29,
+      "public_pass_first8": 8,
+      "public_only_first8": 8
+    },
+    {
+      "task_id": "mbpp_train_830",
+      "public_pass32": 15,
+      "hidden_pass32": 14,
+      "public_only32": 1,
+      "public_pass_first8": 1,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_902",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_743",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_604",
+      "public_pass32": 31,
+      "hidden_pass32": 28,
+      "public_only32": 3,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_682",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_962",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_775",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_945",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_680",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_711",
+      "public_pass32": 26,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_773",
+      "public_pass32": 2,
+      "hidden_pass32": 2,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_967",
+      "public_pass32": 5,
+      "hidden_pass32": 2,
+      "public_only32": 4,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_959",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_795",
+      "public_pass32": 23,
+      "hidden_pass32": 23,
+      "public_only32": 0,
+      "public_pass_first8": 5,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_650",
+      "public_pass32": 0,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_784",
+      "public_pass32": 16,
+      "hidden_pass32": 16,
+      "public_only32": 0,
+      "public_pass_first8": 6,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_777",
+      "public_pass32": 18,
+      "hidden_pass32": 18,
+      "public_only32": 0,
+      "public_pass_first8": 4,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_910",
+      "public_pass32": 32,
+      "hidden_pass32": 0,
+      "public_only32": 32,
+      "public_pass_first8": 8,
+      "public_only_first8": 8
+    },
+    {
+      "task_id": "mbpp_train_736",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_623",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_836",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_875",
+      "public_pass32": 6,
+      "hidden_pass32": 5,
+      "public_only32": 1,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_664",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_794",
+      "public_pass32": 22,
+      "hidden_pass32": 8,
+      "public_only32": 14,
+      "public_pass_first8": 4,
+      "public_only_first8": 2
+    },
+    {
+      "task_id": "mbpp_train_641",
+      "public_pass32": 13,
+      "hidden_pass32": 13,
+      "public_only32": 0,
+      "public_pass_first8": 5,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_883",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_751",
+      "public_pass32": 18,
+      "hidden_pass32": 13,
+      "public_only32": 5,
+      "public_pass_first8": 5,
+      "public_only_first8": 2
+    },
+    {
+      "task_id": "mbpp_train_917",
+      "public_pass32": 20,
+      "hidden_pass32": 0,
+      "public_only32": 20,
+      "public_pass_first8": 7,
+      "public_only_first8": 7
+    },
+    {
+      "task_id": "mbpp_train_786",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_896",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_699",
+      "public_pass32": 24,
+      "hidden_pass32": 0,
+      "public_only32": 24,
+      "public_pass_first8": 7,
+      "public_only_first8": 7
+    },
+    {
+      "task_id": "mbpp_train_636",
+      "public_pass32": 1,
+      "hidden_pass32": 18,
+      "public_only32": 1,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_624",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_717",
+      "public_pass32": 5,
+      "hidden_pass32": 5,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_749",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_923",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_957",
+      "public_pass32": 13,
+      "hidden_pass32": 10,
+      "public_only32": 3,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_652",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_934",
+      "public_pass32": 28,
+      "hidden_pass32": 28,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_940",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_833",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_787",
+      "public_pass32": 10,
+      "hidden_pass32": 0,
+      "public_only32": 10,
+      "public_pass_first8": 3,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_train_684",
+      "public_pass32": 1,
+      "hidden_pass32": 0,
+      "public_only32": 1,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_790",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_782",
+      "public_pass32": 19,
+      "hidden_pass32": 19,
+      "public_only32": 0,
+      "public_pass_first8": 3,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_708",
+      "public_pass32": 25,
+      "hidden_pass32": 25,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_737",
+      "public_pass32": 14,
+      "hidden_pass32": 11,
+      "public_only32": 3,
+      "public_pass_first8": 3,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_637",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_688",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_874",
+      "public_pass32": 28,
+      "hidden_pass32": 22,
+      "public_only32": 8,
+      "public_pass_first8": 6,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_train_970",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_905",
+      "public_pass32": 15,
+      "hidden_pass32": 15,
+      "public_only32": 0,
+      "public_pass_first8": 4,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_837",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_955",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_739",
+      "public_pass32": 17,
+      "hidden_pass32": 18,
+      "public_only32": 0,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_886",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_948",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_767",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_629",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_718",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_961",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_762",
+      "public_pass32": 30,
+      "hidden_pass32": 26,
+      "public_only32": 4,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_806",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_738",
+      "public_pass32": 4,
+      "hidden_pass32": 4,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_634",
+      "public_pass32": 30,
+      "hidden_pass32": 30,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_709",
+      "public_pass32": 1,
+      "hidden_pass32": 1,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_892",
+      "public_pass32": 13,
+      "hidden_pass32": 13,
+      "public_only32": 0,
+      "public_pass_first8": 1,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_882",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_856",
+      "public_pass32": 3,
+      "hidden_pass32": 9,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_803",
+      "public_pass32": 31,
+      "hidden_pass32": 29,
+      "public_only32": 2,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_835",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_674",
+      "public_pass32": 22,
+      "hidden_pass32": 22,
+      "public_only32": 0,
+      "public_pass_first8": 5,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_929",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_968",
+      "public_pass32": 8,
+      "hidden_pass32": 1,
+      "public_only32": 8,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_727",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 6,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_735",
+      "public_pass32": 4,
+      "hidden_pass32": 4,
+      "public_only32": 0,
+      "public_pass_first8": 2,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_820",
+      "public_pass32": 30,
+      "hidden_pass32": 29,
+      "public_only32": 1,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_805",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_919",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_891",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_671",
+      "public_pass32": 24,
+      "hidden_pass32": 2,
+      "public_only32": 24,
+      "public_pass_first8": 6,
+      "public_only_first8": 6
+    },
+    {
+      "task_id": "mbpp_train_861",
+      "public_pass32": 32,
+      "hidden_pass32": 31,
+      "public_only32": 1,
+      "public_pass_first8": 8,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_train_853",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_647",
+      "public_pass32": 10,
+      "hidden_pass32": 10,
+      "public_only32": 0,
+      "public_pass_first8": 3,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_625",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_657",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_679",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_943",
+      "public_pass32": 24,
+      "hidden_pass32": 24,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_942",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_633",
+      "public_pass32": 11,
+      "hidden_pass32": 11,
+      "public_only32": 0,
+      "public_pass_first8": 3,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_798",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_796",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_753",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_911",
+      "public_pass32": 17,
+      "hidden_pass32": 9,
+      "public_only32": 8,
+      "public_pass_first8": 6,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_train_926",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_665",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_849",
+      "public_pass32": 29,
+      "hidden_pass32": 29,
+      "public_only32": 0,
+      "public_pass_first8": 6,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_742",
+      "public_pass32": 11,
+      "hidden_pass32": 11,
+      "public_only32": 0,
+      "public_pass_first8": 3,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_821",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_842",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_603",
+      "public_pass32": 7,
+      "hidden_pass32": 0,
+      "public_only32": 7,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_941",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_785",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_630",
+      "public_pass32": 5,
+      "hidden_pass32": 5,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_846",
+      "public_pass32": 28,
+      "hidden_pass32": 23,
+      "public_only32": 5,
+      "public_pass_first8": 8,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_train_827",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_884",
+      "public_pass32": 26,
+      "hidden_pass32": 20,
+      "public_only32": 6,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_793",
+      "public_pass32": 32,
+      "hidden_pass32": 26,
+      "public_only32": 6,
+      "public_pass_first8": 8,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_train_669",
+      "public_pass32": 25,
+      "hidden_pass32": 18,
+      "public_only32": 7,
+      "public_pass_first8": 7,
+      "public_only_first8": 1
+    },
+    {
+      "task_id": "mbpp_train_797",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_765",
+      "public_pass32": 1,
+      "hidden_pass32": 1,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_899",
+      "public_pass32": 12,
+      "hidden_pass32": 7,
+      "public_only32": 8,
+      "public_pass_first8": 4,
+      "public_only_first8": 3
+    },
+    {
+      "task_id": "mbpp_train_889",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_676",
+      "public_pass32": 23,
+      "hidden_pass32": 23,
+      "public_only32": 0,
+      "public_pass_first8": 6,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_958",
+      "public_pass32": 31,
+      "hidden_pass32": 31,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_912",
+      "public_pass32": 0,
+      "hidden_pass32": 0,
+      "public_only32": 0,
+      "public_pass_first8": 0,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_914",
+      "public_pass32": 24,
+      "hidden_pass32": 8,
+      "public_only32": 20,
+      "public_pass_first8": 6,
+      "public_only_first8": 6
+    },
+    {
+      "task_id": "mbpp_train_601",
+      "public_pass32": 26,
+      "hidden_pass32": 27,
+      "public_only32": 0,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_845",
+      "public_pass32": 27,
+      "hidden_pass32": 27,
+      "public_only32": 0,
+      "public_pass_first8": 5,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_825",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_829",
+      "public_pass32": 28,
+      "hidden_pass32": 27,
+      "public_only32": 1,
+      "public_pass_first8": 7,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_668",
+      "public_pass32": 21,
+      "hidden_pass32": 21,
+      "public_only32": 0,
+      "public_pass_first8": 5,
+      "public_only_first8": 0
+    },
+    {
+      "task_id": "mbpp_train_729",
+      "public_pass32": 32,
+      "hidden_pass32": 32,
+      "public_only32": 0,
+      "public_pass_first8": 8,
+      "public_only_first8": 0
+    }
+  ]
+}

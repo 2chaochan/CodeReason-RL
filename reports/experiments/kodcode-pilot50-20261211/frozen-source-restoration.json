@@ -1,0 +1,38 @@
+[
+  {
+    "path": "grpo/public_example_protocol.py",
+    "before_sha256": "80bfcc061c287c5a163a6683e97f0654ec4dd16d7193b08c55dbae6a6b134aec",
+    "restored_sha256": "d49fa39767aa382f0c305b568664358b731e283416cc425324ac24debdfb4b6b",
+    "change": "original frozen bytes; at most line-ending differences"
+  },
+  {
+    "path": "scripts/freeze_public_example_protocol.py",
+    "before_sha256": null,
+    "restored_sha256": "7f47933a59cc5677b5f8a88085673cc40ff7d39152ff1e8eb0b2905cd9f42370",
+    "change": "missing frozen source restored"
+  },
+  {
+    "path": "grpo/mbpp374_profile.py",
+    "before_sha256": "74f2269a065c9a965c0f8358eaf5ecec83c10bfb9ee3857d0ecc7c01ff473eb1",
+    "restored_sha256": "74f2269a065c9a965c0f8358eaf5ecec83c10bfb9ee3857d0ecc7c01ff473eb1",
+    "change": "original frozen bytes; at most line-ending differences"
+  },
+  {
+    "path": "grpo/fit16.py",
+    "before_sha256": "258073cca53732fea28ae1c4c4a9b2b8c8bbceb7b8ddbdb786e20ef4ae4d3bcf",
+    "restored_sha256": "258073cca53732fea28ae1c4c4a9b2b8c8bbceb7b8ddbdb786e20ef4ae4d3bcf",
+    "change": "original frozen bytes; at most line-ending differences"
+  },
+  {
+    "path": "src/codereason/sandbox/judge.py",
+    "before_sha256": "0287d9ee9240ba974d3354e9ea674773471ba70e448014d7f7cdfafb3d7707ba",
+    "restored_sha256": "0287d9ee9240ba974d3354e9ea674773471ba70e448014d7f7cdfafb3d7707ba",
+    "change": "original frozen bytes; at most line-ending differences"
+  },
+  {
+    "path": "src/codereason/rewards/execution.py",
+    "before_sha256": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e",
+    "restored_sha256": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e",
+    "change": "original frozen bytes; at most line-ending differences"
+  }
+]

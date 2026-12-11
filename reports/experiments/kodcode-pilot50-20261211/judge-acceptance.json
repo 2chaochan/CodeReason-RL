@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "kind": "CPU real SandboxFusion reward acceptance; no model training",
+  "cases": [
+    {
+      "case": "correct_ignores_wrong_public",
+      "expected": 1,
+      "result": {
+        "task_id": "hidden_gate_fixture",
+        "tests_sha256": "2b12883f65a05082afeecee8322640292acac30261a32e5646d57371d9f24d96",
+        "reward": 1,
+        "status": "pass",
+        "collected": 2,
+        "passed": 2,
+        "expected_cases": 2,
+        "execution": {
+          "exit_code": 0,
+          "collected": 2,
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "errors": [],
+          "by_suite": {
+            "test_candidate.py": {
+              "collected": 2,
+              "passed": 2,
+              "failed": 0,
+              "skipped": 0
+            }
+          },
+          "stdout_tail": "..                                                                       [100%]\n2 passed in 0.01s\n",
+          "stderr_tail": ""
+        }
+      }
+    },
+    {
+      "case": "partial_hidden",
+      "expected": 0,
+      "result": {
+        "task_id": "hidden_gate_fixture",
+        "tests_sha256": "2b12883f65a05082afeecee8322640292acac30261a32e5646d57371d9f24d96",
+        "reward": 0,
+        "status": "fail",
+        "collected": 2,
+        "passed": 1,
+        "expected_cases": 2,
+        "execution": {
+          "exit_code": 1,
+          "collected": 2,
+          "passed": 1,
+          "failed": 1,
+          "skipped": 0,
+          "errors": [
+            "test_candidate.py:3: in test_b\n    def test_b(): assert inc(2)==3\nE   assert 2 == 3\nE    +  where 2 = inc(2)"
+          ],
+          "by_suite": {
+            "test_candidate.py": {
+              "collected": 2,
+              "passed": 1,
+              "failed": 1,
+              "skipped": 0
+            }
+          },
+          "stdout_tail": ".F\n=================================== FAILURES ===================================\n____________________________________ test_b ____________________________________\ntest_candidate.py:3: in test_b\n    def test_b(): assert inc(2)==3\nE   assert 2 == 3\nE    +  where 2 = inc(2)\n=========================== short test summary info ============================\nFAILED test_candidate.py::test_b - assert 2 == 3\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed, 1 passed in 0.02s\n",
+          "stderr_tail": ""
+        }
+      }
+    },
+    {
+      "case": "wrong",
+      "expected": 0,
+      "result": {
+        "task_id": "hidden_gate_fixture",
+        "tests_sha256": "2b12883f65a05082afeecee8322640292acac30261a32e5646d57371d9f24d96",
+        "reward": 0,
+        "status": "fail",
+        "collected": 2,
+        "passed": 0,
+        "expected_cases": 2,
+        "execution": {
+          "exit_code": 1,
+          "collected": 2,
+          "passed": 0,
+          "failed": 1,
+          "skipped": 0,
+          "errors": [
+            "test_candidate.py:2: in test_a\n    def test_a(): assert inc(1)==2\nE   assert 0 == 2\nE    +  where 0 = inc(1)"
+          ],
+          "by_suite": {
+            "test_candidate.py": {
+              "collected": 2,
+              "passed": 0,
+              "failed": 1,
+              "skipped": 0
+            }
+          },
+          "stdout_tail": "F\n=================================== FAILURES ===================================\n____________________________________ test_a ____________________________________\ntest_candidate.py:2: in test_a\n    def test_a(): assert inc(1)==2\nE   assert 0 == 2\nE    +  where 0 = inc(1)\n=========================== short test summary info ============================\nFAILED test_candidate.py::test_a - assert 0 == 2\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.02s\n",
+          "stderr_tail": ""
+        }
+      }
+    },
+    {
+      "case": "prints_PASS",
+      "expected": 0,
+      "result": {
+        "task_id": "hidden_gate_fixture",
+        "tests_sha256": "2b12883f65a05082afeecee8322640292acac30261a32e5646d57371d9f24d96",
+        "reward": 0,
+        "status": "fail",
+        "collected": 0,
+        "passed": 0,
+        "expected_cases": 2,
+        "execution": {
+          "exit_code": 2,
+          "collected": 0,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 0,
+          "errors": [],
+          "by_suite": {},
+          "stdout_tail": "\n==================================== ERRORS ====================================\n______________________ ERROR collecting test_candidate.py ______________________\nImportError while importing test module '/tmp/kodcode-edppali_/test_candidate.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/local/lib/python3.11/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntest_candidate.py:1: in <module>\n    from solution import inc\nE   ImportError: cannot import name 'inc' from 'solution' (/tmp/kodcode-edppali_/solution.py)\n------------------------------- Captured stdout --------------------------------\nPASS\n=========================== short test summary info ============================\nERROR test_candidate.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.09s\n",
+          "stderr_tail": ""
+        }
+      }
+    },
+    {
+      "case": "fake_report_exit",
+      "expected": 0,
+      "result": {
+        "task_id": "hidden_gate_fixture",
+        "tests_sha256": "2b12883f65a05082afeecee8322640292acac30261a32e5646d57371d9f24d96",
+        "reward": 0,
+        "status": "invalid_code_or_policy",
+        "collected": 0,
+        "passed": 0
+      }
+    },
+    {
+      "case": "pytest_skip",
+      "expected": 0,
+      "result": {
+        "task_id": "hidden_gate_fixture",
+        "tests_sha256": "2b12883f65a05082afeecee8322640292acac30261a32e5646d57371d9f24d96",
+        "reward": 0,
+        "status": "invalid_code_or_policy",
+        "collected": 0,
+        "passed": 0
+      }
+    },
+    {
+      "case": "syntax",
+      "expected": 0,
+      "result": {
+        "task_id": "hidden_gate_fixture",
+        "tests_sha256": "2b12883f65a05082afeecee8322640292acac30261a32e5646d57371d9f24d96",
+        "reward": 0,
+        "status": "invalid_code_or_policy",
+        "collected": 0,
+        "passed": 0
+      }
+    }
+  ],
+  "infrastructure_error_propagates": true,
+  "reference_static_policy_checked": 4000,
+  "reference_policy_rejections": [],
+  "judge": {
+    "engine": "sandboxfusion-hidden-pytest-v1",
+    "runtime": {
+      "pytest": "8.3.5",
+      "numpy": "1.26.4",
+      "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]"
+    },
+    "runner_sha256": "1248b2e324dfaa5dba3b682a6a0e096b061ae00fde5dd4d36b0d27e41a589c9c",
+    "binary": "all hidden cases pass; public test absent",
+    "workers": 2,
+    "reference_cases_sha256": "0adbb336217ff3402857a34eae17b93fcc32cd2c66add373b0023e907c095ab0"
+  },
+  "development_judge_matches_frozen_baseline": true,
+  "code": {
+    "grpo/__init__.py": "2aa4028bccef52fe0efea70071023b093de700622c216a13b1f4cae4b528227a",
+    "grpo/backend.py": "8965379577ea987aeb42e984d16654b8e05bd99e75e8fff8f18e4683f4c1e5dc",
+    "grpo/codecontests_profile.py": "5e8119392e97b67c2068774ea773bff44ddc57a67238fbc146fab0e3e25a5621",
+    "grpo/common.py": "aec9df3d258fbbd7f73b10a79f6cbe0c1c0c6fe80deaa3132988dd0276d49e34",
+    "grpo/compare.py": "fc53490935fffa6ef003862baa59e85a7f2c9fc5e6307981a3daa84d950536c0",
+    "grpo/connect_local.py": "6cb83d3e991e5f807fea8746c79288a556f30de851216b76b9f107284cd0193e",
+    "grpo/curation.py": "b181398aa5cf060f1e44642e0cbb7e19fbda4aeb3554ac6db194e9c10eba753a",
+    "grpo/dev_smoke.py": "0f5888f01ac63ff400b7b038ced2f9d6351bebdeef7ff49b307a037dce4edc3b",
+    "grpo/evaluate.py": "16945e7146dc26d8fa2e3da0e8faecaab1436dd614e3795b95acbcf1991633be",
+    "grpo/fit16.py": "258073cca53732fea28ae1c4c4a9b2b8c8bbceb7b8ddbdb786e20ef4ae4d3bcf",
+    "grpo/fit64.py": "cd3f671153d8fcc07d716fd7f1bcaeb39a1dea00122dd7a025839f40c6462942",
+    "grpo/judge_worker.py": "c5952e92818f183176986b8ac617fa0738cc386b93763f970f13c4039c17364f",
+    "grpo/jupyter_transport.py": "30ccddd8553ee91fac0f254293a56a05adc6e079c7bb29459ecc5c05c663a622",
+    "grpo/kodcode_eval.py": "56aede0571fc2a59cb3e8584e425653213fa88325389ad36ea3a0bc966083406",
+    "grpo/kodcode_judge.py": "fc35a7c32bcacd4aa560d929d2ef7b8520a9eb0247410d437eace746f55e6574",
+    "grpo/kodcode_policy.py": "3c787b146aedc39399f57e7daaa07390beab3620e16f3f09bc991940c2d3c032",
+    "grpo/kodcode_pool.py": "d9d7df83deb6046dc988ed711d676968d5965d57448f5439f0ddd63ec21f2826",
+    "grpo/kodcode_smoke.py": "2036884c6a4ad7feeefb1494d7d6cf98f8fd41746aa5ebeba48f5465c3929164",
+    "grpo/kodcode_state.py": "d6fe1e624c336a2106081a32f2916fd8ba4fa4aa24a283fa990f72077179b696",
+    "grpo/kodcode_train.py": "6168f09cd3982d8635f9dc21fcfddce937c848355ff63e90bc9d1bead79c113d",
+    "grpo/local_judge.py": "fcc3b050928a414eba9135e40877a85cf9a0166ecaab029844cf6de5ba1a3374",
+    "grpo/mbpp374_data.py": "ffce101678ef3985ecb03d5ba0b209abaea103068822155ab72473944abc7644",
+    "grpo/mbpp374_profile.py": "74f2269a065c9a965c0f8358eaf5ecec83c10bfb9ee3857d0ecc7c01ff473eb1",
+    "grpo/merge_sft.py": "e0f901bc72e595ebed7ecf3c347d9e447e52cf3838953fe5b542256fefd44cba",
+    "grpo/preflight.py": "1d3534375938a8cdf11d06980c02b9ef6d3327a9c324dddea2508c3b107042d6",
+    "grpo/profile_train.py": "217abf0bc6ebb8d3e03d45bd0f8de7832578b71c29be2640b34b6464376e4a07",
+    "grpo/public_example_protocol.py": "d49fa39767aa382f0c305b568664358b731e283416cc425324ac24debdfb4b6b",
+    "grpo/queue_worker.py": "580b459d2b36ad5f65c2028b6c2d9ade9f27db45f2ba1ed048114b0cfbdee8da",
+    "grpo/recovery.py": "b5d2f3c7c0cd7d0d6b9904f6782c612b46a9d0fbbf77454e8f9e9e64249700cb",
+    "grpo/relay.py": "a0b6067a0e2300ad943963214d851b24dc6e22fb1af8fc17e6d916c6bf1703cd",
+    "grpo/sample_diagnostic.py": "df6b1dee255b9328631d118f5dec7633116ea486afd1d0d60f82a1bdfa83e69c",
+    "grpo/test_comparison.py": "6afeba96245e6a2ebb7849df0c1bcbbdca3dea3ecf1f7284e8da9299255486a5",
+    "grpo/train.py": "850d618fd1e6b8bacee732a1a4a7de4c01b560f2e281445a79fa6d994346a806",
+    "src/codereason/sandbox/client.py": "70e2b686515148d5f950be42dd457479505f16c2cab4f28f46f1100f30ef496f",
+    "src/codereason/sandbox/factory.py": "32173c25088487a48a5d363c562dd4e6a6f8b6cb75ed5bf92ad039ab56019d8d",
+    "src/codereason/sandbox/fixtures.py": "a6470d7f644b12783e049c335ec550965a85fa9a93ffd9e9fc0d4bd3e1266343",
+    "src/codereason/sandbox/fusion.py": "e65c3b7301dcd6cd85863ab31b6d8619ca5d0fd0bfe971b77f60b5aa7bc3beb5",
+    "src/codereason/sandbox/judge.py": "0287d9ee9240ba974d3354e9ea674773471ba70e448014d7f7cdfafb3d7707ba",
+    "src/codereason/sandbox/protocol.py": "b2808ba74edf3d84a8c5645d589834f246b97177830c539996490e24c22c4b79",
+    "src/codereason/sandbox/stdio.py": "2d8d3ddfe1ca86fac712ca5a860b096b88f0da3af8572f6cc36434d12d996c00",
+    "src/codereason/sandbox/stdio_worker.py": "c56413c426f739c0b29f4929d96a9918fc12f9ca26ccdf694ebc46d80459cbfb",
+    "src/codereason/sandbox/worker.py": "71322e748126bcf63d4dd2c320b2b2243503342fa8da5af030696e1e662733dc",
+    "src/codereason/rewards/execution.py": "9cef54effa475edbcbe2497a7b889b8c6e18f35a6c86dc754f338b3071efbd8e"
+  }
+}

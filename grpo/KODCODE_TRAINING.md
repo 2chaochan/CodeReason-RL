@@ -65,6 +65,7 @@ cd /private/CodeReason-migration/codereason-grpo
 git pull --ff-only origin main
 export SANDBOXFUSION_URL=http://127.0.0.1:18081
 export CODEREASON_SANDBOX_BACKEND=sandboxfusion
+python scripts/restore_frozen_eval_sources.py
 python scripts/check_rlvr_judge.py
 python scripts/check_kodcode_training_judge.py \
   --output /private/outputs/kodcode-judge-acceptance.json

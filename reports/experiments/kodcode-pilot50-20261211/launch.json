@@ -1,0 +1,32 @@
+{
+  "pid": 14193,
+  "command": [
+    "/tmp/codereason-grpo50-env/bin/python",
+    "-u",
+    "/private/outputs/grpo-kodcode-pilot50-20261211/pilot50-controller.py",
+    "--repo",
+    "/tmp/codereason-kodcode-pilot50",
+    "--python",
+    "/tmp/codereason-grpo50-env/bin/python",
+    "--model",
+    "/tmp/codereason-models/Qwen3-4B-SFT-GRPO",
+    "--output",
+    "/private/outputs/grpo-kodcode-pilot50-20261211",
+    "--baseline-public",
+    "/private/outputs/grpo-kodcode-pilot50-20261211/sft-public-diagnostic-baseline.json",
+    "--sandboxfusion-url",
+    "http://127.0.0.1:18081"
+  ],
+  "source_git_commit": "6ba29268",
+  "source_snapshot_sha256": "559016de2fff161431a39af8f636ba14975a68e28e9b6697f80921f5f0b75fd3",
+  "controller_sha256": "587e84638ae16b8476da5483c85bc6e20d6f2778a64e0cb85ac6b19b49cde4c9",
+  "started_at": 1796972475.3707361,
+  "gpu": 0,
+  "maximum_batches": 50,
+  "evaluation_at": [
+    25,
+    50
+  ],
+  "eval_tasks": 237,
+  "source_restore_proof": "frozen-source-restoration.json"
+}
