@@ -130,7 +130,9 @@ def report(out,assessments,state):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('repo','python','model','output','baseline-public'):p.add_argument('--'+name,type=Path,required=True)
-    p.add_argument('--sandboxfusion-url',default='http://127.0.0.1:18081');a=p.parse_args()
+    p.add_argument('--sandboxfusion-url',default='http://127.0.0.1:18081')
+    p.add_argument('--continue-after25',action='store_true',help='Explicit user instruction to continue the paused25-batch trial to50')
+    a=p.parse_args()
     repo=a.repo.resolve();out=a.output.resolve();fit=out/'fit';sys.path.insert(0,str(repo));out.mkdir(parents=True,exist_ok=True)
     policy={'max_batches':50,'evaluate_at':[25,50],'eval_mode':'pilot237','lr':1e-5,'beta':0,'prompts':16,'candidates':8,
             'pause_at25_if_point_estimate_negative':True,'no_auto_full_training':True}
@@ -140,9 +142,14 @@ def main():
           '--eval-mode','pilot237','--output',str(fit),'--sandboxfusion-url',a.sandboxfusion_url]
     env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES='0',HF_HUB_OFFLINE='1',TOKENIZERS_PARALLELISM='false',
         SANDBOXFUSION_URL=a.sandboxfusion_url,CODEREASON_SANDBOX_BACKEND='sandboxfusion',OMP_NUM_THREADS='2',OPENBLAS_NUM_THREADS='1')
-    points=[];state='running'
+    points=[];state='running';targets=(25,50)
+    if a.continue_after25:
+        previous=read(out/'step-25-assessment.json')
+        if previous['step']!=25 or not (fit/'recovery/latest.json').exists():raise ValueError('Missing25-batch recovery/assessment')
+        points=[previous];targets=(50,)
+        write(out/'continue-after25.json',{'authorized':True,'instruction':'Continue same trial from25 to50; no configuration or evaluation changes','time':time.time()})
     try:
-        for step in (25,50):
+        for step in targets:
             for attempt in range(3):
                 command=base+['--stop-after-batch',str(step)]
                 if (fit/'run.json').exists():command+=['--resume']
