@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "tasks": 4000,
+  "original_pytest_cases_passed": 26034,
+  "hidden_pytest_cases_passed": 22030,
+  "minimum_hidden_cases": 2,
+  "prompt_visits": 8000,
+  "max_exposures": 2,
+  "benchmark_exact_overlaps": 0,
+  "benchmark_reserved": 1138,
+  "frozen_evaluation_unchanged": true,
+  "gpu_used": false,
+  "pool_manifest_sha256": "6d0554367b461a071fb2eca90a688af1c055a402f6f322d5f0285554ea5abd2f",
+  "failed_reference_gate_categories": {
+    "file_size_limit": 2,
+    "missing_name_in_reference_or_test": 9,
+    "assertion_failure": 3
+  }
+}

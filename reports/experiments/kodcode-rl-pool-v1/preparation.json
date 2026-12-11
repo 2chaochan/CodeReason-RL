@@ -1,0 +1,139 @@
+{
+  "source": {
+    "repo": "KodCode/KodCode-Light-RL-10K",
+    "revision": "dcf78a8bbba9a613b596ce993c4921a38687dfcc",
+    "rows": 10000,
+    "sha256": "cd777b078dd700d7e87c2f42ae2cb1d28de91625da92066fffda219eb9193c93",
+    "license": "CC-BY-NC-4.0"
+  },
+  "reserved": {
+    "mbpp": 974,
+    "humaneval": 164,
+    "sources": {
+      "mbpp": {
+        "repo": "google-research-datasets/mbpp",
+        "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+        "files": [
+          {
+            "path": "data/raw/mbpp/README.md",
+            "bytes": 9058,
+            "sha256": "6377d5c76ba46b9e650daa6d5eb592e671c9b15586e39f23f50ed9bf2ac54cf6"
+          },
+          {
+            "path": "data/raw/mbpp/full/prompt-00000-of-00001.parquet",
+            "bytes": 7878,
+            "sha256": "a053e4bb85ceb77430ae80592addb4ca4dc6ba087592f9e04537800ee88b7431"
+          },
+          {
+            "path": "data/raw/mbpp/full/test-00000-of-00001.parquet",
+            "bytes": 115824,
+            "sha256": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77"
+          },
+          {
+            "path": "data/raw/mbpp/full/train-00000-of-00001.parquet",
+            "bytes": 87223,
+            "sha256": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae"
+          },
+          {
+            "path": "data/raw/mbpp/full/validation-00000-of-00001.parquet",
+            "bytes": 25144,
+            "sha256": "3f0ec060987432d99fe8fb409d31e6c67445b208a01741c5583517c80a10fe80"
+          },
+          {
+            "path": "data/raw/mbpp/sanitized/prompt-00000-of-00001.parquet",
+            "bytes": 6717,
+            "sha256": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd"
+          },
+          {
+            "path": "data/raw/mbpp/sanitized/test-00000-of-00001.parquet",
+            "bytes": 60864,
+            "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850"
+          },
+          {
+            "path": "data/raw/mbpp/sanitized/train-00000-of-00001.parquet",
+            "bytes": 33854,
+            "sha256": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e"
+          },
+          {
+            "path": "data/raw/mbpp/sanitized/validation-00000-of-00001.parquet",
+            "bytes": 13987,
+            "sha256": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204"
+          }
+        ]
+      },
+      "humaneval": {
+        "repo": "openai/openai_humaneval",
+        "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+        "files": [
+          {
+            "path": "data/raw/openai_humaneval/README.md",
+            "bytes": 6523,
+            "sha256": "f81cb59f7dae73d1ee1069d7de3ba1c0f9d2bd80f4df6d6990d12bf488e5b5ef"
+          },
+          {
+            "path": "data/raw/openai_humaneval/openai_humaneval/test-00000-of-00001.parquet",
+            "bytes": 83920,
+            "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6"
+          }
+        ]
+      },
+      "sft": [
+        {
+          "path": "data/processed/CodeAlpaca-3K/train.jsonl",
+          "rows": 2916,
+          "sha256": "bfc64c11a85d48242fb9fc04e4025dc2974b1101637dea33e4a58fc151fbe625",
+          "actual_role": "train"
+        },
+        {
+          "path": "data/processed/CodeAlpaca-3K/test.jsonl",
+          "rows": 153,
+          "sha256": "53de20b89adc38b5743f81b7bbebbcaff11c22b5d9eb61a3e7ff051beb3a8171",
+          "actual_role": "checkpoint_selection_validation"
+        }
+      ]
+    },
+    "sft": [
+      {
+        "path": "data/processed/CodeAlpaca-3K/train.jsonl",
+        "sha256": "bfc64c11a85d48242fb9fc04e4025dc2974b1101637dea33e4a58fc151fbe625"
+      },
+      {
+        "path": "data/processed/CodeAlpaca-3K/test.jsonl",
+        "sha256": "53de20b89adc38b5743f81b7bbebbcaff11c22b5d9eb61a3e7ff051beb3a8171"
+      },
+      {
+        "path": "data/processed/CodeAlpaca-Wide-SFT/train.jsonl",
+        "sha256": "115520514bc23e3f8c984e5f46d74040e806e0b6536ba66a969d4ccb51edc745"
+      },
+      {
+        "path": "data/processed/CodeAlpaca-Wide-SFT/validation.jsonl",
+        "sha256": "e0ce8e294407c23821c23ee33964b3f7fd499bf955b1f20546aa417749da8f7d"
+      }
+    ]
+  },
+  "candidate_count": 5787,
+  "static_exclusions": {
+    "no_literal_public_assert": 2837,
+    "unsupported_solution_import": 1241,
+    "public_assert_in_complex_test": 23,
+    "decorated_or_generator_interface": 4,
+    "duplicate_test_function_names": 4,
+    "unsupported_dependency:dateutil,pytz": 1,
+    "fewer_than_two_hidden_tests": 12,
+    "overlap": 84,
+    "unsupported_dependency:requests": 1,
+    "extra_solution_imports": 3,
+    "unsupported_dependency:bs4": 1,
+    "unsupported_dependency:pytz": 1,
+    "unsupported_dependency:torch": 1
+  },
+  "conversion_sha256": "ab4e37974c47777c10df1ff7398e3be6d6b1c5331ff9d98821710cae7db176bf",
+  "candidate_sha256": "94f103ee48ece463d225d1b02cbc99684220bcdf0a2fea58f659dcdb2a0859fe",
+  "static_exclusions_sha256": "36a59610c9a8a9d1fce6de01d9c0dbc1db68b07acd5a8f04e9afd0d684c383bb",
+  "implementation": {
+    "scripts/prepare_kodcode_rl_pool.py": "895ab21a0e9e843c00ccd1e45951cdb20c80560e03471e5cad5b55bb70f4abe5",
+    "grpo/kodcode_pool.py": "d9d7df83deb6046dc988ed711d676968d5965d57448f5439f0ddd63ec21f2826",
+    "scripts/prepare_mbpp_grpo.py": "14aca43c0ea6247992b0f22ac0cdab6a903b0f5be557b463f618de1fdcd6c235",
+    "scripts/prepare_mbpp_test_comparison.py": "8e2d6ac638ebf3ac27a6496714f27ecdb1aea3de4d1b36bbf48eb44094d735d0"
+  }
+}

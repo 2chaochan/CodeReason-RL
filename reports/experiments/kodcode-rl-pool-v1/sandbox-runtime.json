@@ -1,0 +1,16 @@
+{
+  "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]",
+  "pytest": "8.3.5",
+  "numpy": "1.26.4",
+  "uid": 1000,
+  "docker": {
+    "image": "sha256:65ad1b1be26889657871215aa687945531731abc3c9e69f9db834d007c4c9404",
+    "readonly": true,
+    "network": "codereason-sandboxfusion",
+    "memory": 2147483648,
+    "nano_cpus": 8000000000
+  },
+  "temporary_cpu_quota": "Initial smoke2 CPUs, then4 CPUs; bulk paired reference gates8 CPUs/8 workers. Restore2 after completion.",
+  "cpu_quota_restored": 2,
+  "network_internal": true
+}
