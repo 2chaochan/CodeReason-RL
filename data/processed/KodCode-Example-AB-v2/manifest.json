@@ -1,0 +1,44 @@
+{
+  "schema": "kodcode-example-ab-v2",
+  "source_sha256": "6d0554367b461a071fb2eca90a688af1c055a402f6f322d5f0285554ea5abd2f",
+  "license": "CC-BY-NC-4.0",
+  "summary": {
+    "train": {
+      "tasks": 800,
+      "checked": 800,
+      "normalized_signatures": 134,
+      "shortest_not_usable": 497,
+      "hidden_functions": 3726
+    },
+    "monitor": {
+      "tasks": 200,
+      "checked": 200,
+      "normalized_signatures": 38,
+      "shortest_not_usable": 141,
+      "hidden_functions": 926
+    }
+  },
+  "eligible": 3463,
+  "artifacts": {
+    "tasks.private.jsonl": "ad7792b0c0b26ec1e9894b31304ca1c4ba7f197ea2f27967a980751bad273d5f",
+    "reference-results.jsonl": "772ba85bfd930c1700a07199363319f359d8b3f7d1f5d0756dbc21caee2ce244",
+    "a.public.jsonl": "12a07e139aaefd184192eae3fc32cc20059036427f2c2005871d549085e72bc7",
+    "b.public.jsonl": "f9ff5674c43d2f6cc59aefeaf33856166721cd659b4dbfd5ddc83c508f48ff49",
+    "schedule.jsonl": "d7f8a9e36fee31a1d012b0947415cc8aeb86163a9e2244c5aef4f522384662b0"
+  },
+  "judge": {
+    "engine": "sandboxfusion-hidden-pytest-v1",
+    "runtime": {
+      "pytest": "8.3.5",
+      "numpy": "1.26.4",
+      "python": "3.11.16 (main, Sep  1 2026, 00:12:26) [GCC 14.2.0]"
+    },
+    "runner_sha256": "1248b2e324dfaa5dba3b682a6a0e096b061ae00fde5dd4d36b0d27e41a589c9c",
+    "binary": "all hidden cases pass; public test absent",
+    "workers": 2,
+    "reference_cases_sha256": "0adbb336217ff3402857a34eae17b93fcc32cd2c66add373b0023e907c095ab0"
+  },
+  "design": "A shortest vs B nonempty; identical plain signatures, hidden pytest, order, monitor B and MBPP protocol",
+  "hidden_cases": 4656,
+  "protocol_sha256": "3e306c8be500ea239266e7e65d90d3345e378282c1c3f06350609115fd5ae618"
+}

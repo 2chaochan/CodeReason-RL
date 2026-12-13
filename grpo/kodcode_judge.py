@@ -41,11 +41,23 @@ def candidate_code(completion):
 
 
 class KodCodeJudge:
-    def __init__(self, url=None, workers=2):
+    def __init__(self, url=None, workers=2, *, example_split=None):
         self.url, self.workers = url, workers
-        manifest=read_json(ROOT/'data/processed/KodCode-RL-Pool-v1/manifest.json')
-        reference=ROOT/'reports/experiments/kodcode-rl-pool-v1/reference-results.jsonl'
-        if digest(reference)!=manifest['reference_results_sha256']:raise InfrastructureError('Frozen hidden case evidence changed')
+        self.example_split = example_split
+        if example_split is None:
+            manifest=read_json(ROOT/'data/processed/KodCode-RL-Pool-v1/manifest.json')
+            reference=ROOT/'reports/experiments/kodcode-rl-pool-v1/reference-results.jsonl'
+            reference_hash=manifest['reference_results_sha256']
+        else:
+            if example_split not in ('train','monitor'):
+                raise ValueError('Unknown experiment split')
+            from grpo.kodcode_ab import FOLDER, verified_manifest, read_rows
+            manifest=verified_manifest()
+            reference=FOLDER/'reference-results.jsonl'
+            reference_hash=manifest['artifacts'][reference.name]
+            self.allowed={r['task_id']:fingerprint(r['hidden_pytest'])
+                          for r in read_rows(FOLDER/'tasks.private.jsonl') if r['split']==example_split}
+        if digest(reference)!=reference_hash:raise InfrastructureError('Frozen hidden case evidence changed')
         checked=[json.loads(line) for line in reference.read_text(encoding='utf8').splitlines()]
         self.expected_cases={r['task_id']:r['hidden']['collected'] for r in checked if r['accepted']}
         transport = FusionTransport(); transport.configure(url)
@@ -55,12 +67,21 @@ class KodCodeJudge:
             raise InfrastructureError('Install sandbox pytest with scripts/setup_kodcode_pytest.py')
         self.identity = {'engine': 'sandboxfusion-hidden-pytest-v1', 'runtime': json.loads(probe['run_result']['stdout']),
                          'runner_sha256': fingerprint(RUNNER), 'binary': 'all hidden cases pass; public test absent',
-                         'workers':workers,'reference_cases_sha256':manifest['reference_results_sha256']}
+                         'workers':workers,'reference_cases_sha256':reference_hash}
+        if example_split is not None:
+            if any(self.identity[k]!=manifest['judge'][k] for k in ('engine','runtime','runner_sha256')):
+                raise InfrastructureError('Example experiment judge runtime changed')
+            self.identity['example_split']=example_split
         if self.identity['runtime']['pytest'] != '8.3.5': raise InfrastructureError('Wrong sandbox pytest version')
 
     def one(self, completion, task):
-        if task.get('format') != 'kodcode_pytest_public_example_v1' or task.get('split') != 'train':
-            raise ValueError('KodCode training task required')
+        if self.example_split is None:
+            if task.get('format') != 'kodcode_pytest_public_example_v1' or task.get('split') != 'train':
+                raise ValueError('KodCode training task required')
+        elif (task.get('format')!='kodcode_example_ab_v2' or task.get('split')!=self.example_split
+              or self.allowed.get(task['task_id'])!=fingerprint(task['hidden_pytest'])
+              or task['task_id'] not in self.expected_cases):
+            raise ValueError('Wrong split or hidden tests for example experiment')
         tests = task['hidden_pytest']
         if task['hidden_test_function_count'] < 2: raise ValueError('Missing hidden tests')
         expected=self.expected_cases.get(task['task_id'], task.get('expected_hidden_cases'))

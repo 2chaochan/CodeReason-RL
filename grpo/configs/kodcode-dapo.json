@@ -1,0 +1,6 @@
+{
+  "clip_low": 0.2,
+  "clip_high": 0.28,
+  "soft_buffer": 64,
+  "policy_epochs": 2
+}

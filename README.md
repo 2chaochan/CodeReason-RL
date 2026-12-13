@@ -1,5 +1,7 @@
 # CodeReason-RL
 
+**[DAPO 代码推理训练与验证](grpo/DAPO.md)** · 在旧 SFT 上使用非对称裁剪、动态补采、Token 级损失和超长软惩罚。已完成 CPU 机制验证，尚无该配置的 4B 模型评测结果。
+
 已在 AutoDL 单张 RTX 4090 上完成 Qwen3-4B-Base 的 CodeAlpaca-3K FP16 QLoRA SFT：2 epochs、366 步，最佳 checkpoint 为第 350 步，验证 loss 为 0.349323。已归档训练和 Base/SFT 初步对照结果，详见 [本轮 SFT 工作说明](docs/02SFT训练与验证.md) 与 [实验索引](reports/experiments/sft4090-20261202/README.md)。SFT 运行说明见 [sft/SETUP.md](sft/SETUP.md)，后续 GRPO 结果见下方。
 
 RLVR 已完成 MBPP 题库整理、本地 Docker 判题与 Binary/Dense 奖励实现；342 道训练题、87 道验证题的参考解通过全部 1,287 项原始测试。正式题库位于 `data/processed/MBPP-GRPO-Verified/`，详见 [判题系统与奖励](docs/04判题系统与奖励.md)。已完成 Dense GRPO 300 步：SFT 验证为 51/87，选出的最佳第 50 步权重为 52/87。该验证子集用于选 checkpoint，不是最终测试成绩；详见 [训练记录](docs/05GRPO训练与验证.md) 与 [实验归档](reports/experiments/grpo4090-20261202/README.md)。
